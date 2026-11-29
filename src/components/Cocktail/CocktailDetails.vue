@@ -439,7 +439,7 @@ fetchShoppingList();
                 <template v-if="cocktail?.updated_user">&middot; {{ cocktail.updated_user.name }}</template>
             </small>
             <template #primary-actions>
-                <button type="button" class="button button--outline button--has-icon" :aria-label="$t('my-favorites')" :aria-pressed="isFavorited" @click="favorite">
+                <button type="button" class="button button--outline button--has-icon" :aria-label="$t('my-favorites')" :aria-pressed="isFavorited" @click="favorite" style="isolation: isolate;">
                     <OverlayLoader v-if="isLoadingFavorite" />
                     <svg v-if="!isFavorited" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                         <path fill="none" d="M0 0H24V24H0z" />
@@ -456,7 +456,7 @@ fetchShoppingList();
                 </button>
                 <Dropdown>
                     <template #default="{ toggleDropdown }">
-                        <button type="button" class="button button--outline button--has-icon" :aria-label="$t('share.title')" @click="toggleDropdown">
+                        <button type="button" class="button button--outline button--has-icon" :aria-label="$t('share.title')" @click="toggleDropdown" style="isolation: isolate;">
                             <OverlayLoader v-if="isLoadingShare" />
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                                 <path fill="none" d="M0 0h24v24H0z" />
@@ -676,12 +676,12 @@ fetchShoppingList();
                         <CocktailPrice v-for="cocktailPrice in completeCocktailPrices" :key="cocktailPrice.price_category.id" :cocktail-price="cocktailPrice"></CocktailPrice>
                     </div>
                 </div>
-                <div v-if="userNotes.length > 0" class="block-container block-container--padded">
+                <div v-if="userNotes.length > 0" class="block-container block-container--padded" style="isolation: isolate;">
                     <OverlayLoader v-if="isLoadingNotes" />
                     <h3 class="block-container__title">{{ t("notes") }}</h3>
                     <NoteDetails v-for="note in userNotes" :key="note.id" :note="note" @note-deleted="fetchCocktailUserNotes"></NoteDetails>
                 </div>
-                <div v-if="cocktail.access && cocktail.access.can_add_note" class="block-container block-container--padded">
+                <div v-if="cocktail.access && cocktail.access.can_add_note" class="block-container block-container--padded" style="isolation: isolate;">
                     <OverlayLoader v-if="isLoadingReviews" />
                     <div class="cocktail-reviews__header">
                         <h3 class="block-container__title">{{ t("review.reviews") }}</h3>

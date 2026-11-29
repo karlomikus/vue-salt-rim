@@ -199,7 +199,7 @@ refreshShelf();
             </div>
         </div>
         <div class="shelf-grid">
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.barStats"></OverlayLoader>
                 <h3 class="page-subtitle">Ingredient statistics</h3>
                 <RecommendedIngredients v-if="stats?.total_cocktails" :stats="stats"></RecommendedIngredients>
@@ -217,7 +217,7 @@ refreshShelf();
             </div>
         </div>
         <div class="shelf-grid">
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.recommendedCocktails"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("shelf.recommended-cocktails") }}</h3>
                 <div class="salt-rim-list" v-if="recommendedCocktails.length > 0">
@@ -242,7 +242,7 @@ refreshShelf();
                     </template>
                 </EmptyState>
             </div>
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <h3 class="page-subtitle">{{ $t("your-shopping-list") }}</h3>
                 <OverlayLoader v-if="loaders.shoppingList"></OverlayLoader>
                 <div class="salt-rim-list" v-if="shoppingListIngredients.length > 0">
@@ -271,7 +271,7 @@ refreshShelf();
                     </template>
                 </EmptyState>
             </div>
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.topStats"></OverlayLoader>
                 <h3 class="page-subtitle">Preferred ingredients</h3>
                 <div class="salt-rim-list" v-if="topRated && topRated.top_member_ingredients.length > 0">
@@ -296,7 +296,7 @@ refreshShelf();
             </div>
         </div>
         <div class="shelf-grid">
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.cocktailLatest"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("latest.cocktails") }}</h3>
                 <div class="salt-rim-list" v-if="latestCocktails.length > 0">
@@ -324,7 +324,7 @@ refreshShelf();
                     </template>
                 </EmptyState>
             </div>
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.latestIngredients"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("latest.ingredients") }}</h3>
                 <div class="salt-rim-list" v-if="latestIngredients.length > 0">
@@ -350,7 +350,7 @@ refreshShelf();
                     <template #default> {{ $t("ingredients-not-found") }}. </template>
                 </EmptyState>
             </div>
-            <div class="shelf-grid__col">
+            <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.cocktailFavorites"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("latest.favorites") }}</h3>
                 <div class="salt-rim-list" v-if="favoriteCocktails.length > 0">

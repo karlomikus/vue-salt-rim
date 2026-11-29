@@ -4,6 +4,8 @@ import AppState from "@/AppState";
 
 let accessToken: string | undefined = undefined;
 
+export type CocktailImageStyle = NonNullable<operations["generateCocktailImage"]["requestBody"]["content"]["application/json"]["style"]>;
+
 const checkService: Middleware = {
     async onResponse({ response }) {
         if (response.status == 503) {
@@ -703,6 +705,10 @@ export default class BarAssistantClient {
         return (await client.POST("/generate/ingredient", { body: { name: name } })).data;
     }
 
+    static async aiGenerateIngredientTasteDescriptors(ingredientId: string) {
+        return (await client.POST("/generate/ingredient-taste-descriptors", { body: { ingredient_id: ingredientId } })).data;
+    }
+
     static async aiGenerateCocktailTags(id: string) {
         return (await client.POST("/generate/cocktail-tags", { body: { cocktail_id: id } })).data;
     }
@@ -712,7 +718,7 @@ export default class BarAssistantClient {
     }
 
     static async aiGenerateCocktailImage(cocktailId: string, style?: string) {
-        return (await client.POST("/generate/cocktail-image", { body: { cocktail_id: cocktailId, style } })).data;
+        return (await client.POST("/generate/cocktail-image", { body: { cocktail_id: cocktailId, style: style as CocktailImageStyle | undefined } })).data;
     }
 
     static async aiGenerateIngredientImage(ingredientId: string, style?: string) {

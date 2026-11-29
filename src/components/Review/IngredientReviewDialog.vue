@@ -28,11 +28,6 @@
                 ></SaltRimRadio>
             </div>
         </div>
-        <div class="form-group">
-            <label class="form-label">{{ t("review.descriptors-label") }}:</label>
-            <p class="form-input-hint">Select taste descriptors that best describe this ingredient. You can also add your own custom descriptors.</p>
-            <TagSelector v-model="selectedDescriptors" :options="descriptors" label-key="name" :allow-custom="true" />
-        </div>
         <div class="dialog-actions">
             <button class="button button--outline" type="button" @click.prevent="$emit('reviewDialogClosed')">{{ t("cancel") }}</button>
             <button class="button button--dark" type="submit">{{ t("save") }}</button>
@@ -45,10 +40,8 @@ import { ref, computed, onMounted } from "vue";
 import { useI18n } from "vue-i18n";
 import OverlayLoader from "@/components/OverlayLoader.vue";
 import SaltRimRadio from "@/components/SaltRimRadio.vue";
-import TagSelector from "@/components/TagSelector.vue";
 import { useSaltRimToast } from "@/composables/toast";
 import { useIngredientReviews } from "@/composables/ingredient/useIngredientReviews";
-import { useTasteDescriptors } from "@/composables/ingredient/useTasteDescriptors";
 import type { IngredientReview, IngredientReviewRequest } from "@/composables/ingredient/useIngredientReviews";
 
 const props = defineProps<{
@@ -59,7 +52,6 @@ const props = defineProps<{
 const { t } = useI18n();
 const toast = useSaltRimToast();
 const { isLoading, saveReview, updateReview } = useIngredientReviews();
-const { descriptors, fetchDescriptors } = useTasteDescriptors();
 
 const emit = defineEmits<{
     reviewDialogClosed: [];
@@ -74,12 +66,10 @@ const recommendationOptions: Array<{ value: "avoid" | "decent" | "recommend" | n
 const isEditing = computed(() => Boolean(props.review));
 const content = ref(props.review?.content ?? "");
 const recommendation = ref<string | null>(props.review?.recommendation ?? null);
-const selectedDescriptors = ref<string[]>(props.review?.taste_descriptors?.map((descriptor) => descriptor.name) ?? []);
 const contentInput = ref<HTMLTextAreaElement>();
 
 onMounted(() => {
     contentInput.value?.focus();
-    fetchDescriptors();
 });
 
 async function submit() {
@@ -91,7 +81,6 @@ async function submit() {
     const body: IngredientReviewRequest = {
         content: content.value,
         recommendation: recommendation.value as IngredientReviewRequest["recommendation"],
-        taste_descriptors: [...selectedDescriptors.value],
     };
 
     const saved = props.review ? await updateReview(props.ingredientId, props.review.id, body) : await saveReview(props.ingredientId, body);

@@ -213,6 +213,22 @@
                 </i18n-t>
             </div>
         </div>
+        <h3 class="form-section-title">{{ $t("ingredient.descriptors-label") }}</h3>
+        <div class="block-container block-container--padded">
+            <div class="form-group">
+                <label class="form-label" for="descriptors-note">{{ $t("ingredient.descriptors-note") }}</label>
+                <div class="form-group-ai" v-if="ingredient.id && ingredient.name && ingredient.name.length >= 3">
+                    <ButtonGenerate
+                        :callFn="generateTasteDescriptors"
+                        @before-generation="isLoadingTasteDescriptorsGen = true"
+                        @after-generation="isLoadingTasteDescriptorsGen = false"
+                        title="Generate taste descriptors"
+                    ></ButtonGenerate>
+                </div>
+                <TasteDescriptorSelector v-model="selectedDescriptors" :options="descriptors" />
+                <GenerationLoader v-if="isLoadingTasteDescriptorsGen" />
+            </div>
+        </div>
         <div class="form-actions form-actions--timestamps">
             <TimeStamps v-if="timestamps" :resource="timestamps"></TimeStamps>
             <div class="form-actions__buttons">
@@ -249,7 +265,9 @@ import IngredientFinderBasic from "../IngredientFinderBasic.vue";
 import { useBasicSearch } from "@/composables/useBasicSearch";
 import SaltRimDialog from "../Dialog/SaltRimDialog.vue";
 import IngredientPartModal from "./IngredientPartModal.vue";
+import TasteDescriptorSelector from "./TasteDescriptorSelector.vue";
 import { unitHandler } from "@/composables/useUnits";
+import { useTasteDescriptors } from "@/composables/ingredient/useTasteDescriptors";
 
 type Ingredient = components["schemas"]["Ingredient"];
 type Image = components["schemas"]["Image"];
@@ -269,6 +287,7 @@ const imagesUpload = useTemplateRef("imagesUpload");
 const isLoading = ref(false);
 const isLoadingGen = ref(false);
 const isLoadingImageGen = ref(false);
+const isLoadingTasteDescriptorsGen = ref(false);
 const isParent = ref(false);
 const isComplex = ref(false);
 const isDuplicatedAsVariant = ref(false);
@@ -284,6 +303,8 @@ const appState = new AppState();
 const bar = appState.bar;
 const priceCategories = ref<PriceCategory[]>([]);
 const showPartDialogs = ref<boolean[]>([]);
+const { descriptors, fetchDescriptors } = useTasteDescriptors();
+const selectedDescriptors = ref<string[]>([]);
 
 const timestamps = computed(() => {
     if (!ingredient.value.created_at) {
@@ -327,6 +348,7 @@ async function refreshIngredient(id: string) {
     isParent.value = resp.hierarchy.parent_ingredient != null;
     isComplex.value = (resp.ingredient_parts && resp.ingredient_parts.length > 0) || false;
     ingredient.value = resp;
+    selectedDescriptors.value = resp.taste_descriptors?.map((descriptor) => descriptor.name) ?? [];
 
     useTitle(`${t("ingredient.title")} \u22C5 ${ingredient.value.name}`);
 
@@ -442,6 +464,7 @@ async function submit() {
         distillery: ingredient.value.distillery,
         calculator_id: ingredient.value.calculator_id,
         units: ingredient.value.units,
+        taste_descriptors: [...selectedDescriptors.value],
         parent_ingredient_id: isParent.value && ingredient.value.hierarchy?.parent_ingredient ? ingredient.value.hierarchy.parent_ingredient.id : null,
         images: [] as number[],
         complex_ingredient_parts: ingredient.value.ingredient_parts
@@ -582,6 +605,27 @@ const generateBasicIngredientInfo = async () => {
     }
 };
 
+const generateTasteDescriptors = async () => {
+    if (!ingredient.value.id) {
+        return;
+    }
+
+    try {
+        const resp = await BarAssistantClient.aiGenerateIngredientTasteDescriptors(ingredient.value.id.toString());
+
+        if (!resp || !resp.data) {
+            toast.error(t("server-error"));
+            return;
+        }
+
+        // API returns normalized names; the selector works with display names
+        const byNormalizedName = new Map(descriptors.value.map((descriptor) => [descriptor.name.toLowerCase(), descriptor.name]));
+        selectedDescriptors.value = resp.data.taste_descriptors.map((normalizedName) => byNormalizedName.get(normalizedName) ?? normalizedName);
+    } catch (error: any) {
+        toast.error(error?.message ?? t("server-error"));
+    }
+};
+
 const groupedPriceCategories = computed(() => {
     return priceCategories.value.reduce((acc: Record<string, PriceCategory[]>, obj) => {
         const keyValue = obj["currency"];
@@ -606,6 +650,7 @@ if (ingredientId) {
 
 refreshCalculators();
 refreshPriceCategories();
+fetchDescriptors();
 </script>
 
 <style scoped>
