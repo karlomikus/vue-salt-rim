@@ -220,6 +220,7 @@
                 <div class="form-group-ai" v-if="ingredient.id && ingredient.name && ingredient.name.length >= 3">
                     <ButtonGenerate
                         :callFn="generateTasteDescriptors"
+                        :show-button="appState.isAiClassificationEnabled"
                         @before-generation="isLoadingTasteDescriptorsGen = true"
                         @after-generation="isLoadingTasteDescriptorsGen = false"
                         title="Generate taste descriptors"

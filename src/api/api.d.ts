@@ -4785,6 +4785,11 @@ export interface components {
              * @example true
              */
             is_ai_image_enabled: boolean;
+            /**
+             * @description Whether AI classification features (e.g. ingredient taste descriptors) are enabled
+             * @example true
+             */
+            is_ai_classification_enabled: boolean;
         };
         ShoppingListRequest: {
             ingredients: {
