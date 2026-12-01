@@ -1,3 +1,9 @@
+# 5.13.0
+## New
+- Added taste descriptor selection to the ingredient form
+- Added a taste descriptor filter to the ingredients page
+- AI-generated taste descriptors are now shown only when AI classification is enabled on the server
+
 # 5.12.0
 ## New
 - Added visual style selection for AI-generated cocktail images

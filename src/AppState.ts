@@ -16,6 +16,7 @@ class AppState {
     isPasswordLoginEnabled: boolean;
     isAiEnabled: boolean;
     isAiImageEnabled: boolean;
+    isAiClassificationEnabled: boolean;
     _key: string;
 
     constructor() {
@@ -29,6 +30,7 @@ class AppState {
         this.isPasswordLoginEnabled = true;
         this.isAiEnabled = false;
         this.isAiImageEnabled = false;
+        this.isAiClassificationEnabled = false;
         this.bar = {} as Bar;
         this.user = {} as Profile;
 
@@ -103,10 +105,11 @@ class AppState {
         this._updateState();
     }
 
-    setServerSettings(isPasswordLoginEnabled: boolean, isAiEnabled: boolean, isAiImageEnabled: boolean) {
+    setServerSettings(isPasswordLoginEnabled: boolean, isAiEnabled: boolean, isAiImageEnabled: boolean, isAiClassificationEnabled: boolean) {
         this.isPasswordLoginEnabled = isPasswordLoginEnabled;
         this.isAiEnabled = isAiEnabled;
         this.isAiImageEnabled = isAiImageEnabled;
+        this.isAiClassificationEnabled = isAiClassificationEnabled;
         this._updateState();
     }
 
@@ -181,6 +184,7 @@ class AppState {
             this.isPasswordLoginEnabled = newState.isPasswordLoginEnabled;
             this.isAiEnabled = newState.isAiEnabled;
             this.isAiImageEnabled = newState.isAiImageEnabled;
+            this.isAiClassificationEnabled = newState.isAiClassificationEnabled;
         }
     }
 }

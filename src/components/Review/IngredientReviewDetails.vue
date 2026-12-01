@@ -24,9 +24,6 @@
             </div>
         </div>
         <div class="review__content">{{ review.content }}</div>
-        <ul v-if="review.taste_descriptors.length > 0" class="chips-list review__descriptors">
-            <li v-for="descriptor in review.taste_descriptors" :key="descriptor.id" class="chip">{{ descriptor.name }}</li>
-        </ul>
     </div>
 </template>
 
@@ -180,9 +177,5 @@ function handleDelete() {
 .review__content {
     font-size: 1rem;
     white-space: pre-wrap;
-}
-
-.review__descriptors {
-    margin-top: 0.5rem;
 }
 </style>

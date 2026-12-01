@@ -30,7 +30,7 @@ const useAuth = async (token: string): Promise<string> => {
     const [bars, serverInfo] = await Promise.all([BarAssistantClient.getBars(), BarAssistantClient.getServerVersion()]);
 
     if (serverInfo?.data) {
-        appState.setServerSettings(serverInfo.data.is_password_login_enabled, serverInfo.data.is_ai_enabled, serverInfo.data.is_ai_image_enabled);
+        appState.setServerSettings(serverInfo.data.is_password_login_enabled, serverInfo.data.is_ai_enabled, serverInfo.data.is_ai_image_enabled, serverInfo.data.is_ai_classification_enabled);
     }
 
     if (bars?.data?.length == 1) {

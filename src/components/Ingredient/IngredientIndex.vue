@@ -58,6 +58,7 @@
             ></Refinement>
             <Refinement id="origin" v-model="draftFilters.filter.origin" :searchable="true" :title="$t('origin')" :refinements="refineOrigins"></Refinement>
             <Refinement id="distillery" v-model="draftFilters.filter.distillery" :searchable="true" :title="$t('distillery')" :refinements="refineDistilleries"></Refinement>
+            <Refinement id="taste-descriptor" v-model="draftFilters.filter.taste_descriptor" :searchable="true" :title="$t('taste-descriptors')" :refinements="refineTasteDescriptors"></Refinement>
             <Refinement id="strength" v-model="draftFilters.filter.strength" :title="$t('strength')" :refinements="refineStrength" type="radio"></Refinement>
             <Refinement id="user-rating" v-model="draftFilters.filter.user_rating_min as any" :title="$t('your-rating')" :refinements="refineRatings" type="radio"></Refinement>
             <Refinement id="avg-rating" v-model="draftFilters.filter.average_rating_min as any" :title="$t('avg-rating')" :refinements="refineRatings" type="radio"></Refinement>
@@ -201,6 +202,7 @@ const availableRefinements = ref({
     categories: [] as Ingredient[],
     origins: [] as { name: string }[],
     distilleries: [] as { name: string }[],
+    tasteDescriptors: [] as { name: string; group?: string | null }[],
     global: [
         { name: t("bar-shelf-ingredients"), active: false, id: "bar_shelf" },
         { name: t("shopping-list-ingredients"), active: false, id: "on_shopping_list" },
@@ -223,6 +225,7 @@ const defaultRefinements = {
         descendants_of: [] as string[],
         origin: [] as string[],
         distillery: [] as string[],
+        taste_descriptor: [] as string[],
         parent_ingredient_id: null as string[] | null,
         on_shelf: false,
         bar_shelf: false,
@@ -278,6 +281,16 @@ const refineOrigins = computed(() => {
 
 const refineDistilleries = computed(() => {
     return availableRefinements.value.distilleries.map((d) => {
+        return {
+            id: d.name,
+            value: d.name,
+            name: d.name,
+        };
+    });
+});
+
+const refineTasteDescriptors = computed(() => {
+    return availableRefinements.value.tasteDescriptors.map((d) => {
         return {
             id: d.name,
             value: d.name,
@@ -373,6 +386,7 @@ function queryToState() {
             descendants_of: queryString.filter?.descendants_of?.split(",") || [],
             origin: queryString.filter?.origin ? String(queryString.filter.origin).split(",") : [],
             distillery: queryString.filter?.distillery ? String(queryString.filter.distillery).split(",") : [],
+            taste_descriptor: queryString.filter?.taste_descriptor ? String(queryString.filter.taste_descriptor).split(",") : [],
             parent_ingredient_id: queryString.filter?.parent_ingredient_id?.split(",") || [],
             on_shelf: Boolean(queryString.filter?.on_shelf),
             bar_shelf: Boolean(queryString.filter?.bar_shelf),
@@ -404,6 +418,7 @@ function stateToQuery(): IngredientQuery {
         descendants_of: activeFilters.value.filter.descendants_of.length > 0 ? activeFilters.value.filter.descendants_of.join(",") : undefined,
         origin: activeFilters.value.filter.origin.length > 0 ? activeFilters.value.filter.origin.join(",") : undefined,
         distillery: activeFilters.value.filter.distillery.length > 0 ? activeFilters.value.filter.distillery.join(",") : undefined,
+        taste_descriptor: activeFilters.value.filter.taste_descriptor.length > 0 ? activeFilters.value.filter.taste_descriptor.join(",") : undefined,
         parent_ingredient_id: (activeFilters.value.filter.parent_ingredient_id?.length ?? 0) > 0 ? activeFilters.value.filter.parent_ingredient_id?.join(",") : undefined,
         on_shelf: activeFilters.value.filter.on_shelf || undefined,
         bar_shelf: activeFilters.value.filter.bar_shelf || undefined,
@@ -434,6 +449,7 @@ async function refreshIngredients() {
             ingredients.value = resp.data ?? [];
             availableRefinements.value.origins = resp.meta?.filters?.origins ?? [];
             availableRefinements.value.distilleries = resp.meta?.filters?.distilleries ?? [];
+            availableRefinements.value.tasteDescriptors = resp.meta?.filters?.taste_descriptors ?? [];
             meta.value = {
                 current_page: resp?.meta?.current_page || 1,
                 last_page: resp?.meta?.last_page || 1,
