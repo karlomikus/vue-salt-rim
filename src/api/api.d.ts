@@ -9510,6 +9510,11 @@ export interface operations {
                     distillery?: string;
                     /** @description Filter by attached taste descriptor name(s). Comma separated list of descriptor names. Case-insensitive match. */
                     taste_descriptor?: string;
+                    /**
+                     * @description How to combine multiple `taste_descriptor` values. `any` (default) matches ingredients with at least one of the given descriptors, `all` matches ingredients that have every given descriptor.
+                     * @enum {string}
+                     */
+                    taste_descriptor_match?: "any" | "all";
                     /** @description Filter by user(s) who created the ingredient */
                     created_user_id?: string;
                     /** @description Show only ingredients that are on the shopping list */

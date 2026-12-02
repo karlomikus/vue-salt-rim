@@ -252,6 +252,8 @@
     "your-rating": "Your rating",
     "total-votes": "{total} votes",
     "taste-descriptors": "Taste",
+    "taste.match-any": "Match any",
+    "taste.match-all": "Match all",
     "category": {
         "title": "Category"
     },
