@@ -2,6 +2,9 @@
 ## New
 - Added an "any/all" match mode toggle to the taste descriptor filter, so you can require ingredients to have every selected taste
 
+## Fixes
+- Fixed dark mode styling for taste descriptor selector
+
 # 5.13.0
 ## New
 - Added taste descriptor selection to the ingredient form
