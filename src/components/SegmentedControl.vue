@@ -590,14 +590,13 @@ onBeforeUnmount(() => {
     align-items: center;
     justify-content: center;
     min-width: 3rem;
-    min-height: 2.25rem;
-    padding: 0.45rem 0.75rem;
+    min-height: 2rem;
+    padding: 0.35rem 0.55rem;
     border: 0;
     border-radius: calc(var(--radius-3) - 2px);
     background: transparent;
     color: var(--segmented-control-clr-label);
     cursor: pointer;
-    font-weight: var(--fw-bold);
     line-height: 1.2;
     outline: none;
     touch-action: none;
@@ -609,6 +608,8 @@ onBeforeUnmount(() => {
 
 .segmented-control__label {
     pointer-events: none;
+    font-size: 0.85em;
+    font-weight: var(--fw-bold);
 }
 
 .segmented-control__segment:focus-visible {

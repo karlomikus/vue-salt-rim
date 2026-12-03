@@ -73,22 +73,7 @@ function removeDescriptor(name: string): void {
 </script>
 
 <template>
-    <!-- <input v-model="filter" class="form-input" type="text" :placeholder="t('filter')" /> -->
     <div class="taste-descriptor-selector">
-        <!-- <div class="taste-descriptor-selector__selected">
-            <div v-for="name in model" :key="name" class="form-multiselect__selected-option">
-                {{ name }}
-                <button type="button" class="button selected-option__close" @click="removeDescriptor(name)">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14">
-                        <path
-                            d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM12 10.5858L9.17157 7.75736L7.75736 9.17157L10.5858 12L7.75736 14.8284L9.17157 16.2426L12 13.4142L14.8284 16.2426L16.2426 14.8284L13.4142 12L16.2426 9.17157L14.8284 7.75736L12 10.5858Z"
-                        ></path>
-                    </svg>
-                </button>
-            </div>
-            <span v-if="model.length === 0" class="taste-descriptor-selector__empty">{{ t("ingredient.descriptors-selected-empty") }}</span>
-        </div> -->
-
         <div class="taste-descriptor-selector__options">
             <div v-for="group in groupedDescriptors" :key="group.group" class="taste-descriptor-selector__group">
                 <div class="taste-descriptor-selector__group-label">{{ group.label }}</div>
@@ -121,6 +106,11 @@ function removeDescriptor(name: string): void {
     padding: 0.75rem;
 }
 
+.dark-theme .taste-descriptor-selector {
+    background: var(--clr-gray-900);
+    border-color: var(--clr-gray-700);
+}
+
 .taste-descriptor-selector__selected {
     display: flex;
     flex-wrap: wrap;
@@ -130,22 +120,6 @@ function removeDescriptor(name: string): void {
 .taste-descriptor-selector__empty {
     color: var(--clr-gray-500);
     font-size: 0.85rem;
-}
-
-.taste-descriptor-selector__selected .form-multiselect__selected-option {
-    background-color: var(--clr-gray-100);
-    color: var(--clr-gray-800);
-    border-radius: var(--radius-1);
-    padding: 0 0.5rem;
-    gap: 0.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.dark-theme .taste-descriptor-selector__selected .form-multiselect__selected-option {
-    background-color: var(--clr-gray-800);
-    color: var(--clr-gray-100);
 }
 
 .taste-descriptor-selector__selected .selected-option__close {
@@ -203,10 +177,6 @@ function removeDescriptor(name: string): void {
     cursor: pointer;
 }
 
-.taste-descriptor-selector__option:hover {
-    border-color: var(--clr-accent-500);
-}
-
 .taste-descriptor-selector__option--selected {
     background-color: var(--clr-accent-100);
     color: var(--clr-accent-700);
@@ -214,12 +184,17 @@ function removeDescriptor(name: string): void {
 }
 
 .dark-theme .taste-descriptor-selector__option {
-    border-color: var(--clr-gray-700);
+    border-color: var(--clr-gray-600);
     color: var(--clr-gray-100);
 }
 
 .dark-theme .taste-descriptor-selector__option--selected {
     background-color: var(--clr-accent-800);
+    border-color: var(--clr-accent-600);
     color: var(--clr-accent-300);
+}
+
+.taste-descriptor-selector__option:hover {
+    border-color: var(--clr-accent-600);
 }
 </style>

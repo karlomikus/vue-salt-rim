@@ -19,14 +19,17 @@
             </div>
         </div>
         <template v-if="!collapsed">
-            <input v-show="searchable" v-model="searchTerm" class="form-input form-input--small" type="text" :placeholder="$t('placeholder.filter-refinement')" style="margin-bottom: 0.5rem;" />
-            <div class="resource-search__refinements__refinement__body block-container block-container--inset">
-                <slot>
-                    <div v-for="refinement in refinementsSearched" :key="refinement.id" class="resource-search__refinements__refinement__item">
-                        <input :id="id + '-' + refinement.id" v-model="model" :type="type" :value="refinement.value" @change="emit('change', model)" />
-                        <label :for="id + '-' + refinement.id">{{ refinement.name }}</label>
-                    </div>
-                </slot>
+            <div class="resource-search__refinements">
+                <input v-show="searchable" v-model="searchTerm" class="form-input form-input--small" type="text" :placeholder="$t('placeholder.filter-refinement')" />
+                <slot name="extra"></slot>
+                <div class="resource-search__refinements__refinement__body block-container block-container--inset">
+                    <slot>
+                        <div v-for="refinement in refinementsSearched" :key="refinement.id" class="resource-search__refinements__refinement__item">
+                            <input :id="id + '-' + refinement.id" v-model="model" :type="type" :value="refinement.value" @change="emit('change', model)" />
+                            <label :for="id + '-' + refinement.id">{{ refinement.name }}</label>
+                        </div>
+                    </slot>
+                </div>
             </div>
         </template>
     </div>
@@ -130,6 +133,12 @@ if (isClearable.value) {
     padding: 5px;
     line-height: 1;
     margin-bottom: 0.5rem;
+}
+
+.resource-search__refinements {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
 
 .resource-search__refinements__refinement__title {

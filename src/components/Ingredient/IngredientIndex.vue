@@ -58,7 +58,13 @@
             ></Refinement>
             <Refinement id="origin" v-model="draftFilters.filter.origin" :searchable="true" :title="$t('origin')" :refinements="refineOrigins"></Refinement>
             <Refinement id="distillery" v-model="draftFilters.filter.distillery" :searchable="true" :title="$t('distillery')" :refinements="refineDistilleries"></Refinement>
-            <Refinement id="taste-descriptor" v-model="draftFilters.filter.taste_descriptor" :searchable="true" :title="$t('taste-descriptors')" :refinements="refineTasteDescriptors"></Refinement>
+            <Refinement id="taste-descriptor" v-model="draftFilters.filter.taste_descriptor" :searchable="true" :title="$t('taste-descriptors')" :refinements="refineTasteDescriptors">
+                <template #extra>
+                    <div class="taste-match-mode">
+                        <SegmentedControl v-model="draftTasteMatchMode" :options="tasteMatchModeOptions" :aria-label="$t('taste.match-mode')"></SegmentedControl>
+                    </div>
+                </template>
+            </Refinement>
             <Refinement id="strength" v-model="draftFilters.filter.strength" :title="$t('strength')" :refinements="refineStrength" type="radio"></Refinement>
             <Refinement id="user-rating" v-model="draftFilters.filter.user_rating_min as any" :title="$t('your-rating')" :refinements="refineRatings" type="radio"></Refinement>
             <Refinement id="avg-rating" v-model="draftFilters.filter.average_rating_min as any" :title="$t('avg-rating')" :refinements="refineRatings" type="radio"></Refinement>
@@ -168,6 +174,7 @@ import IngredientGridItem from "./../Ingredient/IngredientGridItem.vue";
 import PageHeader from "./../PageHeader.vue";
 import Drawer from "./../Drawer.vue";
 import Refinement, { type RefinementRange } from "./../Search/SearchRefinement.vue";
+import SegmentedControl from "./../SegmentedControl.vue";
 import Pagination, { type PaginationMeta } from "./../Search/SearchPagination.vue";
 import qs from "qs";
 import EmptyState from "./../EmptyState.vue";
@@ -226,6 +233,7 @@ const defaultRefinements = {
         origin: [] as string[],
         distillery: [] as string[],
         taste_descriptor: [] as string[],
+        taste_descriptor_match: null as "any" | "all" | null,
         parent_ingredient_id: null as string[] | null,
         on_shelf: false,
         bar_shelf: false,
@@ -297,6 +305,20 @@ const refineTasteDescriptors = computed(() => {
             name: d.name,
         };
     });
+});
+
+const tasteMatchModeOptions = computed(() => [
+    { label: t("taste.match-any"), value: "any" as const },
+    { label: t("taste.match-all"), value: "all" as const },
+]);
+
+// `any` is the API default and is intentionally not stored in the filter state,
+// so it is never sent to the backend and never persisted in the URL.
+const draftTasteMatchMode = computed({
+    get: () => draftFilters.value.filter.taste_descriptor_match ?? "any",
+    set: (value: string | number | boolean | null) => {
+        draftFilters.value.filter.taste_descriptor_match = value === "all" ? "all" : null;
+    },
 });
 
 const refineStrength = computed(() => {
@@ -387,6 +409,9 @@ function queryToState() {
             origin: queryString.filter?.origin ? String(queryString.filter.origin).split(",") : [],
             distillery: queryString.filter?.distillery ? String(queryString.filter.distillery).split(",") : [],
             taste_descriptor: queryString.filter?.taste_descriptor ? String(queryString.filter.taste_descriptor).split(",") : [],
+            taste_descriptor_match: ["any", "all"].includes(String(queryString.filter?.taste_descriptor_match))
+                ? (String(queryString.filter?.taste_descriptor_match) as "any" | "all")
+                : null,
             parent_ingredient_id: queryString.filter?.parent_ingredient_id?.split(",") || [],
             on_shelf: Boolean(queryString.filter?.on_shelf),
             bar_shelf: Boolean(queryString.filter?.bar_shelf),
@@ -419,6 +444,7 @@ function stateToQuery(): IngredientQuery {
         origin: activeFilters.value.filter.origin.length > 0 ? activeFilters.value.filter.origin.join(",") : undefined,
         distillery: activeFilters.value.filter.distillery.length > 0 ? activeFilters.value.filter.distillery.join(",") : undefined,
         taste_descriptor: activeFilters.value.filter.taste_descriptor.length > 0 ? activeFilters.value.filter.taste_descriptor.join(",") : undefined,
+        taste_descriptor_match: activeFilters.value.filter.taste_descriptor_match ?? undefined,
         parent_ingredient_id: (activeFilters.value.filter.parent_ingredient_id?.length ?? 0) > 0 ? activeFilters.value.filter.parent_ingredient_id?.join(",") : undefined,
         on_shelf: activeFilters.value.filter.on_shelf || undefined,
         bar_shelf: activeFilters.value.filter.bar_shelf || undefined,
