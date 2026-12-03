@@ -42,8 +42,10 @@
     &.button--dark {
         background-color: var(--clr-purple-700);
         color: var(--clr-purple-100);
-        &:hover {
-            background-color: var(--clr-purple-900);
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                background-color: var(--clr-purple-900);
+            }
         }
         &:active {
             background-color: var(--clr-purple-900);
@@ -51,8 +53,10 @@
         .dark-theme & {
             background-color: var(--clr-accent-500);
             color: var(--clr-gray-800);
-            &:hover {
-                background-color: var(--clr-accent-400);
+            @media (hover: hover) and (pointer: fine) {
+                &:hover {
+                    background-color: var(--clr-accent-400);
+                }
             }
             &:active {
                 background-color: var(--clr-accent-300);
@@ -63,8 +67,10 @@
     &.button--outline {
         color: var(--clr-purple-700);
         background: var(--clr-purple-100);
-        &:hover {
-            background: var(--clr-purple-200);
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                background: var(--clr-purple-200);
+            }
         }
         &:active {
             background: var(--clr-purple-200);
@@ -72,8 +78,10 @@
         .dark-theme & {
             color: #ecc17b;
             background: #4a2b1c;
-            &:hover {
-                background: #683f2b;
+            @media (hover: hover) and (pointer: fine) {
+                &:hover {
+                    background: #683f2b;
+                }
             }
             &:active {
                 background: #683f2b;
@@ -107,15 +115,19 @@
         &:active > svg {
             transform: scale(0.9, 0.9);
         }
-        &:hover {
-            border-color: var(--clr-gray-600);
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                border-color: var(--clr-gray-600);
+            }
         }
         .dark-theme & {
             background-color: var(--clr-gray-700);
             border-color: var(--clr-gray-600);
             color: var(--clr-gray-300);
-            &:hover {
-                border-color: var(--clr-gray-200);
+            @media (hover: hover) and (pointer: fine) {
+                &:hover {
+                    border-color: var(--clr-gray-200);
+                }
             }
         }
     }
@@ -123,7 +135,13 @@
     &.button--danger {
         background-color: var(--clr-red-200);
         color: var(--clr-red-700);
-        &:is(:hover, :active, :focus) {
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                background-color: var(--clr-red-300);
+                color: var(--clr-red-900);
+            }
+        }
+        &:is(:active, :focus) {
             background-color: var(--clr-red-300);
             color: var(--clr-red-900);
         }
@@ -166,7 +184,14 @@
     border-radius: 0;
 }
 
-.button--public:is(:hover, :active, :focus),
+@media (hover: hover) and (pointer: fine) {
+    .button--public:hover {
+        background-color: var(--clr-gray-200);
+        color: var(--clr-gray-800);
+    }
+}
+
+.button--public:is(:active, :focus),
 .button--public.button--active {
     background-color: var(--clr-gray-200);
     color: var(--clr-gray-800);
@@ -198,7 +223,14 @@
     fill: currentColor;
 }
 
-.button--close:is(:hover, :focus, :active) {
+@media (hover: hover) and (pointer: fine) {
+    .button--close:hover {
+        background: var(--clr-gray-200);
+        color: var(--clr-gray-500);
+    }
+}
+
+.button--close:is(:focus, :active) {
     background: var(--clr-gray-200);
     color: var(--clr-gray-500);
 }
@@ -233,8 +265,10 @@
         &.is-active {
             background-color: var(--cbg-clr-bg-active);
         }
-        &:hover {
-            background-color: var(--cbg-clr-bg-hover);
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                background-color: var(--cbg-clr-bg-hover);
+            }
         }
     }
 }

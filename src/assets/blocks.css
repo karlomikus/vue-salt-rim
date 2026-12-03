@@ -23,12 +23,14 @@
         padding: var(--padding-block-container);
     }
 
-    &.block-container--hover:hover {
-        background: rgba(255, 255, 255, 0.8);
+    @media (hover: hover) and (pointer: fine) {
+        &.block-container--hover:hover {
+            background: rgba(255, 255, 255, 0.8);
 
-        .dark-theme & {
-            background: var(--clr-gray-700);
-            border-top-color: var(--clr-gray-600);
+            .dark-theme & {
+                background: var(--clr-gray-700);
+                border-top-color: var(--clr-gray-600);
+            }
         }
     }
 
