@@ -533,6 +533,8 @@
     "votes": "Röster",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} till",
+    "empty-search-hint": "Försök justera din sökning eller dina filter för att hitta det du behöver.",
     "recommended-ingredients": "Rekommenderad ingrediens",
     "menu": {
         "title": "Meny",

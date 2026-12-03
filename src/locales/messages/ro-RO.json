@@ -533,6 +533,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} în plus",
+    "empty-search-hint": "Încearcă să ajustezi căutarea sau filtrele pentru a găsi ceea ce cauți.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

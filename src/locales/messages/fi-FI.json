@@ -533,6 +533,8 @@
     "votes": "Arvioita",
     "n-cocktails": "Ei juomia | {n} juoma | {n} juomaa",
     "n-ingredients": "Ei ainesosia | {n} ainesosa | {n} ainesosaa",
+    "n-more": "+ {n} lisää",
+    "empty-search-hint": "Kokeile muokata hakuasi tai suodattimia löytääksesi etsimäsi.",
     "recommended-ingredients": "Suositellut ainesosat",
     "menu": {
         "title": "Juomalista",

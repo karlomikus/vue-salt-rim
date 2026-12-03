@@ -1,7 +1,7 @@
 <template>
     <div class="resource-search__content__pagination">
         <div class="resource-search__content__pagination__page_info">
-            {{ $t("pagination.results", { on_page_results: meta.to || 0, total_results: meta.total }) }}
+            {{ $t("pagination.results", { on_page_results: Number(meta.to || 0).toLocaleString(), total_results: Number(meta.total).toLocaleString() }) }}
         </div>
         <div class="resource-search__content__pagination__links">
             <button type="button" class="button button--input" :disabled="currentPage == 1" @click="changePage('prev')">

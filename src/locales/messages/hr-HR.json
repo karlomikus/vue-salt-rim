@@ -533,6 +533,8 @@
     "votes": "Glasovi",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} više",
+    "empty-search-hint": "Pokušajte prilagoditi pretragu ili filtre da biste pronašli ono što tražite.",
     "recommended-ingredients": "Preporučeni sastojci",
     "menu": {
         "title": "Meni",

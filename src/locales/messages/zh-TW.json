@@ -533,6 +533,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "還有 {n} 個",
+    "empty-search-hint": "嘗試調整搜尋內容或篩選條件，以找到你想要的。",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

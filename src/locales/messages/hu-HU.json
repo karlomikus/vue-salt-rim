@@ -533,6 +533,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} további",
+    "empty-search-hint": "Próbáld módosítani a keresést vagy a szűrőket, hogy megtaláld, amit keresel.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

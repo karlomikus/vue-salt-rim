@@ -533,6 +533,8 @@
     "votes": "Stemmen",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} meer",
+    "empty-search-hint": "Pas je zoekopdracht of je filters aan om te vinden wat je nodig hebt.",
     "recommended-ingredients": "Aanbevolen ingrediënten",
     "menu": {
         "title": "Menu",

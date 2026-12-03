@@ -533,6 +533,8 @@
     "votes": "Bewertungen",
     "n-cocktails": "Keine Cocktails | {n} Cocktail | {n} Cocktails",
     "n-ingredients": "Keine Zutaten | {n} Zutat | {n} Zutaten",
+    "n-more": "+ {n} mehr",
+    "empty-search-hint": "Passe deine Suche oder deine Filter an, um zu finden, was du suchst.",
     "recommended-ingredients": "Empfohlene Zutaten",
     "menu": {
         "title": "Menü",

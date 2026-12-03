@@ -12,7 +12,13 @@
                     <IconPublicLink></IconPublicLink>
                 </div>
             </div>
-            <img class="cocktail-grid-item__graphic__image" :data-img-src="mainCocktailImageUrl" :src="placeholderImage" alt="Main image of the cocktail" />
+            <img
+                class="cocktail-grid-item__graphic__image"
+                :data-img-src="mainCocktailImageUrl"
+                :src="placeholderImage"
+                :alt="cocktail.name"
+                @error="onImageError"
+            />
         </div>
         <div class="block-container cocktail-grid-item__content">
             <h2 class="cocktail-grid-item__title sr-grid-title">{{ cocktail.name }}</h2>
@@ -22,7 +28,7 @@
             <p v-if="shortIngredients.length > 0" class="cocktail-grid-item__ingredients">{{ shortIngredients.join(", ") }}</p>
             <ul class="cocktail-tags" v-if="cocktail.tags && cocktail.tags.length > 0">
                 <li v-for="tag in cocktail.tags.slice(0, maxTags)" :key="tag.id" class="chip">{{ tag.name }}</li>
-                <li v-if="cocktail.tags.length - maxTags > 0" class="chip" style="opacity: 0.6">+ {{ cocktail.tags.length - maxTags }} more</li>
+                <li v-if="cocktail.tags.length - maxTags > 0" class="chip" style="opacity: 0.6">{{ $t("n-more", { n: cocktail.tags.length - maxTags }) }}</li>
             </ul>
         </div>
     </RouterLink>
@@ -31,6 +37,7 @@
 <script setup lang="ts">
 import BarAssistantClient from "@/api/BarAssistantClient";
 import { thumbHashToDataURL } from "thumbhash";
+import { useI18n } from "vue-i18n";
 import CocktailRating from "./CocktailRating.vue";
 import IconFavorite from "../Icons/IconFavorite.vue";
 import IconBarShelf from "../Icons/IconBarShelf.vue";
@@ -47,20 +54,39 @@ const props = defineProps<{
 const maxTags = 4;
 const maxIngredients = 4;
 const el = useTemplateRef<ComponentPublicInstance>("observeElement");
+const { t } = useI18n();
 
 const mainImage = computed(() => {
     const images = props.cocktail.images ?? [];
 
-    return images.sort((a, b) => a.sort - b.sort)[0];
+    // Copy before sort: mutating the prop's array reorders parent-owned state
+    return [...images].sort((a, b) => a.sort - b.sort)[0];
 });
 
 const placeholderImage = computed(() => {
     if (mainImage.value && mainImage.value.placeholder_hash) {
-        return thumbHashToDataURL(Uint8Array.from(atob(mainImage.value.placeholder_hash), (c) => c.charCodeAt(0)));
+        try {
+            return thumbHashToDataURL(Uint8Array.from(atob(mainImage.value.placeholder_hash), (c) => c.charCodeAt(0)));
+        } catch {
+            // Corrupt hash from an import must not crash the grid render
+        }
     }
 
-    return "";
+    // Never bind an empty src: it resolves to the current page URL and fires
+    // a bogus request per card. The real swap happens via data-img-src.
+    return "/no-cocktail.jpg";
 });
+
+function onImageError(e: Event) {
+    const img = e.target as HTMLImageElement;
+
+    // Deleted file or dead thumb URL: fall back once, never loop
+    if (img.dataset.errorFallback) {
+        return;
+    }
+    img.dataset.errorFallback = "1";
+    img.src = "/no-cocktail.jpg";
+}
 
 const mainCocktailImageUrl = computed(() => {
     if (mainImage.value) {
@@ -71,13 +97,15 @@ const mainCocktailImageUrl = computed(() => {
 });
 
 const shortIngredients = computed(() => {
-    const ingredients = props.cocktail.ingredients?.map((i) => i.ingredient.name) ?? [];
+    // Guard against a missing ingredient relation (e.g. deleted ingredient):
+    // an unguarded i.ingredient.name crashes the whole grid render.
+    const ingredients = (props.cocktail.ingredients?.map((i) => i.ingredient?.name).filter((name): name is string => Boolean(name)) ?? []);
 
     if (ingredients.length <= maxIngredients) {
         return ingredients;
     }
 
-    return [...ingredients.slice(0, maxIngredients), `+${ingredients.length - maxIngredients} more`];
+    return [...ingredients.slice(0, maxIngredients), t("n-more", { n: ingredients.length - maxIngredients })];
 });
 
 onMounted(() => {
@@ -178,6 +206,11 @@ onMounted(() => {
 @media (max-width: 545px) {
     .cocktail-grid-item {
         --_image-size: 250px;
+    }
+
+    /* 140px cards: the default grid-title size makes short words snap mid-word */
+    .cocktail-grid-item__title {
+        font-size: 1em;
     }
 
     .cocktail-grid-item__content {

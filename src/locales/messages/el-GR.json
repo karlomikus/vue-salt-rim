@@ -533,6 +533,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} ακόμα",
+    "empty-search-hint": "Δοκιμάστε να προσαρμόσετε την αναζήτηση ή τα φίλτρα για να βρείτε αυτό που ψάχνετε.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

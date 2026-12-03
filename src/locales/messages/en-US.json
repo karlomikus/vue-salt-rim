@@ -578,6 +578,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} more",
+    "empty-search-hint": "Try adjusting your search or filters to find what you need.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",
