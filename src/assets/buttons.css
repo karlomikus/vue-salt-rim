@@ -24,6 +24,19 @@
     text-decoration: none;
     font-weight: var(--fw-bold);
     width: auto;
+    transition: transform 150ms var(--motion-easing);
+
+    &:active {
+        transform: scale(0.97);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+
+        &:active {
+            transform: none;
+        }
+    }
 
     &:focus {
         outline: 0.15rem solid rgba(122, 77, 194, 0.3);
