@@ -51,8 +51,8 @@ const props = defineProps<{
     cocktail: Cocktail;
     observer: IntersectionObserver;
 }>();
-const maxTags = 4;
-const maxIngredients = 4;
+const maxTags = 3;
+const maxIngredients = 3;
 const el = useTemplateRef<ComponentPublicInstance>("observeElement");
 const { t } = useI18n();
 
