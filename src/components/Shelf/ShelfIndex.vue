@@ -20,7 +20,7 @@ import IconRecommender from "../Icons/IconRecommender.vue";
 import IconMedal from "../Icons/IconMedal.vue";
 import ListItemContainer from "../ListItemContainer.vue";
 import MiniRating from "@/components/MiniRating.vue";
-import IngredientImage from "../Ingredient/IngredientImage.vue";
+import IngredientListItem from "../Ingredient/IngredientListItem.vue";
 import ImageThumb from "../ImageThumb.vue";
 import MainIngredientDistribution from "../Ingredient/MainIngredientDistribution.vue";
 import UserTasteProfile from "./UserTasteProfile.vue";
@@ -248,21 +248,22 @@ refreshShelf();
                 <h3 class="page-subtitle">{{ $t("your-shopping-list") }}</h3>
                 <OverlayLoader v-if="loaders.shoppingList"></OverlayLoader>
                 <div class="salt-rim-list" v-if="shoppingListIngredients.length > 0">
-                    <ListItemContainer v-for="ingredient in shoppingListIngredients" :key="ingredient.id">
-                        <template #image v-if="ingredient.images && ingredient.images.length > 0">
-                            <IngredientImage :image-url="ingredient.images[0].url" :color="ingredient.color"></IngredientImage>
-                        </template>
-                        <template #content>
-                            <h5 class="sr-list-item-title">{{ ingredient.name }}</h5>
-                            <p>
-                                <ToggleIngredientShoppingCart
-                                    v-if="ingredient.in_shopping_list !== undefined"
-                                    :ingredient="ingredient"
-                                    v-model="ingredient.in_shopping_list"
-                                ></ToggleIngredientShoppingCart>
-                            </p>
-                        </template>
-                    </ListItemContainer>
+                    <IngredientListItem
+                        v-for="ingredient in shoppingListIngredients"
+                        :key="ingredient.id"
+                        :ingredient="ingredient"
+                        :link="false"
+                        :image-url="ingredient.images?.[0]?.url ?? null"
+                        size="default"
+                    >
+                        <p>
+                            <ToggleIngredientShoppingCart
+                                v-if="ingredient.in_shopping_list !== undefined"
+                                :ingredient="ingredient"
+                                v-model="ingredient.in_shopping_list"
+                            ></ToggleIngredientShoppingCart>
+                        </p>
+                    </IngredientListItem>
                 </div>
                 <EmptyState v-else>
                     <template #icon>
@@ -330,20 +331,14 @@ refreshShelf();
                 <OverlayLoader v-if="loaders.latestIngredients"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("latest.ingredients") }}</h3>
                 <div class="salt-rim-list" v-if="latestIngredients.length > 0">
-                    <ListItemContainer
-                        tag="RouterLink"
+                    <IngredientListItem
                         v-for="ingredient in latestIngredients"
                         :key="ingredient.id"
-                        :to="{ name: 'ingredients.show', params: { id: ingredient.slug } }"
-                    >
-                        <template #image v-if="ingredient.images && ingredient.images.length > 0">
-                            <IngredientImage :image-url="ingredient.images[0].url" :color="ingredient.color"></IngredientImage>
-                        </template>
-                        <template #content>
-                            <h5 class="sr-list-item-title">{{ ingredient.name }}</h5>
-                            <p>{{ ingredient.hierarchy.path_to_self ?? t("uncategorized") }}</p>
-                        </template>
-                    </ListItemContainer>
+                        :ingredient="ingredient"
+                        :image-url="ingredient.images?.[0]?.url ?? null"
+                        :subtitle="ingredient.hierarchy.path_to_self ?? t('uncategorized')"
+                        size="default"
+                    ></IngredientListItem>
                 </div>
                 <EmptyState v-else>
                     <template #icon>

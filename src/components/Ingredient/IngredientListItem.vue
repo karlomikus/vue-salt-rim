@@ -1,10 +1,10 @@
 <template>
     <ListItemContainer :tag="link ? 'RouterLink' : 'div'" :to="to">
-        <template v-if="ingredient.image" #image>
-            <IngredientImage :image-url="ingredient.image.url ?? null" :color="ingredient.color" size="small"></IngredientImage>
+        <template #image>
+            <IngredientImage :image-url="imageUrl ?? ingredient.image?.url ?? null" :color="ingredient.color" :size="size"></IngredientImage>
         </template>
         <template #content>
-            <small v-if="ingredient.category">{{ ingredient.category }}</small>
+            <small v-if="subtitle ?? ingredient.category">{{ subtitle ?? ingredient.category }}</small>
             <h5 class="sr-list-item-title">{{ ingredient.name }}</h5>
             <slot></slot>
         </template>
@@ -18,10 +18,15 @@ import IngredientImage from "@/components/Ingredient/IngredientImage.vue";
 import type { components } from "@/api/api";
 
 type IngredientBasic = components["schemas"]["IngredientBasic"];
+type IngredientImageSize = "default" | "small";
 
-const { ingredient, link = true } = defineProps<{
+const { ingredient, link = true, subtitle = null, imageUrl = null, size = "small" } = defineProps<{
     ingredient: IngredientBasic;
     link?: boolean;
+    subtitle?: string | null;
+    /** Overrides the image from the ingredient resource, e.g. for resources that keep images in an `images` array. */
+    imageUrl?: string | null;
+    size?: IngredientImageSize;
 }>();
 
 const to = computed(() => {

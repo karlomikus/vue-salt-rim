@@ -2,7 +2,7 @@
     <div class="similar-ingredients-wrapper">
         <OverlayLoader v-if="isLoading" />
         <div class="salt-rim-list" v-if="similarIngredients.length > 0">
-            <IngredientListItem v-for="ingredient in similarIngredients" :key="ingredient.id" :ingredient="ingredient"></IngredientListItem>
+            <IngredientListItem v-for="ingredient in similarIngredients" :key="ingredient.id" :ingredient="ingredient" size="small"></IngredientListItem>
         </div>
         <EmptyState v-else>
             {{ $t("ingredient.no-similar") }}
