@@ -1,7 +1,7 @@
 <template>
     <div class="block-container block-container--hover ingredient-grid-item">
         <div class="ingredient-grid-item__header">
-            <IngredientImage :image-url="defaultImage" :color="localIngredient.color" class="ingredient__image--small"></IngredientImage>
+            <IngredientImage :image-url="defaultImage" :color="localIngredient.color" size="small"></IngredientImage>
             <RouterLink class="ingredient-grid-item__title sr-grid-title" :to="{ name: 'ingredients.show', params: { id: localIngredient.slug } }">
                 <small v-if="localIngredient.hierarchy.path_to_self">{{ localIngredient.hierarchy.path_to_self }}</small>
                 {{ localIngredient.name }}

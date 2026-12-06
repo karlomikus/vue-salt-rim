@@ -35,7 +35,7 @@
                         @click.prevent="selectIngredient(item)"
                         :class="{ 'ingredient-finder__options--disabled': disabledIngredients.includes(item.id) }"
                     >
-                        <IngredientImage class="ingredient__image--small" :image-url="item.image_url"></IngredientImage>
+                        <IngredientImage size="small" :image-url="item.image_url"></IngredientImage>
                         <div class="ingredient-finder__options__content">
                             <span class="sr-list-item-title">{{ item.name }}</span>
                             <small>{{ item.category }}</small>
