@@ -20,6 +20,7 @@ import IconRecommender from "../Icons/IconRecommender.vue";
 import IconMedal from "../Icons/IconMedal.vue";
 import ListItemContainer from "../ListItemContainer.vue";
 import MiniRating from "@/components/MiniRating.vue";
+import IngredientList from "../Ingredient/IngredientList.vue";
 import IngredientListItem from "../Ingredient/IngredientListItem.vue";
 import ImageThumb from "../ImageThumb.vue";
 import MainIngredientDistribution from "../Ingredient/MainIngredientDistribution.vue";
@@ -247,24 +248,19 @@ refreshShelf();
             <div class="shelf-grid__col" style="isolation: isolate;">
                 <h3 class="page-subtitle">{{ $t("your-shopping-list") }}</h3>
                 <OverlayLoader v-if="loaders.shoppingList"></OverlayLoader>
-                <div class="salt-rim-list" v-if="shoppingListIngredients.length > 0">
-                    <IngredientListItem
-                        v-for="ingredient in shoppingListIngredients"
-                        :key="ingredient.id"
-                        :ingredient="ingredient"
-                        :link="false"
-                        :image-url="ingredient.images?.[0]?.url ?? null"
-                        size="default"
-                    >
-                        <p>
-                            <ToggleIngredientShoppingCart
-                                v-if="ingredient.in_shopping_list !== undefined"
-                                :ingredient="ingredient"
-                                v-model="ingredient.in_shopping_list"
-                            ></ToggleIngredientShoppingCart>
-                        </p>
-                    </IngredientListItem>
-                </div>
+                <IngredientList v-if="shoppingListIngredients.length > 0" :ingredients="shoppingListIngredients" :link="false" size="default">
+                    <template #item="{ ingredient }">
+                        <IngredientListItem :ingredient="ingredient" :link="false" :image-url="ingredient.images?.[0]?.url ?? null" size="default">
+                            <p>
+                                <ToggleIngredientShoppingCart
+                                    v-if="ingredient.in_shopping_list !== undefined"
+                                    :ingredient="ingredient"
+                                    v-model="ingredient.in_shopping_list"
+                                ></ToggleIngredientShoppingCart>
+                            </p>
+                        </IngredientListItem>
+                    </template>
+                </IngredientList>
                 <EmptyState v-else>
                     <template #icon>
                         <IconShoppingCart></IconShoppingCart>
@@ -330,16 +326,16 @@ refreshShelf();
             <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.latestIngredients"></OverlayLoader>
                 <h3 class="page-subtitle">{{ $t("latest.ingredients") }}</h3>
-                <div class="salt-rim-list" v-if="latestIngredients.length > 0">
-                    <IngredientListItem
-                        v-for="ingredient in latestIngredients"
-                        :key="ingredient.id"
-                        :ingredient="ingredient"
-                        :image-url="ingredient.images?.[0]?.url ?? null"
-                        :subtitle="ingredient.hierarchy.path_to_self ?? t('uncategorized')"
-                        size="default"
-                    ></IngredientListItem>
-                </div>
+                <IngredientList v-if="latestIngredients.length > 0" :ingredients="latestIngredients" size="default">
+                    <template #item="{ ingredient }">
+                        <IngredientListItem
+                            :ingredient="ingredient"
+                            :image-url="ingredient.images?.[0]?.url ?? null"
+                            :subtitle="ingredient.hierarchy.path_to_self ?? t('uncategorized')"
+                            size="default"
+                        ></IngredientListItem>
+                    </template>
+                </IngredientList>
                 <EmptyState v-else>
                     <template #icon>
                         <IconJigger></IconJigger>

@@ -1,19 +1,18 @@
 <template>
-    <ListItemContainer :tag="link ? 'RouterLink' : 'div'" :to="to">
-        <template #image>
-            <IngredientImage :image-url="imageUrl ?? ingredient.image?.url ?? null" :color="ingredient.color" :size="size"></IngredientImage>
-        </template>
-        <template #content>
-            <small v-if="subtitle ?? ingredient.category">{{ subtitle ?? ingredient.category }}</small>
-            <h5 class="sr-list-item-title">{{ ingredient.name }}</h5>
+    <component :is="link ? 'RouterLink' : 'div'" class="ingredient-list-item" :class="{ 'ingredient-list-item--link': link }" :to="to">
+        <div class="ingredient-list-item__image">
+            <IngredientImage :image-url="resolvedImageUrl" :color="ingredient.color" :size="size"></IngredientImage>
+        </div>
+        <div class="ingredient-list-item__content">
+            <small v-if="resolvedSubtitle" class="ingredient-list-item__subtitle">{{ resolvedSubtitle }}</small>
+            <h5 class="ingredient-list-item__title">{{ ingredient.name }}</h5>
             <slot></slot>
-        </template>
-    </ListItemContainer>
+        </div>
+    </component>
 </template>
 
 <script setup lang="ts">
 import { computed } from "vue";
-import ListItemContainer from "@/components/ListItemContainer.vue";
 import IngredientImage from "@/components/Ingredient/IngredientImage.vue";
 import type { components } from "@/api/api";
 
@@ -36,12 +35,74 @@ const to = computed(() => {
 
     return { name: "ingredients.show", params: { id: ingredient.slug } };
 });
+
+const resolvedSubtitle = computed(() => subtitle ?? ingredient.category ?? null);
+
+const resolvedImageUrl = computed(() => imageUrl ?? ingredient.image?.url ?? null);
 </script>
 
 <style scoped>
-small {
+.ingredient-list-item {
+    background: var(--clr-gray-50);
+    border-bottom: 1px solid var(--clr-accent-200);
+    border-top: 2px solid #fff;
+    border-radius: var(--radius-2);
+    box-shadow: var(--shadow-elevation-medium);
+    padding: var(--gap-size-3);
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-size-2);
+    text-decoration: none;
+
+    .dark-theme & {
+        background: var(--clr-gray-800);
+        border-bottom: 1px solid var(--clr-gray-900);
+        border-top: 1px solid var(--clr-gray-650);
+        box-shadow: var(--shadow-elevation-medium-dark);
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .ingredient-list-item--link:hover {
+        background: rgba(255, 255, 255, 0.8);
+
+        .dark-theme & {
+            background: var(--clr-gray-700);
+            border-top-color: var(--clr-gray-600);
+        }
+    }
+}
+
+.ingredient-list-item__image {
+    flex-shrink: 0;
+}
+
+.ingredient-list-item__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-size-1);
+}
+
+.ingredient-list-item__subtitle {
     display: block;
     font-size: 0.75rem;
     color: var(--clr-gray-600);
+}
+
+.ingredient-list-item__title {
+    font-size: 1.25em;
+    font-family: var(--font-heading);
+    font-weight: var(--fw-bold);
+    line-height: 1.2;
+}
+
+.ingredient-list-item__content :deep(p) {
+    color: var(--clr-gray-600);
+    font-size: 0.85em;
+    line-height: 1.3;
+
+    .dark-theme & {
+        color: var(--clr-gray-400);
+    }
 }
 </style>

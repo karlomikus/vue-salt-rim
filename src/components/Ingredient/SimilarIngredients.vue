@@ -1,9 +1,7 @@
 <template>
     <div class="similar-ingredients-wrapper">
         <OverlayLoader v-if="isLoading" />
-        <div class="salt-rim-list" v-if="similarIngredients.length > 0">
-            <IngredientListItem v-for="ingredient in similarIngredients" :key="ingredient.id" :ingredient="ingredient" size="small"></IngredientListItem>
-        </div>
+        <IngredientList v-if="similarIngredients.length > 0" :ingredients="similarIngredients"></IngredientList>
         <EmptyState v-else>
             {{ $t("ingredient.no-similar") }}
         </EmptyState>
@@ -15,7 +13,7 @@ import { ref, watch } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
 import EmptyState from "../EmptyState.vue";
-import IngredientListItem from "./IngredientListItem.vue";
+import IngredientList from "./IngredientList.vue";
 import type { components } from "@/api/api";
 
 type Ingredient = components["schemas"]["Ingredient"];
