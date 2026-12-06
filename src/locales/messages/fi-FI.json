@@ -20,6 +20,11 @@
         "recommended-cocktails": "Suositellut juomat",
         "locked_cocktails": "Juomat joita en voi tehdä"
     },
+    "catalog-update": {
+        "available": "Uusi katalogiversio \"{version}\" on saatavilla. Synkronoi baarisi noutaaksesi uusimmat drinkit ja ainesosat.",
+        "sync-now": "Synkronoi nyt",
+        "syncing": "Synkronoidaan…"
+    },
     "server-error": "Odottamaton palvelinvirhe",
     "ingredient": {
         "title": "Ainesosa",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Poista hyllystä",
         "add-to-list": "Lisää ostoslistalle",
         "remove-from-list": "Poista ostoslistalta",
+        "similar": "Samanlaiset ainesosat",
+        "no-similar": "Samankaltaisia ainesosia ei löytynyt",
         "update-success": "Ainesosa päivitetty onnistuneesti",
         "create-success": "Ainesosa luotu onnistuneesti",
         "name-placeholder": "Ei valittu",

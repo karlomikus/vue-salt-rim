@@ -20,6 +20,11 @@
         "recommended-cocktails": "Aanbevolen cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Er is een nieuwe catalogusversie \"{version}\" beschikbaar. Synchroniseer je bar om de nieuwste cocktails en ingrediënten op te halen.",
+        "sync-now": "Nu synchroniseren",
+        "syncing": "Synchroniseren…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingrediënten",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Verwijderen van uw plank",
         "add-to-list": "Toevoegen aan boodschappenlijst",
         "remove-from-list": "Verwijder uit boodschappenlijst",
+        "similar": "Vergelijkbare ingrediënten",
+        "no-similar": "Geen vergelijkbare ingrediënten gevonden",
         "update-success": "Ingrediënt succesvol bijgewerkt",
         "create-success": "Ingrediënt succesvol aangemaakt",
         "name-placeholder": "Niet geselecteerd",

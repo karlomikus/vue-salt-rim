@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "A new catalog release \"{version}\" is available. Sync your bar to fetch the latest cocktails and ingredients.",
+        "sync-now": "Sync now",
+        "syncing": "Syncing…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingredient",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Remove from shelf",
         "add-to-list": "Add to shopping list",
         "remove-from-list": "Remove from shopping list",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Ingredient updated successfully",
         "create-success": "Ingredient created successfully",
         "name-placeholder": "Not selected",

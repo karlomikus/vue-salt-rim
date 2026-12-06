@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Elérhető egy új katalógusverzió: \"{version}\". Szinkronizálja a bárját, hogy letöltse a legújabb koktélokat és összetevőket.",
+        "sync-now": "Szinkronizálás most",
+        "syncing": "Szinkronizálás…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingredient",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Remove from shelf",
         "add-to-list": "Add to shopping list",
         "remove-from-list": "Remove from shopping list",
+        "similar": "Hasonló összetevők",
+        "no-similar": "Nem találhatók hasonló összetevők",
         "update-success": "Ingredient updated successfully",
         "create-success": "Ingredient created successfully",
         "name-placeholder": "Not selected",

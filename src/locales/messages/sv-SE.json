@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "En ny katalogversion \"{version}\" är tillgänglig. Synkronisera din bar för att hämta de senaste cocktails och ingredienserna.",
+        "sync-now": "Synkronisera nu",
+        "syncing": "Synkroniserar…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingrediens",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Ta bort från hylla",
         "add-to-list": "Lägg till på inköpslista",
         "remove-from-list": "Ta bort från inköpslista",
+        "similar": "Liknande ingredienser",
+        "no-similar": "Inga liknande ingredienser hittades",
         "update-success": "Ingrediens har uppdaterats",
         "create-success": "Ingrediensen har skapats",
         "name-placeholder": "<Ej vald>",

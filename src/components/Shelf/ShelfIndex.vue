@@ -11,6 +11,7 @@ import { useTitle } from "@/composables/title";
 import ToggleIngredientShoppingCart from "../ToggleIngredientShoppingCart.vue";
 import RecommendedIngredients from "../Ingredient/RecommendedIngredients.vue";
 import StatusCheck from "../StatusCheck.vue";
+import CatalogUpdateBanner from "./CatalogUpdateBanner.vue";
 import IconShoppingCart from "../Icons/IconShoppingCart.vue";
 import IconFavorite from "../Icons/IconFavorite.vue";
 import IconCocktail from "../Icons/IconCocktail.vue";
@@ -159,6 +160,7 @@ refreshShelf();
         <small>Your member role in this bar is {{ userBarRole }}</small>
     </PageHeader>
     <StatusCheck></StatusCheck>
+    <CatalogUpdateBanner></CatalogUpdateBanner>
     <div class="shelf-container">
         <div class="shelf-grid">
             <div class="shelf-grid__col">

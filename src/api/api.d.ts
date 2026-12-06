@@ -1284,6 +1284,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/ingredients/{idOrSlug}/similar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Show similar ingredients
+         * @description Shows a ranked list of ingredients similar to the given one. Similarity is scored from taste descriptors, ingredient family (parent), distillery, origin, strength and substitution links in cocktail recipes. Returns up to 5 ingredients by default.
+         */
+        get: operations["showSimilarIngredients"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/ingredients/{id}/tree": {
         parameters: {
             query?: never;
@@ -2569,6 +2589,11 @@ export interface components {
              */
             search_host: string | null;
             /**
+             * @description Version of the starter media catalog the bar was last synced with
+             * @example 2026.08.21
+             */
+            catalog_version: string | null;
+            /**
              * @description Auth token used to access the bar's search engine
              * @example null
              */
@@ -3297,6 +3322,16 @@ export interface components {
              * @example Gin
              */
             name: string;
+            /**
+             * @description The color of the ingredient
+             * @example #FFFFFF
+             */
+            color?: string | null;
+            /**
+             * @description The category of the ingredient
+             * @example Spirits > Gin
+             */
+            category?: string | null;
             /** @description Main resource image */
             image?: components["schemas"]["Image"];
         };
@@ -4753,6 +4788,11 @@ export interface components {
              * @example 3.1.0
              */
             latest_version: string;
+            /**
+             * @description Latest released version of the default datapack catalog, or null when not available
+             * @example 2026.08.21
+             */
+            latest_catalog_version: string | null;
             /**
              * @description Whether the server is running the latest version
              * @example true
@@ -10021,6 +10061,68 @@ export interface operations {
                             /** @description The total number of items */
                             total?: number;
                         };
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    showSimilarIngredients: {
+        parameters: {
+            query?: {
+                /** @description Maximum number of similar ingredients to return */
+                limit?: number;
+            };
+            header?: never;
+            path: {
+                /** @description Database id or slug of a resource */
+                idOrSlug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["IngredientBasic"][];
                     };
                 };
             };

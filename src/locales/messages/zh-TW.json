@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "新的目錄版本 \"{version}\" 已發布。同步您的酒吧以取得最新的雞尾酒和材料。",
+        "sync-now": "立即同步",
+        "syncing": "同步中…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingredient",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Remove from shelf",
         "add-to-list": "Add to shopping list",
         "remove-from-list": "Remove from shopping list",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Ingredient updated successfully",
         "create-success": "Ingredient created successfully",
         "name-placeholder": "Not selected",
