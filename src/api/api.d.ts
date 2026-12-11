@@ -2997,22 +2997,21 @@ export interface components {
             abv: number | null;
             /**
              * Format: float
-             * @description Cocktail volume in milliliters
+             * @description Persisted cocktail volume in milliliters, calculated from the ingredients and the method dilution
              * @example 200
              */
-            volume_ml?: number;
+            volume_ml: number;
             /**
              * Format: float
-             * @description Alcohol content expressed in the bar's standard-drink convention: US standard drinks (14 g of pure alcohol) for `us` bars or UK units (8 g) for `uk` bars
+             * @description Alcohol content expressed in the bar's standard-drink convention: US standard drinks (14 g of pure alcohol) for `us` bars or UK units (8 g) for `uk` bars. Derived from the persisted ABV and volume
              * @example 1.5
              */
-            alcohol_units?: number;
+            alcohol_units: number;
             /**
-             * Format: float
-             * @description Calories in the cocktail
+             * @description Persisted calorie content of the cocktail, counting alcohol calories only
              * @example 150
              */
-            calories?: number;
+            calories: number;
             /** @description User who created the cocktail */
             created_user?: components["schemas"]["UserBasic"];
             /** @description User who last updated the cocktail */
@@ -13219,7 +13218,7 @@ export interface operations {
         };
         responses: {
             /** @description Successful response */
-            200: {
+            201: {
                 headers: {
                     /** @description Max number of attempts. */
                     "x-ratelimit-limit"?: number;
@@ -13257,6 +13256,26 @@ export interface operations {
                     "application/json": {
                         data?: components["schemas"]["APIError"];
                     };
+                };
+            };
+            /** @description A review for this cocktail already exists */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
                 };
             };
         };
