@@ -183,11 +183,17 @@ onUnmounted(() => {
     height: 20px;
 }
 
-.header-bar__navigation__link:hover,
-.header-bar__navigation__link:focus,
+.header-bar__navigation__link:focus-visible,
 .header-bar__navigation__link:active {
     color: #fff;
     background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .header-bar__navigation__link:hover {
+        color: #fff;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
 }
 
 .header-bar__navigation__link.current-nav {
@@ -231,10 +237,14 @@ onUnmounted(() => {
     font-weight: var(--fw-bold);
     color: rgba(255, 255, 255, 0.7);
     white-space: nowrap;
+    user-select: none;
+    -webkit-user-select: none;
 }
 
-.subnavigation-bar__nav > a:hover {
-    color: #fff;
+@media (hover: hover) and (pointer: fine) {
+    .subnavigation-bar__nav > a:hover {
+        color: #fff;
+    }
 }
 
 .subnavigation-bar__nav > a.current-nav {

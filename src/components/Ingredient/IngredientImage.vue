@@ -1,5 +1,5 @@
 <template>
-    <div class="ingredient__image" :style="{ 'background-color': backgroundColor }">
+    <div class="ingredient__image" :class="`ingredient__image--${size}`" :style="{ 'background-color': backgroundColor }">
         <img :src="mainIngredientImageUrl" alt="Image of an ingredient" />
     </div>
 </template>
@@ -8,9 +8,12 @@
 import { computed } from "vue";
 import { useIngredientBg } from "@/composables/ingredientBg";
 
-const { imageUrl = null, color = null } = defineProps<{
+type IngredientImageSize = "default" | "small";
+
+const { imageUrl = null, color = null, size = "default" } = defineProps<{
     imageUrl: string | null;
     color?: string | null;
+    size?: IngredientImageSize;
 }>();
 
 const backgroundColor = computed(() => {
@@ -40,18 +43,6 @@ const mainIngredientImageUrl = computed(() => {
     flex-shrink: 0;
     overflow: hidden;
     background-color: #fff;
-}
-
-@media (max-width: 450px) {
-    .ingredient__image {
-        width: 60px;
-        height: 60px;
-    }
-}
-
-.ingredient__image.ingredient__image--small {
-    width: 50px;
-    height: 50px;
 }
 
 .ingredient__image img {

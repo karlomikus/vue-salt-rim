@@ -20,6 +20,11 @@
         "recommended-cocktails": "Preporučani kokteli",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Dostupna je nova verzija kataloga \"{version}\". Sinkronizirajte svoj bar za preuzimanje najnovijih koktela i sastojaka.",
+        "sync-now": "Sinkroniziraj sada",
+        "syncing": "Sinkronizacija…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Sastojak",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Ukloni s police",
         "add-to-list": "Dodaj na popis za kupovinu",
         "remove-from-list": "Ukloni s popisa za kupovinu",
+        "similar": "Slični sastojci",
+        "no-similar": "Nema sličnih sastojaka",
         "update-success": "Sastojak uspješno uređen",
         "create-success": "Sastojak uspješno dodan",
         "name-placeholder": "Nije odabran",
@@ -533,6 +540,8 @@
     "votes": "Glasovi",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} više",
+    "empty-search-hint": "Pokušajte prilagoditi pretragu ili filtre da biste pronašli ono što tražite.",
     "recommended-ingredients": "Preporučeni sastojci",
     "menu": {
         "title": "Meni",

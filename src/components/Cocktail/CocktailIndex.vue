@@ -224,7 +224,7 @@
                             </svg>
                         </template>
                         <strong>{{ $t("cocktails-not-found") }}</strong><br>
-                        Try adjusting your search or filters to find what you need.<br>
+                        {{ $t("empty-search-hint") }}<br>
                         <a href="#" @click.prevent="clearRefinements">{{ $t("clear-filters") }}</a>
                     </EmptyState>
                 </div>

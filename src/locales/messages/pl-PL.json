@@ -20,6 +20,11 @@
         "recommended-cocktails": "Polecane koktajle",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Dostępna jest nowa wersja katalogu \"{version}\". Zsynchronizuj swój bar, aby pobrać najnowsze koktajle i składniki.",
+        "sync-now": "Synchronizuj teraz",
+        "syncing": "Synchronizowanie…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Składnik",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Usuń z półki",
         "add-to-list": "Dodaj do listy zakupów",
         "remove-from-list": "Usuń z listy zakupów",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Składnik został pomyślnie zaktualizowany",
         "create-success": "Składnik został pomyślnie utworzony",
         "name-placeholder": "<Nie zaznaczono>",
@@ -533,6 +540,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} więcej",
+    "empty-search-hint": "Spróbuj zmienić wyszukiwanie lub filtry, aby znaleźć to, czego szukasz.",
     "recommended-ingredients": "Polecane składniki",
     "menu": {
         "title": "Menu",

@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Μια νέα έκδοση καταλόγου \"{version}\" είναι διαθέσιμη. Συγχρονίστε το μπαρ σας για να κάνετε λήψη των πιο πρόσφατων κοκτέιλ και υλικών.",
+        "sync-now": "Συγχρονισμός τώρα",
+        "syncing": "Γίνεται συγχρονισμός…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingredient",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Remove from shelf",
         "add-to-list": "Add to shopping list",
         "remove-from-list": "Remove from shopping list",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Ingredient updated successfully",
         "create-success": "Ingredient created successfully",
         "name-placeholder": "Not selected",
@@ -533,6 +540,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} ακόμα",
+    "empty-search-hint": "Δοκιμάστε να προσαρμόσετε την αναζήτηση ή τα φίλτρα για να βρείτε αυτό που ψάχνετε.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

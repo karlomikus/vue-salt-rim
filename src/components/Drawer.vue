@@ -138,8 +138,9 @@ onBeforeUnmount(() => {
     width: 100%;
     height: auto;
     max-height: 90vh;
+    max-height: 90dvh;
     border-radius: var(--radius-4) var(--radius-4) 0 0;
-    padding-bottom: env(safe-area-inset-bottom);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
     overflow: hidden;
 }
 
@@ -186,9 +187,14 @@ onBeforeUnmount(() => {
     cursor: pointer;
 }
 
-.drawer__close:hover,
 .drawer__close:focus-visible {
     background: var(--clr-gray-200);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .drawer__close:hover {
+        background: var(--clr-gray-200);
+    }
 }
 
 .drawer__close svg {
@@ -200,6 +206,7 @@ onBeforeUnmount(() => {
     flex: 1;
     min-height: 0;
     overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 1rem;
 }
 

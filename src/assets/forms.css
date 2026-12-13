@@ -71,7 +71,9 @@
     vertical-align: middle;
     color: var(--form-clr-text);
     font-family: var(--font-primary);
-    transition: all ease-in-out 0.1s;
+    transition:
+        border-color ease-in-out 0.1s,
+        background-color ease-in-out 0.1s;
     width: 100%;
 }
 

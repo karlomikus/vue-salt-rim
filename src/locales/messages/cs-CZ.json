@@ -20,6 +20,11 @@
         "recommended-cocktails": "Doporučené koktejly",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "Je dostupné nové vydání katalogu \"{version}\". Synchronizujte svůj bar a stáhněte si nejnovější koktejly a ingredience.",
+        "sync-now": "Synchronizovat nyní",
+        "syncing": "Probíhá synchronizace…"
+    },
     "server-error": "Neočekávaná chyba serveru",
     "ingredient": {
         "title": "Přísada",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Odebrat z poličky",
         "add-to-list": "Přidat do nákupního seznamu",
         "remove-from-list": "Odstranit z nákupního seznamu",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Surovina byla úspěšně aktualizována",
         "create-success": "Surovina byla úspěšně vytvořena",
         "name-placeholder": "<Not selected>",
@@ -533,6 +540,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} dalších",
+    "empty-search-hint": "Zkuste upravit hledání nebo filtry, abyste našli to, co hledáte.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

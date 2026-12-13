@@ -20,6 +20,11 @@
         "recommended-cocktails": "Recommended cocktails",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "En ny katalogudgivelse \"{version}\" er tilgængelig. Synkroniser din bar for at hente de nyeste cocktails og ingredienser.",
+        "sync-now": "Synkroniser nu",
+        "syncing": "Synkroniserer…"
+    },
     "server-error": "Unexpected server error",
     "ingredient": {
         "title": "Ingredient",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Remove from shelf",
         "add-to-list": "Add to shopping list",
         "remove-from-list": "Remove from shopping list",
+        "similar": "Similar ingredients",
+        "no-similar": "No similar ingredients found",
         "update-success": "Ingredient updated successfully",
         "create-success": "Ingredient created successfully",
         "name-placeholder": "<Not selected>",
@@ -533,6 +540,8 @@
     "votes": "Votes",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "+ {n} til",
+    "empty-search-hint": "Prøv at justere din søgning eller dine filtre for at finde det, du har brug for.",
     "recommended-ingredients": "Recommended ingredients",
     "menu": {
         "title": "Menu",

@@ -35,7 +35,7 @@
         <ul v-show="ingredientResults.length > 0" class="site-autocomplete__results block-container block-container--inset">
             <li v-for="hit in ingredientResults" :key="hit.slug">
                 <RouterLink class="block-container block-container--hover" :to="{ name: 'ingredients.show', params: { id: hit.slug } }" @click="close">
-                    <IngredientImage class="ingredient__image--small" :image-url="hit.image_url"></IngredientImage>
+                    <IngredientImage size="small" :image-url="hit.image_url"></IngredientImage>
                     <div class="site-autocomplete__results__content">
                         <span>{{ hit.name }}</span>
                         <small>{{ hit.category }}</small>

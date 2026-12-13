@@ -401,6 +401,10 @@ export default class BarAssistantClient {
         return (await client.GET("/ingredients/{id}/tree", { params: { path: { id: id } } })).data;
     }
 
+    static async getSimilarIngredients(idOrSlug: string, query: { limit?: number } = {}) {
+        return (await client.GET("/ingredients/{idOrSlug}/similar", { params: { path: { idOrSlug: idOrSlug }, query: query } })).data;
+    }
+
     static async getExtraBarCocktailsWithIngredient(barId: number, id: number) {
         return (await client.GET("/bars/{id}/inventory/ingredients/{idOrSlug}/extra", { params: { path: { id: barId, idOrSlug: id } } })).data;
     }

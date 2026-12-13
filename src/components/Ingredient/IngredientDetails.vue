@@ -209,6 +209,10 @@
                     <IngredientHierarchy :parent-id="ingredient.id" :root-id="ingredient.hierarchy.root_ingredient_id ?? ingredient.id"></IngredientHierarchy>
                 </div>
             </div>
+            <div v-if="ingredient.id" class="ingredient-details__column-similar">
+                <h3 class="page-subtitle">{{ $t("ingredient.similar") }}</h3>
+                <SimilarIngredients v-model="(ingredient as Ingredient)"></SimilarIngredients>
+            </div>
         </div>
     </div>
 </template>
@@ -228,6 +232,7 @@ import { useTitle } from "@/composables/title";
 import IconBarShelf from "../Icons/IconBarShelf.vue";
 import IconShoppingCart from "../Icons/IconShoppingCart.vue";
 import IngredientHierarchy from "./IngredientHierarchy.vue";
+import SimilarIngredients from "./SimilarIngredients.vue";
 import IconCheck from "../Icons/IconCheck.vue";
 import { useIngredientBg } from "@/composables/ingredientBg";
 import type { components } from "@/api/api";
@@ -528,10 +533,11 @@ watch(
     display: grid;
     gap: var(--gap-size-3);
     grid-template-columns: 300px minmax(0, 1fr);
-    grid-template-rows: 400px 1fr;
+    grid-template-rows: 400px auto 1fr;
     grid-template-areas:
         "image content"
-        "sidebar content";
+        "sidebar content"
+        "similar content";
 }
 
 @media (max-width: 800px) {
@@ -547,7 +553,8 @@ watch(
         grid-template-areas:
             "image"
             "sidebar"
-            "content";
+            "content"
+            "similar";
     }
 }
 
@@ -564,6 +571,14 @@ watch(
     display: flex;
     flex-direction: column;
     gap: var(--gap-size-1);
+}
+
+.ingredient-details__column-similar {
+    grid-area: similar;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-size-1);
+    align-self: start;
 }
 
 .ingredient-details .ingredient-details__image {

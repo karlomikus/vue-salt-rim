@@ -20,6 +20,11 @@
         "recommended-cocktails": "Cocktail Empfehlungen",
         "locked_cocktails": "Cocktails, die ich nicht machen kann"
     },
+    "catalog-update": {
+        "available": "Eine neue Katalogversion \"{version}\" ist verfügbar. Synchronisiere deine Bar, um die neuesten Cocktails und Zutaten zu laden.",
+        "sync-now": "Jetzt synchronisieren",
+        "syncing": "Synchronisiere…"
+    },
     "server-error": "Unerwarteter Serverfehler",
     "ingredient": {
         "title": "Zutat",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "Aus dem Regal löschen",
         "add-to-list": "Zur Einkaufsliste hinzufügen",
         "remove-from-list": "Von der Einkaufsliste entfernen",
+        "similar": "Ähnliche Zutaten",
+        "no-similar": "Keine ähnlichen Zutaten gefunden",
         "update-success": "Zutat aktualisiert",
         "create-success": "Zutat erstellt",
         "name-placeholder": "Nicht ausgewählt",
@@ -533,6 +540,8 @@
     "votes": "Bewertungen",
     "n-cocktails": "Keine Cocktails | {n} Cocktail | {n} Cocktails",
     "n-ingredients": "Keine Zutaten | {n} Zutat | {n} Zutaten",
+    "n-more": "+ {n} mehr",
+    "empty-search-hint": "Passe deine Suche oder deine Filter an, um zu finden, was du suchst.",
     "recommended-ingredients": "Empfohlene Zutaten",
     "menu": {
         "title": "Menü",

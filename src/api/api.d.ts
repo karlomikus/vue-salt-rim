@@ -1284,6 +1284,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/ingredients/{idOrSlug}/similar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Show similar ingredients
+         * @description Shows a ranked list of ingredients similar to the given one. Similarity is scored from taste descriptors, ingredient family (parent), distillery, origin, strength and substitution links in cocktail recipes. Returns up to 5 ingredients by default.
+         */
+        get: operations["showSimilarIngredients"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/ingredients/{id}/tree": {
         parameters: {
             query?: never;
@@ -2569,6 +2589,11 @@ export interface components {
              */
             search_host: string | null;
             /**
+             * @description Version of the starter media catalog the bar was last synced with
+             * @example 2026.08.21
+             */
+            catalog_version: string | null;
+            /**
              * @description Auth token used to access the bar's search engine
              * @example null
              */
@@ -2972,22 +2997,21 @@ export interface components {
             abv: number | null;
             /**
              * Format: float
-             * @description Cocktail volume in milliliters
+             * @description Persisted cocktail volume in milliliters, calculated from the ingredients and the method dilution
              * @example 200
              */
-            volume_ml?: number;
+            volume_ml: number;
             /**
              * Format: float
-             * @description Alcohol content expressed in the bar's standard-drink convention: US standard drinks (14 g of pure alcohol) for `us` bars or UK units (8 g) for `uk` bars
+             * @description Alcohol content expressed in the bar's standard-drink convention: US standard drinks (14 g of pure alcohol) for `us` bars or UK units (8 g) for `uk` bars. Derived from the persisted ABV and volume
              * @example 1.5
              */
-            alcohol_units?: number;
+            alcohol_units: number;
             /**
-             * Format: float
-             * @description Calories in the cocktail
+             * @description Persisted calorie content of the cocktail, counting alcohol calories only
              * @example 150
              */
-            calories?: number;
+            calories: number;
             /** @description User who created the cocktail */
             created_user?: components["schemas"]["UserBasic"];
             /** @description User who last updated the cocktail */
@@ -3297,6 +3321,16 @@ export interface components {
              * @example Gin
              */
             name: string;
+            /**
+             * @description The color of the ingredient
+             * @example #FFFFFF
+             */
+            color?: string | null;
+            /**
+             * @description The category of the ingredient
+             * @example Spirits > Gin
+             */
+            category?: string | null;
             /** @description Main resource image */
             image?: components["schemas"]["Image"];
         };
@@ -4753,6 +4787,11 @@ export interface components {
              * @example 3.1.0
              */
             latest_version: string;
+            /**
+             * @description Latest released version of the default datapack catalog, or null when not available
+             * @example 2026.08.21
+             */
+            latest_catalog_version: string | null;
             /**
              * @description Whether the server is running the latest version
              * @example true
@@ -10056,6 +10095,68 @@ export interface operations {
             };
         };
     };
+    showSimilarIngredients: {
+        parameters: {
+            query?: {
+                /** @description Maximum number of similar ingredients to return */
+                limit?: number;
+            };
+            header?: never;
+            path: {
+                /** @description Database id or slug of a resource */
+                idOrSlug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["IngredientBasic"][];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
     showIngredientTree: {
         parameters: {
             query?: never;
@@ -13117,7 +13218,7 @@ export interface operations {
         };
         responses: {
             /** @description Successful response */
-            200: {
+            201: {
                 headers: {
                     /** @description Max number of attempts. */
                     "x-ratelimit-limit"?: number;
@@ -13155,6 +13256,26 @@ export interface operations {
                     "application/json": {
                         data?: components["schemas"]["APIError"];
                     };
+                };
+            };
+            /** @description A review for this cocktail already exists */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
                 };
             };
         };

@@ -20,6 +20,11 @@
         "recommended-cocktails": "推荐的鸡尾酒",
         "locked_cocktails": "Cocktails I can't make"
     },
+    "catalog-update": {
+        "available": "新的目录版本 \"{version}\" 已发布。同步您的酒吧以获取最新的鸡尾酒和原料。",
+        "sync-now": "立即同步",
+        "syncing": "同步中…"
+    },
     "server-error": "预期外的服务器错误",
     "ingredient": {
         "title": "配料",
@@ -30,6 +35,8 @@
         "remove-from-shelf": "从货架移除",
         "add-to-list": "添加到购物清单",
         "remove-from-list": "从购物清单移除",
+        "similar": "相似配料",
+        "no-similar": "未找到相似配料",
         "update-success": "配料更新成功",
         "create-success": "配料创建成功",
         "name-placeholder": "<未选择>",
@@ -533,6 +540,8 @@
     "votes": "投票数",
     "n-cocktails": "No cocktails | {n} cocktail | {n} cocktails",
     "n-ingredients": "No ingredients | {n} ingredient | {n} ingredients",
+    "n-more": "还有 {n} 个",
+    "empty-search-hint": "尝试调整搜索内容或筛选条件，以找到你想要的。",
     "recommended-ingredients": "推荐配料",
     "menu": {
         "title": "菜单",

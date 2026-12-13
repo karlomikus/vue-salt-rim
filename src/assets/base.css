@@ -177,6 +177,21 @@
 html,
 body {
     height: 100%;
+    overscroll-behavior: none;
+}
+
+html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+button,
+[role="button"] {
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
 }
 
 strong {
@@ -207,10 +222,15 @@ a {
     color: var(--clr-link-color);
 }
 
-a:hover,
 a:focus,
 a:active {
     color: var(--clr-link-color-hover);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    a:hover {
+        color: var(--clr-link-color-hover);
+    }
 }
 
 input,
