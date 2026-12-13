@@ -1,3 +1,16 @@
+# 5.15.0
+## New
+- Added similar ingredients to the ingredient details page
+- Shelf shows a banner when a new datapack catalog release is available, with a "sync now" action for bar admins
+
+## Changes
+- Cocktail grid cards now show up to 3 tags and ingredients, with a "+ N more" chip for the rest
+- Hover styles are now only applied on devices with a hover-capable pointer, so touch devices no longer get stuck hover states
+
+## Fixes
+- Cocktail grid no longer crashes on corrupt image placeholders and falls back to a placeholder image when a cocktail image fails to load
+- Search pagination result counts use locale-aware number formatting
+
 # 5.14.0
 ## New
 - Added an "any/all" match mode toggle to the taste descriptor filter, so you can require ingredients to have every selected taste
