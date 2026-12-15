@@ -237,6 +237,7 @@ import type { components } from "@/api/api";
 import { ref, computed, watch, useTemplateRef, nextTick } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
+import { methodName } from "@/composables/cocktail/methodName";
 import { useSaltRimToast } from "@/composables/toast";
 import { useConfirm } from "@/composables/confirm";
 import { useImageUpload } from "@/composables/useImageUpload";
@@ -294,18 +295,10 @@ const bar = ref<Partial<Bar>>({
 });
 
 const translatableMethods = computed(() => {
-    const methodsWithTranslations = ["Shake", "Stir", "Build", "Blend", "Muddle", "Layer"];
-
-    return methods.value.map((method) => {
-        if (methodsWithTranslations.includes(method.name)) {
-            return {
-                ...method,
-                name: t("method." + method.name),
-            };
-        }
-
-        return method;
-    });
+    return methods.value.map((method) => ({
+        ...method,
+        name: methodName(method.name, t),
+    }));
 });
 
 const timestamps = computed(() => {
