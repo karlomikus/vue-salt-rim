@@ -54,6 +54,14 @@
                     />
                 </template>
             </SaltRimDialog>
+            <a class="dropdown-menu__item" href="#" @click.prevent="closeDropdown(); emit('workshop')">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18">
+                    <path
+                        d="M6.414 16L16.556 5.858l-1.414-1.414L5 14.586V16h1.414zm.829 2H3v-4.243L14.435 2.322a1 1 0 0 1 1.414 0l2.829 2.829a1 1 0 0 1 0 1.414L7.243 18zM13 20h8v-2h-8v2zm0-8h8v-2h-8v2zm0-6h8V4h-8v2z"
+                    ></path>
+                </svg>
+                {{ $t("workshop.with-ingredient-action") }}
+            </a>
             <a
                 v-if="canReview && !currentUserReview"
                 class="dropdown-menu__item"
@@ -95,7 +103,7 @@ const props = defineProps<{
     canReview: boolean;
     currentUserReview: IngredientReview | null;
 }>();
-const emit = defineEmits<{ delete: []; writeReview: [] }>();
+const emit = defineEmits<{ delete: []; writeReview: []; workshop: [] }>();
 const showAddToMenuDialog = ref(false);
 const showDeleteSeparator = computed(() => {
     return Boolean(props.ingredient.access?.can_delete && (props.ingredient.access?.can_edit || (props.canReview && !props.currentUserReview)));

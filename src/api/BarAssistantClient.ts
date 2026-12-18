@@ -226,6 +226,48 @@ export default class BarAssistantClient {
         return extractIdFromLocationHeader(response);
     }
 
+    static async getCocktailWorkshops() {
+        return (await client.GET("/cocktails/workshops")).data;
+    }
+
+    static async getCocktailWorkshop(id: number) {
+        return (await client.GET("/cocktails/workshops/{id}", { params: { path: { id: id } } })).data;
+    }
+
+    static async saveCocktailWorkshop(body: components["schemas"]["CocktailWorkshopRequest"]): Promise<string> {
+        const { response } = await client.POST("/cocktails/workshops", { body: body, parseAs: "stream" });
+
+        return extractIdFromLocationHeader(response);
+    }
+
+    static async updateCocktailWorkshop(id: number, body: components["schemas"]["CocktailWorkshopRequest"]) {
+        return (await client.PUT("/cocktails/workshops/{id}", { params: { path: { id: id } }, body: body })).data;
+    }
+
+    static async deleteCocktailWorkshop(id: number) {
+        return (await client.DELETE("/cocktails/workshops/{id}", { params: { path: { id: id } } })).data;
+    }
+
+    static async analyzeCocktailWorkshop(body: components["schemas"]["CocktailWorkshopAnalyzeRequest"]) {
+        return (await client.POST("/cocktails/workshops/analyze", { body: body })).data;
+    }
+
+    static async logCocktailWorkshopIteration(id: number, body: components["schemas"]["CocktailWorkshopIterationRequest"]) {
+        return (await client.POST("/cocktails/workshops/{id}/iterations", { params: { path: { id: id } }, body: body })).data;
+    }
+
+    static async updateCocktailWorkshopIteration(id: number, iterationId: number, body: components["schemas"]["CocktailWorkshopIterationRequest"]) {
+        return (await client.PUT("/cocktails/workshops/{id}/iterations/{iterationId}", { params: { path: { id: id, iterationId: iterationId } }, body: body })).data;
+    }
+
+    static async deleteCocktailWorkshopIteration(id: number, iterationId: number) {
+        return (await client.DELETE("/cocktails/workshops/{id}/iterations/{iterationId}", { params: { path: { id: id, iterationId: iterationId } } })).data;
+    }
+
+    static async promoteCocktailWorkshop(id: number) {
+        return (await client.POST("/cocktails/workshops/{id}/promote", { params: { path: { id: id } } })).data;
+    }
+
     static async rateCocktail(id: number, data: object = {}) {
         return (await client.POST("/cocktails/{id}/ratings", { params: { path: { id: id } }, body: data })).data;
     }

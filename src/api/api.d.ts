@@ -716,6 +716,142 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/cocktails/workshops": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List workshop drafts
+         * @description List all workshop drafts owned by the current bar member
+         */
+        get: operations["listCocktailWorkshops"];
+        put?: never;
+        /**
+         * Create workshop draft
+         * @description Create a new workshop draft owned by the current bar member
+         */
+        post: operations["saveCocktailWorkshop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/cocktails/workshops/analyze": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Analyze workshop draft
+         * @description Stateless live analysis of an unsaved workshop draft: metrics, similar cocktails and co-occurrence ingredient suggestions
+         */
+        post: operations["analyzeCocktailWorkshop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/cocktails/workshops/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Show workshop draft
+         * @description Show a specific workshop draft with ingredients, method, glass and iterations
+         */
+        get: operations["getCocktailWorkshop"];
+        /**
+         * Update workshop draft
+         * @description Update a workshop draft metadata and ingredients
+         */
+        put: operations["updateCocktailWorkshop"];
+        post?: never;
+        /**
+         * Delete workshop draft
+         * @description Delete a workshop draft and all of its trial iterations
+         */
+        delete: operations["deleteCocktailWorkshop"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/cocktails/workshops/{id}/iterations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Log workshop trial iteration
+         * @description Log an immutable snapshot of the current draft spec as a new trial version
+         */
+        post: operations["logCocktailWorkshopIteration"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/cocktails/workshops/{id}/iterations/{iterationId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Update workshop trial iteration
+         * @description Update a trial iteration tasting notes or rating
+         */
+        put: operations["updateCocktailWorkshopIteration"];
+        post?: never;
+        /**
+         * Delete workshop trial iteration
+         * @description Delete a trial iteration from the workshop draft
+         */
+        delete: operations["deleteCocktailWorkshopIteration"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/cocktails/workshops/{id}/promote": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Promote workshop draft to cocktail
+         * @description Save the workshop draft as a real cocktail and link it back to the draft
+         */
+        post: operations["promoteCocktailWorkshop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/collections": {
         parameters: {
             query?: never;
@@ -3069,6 +3205,210 @@ export interface components {
              */
             origin_bar?: string | null;
         };
+        /** @description Live analysis result of a cocktail workshop draft */
+        CocktailWorkshopAnalysis: {
+            metrics: {
+                /**
+                 * Format: float
+                 * @description Null when no method (dilution) is selected
+                 * @example 24.5
+                 */
+                abv?: number | null;
+                /**
+                 * Format: float
+                 * @description Total volume before dilution
+                 * @example 105
+                 */
+                volume_ml?: number;
+                /**
+                 * Format: float
+                 * @example 126
+                 */
+                diluted_volume_ml?: number;
+                /**
+                 * Format: float
+                 * @example 2.4
+                 */
+                alcohol_units?: number;
+                /** @example 165 */
+                calories?: number;
+                ratio_bar?: {
+                    ingredient_id?: number | null;
+                    name?: string;
+                    /** @example #f0a30a */
+                    color?: string | null;
+                    /**
+                     * Format: float
+                     * @example 45
+                     */
+                    volume_ml?: number;
+                    /**
+                     * Format: float
+                     * @example 42.8
+                     */
+                    percentage?: number;
+                }[];
+                /** @description Ingredients with non-convertible units (dashes, drops, ...) not included in the ratio bar */
+                trace_ingredients?: {
+                    ingredient_id?: number | null;
+                    name?: string;
+                    /**
+                     * Format: float
+                     * @example 2
+                     */
+                    amount?: number;
+                    /** @example dash */
+                    units?: string;
+                }[];
+                glass_fit?: {
+                    /**
+                     * Format: float
+                     * @example 240
+                     */
+                    glass_volume_ml?: number;
+                    /**
+                     * Format: float
+                     * @example 126
+                     */
+                    diluted_volume_ml?: number;
+                    /**
+                     * Format: float
+                     * @example 52.5
+                     */
+                    fill_percentage?: number;
+                    /** @enum {string} */
+                    status?: "under" | "good" | "overflow";
+                } | null;
+                taste_descriptors?: string[];
+                missing_from_shelf_ingredient_ids?: number[];
+            };
+            similar_cocktails: {
+                /** @example 42 */
+                cocktail_id?: number;
+                /** @example Negroni */
+                name?: string;
+                /**
+                 * Format: float
+                 * @example 0.8732
+                 */
+                score?: number;
+                shared_ingredient_ids?: number[];
+                /** @description Ingredient IDs of the matched cocktail that are not in the draft */
+                missing_from_draft?: number[];
+                /** @description Draft ingredient IDs not present in the matched cocktail */
+                extra_in_draft?: number[];
+            }[];
+            suggested_ingredients: {
+                /** @example 12 */
+                ingredient_id?: number;
+                /** @example Angostura Bitters */
+                name?: string;
+                /**
+                 * Format: float
+                 * @example 1.51
+                 */
+                score?: number;
+                /**
+                 * Format: float
+                 * @example 15
+                 */
+                typical_amount?: number | null;
+                /** @example ml */
+                typical_units?: string | null;
+                root_category_id?: number | null;
+                /** @example Bitters */
+                root_category_name?: string | null;
+                in_bar_shelf?: boolean;
+            }[];
+        };
+        /** @description Cocktail workshop draft ingredient line */
+        CocktailWorkshopIngredient: {
+            /** @example 1 */
+            id: number;
+            /** @description Null for unfilled template slots */
+            ingredient_id: number | null;
+            /**
+             * Format: float
+             * @example 45
+             */
+            amount: number;
+            /** @example ml */
+            units: string;
+            /** @example 1 */
+            sort: number;
+            optional: boolean;
+            note?: string | null;
+            ingredient?: components["schemas"]["IngredientBasic"] | null;
+        };
+        /** @description Immutable trial snapshot of a workshop draft */
+        CocktailWorkshopIteration: {
+            /** @example 1 */
+            id: number;
+            /** @example 1 */
+            version: number;
+            cocktail_method_id?: number | null;
+            glass_id?: number | null;
+            /**
+             * Format: float
+             * @example 24.5
+             */
+            abv?: number | null;
+            /**
+             * Format: float
+             * @example 135
+             */
+            volume_ml?: number | null;
+            /**
+             * Format: float
+             * @example 4
+             */
+            rating?: number | null;
+            tasting_notes?: string | null;
+            ingredients_snapshot: {
+                ingredient_id?: number | null;
+                ingredient_name?: string | null;
+                /** Format: float */
+                amount?: number;
+                units?: string;
+                sort?: number;
+                optional?: boolean;
+                note?: string | null;
+            }[];
+            /** Format: date-time */
+            created_at: string;
+            /** Format: date-time */
+            updated_at?: string;
+        };
+        /** @description Cocktail workshop draft resource */
+        CocktailWorkshop: {
+            /** @example 1 */
+            id: number;
+            /** @example My Negroni Riff */
+            name: string;
+            notes?: string | null;
+            cocktail_method_id?: number | null;
+            glass_id?: number | null;
+            parent_cocktail_id?: number | null;
+            /** @description Set once the draft has been saved as a real cocktail */
+            promoted_cocktail_id?: number | null;
+            template_key?: string | null;
+            method?: components["schemas"]["CocktailMethod"] | null;
+            glass?: components["schemas"]["Glass"] | null;
+            parent_cocktail?: components["schemas"]["CocktailBasic"] | null;
+            promoted_cocktail?: components["schemas"]["CocktailBasic"] | null;
+            ingredients: components["schemas"]["CocktailWorkshopIngredient"][];
+            iterations?: components["schemas"]["CocktailWorkshopIteration"][];
+            /** @example 3 */
+            iterations_count: number;
+            access?: {
+                can_edit?: boolean;
+                can_delete?: boolean;
+            };
+            /** Format: date-time */
+            created_at: string;
+            /** Format: date-time */
+            updated_at: string;
+        };
         /** @description Collection resource */
         Collection: {
             /** @example 1 */
@@ -4498,6 +4838,62 @@ export interface components {
             author?: string | null;
             /** @example American Bar, London */
             origin_bar?: string | null;
+        };
+        CocktailWorkshopAnalyzeRequest: {
+            /** @example 1 */
+            cocktail_method_id?: number | null;
+            /** @example 1 */
+            glass_id?: number | null;
+            /**
+             * @description Only suggest ingredients that are available in the bar shelf
+             * @example false
+             */
+            only_bar_shelf?: boolean;
+            /** @example 10 */
+            similarLimit?: number;
+            /** @example 20 */
+            suggestionsLimit?: number;
+            ingredients?: components["schemas"]["CocktailWorkshopIngredientRequest"][];
+        };
+        CocktailWorkshopIngredientRequest: {
+            /** @description Unfilled template slots have no ingredient ID */
+            ingredient_id?: number | null;
+            /**
+             * Format: float
+             * @example 30
+             */
+            amount: number;
+            /** @example ml */
+            units: string;
+            sort?: number;
+            optional?: boolean;
+            note?: string | null;
+        };
+        /** @description Workshop trial iteration request body */
+        CocktailWorkshopIterationRequest: {
+            /** @example Too sweet, reduce syrup next round */
+            tastingNotes?: string | null;
+            /**
+             * Format: float
+             * @description Rating on a 0.5 step scale
+             * @example 4
+             */
+            rating?: number | null;
+        };
+        CocktailWorkshopRequest: {
+            /** @example My Negroni Riff */
+            name: string;
+            /** @example Batch 3 tasting notes... */
+            notes?: string | null;
+            /** @example 1 */
+            cocktail_method_id?: number | null;
+            /** @example 1 */
+            glass_id?: number | null;
+            /** @example 1 */
+            parent_cocktail_id?: number | null;
+            /** @example negroni */
+            template_key?: string | null;
+            ingredients?: components["schemas"]["CocktailWorkshopIngredientRequest"][];
         };
         CollectionRequest: {
             /**
@@ -7699,6 +8095,621 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    listCocktailWorkshops: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Database id of a bar. */
+                "Bar-Assistant-Bar-Id"?: number;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshop"][];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    saveCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Database id of a bar. */
+                "Bar-Assistant-Bar-Id"?: number;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CocktailWorkshopRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            201: {
+                headers: {
+                    /** @description URL of the new resource */
+                    Location?: string;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    analyzeCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Database id of a bar. */
+                "Bar-Assistant-Bar-Id"?: number;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CocktailWorkshopAnalyzeRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshopAnalysis"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    getCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshop"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    updateCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CocktailWorkshopRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshop"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    deleteCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    logCocktailWorkshopIteration: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CocktailWorkshopIterationRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshop"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    updateCocktailWorkshopIteration: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+                /** @description Iteration version */
+                iterationId: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CocktailWorkshopIterationRequest"];
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["CocktailWorkshop"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    deleteCocktailWorkshopIteration: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+                /** @description Iteration version */
+                iterationId: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+        };
+    };
+    promoteCocktailWorkshop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            201: {
+                headers: {
+                    /** @description URL of the new cocktail */
+                    Location?: string;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: {
+                            /** @example 123 */
+                            id?: number;
+                            /** @example my-negroni-riff-1 */
+                            slug?: string;
+                        };
+                    };
+                };
             };
             /** @description You are not authorized for this action. */
             403: {

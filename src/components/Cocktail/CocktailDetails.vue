@@ -281,6 +281,10 @@ async function fetchFavorites() {
     isLoadingFavorite.value = false;
 }
 
+function workshopRiff() {
+    router.push({ name: "cocktails.workshop", query: { fromCocktail: cocktail.value.id } });
+}
+
 async function copy() {
     confirm.show(t("cocktail.confirm-copy", { name: cocktail.value.name }), {
         onResolved: (dialog: any) => {
@@ -566,6 +570,7 @@ fetchShoppingList();
                     :can-write-review="Boolean(cocktail.access?.can_add_note && !currentUserReview)"
                     @copy="copy"
                     @suggest="onSuggestImprovement"
+                    @workshop="workshopRiff"
                     @delete="deleteCocktail"
                     @refresh="fetchCocktail(cocktail.slug)"
                     @refresh-notes="fetchCocktailUserNotes"

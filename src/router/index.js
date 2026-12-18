@@ -117,6 +117,18 @@ const router = createRouter({
                     meta: { requiresBar: true },
                 },
                 {
+                    path: "/cocktails/workshop",
+                    name: "cocktails.workshop",
+                    component: () => import("../views/CocktailWorkshopView.vue"),
+                    meta: { requiresBar: true },
+                },
+                {
+                    path: "/cocktails/workshop/:id",
+                    name: "cocktails.workshop.show",
+                    component: () => import("../views/CocktailWorkshopView.vue"),
+                    meta: { requiresBar: true },
+                },
+                {
                     path: "/cocktails/scrape",
                     name: "cocktails.scrape",
                     component: () => import("../views/CocktailsScrapeView.vue"),

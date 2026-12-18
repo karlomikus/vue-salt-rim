@@ -2,6 +2,7 @@
     <PageHeader>
         {{ $t("cocktail.cocktails") }}
         <template v-if="appState.isAdmin() || appState.isGeneral()" #actions>
+            <RouterLink class="button button--outline" :to="{ name: 'cocktails.workshop' }">{{ $t("workshop.title") }}</RouterLink>
             <RouterLink class="button button--outline" :to="{ name: 'cocktails.scrape' }">{{ $t("cocktail.import") }}</RouterLink>
             <RouterLink class="button button--dark" :to="{ name: 'cocktails.form' }">{{ $t("cocktail.add") }}</RouterLink>
         </template>

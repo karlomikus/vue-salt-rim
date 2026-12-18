@@ -61,6 +61,7 @@
                     :current-user-review="currentUserReview"
                     @delete="deleteIngredient"
                     @write-review="openWriteReview"
+                    @workshop="workshopWithIngredient"
                 />
             </template>
         </PageHeader>
@@ -359,6 +360,10 @@ async function onRatingChanged() {
 function openWriteReview() {
     reviewToEdit.value = null;
     showReviewDialog.value = true;
+}
+
+function workshopWithIngredient() {
+    router.push({ name: "cocktails.workshop", query: { withIngredient: ingredient.value.id } });
 }
 
 function onReviewEdit(review: IngredientReview) {
