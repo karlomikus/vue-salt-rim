@@ -72,7 +72,7 @@
             <template v-if="cocktail.method">
                 <dt>{{ t("method.title") }}</dt>
                 <dd>
-                    <RouterLink :to="{ name: 'cocktails', query: { 'filter[cocktail_method_id]': cocktail.method.id } }">{{ t("method." + cocktail.method.name) }}</RouterLink>
+                    <RouterLink :to="{ name: 'cocktails', query: { 'filter[cocktail_method_id]': cocktail.method.id } }">{{ methodName(cocktail.method.name, t) }}</RouterLink>
                 </dd>
             </template>
         </dl>
@@ -83,6 +83,7 @@
 import type { components } from "@/api/api";
 import Rating from "@/components/RatingActions.vue";
 import { useI18n } from "vue-i18n";
+import { methodName } from "@/composables/cocktail/methodName";
 import IconExternal from "@/components/Icons/IconExternal.vue";
 
 type Cocktail = components["schemas"]["Cocktail"];
