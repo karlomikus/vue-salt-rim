@@ -1,6 +1,5 @@
 <template>
     <div class="ingredient-finder">
-        {{ focusInput() }}
         <input
             v-model="currentQuery"
             ref="searchInput"
@@ -46,7 +45,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref, useTemplateRef } from "vue";
+import { onMounted, ref, useTemplateRef } from "vue";
 import OverlayLoader from "./OverlayLoader.vue";
 import IngredientImage from "./Ingredient/IngredientImage.vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
@@ -173,6 +172,10 @@ function selectIngredient(ing: SearchResult) {
 function focusInput() {
     searchInput.value?.focus();
 }
+
+onMounted(() => {
+    focusInput();
+});
 
 function isSelected(ing: SearchResult) {
     return selectedIngredients.includes(ing.id);
