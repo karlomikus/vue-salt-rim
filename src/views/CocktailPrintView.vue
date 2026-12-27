@@ -6,6 +6,8 @@ import AppState from "@/AppState";
 import PrintCocktail from "@/components/Print/PrintCocktail.vue";
 import { mapCocktailToPrintModel, type CocktailPrintModel } from "@/components/Print/types";
 
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const labels=useBarLanguage();
 const route = useRoute();
 const appState = new AppState();
 
@@ -26,7 +28,7 @@ onMounted(async () => {
     try {
         const resp = await BarAssistantClient.getCocktail(route.params.id.toString());
         if (resp?.data) {
-            cocktail.value = mapCocktailToPrintModel(resp.data);
+            cocktail.value = mapCocktailToPrintModel(resp.data,labels);
         }
         printReady.value = true;
         nextTick().then(() => {

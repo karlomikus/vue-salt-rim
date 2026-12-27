@@ -1,6 +1,6 @@
 <template>
     <div class="ingredient__image" :class="`ingredient__image--${size}`" :style="{ 'background-color': backgroundColor }">
-        <img :src="mainIngredientImageUrl" alt="Image of an ingredient" />
+        <img :src="mainIngredientImageUrl" :alt="$t('ui.ingredientPhoto')" />
     </div>
 </template>
 

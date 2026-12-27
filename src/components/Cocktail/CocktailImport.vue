@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { ref, computed } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "./../OverlayLoader.vue";
@@ -15,8 +17,6 @@ import type { components } from "@/api/api";
 import { useTitle } from "@/composables/title";
 import AppState from "@/AppState";
 import { useBookmarklet } from "@/composables/useBookmarklet";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
-import { useBasicSearch } from "@/composables/useBasicSearch";
 import type { ImportResult } from "@/schema/ImportResult";
 import { useUrlImport } from "@/composables/useUrlImport";
 import { useJsonImport } from "@/composables/useJsonImport";
@@ -38,7 +38,6 @@ const { t } = useI18n();
 const router = useRouter();
 const route = useRoute();
 const toast = useSaltRimToast();
-const shouldUseBasicSearch = useBasicSearch();
 const isLoading = ref(false);
 const isImporting = ref(false);
 const showIngredientDialog = ref(false);
@@ -227,11 +226,7 @@ function handleIngredientEdit(selectedIngredient: SearchResult) {
         return;
     }
 
-    ingredientNameMatch.value.matchedIngredient = {
-        id: selectedIngredient.id,
-        slug: selectedIngredient.slug,
-        name: selectedIngredient.name,
-    };
+    ingredientNameMatch.value.matchedIngredient = selectedIngredient;
 
     showIngredientDialog.value = false;
 }
@@ -307,11 +302,7 @@ async function finishImporting() {
 
         const foundIngredient = await getOrCreateIngredient(ingredient.name);
         if (foundIngredient) {
-            ingredient.matchedIngredient = {
-                id: foundIngredient.id,
-                slug: foundIngredient.slug,
-                name: foundIngredient.name,
-            };
+            ingredient.matchedIngredient = foundIngredient;
         }
 
         if (ingredient.substitutes) {
@@ -322,11 +313,7 @@ async function finishImporting() {
 
                 const foundIngredient = await getOrCreateIngredient(substitute.name);
                 if (foundIngredient) {
-                    substitute.matchedIngredient = {
-                        id: foundIngredient.id,
-                        slug: foundIngredient.slug,
-                        name: foundIngredient.name,
-                    };
+                    substitute.matchedIngredient = foundIngredient;
                 }
             }
         }
@@ -435,7 +422,7 @@ init();
         </PageHeader>
         <h3 class="form-section-title">{{ t("import.type") }}</h3>
         <div class="block-container block-container--padded">
-            <SubscriptionCheck>Subscribe to "Mixologist" plan to remove limit of two import actions per minute!</SubscriptionCheck>
+            <SubscriptionCheck>{{ $t('ui.upgradeImports') }}</SubscriptionCheck>
             <div class="form-group">
                 <label class="form-label form-label--required">{{ t("type") }}:</label>
                 <div class="import-types">
@@ -470,20 +457,19 @@ init();
                 <textarea id="import-source" v-model="source.ai_content" class="form-input" rows="14" required></textarea>
             </div>
             <div v-else-if="importType === 'bookmarklet'" class="form-group">
-                <h3>Guide</h3>
+                <h3>{{ $t('ui.guide') }}</h3>
                 <OverlayLoader v-if="isLoading" />
                 <p>
-                    Bookmarklet is a small piece of JavaScript code that you can save as a bookmark in your browser. It allows you to create a JSON object that you can import
-                    directly into Bar Assistant. It particulary useful when you want to import recipe from a private page.
-                    <strong>Generating a bookmarklet will create a new personal access token.</strong>
+                    {{ $t('ui.bookmarkInfo') }}
+                    <strong>{{ $t('ui.bookmarkToken') }}</strong>
                 </p>
-                <button class="button button--dark" type="button" @click="setupBookmarklet" :disabled="bookmarkletUrl != null">Generate a new bookmarklet</button>
+                <button class="button button--dark" type="button" @click="setupBookmarklet" :disabled="bookmarkletUrl != null">{{ $t('ui.generateBookmark') }}</button>
                 <ol v-if="bookmarkletUrl">
-                    <li>Drag the following link to your bookmarks bar: <a :href="bookmarkletUrl">Copy cocktail JSON</a></li>
-                    <li>Visit the page with cocktail recipe you want to import</li>
-                    <li>Click the bookmarklet in your bookmarks bar</li>
-                    <li>You will get alert that JSON format was copied to clipboard</li>
-                    <li>Select JSON as import type and paste the text</li>
+                    <li>{{ $t('ui.bookmarkDrag') }} <a :href="bookmarkletUrl">{{ $t('ui.copyRecipe') }}</a></li>
+                    <li>{{ $t('ui.visitRecipe') }}</li>
+                    <li>{{ $t('ui.useBookmark') }}</li>
+                    <li>{{ $t('ui.confirmClipboard') }}</li>
+                    <li>{{ $t('ui.pasteRecipe') }}</li>
                 </ol>
             </div>
             <div v-else-if="importType === 'html'" class="form-group">
@@ -494,8 +480,8 @@ init();
                 <label class="form-label form-label--required" for="import-source">{{ t("source") }}:</label>
                 <textarea id="import-source" v-model="source.json" class="form-input" rows="14" required></textarea>
                 <p class="form-input-hint">
-                    JSON structure needs to be compatible with <a href="https://barassistant.app/cocktail-02.schema.json">Draft 2</a> or
-                    <a href="https://barassistant.app/cocktail-01.schema.json">Draft 1</a> JSON schema.
+                    {{ $t('ui.jsonSchema') }} <a href="https://barassistant.app/cocktail-02.schema.json">{{ $t('ui.draft2') }}</a> {{ $t('ui.or') }}
+                    <a href="https://barassistant.app/cocktail-01.schema.json">{{ $t('ui.draft1') }}</a> {{ $t('ui.jsonStandard') }}
                 </p>
             </div>
             <!-- <div v-if="importType === 'json'" class="form-group">
@@ -524,7 +510,7 @@ init();
             <h3 class="form-section-title">{{ t("cocktails-similar") }}</h3>
             <div class="similar-cocktails-list block-container block-container--padded">
                 <OverlayLoader v-if="isLoadingSimilar" />
-                <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }" v-for="cocktail in similarCocktails" :key="cocktail.id">{{ cocktail.name }}</RouterLink>
+                <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }" v-for="cocktail in similarCocktails" :key="cocktail.id">{{ localName(cocktail) }}</RouterLink>
             </div>
         </div>
         <div v-if="result" class="scraper-form">
@@ -573,7 +559,7 @@ init();
                 <template v-for="image in result.images" :key="image.uri">
                     <div class="form-group">
                         <label class="form-label" for="image_url">{{ t("generate-image-dialog.preview") }}</label>
-                        <img class="import-image-preview" :src="image.uri" alt="Preview image of cocktail from the scraped URL" />
+                        <img class="import-image-preview" :src="image.uri" :alt="$t('ui.previewPhoto')" />
                     </div>
                     <div class="form-group">
                         <label class="form-label" for="image_copyrigh">{{ t("imageupload.copyright") }}</label>
@@ -621,7 +607,7 @@ init();
                         </div>
                     </div>
                     <div v-if="ingredient.matchedIngredient != null" class="scraper-ingredients__ingredient__existing">
-                        <span style="letter-spacing: -4px">&boxur;&rtrif;</span> {{ t("save-as") }} "{{ ingredient.matchedIngredient.name }}" &middot;
+                        <span style="letter-spacing: -4px">&boxur;&rtrif;</span> {{ t("save-as") }} "{{ localName(ingredient.matchedIngredient) }}" &middot;
                         <a href="#" @click.prevent="ingredient.matchedIngredient = null">{{ t("cancel") }}</a>
                     </div>
                     <div class="scraper-ingredients__ingredient__actions">
@@ -658,7 +644,7 @@ init();
                         </div>
                     </div>
                     <div v-if="sub.matchedIngredient != null" class="scraper-ingredients__ingredient__existing">
-                        <span style="letter-spacing: -4px">&boxur;&rtrif;</span> {{ t("save-as") }} "{{ sub.matchedIngredient.name }}" &middot;
+                        <span style="letter-spacing: -4px">&boxur;&rtrif;</span> {{ t("save-as") }} "{{ localName(sub.matchedIngredient) }}" &middot;
                         <a href="#" @click.prevent="sub.matchedIngredient = null">{{ t("cancel") }}</a>
                     </div>
                     <div class="scraper-ingredients__ingredient__actions">
@@ -673,14 +659,7 @@ init();
                 <template #dialog>
                     <div class="dialog-title">{{ t("import.manually-match") }}</div>
                     <p style="margin-bottom: 1rem">{{ t("import.manual-match-notice", { name: ingredientNameMatch.name }) }}</p>
-                    <IngredientFinderBasic
-                        v-if="shouldUseBasicSearch"
-                        :initial-query="ingredientNameMatch.name"
-                        @ingredient-selected="handleIngredientEdit"
-                    ></IngredientFinderBasic>
                     <IngredientFinder
-                        v-else-if="!shouldUseBasicSearch && appState.bar.search_token"
-                        :search-token="appState.bar.search_token"
                         :initial-query="ingredientNameMatch.name"
                         @ingredient-selected="handleIngredientEdit"
                     ></IngredientFinder>

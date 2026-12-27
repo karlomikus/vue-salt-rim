@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Z čeho se skládá koktejl",
+      "intro": "Začněte u základu receptu. Co nápoji dodává plnost? Co určuje jeho sladkost, kyselost a vůni? Jak první doušek ovlivní led a ozdoba?",
+      "goal": "Samostatně si přečtete recept a vyberete si nápoj k procvičení.",
+      "lessons": [
+        {
+          "title": "Jak číst recept na gin s tonikem",
+          "text": "Koktejl vzniká spojením dvou nebo více surovin určitým postupem. V ginu s tonikem přináší gin vůni jalovce a dalších rostlin. Tonik přidá sladkost, hořkost, bublinky a objem. Led nápoj chladí a postupně se v něm rozpouští. Stejné vztahy platí i u nealkoholických nápojů.",
+          "practice": "Otevřete recept Gin & Tonic a zakryjte postup. Určete, odkud pocházejí bublinky. Co se dál mění, když led taje?",
+          "question": "Při čem nápoj ztratí nejvíc bublinek?",
+          "options": [
+            "Při chlazení sklenice",
+            "Při rychlém přelévání toniku tam a zpět",
+            "Při chystání odměrky předem"
+          ]
+        },
+        {
+          "title": "Jak se nápoje dělí",
+          "text": "Dlouhé nápoje často obsahují větší množství šťávy nebo syceného nápoje a pijí se pomalu. Krátké nápoje mají menší objem a často se podávají ve vychlazené sklenici. Koktejl typu sour tvoří základ, kyselá složka a sladidlo. U typu highball se základ dolévá větším množstvím syceného nápoje. Jeden koktejl může patřit do několika skupin.",
+          "practice": "Porovnejte Screwdriver a Daiquiri. Rozdělte je nejprve podle objemu porce a potom podle vztahu sladké a kyselé chuti. Vyjde vám stejné rozdělení?",
+          "question": "Co dodává Daiquiri většinu kyselosti?",
+          "options": [
+            "Rum",
+            "Sirup",
+            "Limetová šťáva"
+          ]
+        },
+        {
+          "title": "Základ, doplňkové složky a ozdoba",
+          "text": "Základ obvykle dodává nápoji plnost a charakter. Likéry, šťávy a hořké kapky upravují sladkost, kyselost, hořkost a vůni. Přispívají i ozdoby. Citrusové silice zůstávají na hladině a snítka máty voní u nosu. Než surovinu nahradíte, ujasněte si její úlohu.",
+          "practice": "Porovnejte Negroni a Old Fashioned. Zapište si množství Campari a hořkých kapek. Která z těchto surovin ovlivňuje i plnost nápoje?",
+          "question": "Co u ozdoby přímo ovlivní vůni?",
+          "options": [
+            "Citrusové silice a čerstvé bylinky",
+            "Délka kovového napichovátka",
+            "Písmo na etiketě"
+          ]
+        },
+        {
+          "title": "Klasika a její varianty",
+          "text": "Recept se může lišit podle doby, baru i barmana. V podrobnostech najdete suroviny, postup a zdroj uložené v tomto baru. Klasický recept je společným výchozím bodem. Každou variantu pojmenujte a zapište si změny i jejich důvody.",
+          "practice": "Otevřete Negroni v laboratoři. Připněte originál pro srovnání a nahraďte gin whisky. Otevřete Boulevardier a porovnejte poměry i postupy.",
+          "question": "Jaký záznam vám pomůže variantu zopakovat?",
+          "options": [
+            "Poznámka, že nápoj chutnal",
+            "Původní recept, skutečná množství a důvody změn",
+            "Pouze barva sklenice"
+          ]
+        },
+        {
+          "title": "Příprava před podáváním",
+          "text": "Nejdříve si přečtěte celý recept. Všimněte si časově náročných kroků, ozdob a volitelných surovin. Očistěte pracovní plochu, nachystejte sklenice a pomůcky a zkontrolujte suroviny. Pak podle návodu vychlaďte sklenici, odměřte suroviny a přidejte led. Po přidání ledu pracujte plynule. Před podáváním zkontrolujte hladinu, tvar ledu a ozdobu.",
+          "practice": "Vyberte recept pro začátečníky. Poprvé postupujte podle návodu a podruhé pracujte samostatně se skrytým postupem. Porovnejte množství u každé suroviny.",
+          "question": "Co byste měli dokončit před přidáním ledu?",
+          "options": [
+            "Přerušit nalévání a hledat lis na citrusy",
+            "Nechat led čekat v teplé sklenici",
+            "Připravit šťávu a ozdoby"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Šest základních destilátů",
+      "intro": "I destiláty stejného druhu mohou chutnat velmi odlišně. Porovnejte je v receptu a zkuste souvislosti mezi vůní, výchozí surovinou a výrobním postupem pojmenovat.",
+      "goal": "Rozpoznáte úlohu šesti základních destilátů a naplánujete srovnání dvou variant.",
+      "lessons": [
+        {
+          "title": "Gin a jalovec",
+          "text": "Vůni ginu určuje jalovec. Další rostlinné suroviny, například citrusová kůra a semena koriandru, dodávají každému ginu jiný poměr citrusových, kořeněných a bylinných tónů. V suchém Martini vynikne i malá změna množství vermutu nebo vůně kůry.",
+          "practice": "Ponechte v Martini stejné množství vermutu a vody z ledu. Porovnejte stejný objem dvou odlišných ginů. Nejprve ověřte jejich obsah alkoholu, potom si přečtěte údaje o surovinách.",
+          "question": "Kterou vůni v ginu hledejte nejdříve?",
+          "options": [
+            "Jalovec",
+            "Karamel",
+            "Kokos"
+          ]
+        },
+        {
+          "title": "Vodka jako jemný základ",
+          "text": "Vodka se destiluje ze zkvašeného obilí, brambor nebo jiných surovin. Důkladná destilace zanechá u mnoha vodek jemnou vůni. Suroviny i postup přesto ovlivňují pocit v ústech. V koktejlu Screwdriver proto vynikne svěžest a rovnováha sladké a kyselé chuti pomerančové šťávy.",
+          "practice": "Porovnejte Screwdriver a Cosmopolitan. Které suroviny dodávají druhému koktejlu ovocnou vůni a kyselost?",
+          "question": "Co ověřit před použitím ochucené vodky?",
+          "options": [
+            "Výšku láhve",
+            "Přidaná aromata, obsah cukru a alkoholu",
+            "Barvu etikety"
+          ]
+        },
+        {
+          "title": "Rum a cukrová třtina",
+          "text": "Rum vzniká kvašením produktů z cukrové třtiny, například čerstvé šťávy nebo melasy, a následnou destilací. Kvašení, destilace a zrání ovlivňují ovocné, bylinné, kořeněné a dubové tóny. Barva sama o stáří či sladkosti mnoho neřekne. Daiquiri často spojuje bílý rum s limetou. V Mai-Tai vyzkoušíte směs rumů.",
+          "practice": "Přečtěte si popis obou rumů v Mai-Tai. Zachovejte množství čistého alkoholu a šťávy. Které vůně by mohly zmizet při použití jediného rumu?",
+          "question": "Lze určit dobu zrání rumu jen podle barvy?",
+          "options": [
+            "Ano, vždy",
+            "Tmavší rum je vždy starší",
+            "Ne, ověřte údaje výrobce"
+          ]
+        },
+        {
+          "title": "Tequila v koktejlu Paloma",
+          "text": "Tequila se vyrábí z modré agáve ve vymezených oblastech Mexika. Výrobci zpracují srdce agáve, nechají cukry zkvasit a tekutinu destilují. Tequila blanco často voní po zelených rostlinách, pepři a vařené agáve. Zrání v sudu může přidat vanilku a dub. Po změně stylu znovu posuďte citrusovou složku a sladkost.",
+          "practice": "Porovnejte Margaritu a Palomu. Obě obsahují tequilu. Co v každé z nich dodává sladkost a co zvětšuje objem?",
+          "question": "Z jaké rostliny se vyrábí tequila?",
+          "options": [
+            "Modrá agáve",
+            "Jalovec",
+            "Cukrová třtina"
+          ]
+        },
+        {
+          "title": "Whisky, obilí a dub",
+          "text": "Při výrobě whisky se obilný škrob přemění na cukry, následuje kvašení, destilace a zrání ve dřevě. Žitná whiskey může být kořeněná a suchá, bourbon často připomíná vanilku a karamel. Některé skotské whisky mají výrazný tón rašelinového kouře. Výsledek ovlivňuje i výrobce a sud.",
+          "practice": "Vyberte jako základ pro porovnání Manhattan nebo Old Fashioned. Změňte pouze whisky. Zapište očekávané tóny obilí, dubu a koření. Pak ověřte, které z nich odhad nezachytil.",
+          "question": "Jak poznáte rozdíl mezi dvěma whisky?",
+          "options": [
+            "Změníte současně hořké kapky, cukr a led",
+            "Ostatní suroviny i postup ponecháte stejné",
+            "Ponecháte stejný podtácek a vše ostatní změníte"
+          ]
+        },
+        {
+          "title": "Brandy a koňak",
+          "text": "Brandy se destiluje z vína nebo jiného zkvašeného ovoce. Koňak je vinná brandy z vymezené oblasti s předepsaným způsobem výroby. Ovoce, destilace a zrání mohou přinést tóny sušeného ovoce, květin, ořechů a dřeva. Sidecar spojuje koňak, pomerančový likér a citronovou šťávu.",
+          "practice": "Prohlédněte si všechny tři suroviny v koktejlu Sidecar. Uberte čtvrtinu pomerančového likéru. Odhadněte změnu sladkosti a množství čistého alkoholu.",
+          "question": "Co se může změnit současně, když uberete pomerančový likér?",
+          "options": [
+            "Pouze barva",
+            "Pouze kyselost",
+            "Sladkost, pomerančová vůně a množství čistého alkoholu"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Doplňkové složky a chuť",
+      "intro": "Jediná přísada může změnit několik vlastností nápoje najednou. Než ji nahradíte nebo snížíte její množství, zjistěte, co do nápoje přináší.",
+      "goal": "Vysvětlíte úlohu likérů, hořkých kapek, šťáv, sirupů, bylin, sycených nápojů i surovin, které pomáhají vytvořit emulzi.",
+      "lessons": [
+        {
+          "title": "Alkohol v likérech",
+          "text": "Likéry dodávají alkohol, sladkost i vůni. Pomerančové, kávové, ořechové a bylinné likéry se obsahem cukru i alkoholu velmi liší. Sirup může část sladkosti nahradit, zároveň se však změní obsah alkoholu, vůně i plnost nápoje.",
+          "practice": "Připněte Sidecar pro srovnání. Nahraďte pomerančový likér stejným objemem sirupu. Bez ochutnávání porovnejte hodnoty a sepište, které chutě a vůně podle vás zmizí.",
+          "question": "Stačí při výběru náhrady za likér porovnat obsah cukru?",
+          "options": [
+            "Ověřte i obsah alkoholu a vůni",
+            "Ano, cukr stačí",
+            "Rozhoduje jen barva"
+          ]
+        },
+        {
+          "title": "Hořké kapky a koncentrované chutě",
+          "text": "Hořké kapky často získávají chuť z bylin, kůry, kořenů nebo koření. I malá dávka může být výrazná. Objem jednoho střiku závisí na hrdle láhve a pohybu ruky. Aplikace jej odhaduje. Pro stejnou dávku používejte tutéž láhev, úhel a pohyb. Některé kapky obsahují alkohol. Pokud má být nápoj zcela bez alkoholu, ověřte etiketu.",
+          "practice": "Přečtěte si o obou druzích hořkých kapek v Old Fashioned. Před odměřením malé dávky zapište jednotku a typ hrdla láhve.",
+          "question": "Jak zopakujete stejnou dávku hořkých kapek?",
+          "options": [
+            "Použijete láhev s širším hrdlem",
+            "Zachováte stejné hrdlo i pohyb a spočítáte střiky",
+            "Budete se řídit jen barvou"
+          ]
+        },
+        {
+          "title": "Kyselost, cukr a dužina v čerstvé šťávě",
+          "text": "Citronová, limetová i pomerančová šťáva voní po citrusech. Kyselost a obsah rozpuštěného cukru se liší podle odrůdy, zralosti i šarže. Odstraněním dužiny změníte texturu. Před krájením umyjte celý plod, aby se nečistoty ze slupky nedostaly na nůž ani do šťávy.",
+          "practice": "Porovnejte Daiquiri a Whiskey Sour. Odhadněte dopad výměny limetové šťávy za citronovou. Odhad a naměřené hodnoty zapište odděleně.",
+          "question": "Proč může stejný objem dvou šťáv vyžadovat jiné úpravy?",
+          "options": [
+            "Sklenice mají různé značky",
+            "Tekutiny musí vážit stejně",
+            "Mohou se lišit kyselostí, obsahem cukru i vůní"
+          ]
+        },
+        {
+          "title": "Koncentrace a dávkování sirupu",
+          "text": "Cukrový sirup se snadno promíchá a rovnoměrně osladí nápoj. Zapište, zda cukr a vodu odměřujete podle hmotnosti nebo objemu. Při stejné hmotnosti obou tvoří cukr asi polovinu hmotnosti sirupu. Při dvojnásobné hmotnosti cukru jsou to asi dvě třetiny. Sirupy se liší hustotou, proto samotný hmotnostní podíl neurčuje gramy cukru v mililitru.",
+          "practice": "Vypočítejte hmotnostní podíl cukru ve směsi 100 g cukru a 100 g vody a potom ve směsi 100 g cukru a 50 g vody. V laboratoři porovnejte stejný objem obou sirupů.",
+          "question": "Kolik procent hmotnosti směsi 100 g cukru a 50 g vody tvoří cukr, pokud nedojde ke ztrátám?",
+          "options": [
+            "67 %",
+            "50 %",
+            "33 %"
+          ]
+        },
+        {
+          "title": "Jak uvolnit aroma bylin a koření",
+          "text": "Máta snadno uvolňuje vůni. Lehké plácnutí, přitlačení a dlouhé drcení přinesou různě silnou travnatou chuť a různé množství úlomků listů. Krájení, mletí a louhování ovlivní, jak rychle pustí chuť zázvor, skořice a badyán. Postup přizpůsobte surovině a receptu.",
+          "practice": "Porovnejte Mojito s Caipirinhou. Jak se v prvním receptu šetří lístky a jak se ve druhém pracuje s limetou?",
+          "question": "Jak omezit úlomky máty v nápoji?",
+          "options": [
+            "Drtit lístky až na kaši",
+            "Lehce plácnout do lístků nebo s nimi šetrně zacházet podle receptu",
+            "Opakovaně lístky rozemlít"
+          ]
+        },
+        {
+          "title": "Kdy přidat bublinky",
+          "text": "Sodovka nápoj zředí a dodá bublinky. Tonik často přidá sladkost a hořkost, zázvorová limonáda pikantní tón. Chlad a šetrné nalévání pomáhají udržet oxid uhličitý v nápoji. Vyžaduje-li recept protřepání, nejprve ho dokončete a otevřete šejkr. Pak přidejte sycený nápoj.",
+          "practice": "Otevřete French 75. Sledujte cestu šampaňského z láhve do sklenice. Ověřte, že se nedostane do uzavřeného šejkru.",
+          "question": "Kdy do tohoto koktejlu přidáte šumivé víno?",
+          "options": [
+            "Nalijete ho do šejkru, uzavřete a protřepete",
+            "Důkladně ho protřepete se všemi surovinami",
+            "Otevřete šejkr, přecedíte a dolijete podle receptu"
+          ]
+        },
+        {
+          "title": "Mléčné výrobky, bílky a rostlinné pěny",
+          "text": "Smetana dodává plnost. Velké molekuly ve vaječném bílku a nálevu z cizrny pomáhají udržet pěnu. Výrobky se liší obsahem cukru, tuku i schopností tvořit emulzi. Na alergie se ptejte předem. Do nápojů s tepelně neupravenými vejci volte pasterované vaječné výrobky vhodné k tomuto použití.",
+          "practice": "Otevřete Ramos Fizz. Popište, jak smetana, bílek a sodovka ovlivňují texturu. Porovnejte pěnu před protřepáním bez ledu a po něm.",
+          "question": "Lze podle výšky pěny v simulátoru posoudit bezpečnost skutečného nápoje?",
+          "options": [
+            "Ne, je třeba ověřit suroviny a hygienu",
+            "Ano, více pěny znamená bezpečnější nápoj",
+            "Stačí přidat alkohol"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Sklenice a pomůcky",
+      "intro": "Sklenici vyberte podle způsobu podávání, pomůcky podle konzistence surovin. Otáčejte modely v průvodci a všímejte si vnitřních stěn, okrajů, otvorů sítek a míst pro uchopení.",
+      "goal": "Z receptu určíte potřebné nádoby, sítka i postup čištění.",
+      "lessons": [
+        {
+          "title": "Výběr sklenice",
+          "text": "Stopka umožňuje držet sklenici mimo kalíšek. Na stopce se často podávají krátké nápoje, ze kterých těsně před podáním scedíte led. Do nízké široké sklenice se vejde velká kostka. Sklenice highball a Collins mají dost místa pro led a větší objem nápoje. Sklenice stejného typu se mohou lišit kapacitou.",
+          "practice": "Porovnejte sklenice pro Martini a Old Fashioned. Než otevřete průvodce sklenicemi, odhadněte, kolik místa potřebují nápoj a led.",
+          "question": "Co nejprve ověříte u krátkého nápoje s velkou ledovou koulí?",
+          "options": [
+            "Délku stopky",
+            "Vnitřní průměr okraje a zbývající místo pro tekutinu",
+            "Zda máte napichovátko"
+          ]
+        },
+        {
+          "title": "Místo na led, bublinky a ozdobu",
+          "text": "Tekutina, led, dužina i pěna zabírají místo. Nechte pod okrajem prostor, aby se sklenice snadno přenášela a dobře se z ní pilo. U kyselých nápojů ověřte, že má měděný hrnek vhodnou vnitřní vrstvu pro styk s potravinami. Prasklé či odštípnuté sklenice vyřaďte.",
+          "practice": "Ve virtuálním baru zvolte měděný hrnek. Nejprve vložte led, pak odměřte tekutinu. Všimněte si volného místa, přepněte na menší sklenici a sledujte upozornění na překročení objemu.",
+          "question": "Co před podáváním limetové šťávy v měděném hrnku ověříte?",
+          "options": [
+            "Vhodnou vnitřní vrstvu všude, kde se hrnek dotýká nápoje",
+            "Lesk vnější stěny",
+            "Délku ucha"
+          ]
+        },
+        {
+          "title": "Šejkry a míchací sklenice",
+          "text": "Dva díly bostonského šejkru těsní při mírném vychýlení a vyžadují samostatné sítko. Třídílný šejkr má zabudované sítko a malou zátku. Francouzský šejkr tvoří kovová nádoba a klenuté víko. Míchací sklenice zůstává otevřená. Široké hrdlo usnadňuje otáčení lžičky a hubička vede proud nápoje.",
+          "practice": "V průvodci si otočte všechny tři šejkry. Který má zabudované sítko? Potom vyberte náčiní pro míchání čirých surovin.",
+          "question": "Čím při nalévání z bostonského šejkru obvykle zadržíte led?",
+          "options": [
+            "Lisem na citrusy",
+            "Lopatkou na led",
+            "Sítkem"
+          ]
+        },
+        {
+          "title": "Sítka a ruční pomůcky",
+          "text": "Pružina sítka Hawthorne přilne k hrdlu šejkru a zachytí větší kusy ledu. Lžícovité sítko Julep se často používá s míchací sklenicí. Jemné sítko zachytí drobné úlomky ledu a dužinu. Mačkadlo slouží k rozmačkání, barová lžička k míchání a odměrka k měření.",
+          "practice": "Otevřete ukázku dvojího cezení u Blackberry Whiskey Smash. Nejprve vyberte hlavní sítko a potom zjistěte, kam patří jemné sítko.",
+          "question": "Jak zachytíte jemnou dužinu, která prošla prvním sítkem?",
+          "options": [
+            "Pod proud nápoje podržíte jemné sítko",
+            "Rychleji protřepete a přímo nalijete",
+            "Přidáte další kostku ledu"
+          ]
+        },
+        {
+          "title": "Čištění a ukládání pomůcek",
+          "text": "Před začátkem si umyjte ruce a očistěte pracovní plochu. Na led do nápojů používejte vyhrazenou lopatku. Před přípravou dalšího nápoje odstraňte z pomůcek všechny zbytky vajec, mléka a ořechů. Sítka, těsnění i spoje rozebírejte a myjte podle pokynů výrobce. Důkladně opláchněte a nechte na vzduchu uschnout. Mixér před čištěním odpojte od sítě.",
+          "practice": "Vyberte recept s bílkem. Sepište vše, co s ním přijde do styku, a seřaďte pomůcky podle pořadí čištění. Nezapomeňte na pružinu sítka.",
+          "question": "Kde se mezi přípravou dvou nápojů nejspíš zachytí zbytky?",
+          "options": [
+            "Ve vzoru na podtácku",
+            "Ve spojích sítka a závitech pružiny",
+            "Na vypínači barového světla"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Odměřování a přepočet receptu",
+      "intro": "Rozlište množství, jednotky, volitelné suroviny a metodu. Nejprve čtěte recept v původních jednotkách a před změnou ověřte pravidla převodu.",
+      "goal": "Přesně odměříte suroviny, porovnáte dva poměry a vysvětlíte vliv objemu na obsah alkoholu.",
+      "lessons": [
+        {
+          "title": "Mililitry, centilitry a tekuté unce",
+          "text": "Jeden centilitr (1 cl) odpovídá 10 ml. Bar Assistant používá běžný barmanský přepočet 1 oz na 30 ml, takže 1½ oz zde odpovídá 45 ml. Pokud máte na odměrce vyznačenou přesnou kapacitu, při skutečném nalévání se řiďte jejími ryskami. Tekutá unce je jednotka objemu, běžná unce hmotnosti.",
+          "practice": "Na stránce receptu přepínejte mezi ml, cl a oz. Sledujte jednu surovinu, vraťte se k původní jednotce a ověřte, že se uložené množství nezměnilo.",
+          "question": "Kolik je podle tohoto přepočtu 1,5 oz?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Díly a malé dávky",
+          "text": "Díl vyjadřuje poměr. Před naléváním určete velikost jednoho dílu. Recept v poměru 2:1:1 má čtyři díly. Na 100 ml nápoje tedy potřebujete 50 ml, 25 ml a 25 ml. Objem střiku, kapky či barové lžičky závisí na pomůcce. Lístky, plátky ani celé kusy nelze univerzálně převádět na ml.",
+          "practice": "Připněte recept pro srovnání a změňte velikost porce. V laboratoři zkontrolujte poměry. Tužkou vedle nestandardní jednotky zadejte objem naměřený pro tuto zkoušku.",
+          "question": "Kolik první suroviny potřebujete na 80 ml nápoje v poměru 2:1:1?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Obě strany barové odměrky",
+          "text": "Dvojitá odměrka má dvě různé kapacity a uvnitř může mít rysky pro menší objemy. Držte ji vodorovně. Jakmile se hladina přiblíží k rysce, dolévejte po malých dávkách. Před měřením další suroviny ji úplně vyprázdněte. Větší množství rozdělte do několika dávek nebo použijte větší odměrku.",
+          "practice": "Spusťte cvičení Margarita. Přetáhněte láhev nad odměrku a nalijte asi polovinu cílového množství. Pusťte ji a krátkými stisky postupně doplňte zbytek.",
+          "question": "Co vám pomůže přesně odměřit poslední část dávky?",
+          "options": [
+            "Nejprve pustit láhev a pak dolévat po troškách",
+            "Zvednout hrdlo láhve výš",
+            "Naklonit odměrku"
+          ]
+        },
+        {
+          "title": "Přepočet na více porcí",
+          "text": "Vydělte požadovaný počet porcí původním počtem a získáte násobek. Přepočítejte jím všechny tekutiny a zkontrolujte, zda se směs vejde do nádoby. Led, ozdoby a sycené nápoje naplánujte podle způsobu podávání. I když už je ve směsi voda, mícháním nebo protřepáním s ledem přibude další.",
+          "practice": "Přepočítejte Negroni na tři porce. Porovnejte místo v původní sklenici a v míse na punč. Vraťte se k jedné porci a ověřte poměr tří hlavních surovin.",
+          "question": "Co se nezmění, když všechny tekutiny přepočítáte stejným násobkem a zachováte míru ředění?",
+          "options": [
+            "Celkový objem",
+            "Odhadovaný obsah alkoholu v procentech",
+            "Celkové množství čistého alkoholu"
+          ]
+        },
+        {
+          "title": "Objemový podíl alkoholu a ředění",
+          "text": "Vynásobte objem každé tekutiny jejím podílem alkoholu a výsledky sečtěte. Tím odhadnete objem čistého alkoholu. Součet vydělte celkovým objemem včetně vody z ledu a výsledek vyjádřete v procentech. Například 30 ml destilátu se 40 % alkoholu obsahuje asi 12 ml čistého alkoholu. Po přidání 70 ml nealkoholické složky bude v nápoji asi 12 % alkoholu.",
+          "practice": "Vyzkoušejte kalkulačku ředění v této kapitole. Ponechte destilát beze změny a přidejte vodu z ledu. Sledujte zvlášť množství čistého alkoholu a jeho procentní podíl.",
+          "question": "Co se nezmění, když přidáte pouze vodu?",
+          "options": [
+            "Objem čistého alkoholu v nápoji",
+            "Výsledný obsah alkoholu v procentech",
+            "Celkový objem tekutiny"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Led, teplota a ředění",
+      "intro": "Považujte led za surovinu, která taje. Sledujte ochlazení, přibývající vodu i vzduch a změny po podání.",
+      "goal": "Vyberete led podle způsobu podávání a určíte, odkud se v nápoji bere voda.",
+      "lessons": [
+        {
+          "title": "Kostky, tříšť a ledové koule",
+          "text": "Rozdrcením stejné hmotnosti ledu na menší kousky se obvykle zvětší plocha ve styku s tekutinou. Tříšť vyplní drobné mezery a dobře se vrství ve vysokých sklenicích. Velká kostka nebo koule v nápoji vynikne. Záleží také na počáteční teplotě ledu, vlhkosti jeho povrchu a rychlosti míchání.",
+          "practice": "Ve virtuálním baru vložte do nízké sklenice postupně kostky, tříšť a kouli. Sledujte hladinu a volné místo. Před výměnou ledu vraťte poslední krok, aby objem tekutiny zůstal stejný.",
+          "question": "Co má při stejné hmotnosti obvykle větší plochu ve styku s nápojem?",
+          "options": [
+            "Velká ledová koule",
+            "Jemná ledová tříšť",
+            "Plocha je vždy stejná"
+          ]
+        },
+        {
+          "title": "Jak led ředí nápoj",
+          "text": "Teplejší tekutina předává ledu teplo. Led je při ohřívání nebo tání přijímá. Voda zůstane v nápoji, takže chlazením může přibýt i tekutina. Roli hraje sklenice, teplota místnosti a ledu i technika míchání. Samotný čas neřekne, kolik ledu roztálo.",
+          "practice": "Do míchací sklenice odměřte surovinu obsahující alkohol. Přidejte led a promíchejte. Před mícháním i po něm zaznamenejte objem tekutiny, ředění a obsah alkoholu. Teplota a množství vody z ledu jsou ve virtuálním baru jen odhady pro cvičení.",
+          "question": "Co při tání ledu přibývá, pokud se nic nerozlije?",
+          "options": [
+            "Objem čistého alkoholu",
+            "Hmotnost cukru",
+            "Množství vody v nápoji"
+          ]
+        },
+        {
+          "title": "Chlazení sklenice pro nápoj bez ledu",
+          "text": "Vychlazený krátký nápoj přijímá teplo z teplé sklenice. Vhodnou sklenici vychlaďte předem nebo ji během přípravy naplňte vodou s ledem. Před cezením ji zcela vyprázdněte, aby voda z chlazení nezměnila recept.",
+          "practice": "Otevřete výuku Martini a prohlédněte si sklenici před vychlazením i po něm. Pro skutečné srovnání s čistou vodou vychlaďte jednu ze dvou stejných sklenic a druhou ponechte při pokojové teplotě.",
+          "question": "Co uděláte po chlazení vodou s ledem, než do sklenice přecedíte nápoj?",
+          "options": [
+            "Vyliji všechnu vodu i led",
+            "Nejprve přidám sodovku",
+            "Naliji vodu s ledem do šejkru"
+          ]
+        },
+        {
+          "title": "Čirost a provzdušnění",
+          "text": "Při míchání led a tekutina krouží a do nápoje se dostane málo vzduchu. Protřepání tekutinu převrací, rozptýlí šťávu a sirup a zapracuje vzduch. To, která metoda přidá víc vody z ledu, závisí na množství ledu a délce přípravy.",
+          "practice": "Porovnejte lekce Manhattan a Daiquiri. Kdy přidáváte led? Které sítko použijete? Vyžaduje hotový nápoj jemné bublinky?",
+          "question": "Kterou metodu obvykle vyzkoušíte jako první pro čirý nápoj s minimem bublinek?",
+          "options": [
+            "Mixování",
+            "Míchání lžičkou",
+            "Protřepání bez ledu"
+          ]
+        },
+        {
+          "title": "Čerstvý led, nebo led z míchání?",
+          "text": "Sítko propustí tekutinu a zadrží velké kusy ledu. Recept může vyžadovat čerstvý led ve sklenici nebo nalití nápoje i s tříští z míchání. Volba ovlivní hladinu, texturu a další ředění. Chcete-li hladinu bez drobných úlomků ledu, použijte ještě jemné sítko.",
+          "practice": "Porovnejte podávání ginu s tonikem a Cosmopolitanu. V prázdné sklenici počítejte s místem na velkou ledovou kouli. Rozhodněte, zda do ní patří i led použitý při přípravě.",
+          "question": "Jak zachytíte úlomky ledu, které prošly hlavním sítkem?",
+          "options": [
+            "Použiji větší sklenici",
+            "Budu dál protřepávat",
+            "Nad sklenicí podržím jemné sítko"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Chuť a tvorba receptu",
+      "intro": "Začněte rovnováhou mezi sladkou a kyselou chutí. Zvlášť prozkoumejte hořkost, vůni, plnost a texturu. Potom zapište, co ukázalo srovnání za stejných podmínek.",
+      "goal": "Popíšete variantu tak, aby ji dokázal zopakovat i někdo jiný. Oddělíte odhady modelu od skutečných degustačních poznámek.",
+      "lessons": [
+        {
+          "title": "Sledování sladkosti a kyselosti",
+          "text": "Stejný objem dvou šťáv může obsahovat různé množství kyselin a cukru. Likéry přinášejí zároveň cukr, vůni a alkohol. Vypište zdroje sladkosti a kyselosti v receptu. Pro posouzení každé změny upravujte vždy jen jednu věc a ostatní suroviny i led ponechte stejné.",
+          "practice": "V laboratoři otevřete Daiquiri. Ponechte si originál pro srovnání a změňte objem sirupu. Zapište změnu celkového objemu a ověřte, zda se změnil i podíl limetové šťávy.",
+          "question": "Co ponechat stejné při zkoušce větší dávky sirupu?",
+          "options": [
+            "Základní destilát, šťávu a podmínky přípravy",
+            "Jen název receptu",
+            "Zvýšit současně množství všech surovin"
+          ]
+        },
+        {
+          "title": "Hořkost, sladkost a dochuť",
+          "text": "Střik hořkých kapek, dávka hořkého aperitivu a porce toniku se objemem výrazně liší. Aperitiv může být také dost sladký. Tonik přidá objem a bublinky. Ze součtu objemů nelze určit hořkost hotového nápoje. Ani citrusová vůně spolehlivě neukazuje kyselost.",
+          "practice": "Porovnejte Americano a Negroni. Najděte společný zdroj hořkosti a určete, jak se každý nápoj ředí. Očekávanou dochuť si zapište zvlášť.",
+          "question": "Co v ginu s tonikem obvykle dodá hořkost i bublinky?",
+          "options": [
+            "Citrusová kůra",
+            "Gin",
+            "Tonik"
+          ]
+        },
+        {
+          "title": "Odkud pochází vůně",
+          "text": "První dojem utváří máta u okraje sklenice, silice v citrusové kůře i těkavé látky v nápoji. Stiskněte kůru barevnou stranou k nápoji, aby vonné oleje dopadly na hladinu. Silná bílá vrstva kůry může při dlouhém louhování zhořknout.",
+          "practice": "Nad nízkou sklenicí vymáčkněte silice z kůry a poté přidejte ozdobu. Porovnejte dopad obou úkonů na objem s přilitím odměřené pomerančové šťávy.",
+          "question": "Co slouží především k ovonění okraje sklenice?",
+          "options": [
+            "Přidání většího množství vody z ledu",
+            "Stisknutí vnější vrstvy citrusové kůry nad nápojem",
+            "Přidání lžíce soli"
+          ]
+        },
+        {
+          "title": "Plnost a textura",
+          "text": "Sirup, slazený kokosový krém, husté ovocné pyré a vaječný bílek ovlivní plnost nápoje v ústech. Perlivost a jemná pěna vyvolávají rozdílné vjemy. Zákal může způsobit dužina, drobný led, kapičky oleje v emulzi nebo bublinky. Než použijete jemné sítko, určete, které suroviny a kroky za texturou stojí.",
+          "practice": "Porovnejte Espresso Martini a Piña Coladu. U každého nápoje určete, co vytváří pěnu, dodává hustotu a zajišťuje chlazení. Porovnejte pomůcky a postupy.",
+          "question": "Která změna obvykle přidá nápoji na plnosti?",
+          "options": [
+            "Přidání slazeného kokosového krému",
+            "Výměna napichovátka",
+            "Výměna podtácku"
+          ]
+        },
+        {
+          "title": "Varianta klasického receptu",
+          "text": "Vyjděte ze základní stavby koktejlu typu sour. Tvoří jej základ, zdroj kyselosti a sladidlo. Změňte druh základu a ostatní množství zachovejte. Ověřte obsah cukru a alkoholu i vůni náhrady. Značky, šarže a stav ledu zapište i při stejných dávkách.",
+          "practice": "Vytvořte variantu koktejlu Sidecar. Na pravé straně srovnání vyzkoušejte různé pomerančové likéry. Před uložením změny popište a pak ověřte, že od varianty najdete původní recept i naopak.",
+          "question": "Co se ještě změní při nahrazení likéru sirupem?",
+          "options": [
+            "Obě suroviny jsou vždy rovnocenné",
+            "Záleží jen na barvě",
+            "Změní se obsah alkoholu i vůně"
+          ]
+        },
+        {
+          "title": "Odhady a poznámky z ochutnávky",
+          "text": "Laboratoř odhaduje chuť podle dostupných štítků surovin. Kvůli chybějícím štítkům, rozdílům mezi značkami nebo malým dávkám koncentrátů může některou chuť podcenit. Při ochutnávce zapište vůni, první doušek, texturu i dochuť. Přidejte teplotu a dobu od přípravy.",
+          "practice": "Porovnejte sloupcové grafy a úplnost dat dvou verzí. Nejdřív označte odhad a po ochutnání zapište skutečné dojmy zvlášť. Porovnat můžete i dva nealkoholické nápoje ze sodovky a citrusů.",
+          "question": "Co vyplývá z toho, když model neuvádí hořkost?",
+          "options": [
+            "Skutečný nápoj nemůže být hořký",
+            "Je třeba zkontrolovat štítky a údaje o surovinách",
+            "Do receptu je určitě potřeba přidat sirup"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Skladování a bezpečnost",
+      "intro": "Před začátkem čtěte etikety a ověřte alergeny. Po práci zapište dobu otevření výrobků, očistěte pomůcky a ověřte podmínky skladování.",
+      "goal": "Poznáte, kdy suroviny uložit do chladu, jak zabránit přenosu alergenů a kdy výrobek vyměnit.",
+      "lessons": [
+        {
+          "title": "Po otevření láhve",
+          "text": "Otevřením se mohou změnit podmínky skladování výrobku. Oxidace ovlivňuje chuť výrobků z vína, například vermutu. Řiďte se pokyny výrobce pro skladování po otevření a rychle se kazící suroviny dejte co nejdříve do chladničky. Na každou nádobu uveďte její obsah, dobu otevření nebo přípravy, složení a způsob zpracování. Vzhled sám bezpečnost nezaručí.",
+          "practice": "Připravte štítky pro otevřenou láhev vermutu a dávku čerstvé šťávy. Které informace ještě potřebujete ověřit u výrobce nebo dodavatele?",
+          "question": "Čím se řídit při skladování po otevření?",
+          "options": [
+            "Barvou láhve",
+            "Pokyny na výrobku a zásadami bezpečnosti potravin",
+            "Množstvím zbývající tekutiny"
+          ]
+        },
+        {
+          "title": "Šťávy a domácí sirupy",
+          "text": "Celé ovoce a zeleninu před krájením opláchněte pod tekoucí vodou. Odstraňte poškozené části a používejte čisté pomůcky. Neošetřená šťáva může obsahovat choroboplodné zárodky. Trvanlivost sirupu ovlivňují obsah cukru, kyselost i hygiena přípravy. Pro domácí sirupy nelze stanovit jedinou dobu skladování při pokojové teplotě. Připravujte malé dávky a rychle je uložte do chladničky.",
+          "practice": "Najděte v místní nabídce pasterovanou nebo obdobně ošetřenou šťávu. Ověřte podmínky skladování po otevření. Naplánujte dávku cukrového sirupu pro dnešní přípravu.",
+          "question": "Může čirost sama potvrdit, že je neošetřená čerstvá šťáva bezpečná?",
+          "options": [
+            "Ano, pokud je zcela čirá",
+            "Ano, pokud přidáte citron",
+            "Ne, ověřte způsob ošetření a skladování"
+          ]
+        },
+        {
+          "title": "Vejce, mléčné výrobky a alergeny",
+          "text": "Do nápojů s vejci bez tepelné úpravy vybírejte vhodné pasterované vaječné výrobky. Předem ověřte obsah mléka, vajec, ořechů i dalších surovin. Čtěte i etikety rostlinných náhrad. Šejkr, sítko i odměrka mohou přenést alergeny do dalšího nápoje. Odstraněním ozdoby tento kontakt nezrušíte.",
+          "practice": "Otevřete Reading Nook a Pinch Hitter. V obou receptech dohromady najděte bílek, mandlový sirup orgeat a nálev z cizrny. Nemůžete-li ověřit, zda suroviny a pomůcky vyhovují potřebám hosta, nápoj nepodávejte.",
+          "question": "Co uděláte, když vás host upozorní na alergii?",
+          "options": [
+            "Ověřím všechny suroviny a zabráním přenosu alergenů",
+            "Jen odstraním ozdobu",
+            "Nápoj více zředím"
+          ]
+        },
+        {
+          "title": "Pomůcky a zásobník na led",
+          "text": "Před manipulací s potravinami i po ní si umyjte ruce mýdlem pod tekoucí vodou. Mydlete je alespoň 20 sekund. Očistěte plochy, nože, odměrky a odnímatelné části sítek. Při mytí a dezinfekci dodržujte pokyny výrobce. Led do nápojů nabírejte čistou lopatkou, nikdy sklenicí. Dostanou-li se do zásobníku střepy, přestaňte jej používat, vyhoďte všechen zasažený led a před doplněním zásobník důkladně vyčistěte.",
+          "practice": "Uspořádejte pracoviště v pořadí podávání. Oddělte čisté pomůcky, použité pomůcky a led do nápojů. Ověřte, kam se odkládá lopatka.",
+          "question": "Čím se nabírá led ze zásobníku?",
+          "options": [
+            "Tenkostěnnou sklenicí",
+            "Čistou lopatkou na led",
+            "Použitou sklenicí"
+          ]
+        },
+        {
+          "title": "Rizika alkoholu a nealkoholické možnosti",
+          "text": "I při nízkém obsahu alkoholu existují zdravotní rizika. Nezletilí, těhotné ženy a lidé, kteří se chystají řídit, by alkohol neměli pít. Podle odhadu simulátoru se nikdy nerozhodujte, zda můžete řídit. Musí-li se host alkoholu úplně vyhnout, ověřte každou etiketu a použijte oddělené čisté pomůcky.",
+          "practice": "Procvičte rovnováhu limetové šťávy, sirupu a ověřeně nealkoholické sodovky. V receptu s likérem vyhledejte snadno přehlédnutelné zdroje alkoholu.",
+          "question": "Lze podle nízkého obsahu alkoholu po vypití nápoje bezpečně rozhodnout o řízení?",
+          "options": [
+            "Ano, u malé porce",
+            "Ano, při přidání dalšího ledu",
+            "Ne. Před řízením alkohol nepijte"
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Nealkoholické koktejly",
+      "intro": "Při tvorbě receptu zvažte zvlášť vyváženost, svěžest, vůni a texturu. Příklady vycházejí z katalogu. Před podáváním zkontrolujte etikety použitých výrobků i možnost přenosu stop jiných surovin.",
+      "goal": "Sestavte nápoj s několika vrstvami chutí ze šťáv, bylinek, čaje nebo sycených nápojů.",
+      "lessons": [
+        {
+          "title": "Prověřte každou láhev",
+          "text": "V některých nealkoholických receptech se jen vynechává destilát. Jindy nápoj nesmí obsahovat vůbec žádný alkohol. Složení zázvorového piva se liší podle výrobku. Alkohol mohou obsahovat i hořké kapky, kvašené nápoje a extrakty. Nula v katalogu závisí na zadaných údajích a přesnosti zobrazení. Při přísných požadavcích volte výrobky s ověřitelným značením a složením.",
+          "practice": "Otevřete recept na Shirley Temple. Vyhledejte surovinu, u které je třeba přečíst etiketu, a ve volném režimu si vyzkoušejte přípravu přímo ve sklenici.",
+          "question": "Zaručuje samotný název „zázvorové pivo“, že výrobek neobsahuje alkohol?",
+          "options": [
+            "Ne, je třeba ověřit etiketu konkrétního výrobku",
+            "Ano",
+            "Stačí se podívat na barvu"
+          ]
+        },
+        {
+          "title": "Čím nahradit úlohu destilátu",
+          "text": "Když vynecháte destilát, nápoj ztratí část objemu i chuti. Sladkost a kyselost pomůže vyvážit svíravost čaje, mírná hořkost grapefruitu nebo štiplavost zázvoru. Nejdříve smíchejte neperlivé složky, dolijte perlivou vodu a zkontrolujte poměry. Slazená limonáda přidá další zdroj cukru.",
+          "practice": "Porovnejte obě šťávy v Temperance Grapefruit Collins. Změňte jen množství sirupu, zkontrolujte podíl šťáv a zapište, jaký výsledek očekáváte.",
+          "question": "Co musíte znovu posoudit, když sodovku nahradíte slazenou limonádou?",
+          "options": [
+            "Délku stopky sklenice",
+            "Zdroje sladké chuti a celkové množství sladidel",
+            "Délku napichovátka"
+          ]
+        },
+        {
+          "title": "Svěží vůně před prvním douškem",
+          "text": "Okurku, mátu i rozmarýn ucítíte ještě před napitím. Okurku jemně přitlačte, aby pustila šťávu. Lístky bylinek lehce plácněte mezi dlaněmi a umístěte k okraji sklenice, aby v nápoji neplavaly úlomky. Kořeněný sirup dodá spolu s vůní i cukr, proto průběžně kontrolujte sladkost.",
+          "practice": "Na receptu Mango Mule si vyzkoušejte jemné mačkání okurky a prohlédněte si přecezený nápoj. Ve směsi zázvoru, rozmarýnu a brusinek rozlište kořenité, bylinné a ovocné tóny.",
+          "question": "Jak nápoji dodat vůni čerstvých bylinek s minimem úlomků listů?",
+          "options": [
+            "Rozmixovat listy na pyré",
+            "Opakovaně listy roztloukat",
+            "Lehce plácnout listy mezi dlaněmi a položit je k okraji sklenice"
+          ]
+        },
+        {
+          "title": "Jak zachovat bublinky a texturu",
+          "text": "Nejprve promíchejte hustá pyré a sirupy. Sycené přísady vychlaďte a přidejte až nakonec do otevřené sklenice. V hustém nápoji barovou lžičkou zlehka zvedejte směs ode dna k hladině. Sycené nápoje nepatří do uzavřeného šejkru, kde může stoupnout tlak a obsah může přetéct.",
+          "practice": "V úloze Mango Mule určete neperlivé složky. Do které nádoby patří zázvorové pivo? Porovnejte zbývající prostor ve sklenici s množstvím, které chcete dolít.",
+          "question": "Kdy se přidává perlivý nápoj?",
+          "options": [
+            "Před uzavřením a protřepáním",
+            "Při podávání do otevřené sklenice",
+            "Když mixér běží na vysoké otáčky"
+          ]
+        },
+        {
+          "title": "Úprava klasického receptu",
+          "text": "Dlouhý drink můžete založit na receptu typu Collins nebo Mule. Vyberte nové hlavní aroma a zachovejte rovnováhu kyselosti, sladkosti a perlivosti. Pro plnější chuť zkuste ananasovou šťávu se slazeným kokosovým krémem a na závěr lehce hořký tonik. U každé náhrady znovu spočítejte, kolik přináší kyselin, cukru a objemu.",
+          "practice": "V laboratoři vyjděte z receptu Painkiller (NA). Vyberte suroviny s jasným označením, že jsou bez alkoholu. Zapište důvody jednotlivých náhrad, skutečné poměry, očekávanou texturu a zvolenou sklenici. Variantu uložte.",
+          "question": "Co se nejvíce hodí zaznamenat při prvním srovnání s alkoholickým originálem?",
+          "options": [
+            "Náhrady, poměry, postup a očekávané rozdíly",
+            "Jen nový název",
+            "Jen barvu sklenice"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Jak udržet bublinky",
+      "why": "Ve sklenici na víno zbývá vedle ledu, ginu a toniku místo i na ozdobu. Sklenici vychlaďte, slijte vodu z ledu a přidejte gin a ozdobu. Tonik lijte po barové lžičce a nakonec jednou zlehka promíchejte.",
+      "experiment": "Ponechte stejné množství ginu a změňte dávku toniku. Porovnejte celkový objem a obsah alkoholu."
+    },
+    "screwdriver": {
+      "title": "Rovnováha dvou složek",
+      "why": "Vodka dodá alkohol, pomerančová šťáva sladkost, kyselost a dužinu. Podle receptu začněte ledem. Použijte barovou odměrku, aby poměr zůstal stejný i při opakované přípravě. Případné rozdíly mezi šťávami si poznamenejte zvlášť.",
+      "experiment": "Změňte jen množství pomerančové šťávy. Sledujte, jak se s jejím podílem mění barva nápoje."
+    },
+    "cuba-libre": {
+      "title": "Kyselost a vůně zvlášť",
+      "why": "Světlý rum s kolou tvoří základ dlouhého drinku. Kyselost limetové šťávy vyvažuje sladkost. Vysoká sklenice typu highball poskytne místo na led i sycenou přísadu. Po přilití koly lehce promíchejte.",
+      "experiment": "Ponechte stejnou dávku koly a připravte variantu s trochou limetové šťávy navíc. Porovnejte poměr sladké a kyselé chuti."
+    },
+    "moscow-mule": {
+      "title": "Kdy přidat limetu",
+      "why": "Vodka, zázvorové pivo a limetová šťáva mají v nápoji různé úlohy. V tomto receptu nejprve spojíte vodku se zázvorovým pivem, pak přidáte limetovou šťávu a zlehka promícháte. Použijte hrnek s neporušenou vnitřní úpravou vhodnou pro kyselé nápoje, případně sklenici.",
+      "experiment": "Zkuste stejný objem jiného zázvorového piva s výraznější nebo mírnější štiplavostí. Zapište si své postřehy."
+    },
+    "old-fashioned": {
+      "title": "Jak rozptýlit malé dávky",
+      "why": "Sirup, aromatické a volitelné pomerančové hořké kapky mohou zůstat u dna sklenice. Než přidáte led a bourbon, jemně zakružte sklenicí a složky spojte. Hlídejte zejména dávky hořkých kapek a množství vody z ledu.",
+      "experiment": "Neměňte dávku whiskey. Přidejte led a porovnejte stav nápoje po kratším a delším míchání."
+    },
+    "negroni": {
+      "title": "Příprava přímo ve sklenici",
+      "why": "Na vůni i dochuti se společně podílejí gin, Campari a sladký vermut. Tato verze se připravuje přímo ve sklenici k podávání. Nejdříve ji vychlaďte, přidejte led a jemně míchejte, dokud se složky rovnoměrně nespojí.",
+      "experiment": "Nahraďte gin bourbonem. Porovnejte poměry a postup s koktejlem Boulevardier."
+    },
+    "manhattan": {
+      "title": "Míchání v míchací sklenici",
+      "why": "Žitná whiskey, sladký vermut a hořké kapky mohou i při míchání zůstat čiré. Barovou lžičku veďte plynule po vnitřní stěně. Přeceďte do vychlazené sklenice tak, aby led zůstal v míchací sklenici.",
+      "experiment": "Změňte podíl sladkého vermutu a porovnejte barvu, obsah alkoholu a očekávanou plnost nápoje."
+    },
+    "martini": {
+      "title": "Jak malá dávka ovlivní vůni",
+      "why": "Pro tuto verzi je určující poměr ginu a suchého vermutu. Pomerančové hořké kapky a citrusová kůra dodají jemné aroma. Vychlaďte sklenici k podávání, nápoj promíchejte, přeceďte bez ledu a pak připravte kůru.",
+      "experiment": "Změňte jen množství suchého vermutu. Porovnejte podíl ginu a odhadovaný obsah alkoholu."
+    },
+    "daiquiri": {
+      "title": "Protřepání souru ze tří složek",
+      "why": "Na světlém rumu, limetové šťávě a sirupu můžete porovnat tři různé úlohy surovin. Nejprve vmíchejte sladidlo. Protřepejte s ledem a přeceďte do vychlazené sklenice typu coupe. Led nechte v šejkru.",
+      "experiment": "Množství rumu a šťávy ponechte stejné. Po malých dávkách měňte množství sirupu a každou změnu si zapište."
+    },
+    "margarita": {
+      "title": "Sůl na polovině okraje",
+      "why": "Pomerančový likér dodává sladkost i alkohol. Solí ozdobte zvenčí jen polovinu okraje, aby sůl nenapadala dovnitř a dalo se pít z obou stran pro srovnání. Každou přísadu odměřte zvlášť, protřepejte s ledem a přeceďte.",
+      "experiment": "Vynechte volitelný agávový sirup. Porovnejte objem a zdroje sladkosti s původní verzí."
+    },
+    "mojito": {
+      "title": "Jak šetřit mátu a bublinky",
+      "why": "Nejprve zlehka spojte limetovou šťávu, cukr a mátu. Všimněte si, ve kterých krocích se podle receptu přilévá sodovka. Počítejte s prostorem na led a mátu. Po dolití barovou lžičkou jemně nadzvedněte směs ode dna.",
+      "experiment": "V původním receptu se sodovka přidává nadvakrát. Ve cvičení se celá uvedená dávka přilije najednou na konci. Porovnejte místo ve sklenici před přidáním ledu a po něm a určete, kdy se původně přilévá první část sodovky."
+    },
+    "whiskey-sour": {
+      "title": "Co vytváří pěnu?",
+      "why": "Základ souru tvoří bourbon, citronová šťáva a sirup. Bílek mění texturu. Ověřte si v konkrétním receptu, zda se používá a v jakém množství. Při skutečné přípravě sáhněte po pasterovaném vaječném výrobku vhodném pro použití bez tepelné úpravy.",
+      "experiment": "Porovnejte verze s bílkem a bez něj. Rozdíly v textuře si zapište odděleně od změn obsahu alkoholu."
+    },
+    "cosmopolitan": {
+      "title": "Dvě šťávy v jednom nápoji",
+      "why": "Cointreau a limetová šťáva dodávají citrusovou vůni a kyselost. Brusinková šťáva ovlivňuje také barvu. Šťávy protřepejte spolu s alkoholem a přeceďte do koktejlové sklenice.",
+      "experiment": "Zachovejte množství základního destilátu a likéru. Porovnejte různé dávky brusinkové šťávy."
+    },
+    "sidecar": {
+      "title": "Úlohy pomerančového likéru",
+      "why": "Základ tvoří koňak, citronová šťáva přidává kyselost a pomerančový likér dodává alkohol, sladkost i vůni. Vychlaďte sklenici, protřepejte přísady s ledem a přeceďte.",
+      "experiment": "Porovnejte Sidecar a Margaritu. Určete společnou stavbu receptů a pak označte rozdílné základní destiláty a zdroje kyselosti."
+    },
+    "espresso-martini": {
+      "title": "Rovnoměrná vrstva jemné pěny",
+      "why": "V této verzi se používá vodka, kávový likér, sirup a espresso. Na pěnu má vliv stav kávy i způsob protřepání. Připravte si vychlazenou sklenici. Horkou tekutinu nikdy neprotřepávejte v uzavřeném šejkru.",
+      "experiment": "Upravte množství kávového likéru. Sledujte, jak se společně mění sladkost, chuť kávy a obsah alkoholu."
+    },
+    "mai-tai": {
+      "title": "Dva rumy a dva sirupy",
+      "why": "Stejné množství tmavého rumu a rumu agricole doplňuje pomerančové curaçao a limetová šťáva. Mandlovou vůni dodá 15 ml sirupu orgeat a sladkost 7,5 ml cukrového sirupu. Nápoj přelijte rovnou ze šejkru i s ledem, pro který ponechte ve sklenici dost místa. Předem ověřte případné alergie na mandle i další složky.",
+      "experiment": "Sečtěte dávky obou rumů. Měňte jejich vzájemný poměr, ale součet zachovejte."
+    },
+    "pina-colada": {
+      "title": "Mixování hustých surovin s ledem",
+      "why": "Ananasová šťáva a slazený kokosový krém dodávají nápoji plnost. Nádobu mixéru plňte pod rysku maxima a před zapnutím upevněte víko podle návodu. Na našlehanou směs zvolte velkou sklenici.",
+      "experiment": "Změňte jen množství kokosového krému. Porovnejte hustotu, kterou odhadujete podle vzhledu, se skutečně pozorovanou texturou."
+    },
+    "french-75": {
+      "title": "Protřepání před dolitím šampaňského",
+      "why": "Protřepejte gin, citronovou šťávu a sirup. Přeceďte do sklenice typu flétna a teprve pak dolijte šampaňské, které přidá alkohol i bublinky. Nechte místo na pěnu a jemně promíchejte.",
+      "experiment": "Nahraďte šampaňské perlivou vodou s ověřeným nulovým obsahem alkoholu. Porovnejte obsah alkoholu v nápoji. Gin stále obsahuje alkohol."
+    },
+    "singapore-sling": {
+      "title": "Kontrola dlouhého seznamu surovin",
+      "why": "Recept spojuje gin, několik likérů, hořké kapky, sirup a šťávy. Postupujte podle seznamu a začněte odměřením drobných dávek na dochucení. Nakonec ještě jednou zkontrolujte ananasovou a limetovou šťávu. Protřepání směs provzdušní, proto ve sklenici typu hurricane ponechte místo na pěnu.",
+      "experiment": "Vyberte jednu z nejmenších dávek. Porovnejte její podíl na celkovém objemu s tím, jak výrazně se podle vás projeví ve vůni."
+    },
+    "ramos-fizz": {
+      "title": "Pěna v několika krocích",
+      "why": "Nejprve protřepejte s ledem. Dvojím přecezením odstraňte úlomky ledu a pak protřepejte bez ledu, aby pěna zjemněla. Odměřujte pečlivě smetanu, bílek a vodu z pomerančových květů. Sodovku nepřidávejte do uzavřeného šejkru, pomalu ji dolijte až na závěr.",
+      "experiment": "Při ukázce protřepání s ledem a následně bez něj sledujte led a pěnu. Porovnejte načasování jednotlivých fází s původním postupem."
+    },
+    "b-52": {
+      "title": "Tři zřetelné vrstvy",
+      "why": "Vychlaďte přísady i panákovou sklenku. Dodržte pořadí z receptu a druhou i třetí vrstvu pomalu lijte po barové lžičce. Skutečnou hustotu každého výrobku ovlivňuje obsah cukru a alkoholu. Ukázka zobrazuje vrstvy v pořadí nalévání.",
+      "experiment": "Přípravu zopakujte se stejnými dávkami, ale nakonec nápoj promíchejte. Porovnejte vrstvenou a promíchanou verzi."
+    },
+    "caipirinha": {
+      "title": "Jak uvolnit šťávu z limety",
+      "why": "Na dně sklenice jemně stlačujte limetu s cukrem, aby pustila šťávu a trochu silic z kůry. Dlouhé drcení bílé části slupky může dodat hořkost. Přidejte led, přilijte cachaçu a promíchejte.",
+      "experiment": "Zapište, jak jste limetu nakrájeli a kolikrát jste ji stlačili. V simulaci si prohlédněte pevné kousky. Případnou hořkost při skutečné přípravě zaznamenejte zvlášť."
+    },
+    "bamboo": {
+      "title": "Porovnání dvou složek na bázi vína",
+      "why": "Základ této verze tvoří sherry fino a suchý vermut. Malá dávka hořkých kapek prohloubí vůni. Promíchejte s ledem, přeceďte do vychlazené sklenice a nad hladinou vymáčkněte silice z citrusové kůry.",
+      "experiment": "Porovnejte základ, obsah alkoholu a vůni u okraje sklenice s Martini. Kterou doplňující složku mají oba recepty společnou?"
+    },
+    "americano": {
+      "title": "Prodloužení hořkosladkého aperitivu",
+      "why": "Základ tvoří sladký vermut a Campari. Sodovka přidá objem a bublinky. Sklenice uvedená v postupu se může lišit od údaje v poli pro sklo. Vyberte takovou, do které se vejde všechen nápoj i led.",
+      "experiment": "Porovnejte s Negroni. Které suroviny zůstávají stejné a které se mění?"
+    },
+    "bloody-mary": {
+      "title": "Postupné dochucování slaného koktejlu",
+      "why": "Rajčatová šťáva dodává plnost. Citron, pálivá omáčka a worcesterská omáčka upravují kyselost, pálivost a výraznou chuť umami. Původní postup předepisuje jemné promíchání v míchací sklenici a přelití do nízké sklenice typu rocks. U každé malé dávky ověřte jednotku.",
+      "experiment": "Vyměňte jen rajčatovou šťávu. Než se rozhodnete, zda zachováte původní dávku soli, zjistěte obsah soli v novém výrobku."
+    },
+    "paloma": {
+      "title": "Místo na grapefruitovou limonádu",
+      "why": "Základ tvoří tequila blanco a limetová šťáva. Podle původního postupu se část limonády nalévá na začátku a zbytek na konci přípravy ve sklenici. Míchejte zlehka. Ověřte, jak se v receptu používá malé množství soli.",
+      "experiment": "Porovnejte dvě dolití v původním postupu s jedinou dávkou 120 ml grapefruitové limonády ve cvičení. Postup navíc zmiňuje ¼ fl oz grapefruitové šťávy. Cvičení se řídí seznamem surovin, ve kterém tato šťáva chybí."
+    },
+    "aviation": {
+      "title": "Odměření fialkového likéru",
+      "why": "Gin a citronovou šťávu doplňují maraschino a crème de violette. Oba likéry dodávají sladkost i vůni. Malé dávky odměřte barovou odměrkou s dobře čitelnými ryskami. Protřepejte a přeceďte do vychlazené sklenice.",
+      "experiment": "Snižte dávku crème de violette. Zapište si, zda se barva a odhadovaná květinová vůně mění společně."
+    },
+    "paper-plane": {
+      "title": "Rovnováha několika chutí",
+      "why": "Bourbon, Amaro Nonino, Aperol a citronová šťáva spojují vůni obilovin s hořkosladkou chutí a kyselostí. Každou složku odměřte, protřepejte s ledem a přeceďte.",
+      "experiment": "Změňte jen množství citronové šťávy. Dokážete vysvětlit změnu obsahu alkoholu pomocí objemu čistého alkoholu a celkového objemu tekutiny?"
+    },
+    "boulevardier": {
+      "title": "Jiný základ i postup",
+      "why": "Bourbon se zde pojí se sladkým vermutem a Campari. Tuto verzi promíchejte v míchací sklenici a před podáním přeceďte. Při porovnání s Negroni sledujte poměry i způsob přípravy.",
+      "experiment": "Dávky obou doplňujících složek zachovejte, změňte základní destilát a porovnejte výsledek s receptem na Negroni uloženým ve svém baru."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Odměřování",
+      "definition": "Barová odměrka vám umožní nalít pokaždé stejné množství.",
+      "principle": "U souru může i pár mililitrů sirupu navíc posunout rovnováhu chutí. Než začnete měnit recept, naučte se opakovaně odměřit stejnou dávku.",
+      "scope": "Při každé přípravě podle receptu a při porovnávání variant.",
+      "steps": [
+        "Uchopte odměrku uprostřed v zúžení a ověřte si jednotky a rysku.",
+        "Nalévejte nejprve rychle a pak zpomalte. Hladinu odečítejte v úrovni očí.",
+        "Než odměříte další surovinu, vylijte celý obsah do správné nádoby."
+      ],
+      "error": "Odečítání hladiny z nakloněné odměrky nebo záměna objemů obou konců.",
+      "caution": "Cvičte s vodou. Třikrát odměřte 15 ml do stejné sklenice a porovnejte výsledný objem s cílovými 45 ml."
+    },
+    "build": {
+      "name": "Příprava přímo ve sklenici",
+      "definition": "Přidávejte suroviny v určeném pořadí přímo do sklenice k podávání.",
+      "principle": "Obsah se mezi nádobami nepřelévá, proto pořadí nalévání přímo ovlivňuje ředění a množství bublinek.",
+      "scope": "Perlivé dlouhé drinky jako Gin & Tonic nebo Cuba Libre a některé krátké drinky v nízkých sklenicích typu rocks.",
+      "steps": [
+        "Připravte sklenici a led podle receptu.",
+        "Odměřte základní destilát a neperlivé složky.",
+        "Dolijte sycený nápoj. Podle potřeby jednou jemně nadzvedněte směs barovou lžičkou ode dna."
+      ],
+      "error": "Nalévání sodovky z příliš velké výšky nebo ponechání hustého sirupu u dna.",
+      "caution": "Ověřte, že se do sklenice vejdou všechny suroviny i led a ještě zbude trochu místa."
+    },
+    "stir": {
+      "name": "Míchání",
+      "definition": "Barovou lžičkou roztáčejte led a tekutinu společně jedním směrem.",
+      "principle": "Pohybem podél ledu se nápoj pozvolna ochladí a naředí. Přitom se do něj dostane jen málo vzduchu.",
+      "scope": "Čiré nápoje na bázi destilátů, fortifikovaných vín a hořkých kapek.",
+      "steps": [
+        "Odměřte přísady a přidejte dostatek čerstvého ledu.",
+        "Hřbet lžičky držte u stěny sklenice. Rukojeť protáčejte mezi prsty, aby se led otáčel jako celek.",
+        "Zkontrolujte teplotu a naředění, pak přeceďte do sklenice k podávání."
+      ],
+      "error": "Narážení lžičkou do ledu nebo vytvoření víru, který vtahuje drobné bublinky.",
+      "caution": "Při porovnávání zachovejte stejný led i počáteční teplotu a měňte jen počet otáček."
+    },
+    "shake": {
+      "name": "Protřepání",
+      "definition": "V uzavřeném šejkru rychle pohybujte ledem, tekutinou a vzduchem tam a zpět.",
+      "principle": "Převalování ledu a vzájemný pohyb vrstev tekutiny rychle rozptýlí šťávu i sirup a vytvoří drobné bublinky.",
+      "scope": "Krátké drinky se šťávou, sirupem nebo hustšími složkami.",
+      "steps": [
+        "Nejprve vlijte neperlivé složky, led přidejte jako poslední.",
+        "Ověřte těsnost. Uchopte oba konce, šejkr namiřte mimo ostatní a pravidelně jím pohybujte tam a zpět.",
+        "Otevřete šejkr a podle receptu nápoj přeceďte nebo přelijte i s ledem."
+      ],
+      "error": "Přeplnění šejkru, které brání volnému pohybu ledu.",
+      "caution": "Horké ani sycené tekutiny nikdy neprotřepávejte v uzavřeném šejkru. Nápoj hned přelijte, aby se dál zbytečně neředil."
+    },
+    "dryShake": {
+      "name": "Protřepání bez ledu",
+      "definition": "Pěnivou přísadu protřepejte s ostatními tekutinami ještě před přidáním ledu.",
+      "principle": "Bílek a další pěnivé přísady se nejprve důkladně spojí se vzduchem bez přítomnosti ledu a vody z něj.",
+      "scope": "Nápoje s bílkem či celým vejcem a recepty, které předepisují protřepání bez ledu.",
+      "steps": [
+        "Připravte pěnivou přísadu podle receptu.",
+        "Uzavřete šejkr bez ledu. Oběma rukama zajistěte spoj a protřepejte.",
+        "Šejkr otevřete, přidejte led, znovu protřepejte a přeceďte podle návodu."
+      ],
+      "error": "Vynechání následného ochlazení nebo přehlédnutí zbytků ledu v šejkru.",
+      "caution": "Do tepelně neupravovaných nápojů používejte pasterované vaječné výrobky. Protřepání bez ledu ani alkohol nezaručí zdravotní nezávadnost syrových vajec."
+    },
+    "reverseDryShake": {
+      "name": "Protřepání s ledem a poté bez něj",
+      "definition": "Protřepejte s ledem, led odceďte a nápoj vraťte do prázdného šejkru. Znovu protřepejte bez ledu.",
+      "principle": "První protřepání nápoj ochladí a naředí. Závěrečné protřepání vytvoří pěnu.",
+      "scope": "Pěnivé nápoje, u kterých recept předepisuje nejprve protřepání s ledem a pak bez něj.",
+      "steps": [
+        "Neperlivý základ protřepejte s ledem.",
+        "Přeceďte přes dvě sítka do druhé nádoby a ze šejkru odstraňte všechen led.",
+        "Nápoj vraťte do šejkru, protřepejte bez ledu a nalijte do sklenice. Je-li součástí receptu sodovka, dolijte ji na konci."
+      ],
+      "error": "Ponechání úlomků ledu v šejkru nebo uzavření šejkru se sodovkou uvnitř.",
+      "caution": "Recepty na stejný nápoj se mohou lišit. Dodržte pořadí kroků zvolené verze."
+    },
+    "muddle": {
+      "name": "Mačkání",
+      "definition": "Mačkadlem přitlačujte ovoce či bylinky ke dnu nádoby, aby se uvolnila šťáva nebo vůně.",
+      "principle": "U ovoce je třeba narušit dužinu, aby pustila šťávu. Listům k uvolnění vůně stačí jemný dotyk.",
+      "scope": "Čerstvé suroviny jako dílky limety, bobulové ovoce a máta.",
+      "steps": [
+        "Zvolte pevnou nádobu s rovným dnem.",
+        "Ovoce přitlačte a mačkadlem lehce pootočte. Na listy tlačte jemně.",
+        "Jakmile ucítíte bylinky nebo získáte dost šťávy, přestaňte a přidejte zbývající tekutiny."
+      ],
+      "error": "Rozemletí bylinek na kaši nebo vymačkání hořkosti z bílé části citrusové slupky.",
+      "caution": "Dlaní přidržujte spodní část nádoby. Nikdy nemačkejte v tenkostěnné sklenici na stopce."
+    },
+    "blend": {
+      "name": "Mixování",
+      "definition": "V mixéru spojte tekutiny, ovoce a led do směsi se stejnoměrnou texturou.",
+      "principle": "Menší krystalky ledu mají v součtu větší plochu v kontaktu s tekutinou. Přidávání ledu po částech umožní průběžně kontrolovat hustotu a naředění.",
+      "scope": "Mražené koktejly a hustší nápoje s kokosovým mlékem nebo ovocem.",
+      "steps": [
+        "Ověřte, zda mixér smí drtit led. Tekutiny a měkké přísady vložte podle pokynů výrobce.",
+        "Přidejte část ledu, zajistěte víko a krátce mixujte.",
+        "Vypněte mixér a před přidáním dalšího ledu nebo pokračováním v mixování zkontrolujte, jak snadno směs teče."
+      ],
+      "error": "Příliš mnoho ledu, kvůli kterému se nože točí naprázdno, nebo příliš dlouhé mixování, po kterém je nápoj vodnatý.",
+      "caution": "Než otevřete víko, vyčkejte na úplné zastavení nožů. Do spuštěného mixéru nikdy nesahejte rukou ani žádnou pomůckou."
+    },
+    "layer": {
+      "name": "Vrstvení",
+      "definition": "Další surovinu lijte zlehka po hřbetu lžičky, aby zůstala na předchozí vrstvě.",
+      "principle": "K oddělení vrstev je třeba rozdílná hustota a co nejmenší rozvíření. Pořadí mohou ovlivnit cukr, obsah alkoholu i teplota.",
+      "scope": "Krátké drinky s oddělenými vrstvami nebo s vrstvou na hladině, třeba ze smetany.",
+      "steps": [
+        "Nalijte spodní vrstvu podle receptu. Přibližte hřbet barové lžičky těsně k hladině.",
+        "Nechte tekutinu pomalu stékat tenkým pramínkem po hřbetu lžičky.",
+        "S rostoucí hladinou zvedejte lžičku. Před přidáním další vrstvy počkejte, až se hladina ustálí."
+      ],
+      "error": "Příliš rychlé nalévání nebo nalévání z výšky, při kterém proud prorazí předchozí vrstvu.",
+      "caution": "Hustota stejné suroviny se může mezi značkami lišit. Simulátor ukazuje pořadí přidávání. Ve skutečné sklenici nejprve vyzkoušejte malá množství."
+    },
+    "strain": {
+      "name": "Cezení",
+      "definition": "Při přelévání do sklenice k podávání zadržte sítkem led použitý při míchání.",
+      "principle": "Včasné oddělení ledu zpomalí další ředění. Velikost otvorů rozhoduje o tom, které částice projdou.",
+      "scope": "Míchané nebo protřepané nápoje podávané bez ledu či na čerstvém ledu.",
+      "steps": [
+        "Nachystejte sklenici k podávání a případně čerstvý led podle receptu.",
+        "Nasaďte na nádobu sítko a pevně ho přidržte.",
+        "Pomalu naklánějte nádobu a veďte rovnoměrný proud do sklenice."
+      ],
+      "error": "Naklonění nádoby před zajištěním sítka nebo přelití ledu do nápoje, který se má podávat bez něj.",
+      "caution": "Hlídejte plynulý proud a ponechte led v původní nádobě. Není třeba nalévat z výšky."
+    },
+    "doubleStrain": {
+      "name": "Dvojí cezení",
+      "definition": "Mezi hlavním sítkem a sklenicí k podávání přidržte jemné sítko.",
+      "principle": "První sítko zadrží led. Druhé zachytí kousíčky ovoce, bylinek a krystalky ledu.",
+      "scope": "Protřepané nápoje, u kterých chcete hladkou texturu nebo čistou hladinu.",
+      "steps": [
+        "Přidržte jemné sítko nad sklenicí.",
+        "Na šejkr pevně nasaďte hlavní sítko a nalévejte doprostřed jemného sítka.",
+        "Zpomalte a nechte poslední kapky volně odkapat."
+      ],
+      "error": "Protlačování tekutiny lžičkou přes ucpané sítko, při kterém se do sklenice dostanou i drobné částice.",
+      "caution": "Má-li v nápoji zůstat trochu dužiny, použijte podle receptu jen jedno sítko."
+    },
+    "chill": {
+      "name": "Vychlazení sklenice",
+      "definition": "Sklenici k podávání ochlaďte, ještě než začnete míchat nápoj.",
+      "principle": "Vychlazená sklenice předá nápoji méně tepla. Krátký drink podávaný bez ledu tak zůstane déle studený.",
+      "scope": "Koktejly, u kterých se led odcedí, například Martini a Manhattan.",
+      "steps": [
+        "Vyberte nepoškozenou sklenici vhodnou k chlazení.",
+        "Během přípravy nápoje ji nechte naplněnou vodou s ledem.",
+        "Těsně před nalitím sklenici vyprázdněte a ověřte, že v ní nezbyla voda."
+      ],
+      "error": "Pokud ve sklenici necháte vodu z ledu, bude první doušek vodnatý.",
+      "caution": "Při chlazení teplé sklenice se vyvarujte náhlých změn teploty."
+    },
+    "rim": {
+      "name": "Zdobení okraje",
+      "definition": "Celý vnější okraj sklenice nebo jeho polovinu obalte v soli, cukru či jiném dochucovadle.",
+      "principle": "Už při prvním doušku se jazyk dotkne okraje s ochucením. Ozdobíte-li jen polovinu, můžete ochutnat obě varianty.",
+      "scope": "Nápoje se slaným, cukrovým nebo kořeněným lemem.",
+      "steps": [
+        "Na čistý mělký talířek rozprostřete trochu zvoleného dochucovadla.",
+        "Kouskem citrusu lehce potřete vnější stranu okraje sklenice.",
+        "Sklenici nakloňte a polovinu okraje pootočte v připravené vrstvě. Volná zrnka jemně oklepejte."
+      ],
+      "error": "Při ponoření celého okraje do šťávy se sůl nebo cukr mohou dostat i do nápoje.",
+      "caution": "Okraj připravte před naléváním. Použitou směs vyhoďte a nevracejte ji do původní nádoby."
+    },
+    "ice": {
+      "name": "Volba ledu",
+      "definition": "Podle receptu a způsobu podávání zvolte kostky, ledovou tříšť nebo ledovou kouli.",
+      "principle": "Při stejné hmotnosti mají menší kousky ledu větší celkovou plochu. Ředění ovlivní také počáteční teplota, voda na povrchu ledu a intenzita pohybu.",
+      "scope": "Kostky k protřepání a míchání, tříšť do mražených a tropických dlouhých drinků, velké kusy do krátkých drinků k pomalému popíjení.",
+      "steps": [
+        "Zkontrolujte, že je led čistý a bez zápachu.",
+        "Ověřte, že led projde hrdlem sklenice a zbude místo na nápoj.",
+        "Přidejte led kleštěmi nebo lopatkou. Zkontrolujte, zda se má podle receptu při podávání použít čerstvý led."
+      ],
+      "error": "Příliš málo ledu, který rychle roztaje.",
+      "caution": "Led do nápojů skladujte odděleně od ledu na chlazení lahví. Nikdy nenabírejte led sklenicí."
+    },
+    "top": {
+      "name": "Dolití sycené složky",
+      "definition": "Jako poslední tekutou přísadu dolijte sodovku, tonik nebo šumivé víno.",
+      "principle": "Nízká teplota a šetrné zacházení pomáhají udržet oxid uhličitý rozpuštěný v nápoji.",
+      "scope": "Nápoje typu highball či Collins a koktejly se šumivým vínem.",
+      "steps": [
+        "Vychlaďte přísady a dokončete míchání základu.",
+        "Nalévejte pomalu po vnitřní stěně sklenice a sledujte, jak stoupá pěna.",
+        "V případě potřeby jedním jemným pohybem barové lžičky nadzvedněte směs ode dna."
+      ],
+      "error": "Protřepání sycené složky v uzavřeném šejkru nebo opakované míchání, při kterém nápoj ztratí bublinky.",
+      "caution": "Kolik dolít, záleží na sklenici, množství ledu a požadované síle nápoje."
+    },
+    "foam": {
+      "name": "Tvorba pěny",
+      "definition": "Protřepáním vpravíte do nápoje vzduch. Složky, které stabilizují bublinky, pak mohou vytvořit vrstvu pěny.",
+      "principle": "Bílek a rozpustné látky v kávě ovlivňují vznik a trvanlivost bublinek. Vhodná výška pěny se liší podle receptu.",
+      "scope": "Espresso Martini, soury s bílkem a koktejly typu fizz.",
+      "steps": [
+        "Připravte pěnivý základ podle receptu a ponechte v šejkru dost volného místa.",
+        "Podle receptu protřepejte bez ledu nebo s ledem.",
+        "Přeceďte do sklenice a se zdobením počkejte, až se pěna ustálí."
+      ],
+      "error": "Stále delší protřepávání bez kontroly naředění nebo teploty surovin.",
+      "caution": "Do nápojů s vejci používejte pasterované vaječné výrobky. Výška pěny v simulátoru pouze naznačuje texturu."
+    },
+    "express": {
+      "name": "Vymáčknutí silic z kůry",
+      "definition": "Proužek citrusové kůry obraťte barevnou stranou k hladině a zmáčkněte nad nápojem, aby se uvolnily silice.",
+      "principle": "Stlačením prasknou váčky v kůře a vonné silice dopadnou na hladinu i okraj sklenice.",
+      "scope": "Citronová kůra se hodí ke svěžím krátkým drinkům. Pomerančová často doplňuje whiskey a hořkosladké koktejly.",
+      "steps": [
+        "Ovoce omyjte, osušte a seřízněte široký tenký proužek kůry.",
+        "Otočte barevnou stranu k nápoji a přihněte okraje k sobě.",
+        "Podle receptu potřete okraj sklenice, vložte kůru do nápoje nebo ji vyhoďte."
+      ],
+      "error": "Otočení bílé části směrem k nápoji nebo okamžité ponoření silného kusu kůry.",
+      "caution": "Chraňte oči před citrusovými silicemi. Otevřený oheň není potřeba."
+    },
+    "prep": {
+      "name": "Příprava surovin",
+      "definition": "Než začnete nápoj sestavovat, suroviny očistěte, nakrájejte, vymačkejte či přeceďte nebo připravte sirupy.",
+      "principle": "S připravenými surovinami se po přidání ledu vyhnete prodlevám. Pro každou várku čerstvé šťávy nebo sirupu veďte samostatný záznam.",
+      "scope": "Recepty s čerstvými citrusy, ochucenými sirupy, výluhy nebo složitějšími ozdobami.",
+      "steps": [
+        "Přečtěte si celý recept a sepište vše, co je potřeba udělat předem.",
+        "Suroviny připravte čistými pomůckami a uchovejte je odděleně.",
+        "Před odměřováním zaznamenejte várku, jednotky a čas přípravy."
+      ],
+      "error": "Záměna sirupů různé koncentrace ve stejném množství nebo podcenění času na přípravu.",
+      "caution": "U delších postupů, například louhování či čiření, vycházejte z původních pokynů. Simulátor pracuje s již připravenými surovinami."
+    },
+    "garnish": {
+      "name": "Zdobení",
+      "definition": "Nápoj dokončete citrusovou kůrou, bylinkami, ovocem nebo jinou ozdobou.",
+      "principle": "Ozdoba ovlivní, co uvidíte a ucítíte, když přiblížíte sklenici ke rtům.",
+      "scope": "Řiďte se receptem a vyberte ozdobu, která ladí se surovinami.",
+      "steps": [
+        "Připravte čisté jedlé ozdoby.",
+        "Zvolte ozdobu, kterou sklenice unese, a promyslete její upevnění.",
+        "Umístěte ji blízko nosu a mimo místo, odkud se bude pít."
+      ],
+      "error": "Těžké ovoce může převážit sklenici na útlé stopce. Příliš mnoho bylinek může přebít hlavní vůni.",
+      "caution": "Hroty napichovátek namiřte od rtů a část okraje ponechte volnou k pití."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Koktejlová sklenice",
+        "description": "Na štíhlé stopce spočívá kalíšek ve tvaru obráceného kužele. Široký okraj přiblíží vůni k nosu a díky stopce se teplé prsty nedotýkají kalíšku.",
+        "usage": "Hodí se na vychlazené krátké drinky přecezené bez ledu. Sklenici předem vychlaďte a neplňte až po okraj.",
+        "caution": "Ze širokého mělkého kalíšku se nápoj snadno rozlije. Držte sklenici za stopku a nepřeplňujte ji."
+      },
+      "Lowball": {
+        "name": "Nízká sklenice typu rocks",
+        "description": "Nízké rovné stěny a těžké dno dávají sklenici nízko položené těžiště. Otvorem projde i velká kostka ledu.",
+        "usage": "Na nápoje připravované přímo na ledu a krátké drinky s výraznou chutí destilátu. Velká kostka pomáhá při pomalém pití kontrolovat ředění.",
+        "caution": "Před mačkáním ověřte, že je dno pevné a bez prasklin. Velkou kostku spusťte kleštěmi podél vnitřní stěny."
+      },
+      "Highball": {
+        "name": "Vysoká sklenice typu highball",
+        "description": "Vysoká sklenice s rovnými stěnami bývá užší než sklenice typu rocks. Pojme několik kostek ledu nad sebou.",
+        "usage": "Na dlouhé drinky s destilátem a sodovkou, tonikem či šťávou. Úzký otvor omezuje plochu tekutiny vystavenou vzduchu.",
+        "caution": "Nechte místo na sycenou složku a na závěr ji pomalu dolijte po vnitřní stěně."
+      },
+      "Shot": {
+        "name": "Panáková sklenka",
+        "description": "Malá sklenka se silným dnem a rovnými nebo mírně se rozšiřujícími stěnami.",
+        "usage": "Na malé vrstvené nápoje. Výšku každé vrstvy porovnejte s ostatními vrstvami a vzdáleností od okraje.",
+        "caution": "Pokud sklenka nemá ověřené rysky, použijte barovou odměrku. Při vrstvení držte hřbet lžičky těsně nad hladinou."
+      },
+      "Coupe": {
+        "name": "Sklenice typu coupe",
+        "description": "Na štíhlé stopce se do šířky otevírá mělký zaoblený kalíšek.",
+        "usage": "Na přecezené soury a pěnivé krátké drinky. Široká hladina nechá vyniknout vůni i vzhledu pěny.",
+        "caution": "Sklenici předem vychlaďte a nechte místo na pěnu. Držte ji za stopku, aby nápoj zůstal studený."
+      },
+      "Margarita": {
+        "name": "Sklenice na Margaritu",
+        "description": "Na stopce spočívá dvojitě zaoblený kalíšek se širokým okrajem a hlubokým středem.",
+        "usage": "Polovinu širokého okraje můžete obalit v soli. Do kalíšku se vejde i ledová tříšť mražené Margarity.",
+        "caution": "Navlhčete jen vnější stranu okraje. Část ponechte bez soli, aby se dalo vybrat, ze které strany se napít."
+      },
+      "Wine": {
+        "name": "Sklenice na víno",
+        "description": "Zaoblený kalich se u okraje zužuje a s patkou ho spojuje dlouhá stopka.",
+        "usage": "Na dlouhé vinné drinky a spritzy. Velký kalich nabízí dost místa pro led a ovoce.",
+        "caution": "Objem se měří až po okraj. Ponechte prostor pro zakroužení a přivonění. V tenkém skle nemačkejte suroviny silou."
+      },
+      "Champagne": {
+        "name": "Flétna na šampaňské",
+        "description": "Vysoký úzký kalich a dlouhá stopka dodávají sklence štíhlou siluetu.",
+        "usage": "Na nápoje dolévané šumivým vínem. V úzkém kalichu jsou dobře vidět stoupající bublinky a hladina se méně vlní.",
+        "caution": "Nejprve nalijte smíchaný základ. Šumivé víno jemně dolévejte po částech a pokaždé nechte pěnu klesnout."
+      },
+      "Hurricane": {
+        "name": "Sklenice typu hurricane",
+        "description": "Na krátké stopce stojí zaoblený kalich, který se uprostřed zužuje a k okraji opět rozšiřuje.",
+        "usage": "Na ovocné dlouhé drinky a koktejly s ledovou tříští. Rozšířený okraj unese velké ovocné ozdoby.",
+        "caution": "Zdroj uvádí v poli pro objem 150 ml, ale v popisu asi 20 US fl oz. Simulátor vychází z druhého odhadu. Před nalitím změřte objem vlastní sklenice."
+      },
+      "Nick and Nora": {
+        "name": "Sklenice Nick & Nora",
+        "description": "Hluboký mírně zaoblený kalíšek na štíhlé stopce se nahoře stáčí dovnitř. Okraj je užší než u sklenice typu coupe.",
+        "usage": "Na malé čiré nápoje podávané bez ledu. Užší okraj soustředí vůni a omezuje rozlití při přenášení.",
+        "caution": "Předem vychlaďte a na okraji nechte místo pro spirálku kůry. Objemné ozdoby zaberou místo v kalíšku."
+      },
+      "Fizzio": {
+        "name": "Sklenice Fizzio",
+        "description": "Na tenké stopce spočívá široký, plochý a mělký kalíšek s velkým průměrem okraje.",
+        "usage": "Na rozprostření rovnoměrné vrstvy jemné pěny nebo na lehkou ozdobu plovoucí na široké hladině.",
+        "caution": "Objem závisí na provedení. Počítejte s množstvím tekutiny, které zůstane po opadnutí pěny."
+      },
+      "Julep": {
+        "name": "Pohárek na julep",
+        "description": "Kovový pohárek se stěnami, které se k okraji mírně rozšiřují, a úzkým prstencem u dna. Kov rychle vede teplo.",
+        "usage": "Často se používá na nápoje s mátou a ledovou tříští. Studený kov se snadno orosí.",
+        "caution": "Držte pohárek za spodní část nebo okraj. Ledovou tříšť přidávejte po částech a mátu umístěte blízko nosu."
+      },
+      "Absinthe": {
+        "name": "Sklenice na absint",
+        "description": "Kalich se rozšiřuje nad baňkou nebo úzkou odměrnou částí těsně nad stopkou.",
+        "usage": "Spodní odměrná část usnadňuje odhad poměru destilátu a vody. Sledujte, jak se nápoj při ředění zakaluje.",
+        "caution": "Velikost odměrné části se liší. Její objem předem ověřte barovou odměrkou."
+      },
+      "Glass mug": {
+        "name": "Skleněný hrnek",
+        "description": "Průhledný silnostěnný hrnek s rovnými stěnami a uchem. Přes sklo jsou vidět suroviny i hladina.",
+        "usage": "Na dlouhé drinky, horké nápoje a větší porce ovocných nápojů. Ucho omezuje přenos tepla z dlaně.",
+        "caution": "U horkých nápojů ověřte tepelnou odolnost skla. Vyhněte se prudkým změnám teploty."
+      },
+      "Copper mug": {
+        "name": "Měděný hrnek",
+        "description": "Zaoblený kovový hrnek s uchem, často v měděném odstínu nebo s tepaným povrchem.",
+        "usage": "Klasická volba pro Moscow Mule. Okraj rychle chladne a do hrnku se vejde dost zázvorového piva i ledu.",
+        "caution": "Na kyselé nápoje použijte hrnek s vnitřní vrstvou vhodnou pro styk s kyselými potravinami. Je-li vrstva poškozená, hrnek vyměňte."
+      },
+      "Tiki": {
+        "name": "Hrnek tiki",
+        "description": "Často ze silné keramiky s reliéfním zdobením. Tvar vnitřku se liší.",
+        "usage": "Na tropické dlouhé drinky s ledovou tříští. Pevný okraj unese i několik ovocných ozdob.",
+        "caution": "Přes neprůhledné stěny není vidět hladina. Před volbou množství ledu změřte objem vodou."
+      },
+      "Coconut shell": {
+        "name": "Kokosová skořápka",
+        "description": "Přírodní skořápka s výraznou strukturou, nepravidelným vnitřkem a širokým otvorem.",
+        "usage": "Na dlouhé drinky s kokosem, rumem nebo tropickým ovocem.",
+        "caution": "Zkontrolujte vnitřek a stabilitu dna. Použijte čistou skořápku vhodnou pro styk s potravinami."
+      },
+      "Double Old Fashioned": {
+        "name": "Sklenice Double Old Fashioned",
+        "description": "Širší a hlubší než běžná nízká sklenice typu rocks, se stejně silným dnem a místem na velkou ledovou kouli.",
+        "usage": "Na nápoje podávané na ledu, do kterých patří více ledové tříště nebo několik dalších tekutých složek.",
+        "caution": "Větší sklenice poskytne víc místa. Zachovejte dávku destilátu předepsanou receptem."
+      },
+      "Martini": {
+        "name": "Sklenice na Martini",
+        "description": "Na štíhlou stopku navazuje široký kalíšek ve tvaru písmene V s rovnými, rozbíhajícími se stěnami.",
+        "usage": "Na čiré vychlazené krátké drinky přecezené bez ledu. Široký otvor nechá vyniknout citrusovým silicím na hladině.",
+        "caution": "Po nalití se nápoj rychle ohřívá. Vychlazenou sklenici vyjměte až po dokončení míchání."
+      },
+      "Collins": {
+        "name": "Sklenice Collins",
+        "description": "Vysoká štíhlá sklenice s rovnými stěnami, často vyšší než sklenice highball ze stejné řady.",
+        "usage": "Na dlouhé drinky s citrusy a sodovkou. Kostky ledu se dobře skládají na sebe a kolem zbývá místo pro sycenou složku.",
+        "caution": "Jedenkrát jemně nadzvedněte směs ode dna barovou lžičkou. Opakované prudké míchání uvolňuje bublinky."
+      },
+      "Punch bowl": {
+        "name": "Mísa na punč",
+        "description": "Velká oblá mísa s širokým otvorem a nízkou patkou. Velikost modelu je přizpůsobena tak, aby byl vidět okraj i hladina.",
+        "usage": "Na punč nebo nápoje připravované po více porcích. Nejdřív smíchejte základ a těsně před rozléváním do malých sklenic přidejte led a sycené složky.",
+        "caution": "Při přenášení podpírejte dno. Nechte místo na led a naběračku. Model znázorňuje servírovací mísu nevhodnou k přímému ohřevu."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Míchací sklenice",
+        "description": "Sklenice s těžkým dnem a výlevkou, která se obvykle používá s dlouhou barovou lžičkou.",
+        "usage": "Přísady odměřte před přidáním ledu. Míchejte podél vnitřní stěny a při přelévání zadržte led sítkem.",
+        "caution": "Samotná výlevka nápoj nepřecedí. Nenarážejte rukojetí lžičky do tenkého skla."
+      },
+      "Shaker": {
+        "name": "Bostonský šejkr",
+        "description": "Dva kovové díly s různými průměry okrajů do sebe těsně zapadnou.",
+        "usage": "Ověřte těsnost, pevně uchopte oba konce a protřepávejte tak, aby led putoval po celé délce šejkru tam a zpět.",
+        "caution": "V uzavřeném šejkru nikdy neprotřepávejte sycené přísady. Při cezení použijte samostatné sítko."
+      },
+      "Bar spoon": {
+        "name": "Barová lžička",
+        "description": "Malá lžička s dlouhou tenkou spirálovou rukojetí. Některé mají na opačném konci plochý kotouček.",
+        "usage": "Držte hřbet u stěny sklenice a rukojeť plynule protáčejte mezi prsty. Při vrstvení rozptylte proud po hřbetu lžičky.",
+        "caution": "Objem barových lžiček se liší. Před odměřováním malých dávek ho ověřte."
+      },
+      "Julep Strainer": {
+        "name": "Sítko Julep",
+        "description": "Mělká kovová miska s řadami otvorů a rukojetí, která přesahuje okraj sklenice.",
+        "usage": "Vložte ho šikmo do míchací sklenice. Přidržte na místě a nakloňte sklenici tak, aby nápoj protékal otvory.",
+        "caution": "Pokud sítko nesedí, může kolem okraje proklouznout led. Nejprve jej vyzkoušejte v prázdné sklenici."
+      },
+      "Hawthorne Strainer": {
+        "name": "Sítko Hawthorne",
+        "description": "Plochý kotouč se spirálovou pružinou vespod a výstupky opřenými o okraj nádoby.",
+        "usage": "Pružinu obraťte dovnitř šejkru a kotouč přidržte ukazováčkem. Proud upravujte změnou mezery mezi kotoučem a stěnou.",
+        "caution": "Nezajištěné sítko může vyklouznout i s ledem. Po použití sejměte pružinu a opláchněte zbytky dužiny."
+      },
+      "Mesh Strainer": {
+        "name": "Jemné sítko",
+        "description": "Ruční sítko z jemného kovového pletiva, obvykle zaoblené nebo kuželovité.",
+        "usage": "Přidržte nad sklenicí k podávání. Zachytí krystalky ledu, dužinu a kousky bylinek, které prošly prvním sítkem.",
+        "caution": "Když se sítko plní, zpomalte. Silným tlakem můžete protlačit jemné částice do nápoje."
+      },
+      "Atomizer": {
+        "name": "Rozprašovač",
+        "description": "Malá lahvička s pumpičkou a jemnou rozprašovací tryskou.",
+        "usage": "Na sklenici nebo hladinu rozprašte aromatickou surovinu vhodnou ke konzumaci. Dávku odhadněte zkušebním stříknutím do prázdné sklenice.",
+        "caution": "Používejte rozprašovač určený výhradně na potraviny a označte jeho obsah. Nemiřte na obličej ani do plamenů."
+      },
+      "Muddler": {
+        "name": "Mačkadlo",
+        "description": "Krátká pevná pomůcka s plochým nebo ozubeným koncem.",
+        "usage": "Uchopte spodní polovinu rukojeti a jemně přitlačujte v pevné nádobě. Na bylinky použijte plochý konec, u ovoce lehce pootočte.",
+        "caution": "Mátě stačí lehké stlačení. Ostré zuby mohou poškodit tenké sklo nebo z bílé části citrusové kůry uvolnit hořkost."
+      },
+      "Jigger": {
+        "name": "Dvojitá barová odměrka",
+        "description": "Dvě různě velké kuželové odměrky spojené dny, často s ryskami uvnitř.",
+        "usage": "Držte odměrku v zúžení a nenaklánějte ji. Hladinu odečítejte v úrovni očí a u rysky zpomalte. Před dalším měřením obsah zcela vylijte.",
+        "caution": "Ověřte jednotky a rysky. Plný objem se může lišit podle výrobce."
+      },
+      "Zester": {
+        "name": "Struhadlo na citrusovou kůru",
+        "description": "Úzká kovová strouhací plocha s malými ostře ohraničenými otvory a dlouhou rukojetí.",
+        "usage": "Omytým citrusem lehce přejíždějte po struhadle a strouhejte jemné proužky barevné části kůry.",
+        "caution": "Než se dostanete k bílé části, posuňte ovoce na jiné místo. Jemně čistěte kartáčkem ve směru ostří."
+      },
+      "Channel knife": {
+        "name": "Drážkovací nůž",
+        "description": "Pomůcka s krátkou rukojetí a malým zahnutým ostřím ve tvaru žlábku.",
+        "usage": "Plynulým tahem po citrusu odkrojte dlouhý úzký proužek. Kolem tyčinky z něj vytvarujte ozdobnou spirálku.",
+        "caution": "Kůru předem osušte a řežte směrem od prstů. Příliš hluboký řez nabere bílou část."
+      },
+      "Y Peeler": {
+        "name": "Škrabka ve tvaru Y",
+        "description": "Vodorovná výkyvná čepel je zasazena v rámu tvaru Y.",
+        "usage": "Omyté ovoce pevně držte a seřízněte široký tenký proužek. Ohněte jej barevnou stranou ke sklenici, aby se uvolnily silice.",
+        "caution": "Loupejte směrem od prstů. Příliš silná bílá vrstva ztěžuje ohýbání."
+      },
+      "Bar knife": {
+        "name": "Barový nůž",
+        "description": "Nůž s krátkou čepelí ke krájení ovoce a zarovnání kůry.",
+        "usage": "Ovoce přidržte na neklouzavém prkénku. Nakrájejte stejnoměrné plátky a do každého udělejte zářez pro nasazení na okraj sklenice.",
+        "caution": "Při řezání nechte ozdobu na prkénku. Neupravujte ji v dlani ani přímo na okraji sklenice."
+      },
+      "Ice carving knife": {
+        "name": "Nůž na tvarování ledu",
+        "description": "Čepel se silným hřbetem na zarovnávání hran velkých bloků ledu.",
+        "usage": "Používejte vyhrazenou neklouzavou pracovní plochu a ochranné pomůcky. Doma cvičte s ledem z formiček.",
+        "caution": "Nikdy nedržte led v ruce při řezání směrem k dlani. Simulátor nástroj pouze ukazuje pro seznámení."
+      },
+      "Ice chipper": {
+        "name": "Štípač ledu",
+        "description": "Řada krátkých kovových zubů v pevné rukojeti.",
+        "usage": "Slouží ke štípání velkých kusů ledu na vyhrazené pracovní ploše. Pro začátek můžete použít hotovou ledovou tříšť.",
+        "caution": "Chraňte se před odletujícími úlomky. Led nikdy nerozbíjejte ve sklenici."
+      },
+      "Ice pick": {
+        "name": "Bodec na led",
+        "description": "Jediný štíhlý kovový hrot s masivní rukojetí.",
+        "usage": "Slouží k profesionálnímu tvarování ledu. Při cvičení vyberte požadovaný tvar ledu a zkontrolujte, že projde otvorem sklenice.",
+        "caution": "Před uložením nasaďte ochranný kryt. Led nepřidržujte holýma rukama."
+      },
+      "Cocktail smoker": {
+        "name": "Vykuřovací pistole na koktejly",
+        "description": "Samostatné zařízení na tvorbu kouře s krytem, které zanechá ve sklenici kouřové aroma.",
+        "usage": "Použijte pouze tehdy, když recept žádá kouřové aroma. Simulátor uvádí tuto přípravu v textovém postupu.",
+        "caution": "Pracujte ve vhodném prostředí podle pokynů výrobce. Uchovávejte alkohol mimo dosah otevřeného ohně."
+      },
+      "Juicer": {
+        "name": "Lis na citrusy",
+        "description": "Kloubový lis se zaoblenou hlavicí a děrovanou miskou.",
+        "usage": "Vložte polovinu citrusu podle návodu k lisu. Rovnoměrně stlačujte, pak přeceďte semínka a větší kousky dužiny.",
+        "caution": "Netlačte příliš na bílou část kůry. Po každém použití odstraňte zbytky dužiny."
+      },
+      "Straight tongs": {
+        "name": "Pinzeta na ozdoby",
+        "description": "Dlouhá štíhlá ramena pro přesnou manipulaci s malými ozdobami.",
+        "usage": "Čistými hroty uchopte spodní konec spirálky kůry nebo jedlého okvětního lístku a umístěte ozdobu na okraj sklenice.",
+        "caution": "Nesvírejte střed křehkého lístku. Pinzetu uchovávejte odděleně od kleští na led."
+      },
+      "Ice tongs": {
+        "name": "Kleště na led",
+        "description": "Pružné kovové kleště se zahnutými nebo vroubkovanými konci.",
+        "usage": "Pevně uchopte jeden kus ledu. Než ho pustíte, spusťte ho těsně ke dnu sklenice nebo k hladině, aby tekutina nevystříkla.",
+        "caution": "Po použití odložte kleště na čistý tác. Rukojeti nenechávejte v ledu určeném do nápojů."
+      },
+      "Cobbler shaker": {
+        "name": "Třídílný šejkr",
+        "description": "Skládá se z kovové nádoby, víka s otvory na cezení a malé krytky.",
+        "usage": "Nasaďte víko a pak krytku. Po protřepání sejměte krytku a při nalévání přidržujte víko.",
+        "caution": "Před otevřením šejkr postavte svisle. Nápoje s větším množstvím dužiny mohou otvory ucpat."
+      },
+      "French shaker": {
+        "name": "Francouzský šejkr",
+        "description": "Kovová nádoba s klenutým víkem, obvykle bez vestavěného sítka.",
+        "usage": "Nasaďte víko a ověřte těsnost. Pevně držte oba konce a protřepejte. Otevřete a přeceďte přes sítko Hawthorne.",
+        "caution": "Při otevírání namiřte šejkr mimo ostatní. Nikdy v něm neprotřepávejte sycené nápoje."
+      },
+      "Ice scoop": {
+        "name": "Lopatka na led",
+        "description": "Hluboká široká lopatka s krátkou rukojetí pro nabírání ledu ze zásobníku.",
+        "usage": "Vyhrazenou lopatkou nabírejte led po dávkách a opatrně ho spouštějte do nádoby.",
+        "caution": "Nikdy nenabírejte led sklenicí. Lopatku ukládejte na čisté místo mimo zásobník s ledem."
+      },
+      "Blender": {
+        "name": "Mixér",
+        "description": "Nádoba s ryskami a víkem, noži u dna a motorovým pohonem.",
+        "usage": "Tekutiny, měkké přísady a led vložte podle pokynů výrobce. Zajistěte víko, krátce mixujte a zkontrolujte velikost ledových krystalků.",
+        "caution": "Ověřte, že mixér smí drtit led. Před čištěním ho odpojte ze zásuvky. Nikdy nevkládejte do běžícího mixéru žádné náčiní."
+      },
+      "Cocktail pick": {
+        "name": "Koktejlové napichovátko",
+        "description": "Tenká jehla vhodná pro styk s potravinami, často s malým úchytem na jednom konci.",
+        "usage": "Napíchněte třešně nebo olivy a napichovátko položte přes okraj sklenice, aby se dalo snadno vyjmout.",
+        "caution": "Hrot směrujte mimo místo, odkud se pije. Krátké napichovátko nesmí zapadnout do neprůhledného nápoje."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Protřepání",
+        "description": "Šejkrem rázně pohybujte tam a zpět, aby se nápoj promíchal a provzdušnil."
+      },
+      "Stir": {
+        "name": "Míchání",
+        "description": "Veďte led a tekutinu plynulým krouživým pohybem podél vnitřní stěny sklenice."
+      },
+      "Build": {
+        "name": "Příprava přímo ve sklenici",
+        "description": "Přidávejte suroviny v určeném pořadí přímo do sklenice k podávání."
+      },
+      "Blend": {
+        "name": "Mixování",
+        "description": "V mixéru spojte led a suroviny do hladké směsi."
+      },
+      "Muddle": {
+        "name": "Mačkání",
+        "description": "Přitlačte ovoce nebo bylinky, aby se uvolnila šťáva a vůně."
+      },
+      "Layer": {
+        "name": "Vrstvení",
+        "description": "Tekutiny pomalu lijte po hřbetu lžičky v pořadí jednotlivých vrstev."
+      }
+    }
+  }
+}

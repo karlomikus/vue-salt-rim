@@ -29,9 +29,9 @@
                     <tbody>
                         <tr v-for="utensil in utensils" :key="utensil.id">
                             <td>
-                                <a href="#" @click.prevent="openDialog($t('utensils.edit'), utensil)">{{ utensil.name }}</a>
+                                <a href="#" @click.prevent="openDialog($t('utensils.edit'), utensil)">{{ localName(utensil) }}</a>
                                 <br />
-                                <small>{{ overflowText(utensil.description, 100) }}</small>
+                                <small>{{ overflowText(localText(utensil,"description"),100) }}</small>
                             </td>
                             <td style="text-align: right">
                                 <a class="list-group__action" href="#" @click.prevent="deleteUtensil(utensil)">{{ $t("remove") }}</a>
@@ -45,6 +45,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText}=useBarLanguage();
 import { ref } from "vue";
 import { useI18n } from "vue-i18n";
 import BarAssistantClient from "@/api/BarAssistantClient";

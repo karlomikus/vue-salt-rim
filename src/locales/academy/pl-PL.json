@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Budowa koktajlu",
+      "intro": "Zacznij od bazy przepisu. Ustal, co nadaje napojowi pełnię, co kształtuje jego słodycz, kwasowość i aromat oraz jak lód i dekoracja wpływają na pierwszy łyk.",
+      "goal": "Nauczysz się samodzielnie czytać przepis i wybierzesz koktajl do ćwiczeń.",
+      "lessons": [
+        {
+          "title": "Jak czytać przepis na gin z tonikiem",
+          "text": "Koktajl powstaje z połączenia co najmniej dwóch składników określoną metodą. W ginie z tonikiem gin wnosi aromat jałowca i innych roślin. Tonik dodaje słodyczy, goryczy, bąbelków i objętości. Lód chłodzi napój i stopniowo się w nim rozpuszcza. Te zależności dotyczą też napojów bezalkoholowych.",
+          "practice": "Otwórz przepis Gin & Tonic i zasłoń instrukcje. Wskaż źródło bąbelków. Co jeszcze zmienia się w miarę topnienia lodu?",
+          "question": "Przy której czynności ulotni się najwięcej gazu?",
+          "options": [
+            "Chłodzenie szkła do podania",
+            "Szybkie przelewanie toniku tam i z powrotem",
+            "Przygotowanie miarki z wyprzedzeniem"
+          ]
+        },
+        {
+          "title": "Jak dzielimy koktajle",
+          "text": "Długie koktajle często zawierają dużo soku lub gazowanego dodatku i pije się je powoli. Krótkie mają mniejszą objętość i często trafiają do schłodzonego szkła. Koktajl typu sour łączy bazę, kwaśny składnik i coś słodkiego. Highball to baza z większą porcją napoju gazowanego. Jeden koktajl może należeć do kilku grup.",
+          "practice": "Porównaj Screwdriver i Daiquiri. Pogrupuj je najpierw według objętości porcji, a potem według relacji słodyczy i kwasowości. Czy oba podziały się pokrywają?",
+          "question": "Co nadaje Daiquiri większość kwasowości?",
+          "options": [
+            "Rum",
+            "Syrop",
+            "Sok z limonki"
+          ]
+        },
+        {
+          "title": "Baza, dodatki i dekoracja",
+          "text": "Baza zwykle nadaje napojowi pełnię i charakter. Likiery, soki i bittery pozwalają regulować słodycz, kwasowość, gorycz i aromat. Dekoracja też wpływa na smak. Olejki cytrusowe pozostają na powierzchni, a gałązka mięty pachnie tuż przy nosie. Przed zamianą składnika ustal, jaką pełni funkcję.",
+          "practice": "Porównaj Negroni i Old Fashioned. Zanotuj ilość Campari i bitterów. Który z tych składników wyraźnie wpływa też na pełnię napoju?",
+          "question": "Który element dekoracji bezpośrednio wpływa na zapach?",
+          "options": [
+            "Olejki cytrusowe i świeże zioła",
+            "Długość metalowej szpilki",
+            "Krój pisma na etykiecie"
+          ]
+        },
+        {
+          "title": "Klasyka i warianty",
+          "text": "Przepis może się różnić w zależności od epoki, baru i barmana. Na stronie szczegółów znajdziesz składniki, instrukcje i źródło zapisane w tym barze. Klasyka jest wspólnym punktem wyjścia. Każdemu wariantowi nadaj osobną nazwę i zapisz zmiany wraz z uzasadnieniem.",
+          "practice": "Otwórz Negroni w laboratorium. Przypnij oryginał do porównania i zastąp gin whisky. Otwórz Boulevardier i porównaj proporcje oraz metody.",
+          "question": "Który zapis pomoże odtworzyć wariant?",
+          "options": [
+            "Uwaga, że napój smakował dobrze",
+            "Oryginalny przepis, faktyczne ilości i przyczyny zmian",
+            "Sam kolor szkła"
+          ]
+        },
+        {
+          "title": "Przygotowanie do podania",
+          "text": "Najpierw przeczytaj cały przepis. Zwróć uwagę na czasochłonne czynności, dekoracje i składniki opcjonalne. Oczyść stanowisko, przygotuj szkło i przybory, sprawdź składniki. Potem schłodź szkło, odmierz składniki i dodaj lód zgodnie z instrukcją. Po dodaniu lodu pracuj bez przerw. Przed podaniem sprawdź poziom płynu, kształt lodu i dekorację.",
+          "practice": "Wybierz przepis dla początkujących. Najpierw wykonaj kolejne kroki z instrukcją, a potem powtórz ćwiczenie samodzielnie, ukrywając ją. Porównaj ilości każdego składnika.",
+          "question": "Co warto zrobić przed dodaniem lodu?",
+          "options": [
+            "Przerwać nalewanie, żeby poszukać wyciskarki",
+            "Zostawić lód w ciepłej szklance",
+            "Przygotować sok i dekoracje"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Sześć alkoholi bazowych",
+      "intro": "Dwa alkohole z tej samej rodziny mogą smakować zupełnie inaczej. Porównaj je w przepisie i powiąż aromaty z surowcami oraz sposobem produkcji.",
+      "goal": "Rozpoznasz role sześciu alkoholi bazowych i zaplanujesz próbę porównawczą z zamiennikiem.",
+      "lessons": [
+        {
+          "title": "Gin i jałowiec",
+          "text": "Jałowiec nadaje ginowi charakterystyczny aromat. Inne składniki roślinne, takie jak skórki cytrusów i nasiona kolendry, tworzą różne proporcje nut cytrusowych, korzennych i ziołowych. W wytrawnym Martini łatwo wyczuć nawet niewielką zmianę ilości wermutu lub aromatu skórki.",
+          "practice": "W Martini zachowaj tę samą ilość wermutu i wody z lodu. Porównaj równe porcje dwóch stylów ginu. Najpierw sprawdź ich moc, a następnie przeczytaj opisy składników.",
+          "question": "Jakiego aromatu szukasz w ginie w pierwszej kolejności?",
+          "options": [
+            "Jałowca",
+            "Karmelu",
+            "Kokosa"
+          ]
+        },
+        {
+          "title": "Wódka jako subtelna baza",
+          "text": "Wódkę można destylować ze sfermentowanych zbóż, ziemniaków lub innych surowców. Intensywna destylacja daje wielu wódkom delikatny aromat, choć surowiec i sposób obróbki nadal wpływają na teksturę. W koktajlu Screwdriver wyraźnie czuć świeżość soku pomarańczowego oraz równowagę jego słodyczy i kwasowości.",
+          "practice": "Zestaw Screwdriver i Cosmopolitan. Które składniki nadają drugiemu koktajlowi owocowy aromat i kwasowość?",
+          "question": "Co sprawdzić przed zmianą wódki na smakową?",
+          "options": [
+            "Wysokość butelki",
+            "Dodane aromaty, cukier i zawartość alkoholu",
+            "Kolor etykiety"
+          ]
+        },
+        {
+          "title": "Rum i trzcina cukrowa",
+          "text": "Rum powstaje ze sfermentowanych produktów z trzciny cukrowej, w tym świeżego soku i melasy. Fermentacja, destylacja i dojrzewanie kształtują nuty owocowe, ziołowe, korzenne i dębowe. Sam kolor niewiele mówi o wieku i słodyczy. Daiquiri często łączy biały rum z limonką. W Mai-Tai wypróbujesz mieszankę rumów.",
+          "practice": "Przeczytaj opisy obu rumów w Mai-Tai. Utrzymaj stałą ilość czystego alkoholu i soku. Jakie aromaty mogą zniknąć, jeśli użyjesz tylko jednego rumu?",
+          "question": "Czy sam kolor wskazuje czas dojrzewania rumu?",
+          "options": [
+            "Tak, zawsze",
+            "Ciemniejszy rum zawsze jest starszy",
+            "Nie, sprawdź informacje producenta"
+          ]
+        },
+        {
+          "title": "Tequila w koktajlu Paloma",
+          "text": "Tequila powstaje z niebieskiej agawy w określonych regionach Meksyku. Producenci przetwarzają serca agawy, fermentują cukry i destylują uzyskany płyn. Tequila blanco często ma nuty roślinne, pieprzne i gotowanej agawy. Dojrzewanie w beczce może dodać wanilię i dąb. Po zmianie stylu oceń ponownie cytrusy i słodycz.",
+          "practice": "Porównaj Margaritę i Palomę. Obie zawierają tequilę. Ustal, co w każdej z nich wnosi słodycz, a co zwiększa objętość.",
+          "question": "Z jakiej rośliny produkuje się tequilę?",
+          "options": [
+            "Niebieskiej agawy",
+            "Jałowca",
+            "Trzciny cukrowej"
+          ]
+        },
+        {
+          "title": "Whisky, zboże i dąb",
+          "text": "Przy produkcji whisky skrobia zbożowa zmienia się w cukry. Potem następują fermentacja, destylacja i dojrzewanie w drewnie. Żytnia whiskey bywa korzenna i wytrawna. Bourbon często pachnie wanilią i karmelem. Niektóre szkockie whisky wyróżnia dym torfowy. Na efekt wpływają też producent i beczka.",
+          "practice": "Jako punkt odniesienia wybierz Manhattan lub Old Fashioned. Zmień tylko whisky. Zapisz spodziewane nuty zboża, dębu i przypraw, a potem sprawdź, których nie ujęto w szacunku.",
+          "question": "Jak najlepiej uchwycić różnicę między dwiema whisky?",
+          "options": [
+            "Zmień jednocześnie bittery, cukier i lód",
+            "Zachowaj te same pozostałe składniki i metodę",
+            "Zachowaj tylko podkładkę, zmień wszystko inne"
+          ]
+        },
+        {
+          "title": "Brandy i koniak",
+          "text": "Brandy to destylat z wina lub innych przefermentowanych owoców. Koniak jest brandy z winogron wytwarzaną w określonym regionie według ustalonych zasad. Owoce, destylacja i dojrzewanie mogą wnieść nuty suszonych owoców, kwiatów, orzechów i drewna. Sidecar łączy koniak, likier pomarańczowy i sok z cytryny.",
+          "practice": "Otwórz opisy wszystkich trzech składników koktajlu Sidecar. Zmniejsz ilość likieru pomarańczowego o jedną czwartą. Przewidź, co stanie się ze słodyczą i ilością czystego alkoholu.",
+          "question": "Co może się zmienić jednocześnie po zmniejszeniu ilości likieru pomarańczowego?",
+          "options": [
+            "Tylko kolor",
+            "Tylko kwasowość",
+            "Słodycz, aromat pomarańczy i ilość czystego alkoholu"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Dodatki i smak",
+      "intro": "Jeden dodatek może wpłynąć na kilka cech naraz. Zanim go zastąpisz lub zmniejszysz jego ilość, ustal, co wnosi do napoju.",
+      "goal": "Wyjaśnisz rolę likierów, bitterów, soków, syropów, ziół, napojów gazowanych i składników wspomagających tworzenie emulsji.",
+      "lessons": [
+        {
+          "title": "Alkohol w likierach",
+          "text": "Likiery wnoszą alkohol, słodycz i aromat. Likiery pomarańczowe, kawowe, orzechowe i ziołowe znacznie różnią się zawartością cukru i mocą. Syrop może częściowo uzupełnić słodycz, ale zmieni też zawartość alkoholu, aromat i pełnię napoju.",
+          "practice": "Przypnij Sidecar jako punkt odniesienia. Zamień likier pomarańczowy na taką samą objętość syropu. Bez degustacji porównaj liczby i wypisz smaki oraz aromaty, które mogą zniknąć.",
+          "question": "Czy do wyboru zamiennika likieru wystarczy zawartość cukru?",
+          "options": [
+            "Sprawdź też moc i aromat",
+            "Tak, cukier wystarczy",
+            "Liczy się tylko kolor"
+          ]
+        },
+        {
+          "title": "Bittery i skoncentrowane smaki",
+          "text": "Bittery często czerpią smak z ziół, kory, korzeni lub przypraw. Już mała dawka może być wyraźna. Objętość jednego chlustu zależy od otworu butelki i ruchu ręki. Aplikacja ją szacuje. Aby powtórzyć dawkę, użyj tej samej butelki, kąta i ruchu. Niektóre bittery zawierają alkohol. Przy wymaganiu całkowitego braku alkoholu sprawdź etykietę.",
+          "practice": "Przeczytaj opisy obu bitterów w Old Fashioned. Przed odmierzeniem małej dawki zapisz jednostkę i rodzaj dozownika.",
+          "question": "Jak powtórzyć dawkę bitteru?",
+          "options": [
+            "Zmień butelkę na taką z większym otworem",
+            "Zachowaj ten sam dozownik i ruch oraz policz chlusty",
+            "Oceń wyłącznie po kolorze"
+          ]
+        },
+        {
+          "title": "Kwasowość, cukier i miąższ w świeżym soku",
+          "text": "Soki z cytryny, limonki i pomarańczy wnoszą aromat cytrusów. Kwasowość i ilość rozpuszczonych cukrów zależą od odmiany, dojrzałości i partii. Odfiltrowanie miąższu zmienia teksturę. Umyj całe owoce przed krojeniem, aby brud ze skórki nie dostał się na nóż ani do soku.",
+          "practice": "Porównaj Daiquiri i Whiskey Sour. Przewidź skutek zamiany soku z limonki na cytrynowy. Osobno zapisz przewidywania i wyniki pomiarów.",
+          "question": "Dlaczego równe objętości dwóch soków mogą wymagać różnych korekt?",
+          "options": [
+            "Szklanki są różnych marek",
+            "Płyny muszą mieć tę samą masę",
+            "Mogą różnić się kwasowością, zawartością cukru i aromatem"
+          ]
+        },
+        {
+          "title": "Stężenie i ilość syropu",
+          "text": "Syrop cukrowy równomiernie rozprowadza słodycz. Zaznacz, czy proporcje cukru i wody dotyczą masy, czy objętości. Przy równych masach cukier stanowi około połowy masy syropu. Przy dwukrotnie większej masie cukru niż wody to około dwie trzecie. Gęstości syropów się różnią, więc sam procent masowy nie określa liczby gramów cukru w mililitrze.",
+          "practice": "Oblicz procent masowy cukru dla 100 g cukru i 100 g wody, a potem dla 100 g cukru i 50 g wody. Porównaj równe objętości obu syropów w laboratorium.",
+          "question": "Jaki procent masy mieszaniny 100 g cukru i 50 g wody stanowi cukier przy braku strat?",
+          "options": [
+            "67%",
+            "50%",
+            "33%"
+          ]
+        },
+        {
+          "title": "Rozdrabnianie ziół i przypraw",
+          "text": "Mięta łatwo uwalnia aromat. Lekkie klaśnięcie z liśćmi między dłońmi, łagodny nacisk i długie rozcieranie dają różną intensywność trawiastych nut i różne ilości drobin liści. Krojenie, mielenie i maceracja zmieniają tempo oddawania smaku przez imbir, cynamon i anyż gwiazdkowaty. Dopasuj metodę do składnika i przepisu.",
+          "practice": "Porównaj Mojito z Caipirinhą. Jak w pierwszym przepisie chroni się liście, a jak w drugim traktuje limonkę?",
+          "question": "Jak ograniczyć drobiny mięty w napoju?",
+          "options": [
+            "Ugniatać liście aż do uzyskania pasty",
+            "Lekko klasnąć z liśćmi w dłoniach lub potraktować je delikatnie zgodnie z przepisem",
+            "Wielokrotnie rozcierać liście"
+          ]
+        },
+        {
+          "title": "Kiedy dodać bąbelki",
+          "text": "Woda sodowa dodaje bąbelków i rozcieńcza napój. Tonik często wnosi też słodycz i gorycz, a napój imbirowy dodaje pikantności. Chłodzenie i delikatne nalewanie pomagają zatrzymać dwutlenek węgla. Gdy przepis wymaga wstrząsania, zakończ je i otwórz shaker przed dodaniem gazowanego składnika.",
+          "practice": "Otwórz French 75. Prześledź drogę szampana z butelki do kieliszka i sprawdź, czy omija zamknięty shaker.",
+          "question": "Kiedy dodać musujący składnik w tym koktajlu?",
+          "options": [
+            "Wlej go do shakera, zamknij i wstrząśnij",
+            "Wstrząśnij nim energicznie z całą resztą",
+            "Otwórz shaker, odcedź i dopełnij zgodnie z przepisem"
+          ]
+        },
+        {
+          "title": "Nabiał, białko jaja i roślinna piana",
+          "text": "Śmietanka nadaje pełnię. Duże cząsteczki w białku jaja i wodzie po ciecierzycy pomagają stabilizować pianę. Produkty różnią się zawartością cukru i tłuszczu oraz zdolnością tworzenia emulsji. Zapytaj wcześniej o alergie. W przepisach bez obróbki cieplnej używaj odpowiednich pasteryzowanych produktów jajecznych.",
+          "practice": "Otwórz Ramos Fizz. Określ wpływ śmietanki, białka jaja i wody sodowej na teksturę. Porównaj pianę przed wstrząsaniem bez lodu i po nim.",
+          "question": "Czy wysokość piany w symulatorze wskazuje na bezpieczeństwo prawdziwego napoju?",
+          "options": [
+            "Nie, nadal trzeba sprawdzić składniki i higienę",
+            "Tak, więcej piany oznacza bezpieczniejszy napój",
+            "Wystarczy dodać alkohol"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Szkło i przybory",
+      "intro": "Wybierz szkło stosownie do sposobu podania, a przybory do konsystencji składników. Obracaj modele w przewodniku i obejrzyj wewnętrzne ścianki, krawędzie, otwory sitek i uchwyty.",
+      "goal": "Na podstawie przepisu dobierzesz naczynia i sitka oraz zaplanujesz czyszczenie.",
+      "lessons": [
+        {
+          "title": "Wybór szkła do podania",
+          "text": "Nóżka pozwala trzymać kieliszek bez dotykania czaszy. W takim szkle często podaje się krótkie koktajle odcedzone z lodu tuż przed podaniem. Niska, szeroka szklanka mieści dużą kostkę. Szklanki highball i Collins dają miejsce na lód i więcej płynu. Pojemność szkła o tej samej nazwie bywa różna.",
+          "practice": "Porównaj szkło do Martini i Old Fashioned. Oszacuj miejsce potrzebne na płyn oraz lód, a następnie sprawdź przewodnik po szkle.",
+          "question": "Co najpierw sprawdzisz przy krótkim koktajlu z dużą kulą lodu?",
+          "options": [
+            "Długość nóżki",
+            "Wewnętrzną średnicę otworu i miejsce na płyn",
+            "Czy masz szpilkę koktajlową"
+          ]
+        },
+        {
+          "title": "Miejsce na lód, bąbelki i dekorację",
+          "text": "Płyn, lód, miąższ i piana zajmują miejsce. Zostaw odstęp od brzegu, aby łatwo przenieść szkło i pić. Do kwaśnych napojów wybierz kubek miedziany z odpowiednią powłoką wewnętrzną dopuszczoną do kontaktu z żywnością. Nie używaj pękniętego ani wyszczerbionego szkła.",
+          "practice": "Wybierz miedziany kubek w wirtualnym barze. Dodaj lód przed odmierzeniem płynu. Sprawdź wolne miejsce, zmień naczynie na mniejsze i obserwuj ostrzeżenie o pojemności.",
+          "question": "Co sprawdzić przed podaniem soku z limonki w miedzianym kubku?",
+          "options": [
+            "Odpowiednią powłokę wewnętrzną wszędzie tam, gdzie napój styka się z kubkiem",
+            "Połysk zewnętrznej powierzchni",
+            "Długość uchwytu"
+          ]
+        },
+        {
+          "title": "Shakery i szklanice barmańskie",
+          "text": "Dwie części shakera bostońskiego zamyka się pod lekkim kątem. Do przelewania trzeba osobnego sitka. Trzyczęściowy shaker ma wbudowane sitko i małą nakrętkę. Francuski składa się z metalowego kubka i wypukłej pokrywy. Szklanica barmańska pozostaje otwarta. Szeroki otwór daje miejsce na obrót łyżki, a dzióbek ułatwia nalewanie.",
+          "practice": "Obróć w przewodniku wszystkie trzy shakery. Znajdź model z wbudowanym sitkiem, a następnie dobierz przybory do mieszania klarownych składników.",
+          "question": "Co zwykle zatrzymuje lód podczas nalewania z shakera bostońskiego?",
+          "options": [
+            "Wyciskarka do cytrusów",
+            "Szufelka do lodu",
+            "Sitko"
+          ]
+        },
+        {
+          "title": "Sitka i narzędzia ręczne",
+          "text": "Sprężyna sitka Hawthorne dopasowuje się do otworu shakera i zatrzymuje duże kawałki lodu. Sitko Julep w kształcie łyżki często towarzyszy szklanicy barmańskiej. Drobne sitko wyłapuje mniejsze odłamki lodu i miąższ. Tłuczek służy do ugniatania, łyżka barmańska do mieszania, a miarka do odmierzania.",
+          "practice": "Otwórz pokaz podwójnego cedzenia przy Blackberry Whiskey Smash. Wybierz główne sitko, a potem sprawdź, gdzie umieścić drobne sitko.",
+          "question": "Jak zatrzymać miąższ, który przeszedł przez pierwsze sitko?",
+          "options": [
+            "Umieść drobne sitko pod strumieniem płynu",
+            "Wstrząśnij szybciej i przelej bezpośrednio",
+            "Dodaj kolejną kostkę lodu"
+          ]
+        },
+        {
+          "title": "Mycie i przechowywanie przyborów",
+          "text": "Umyj ręce i blat przed rozpoczęciem pracy. Do lodu przeznaczonego do napojów używaj osobnej szufelki. Przed następnym napojem usuń z przyborów resztki jaj, mleka i orzechów. Rozłóż i umyj sitka, uszczelki i łączenia według instrukcji producenta. Dokładnie wypłucz, zostaw do wyschnięcia i dopiero wtedy schowaj. Odłącz blender od prądu przed czyszczeniem.",
+          "practice": "Wybierz przepis z białkiem jaja. Wymień wszystkie przybory, które mają z nim kontakt, i ustal kolejność ich mycia. Uwzględnij sprężynę sitka.",
+          "question": "Gdzie najłatwiej przeoczyć resztki po poprzednim napoju?",
+          "options": [
+            "We wzorze na podkładce",
+            "Na łączeniach sitka i zwojach sprężyny",
+            "Na włączniku oświetlenia baru"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Odmierzanie i przeliczanie przepisu",
+      "intro": "Rozróżnij ilości, jednostki, składniki opcjonalne i metodę. Najpierw odczytaj oryginalne jednostki i przed ich zmianą sprawdź przyjęty przelicznik.",
+      "goal": "Nauczysz się dokładnie odmierzać, porównasz dwie proporcje i wyjaśnisz wpływ objętości na stężenie alkoholu.",
+      "lessons": [
+        {
+          "title": "Mililitry, centylitry i uncje płynu",
+          "text": "Jeden centylitr (1 cl) to 10 ml. Bar Assistant stosuje popularny przelicznik barmański 1 oz na 30 ml, więc 1½ oz odpowiada tu 45 ml. Jeśli miarka podaje dokładną pojemność, przy prawdziwym nalewaniu kieruj się podziałką. Uncja płynu mierzy objętość, a uncja wagowa masę.",
+          "practice": "Na stronie przepisu przełączaj ml, cl i oz. Śledź jeden składnik, wróć do oryginalnej jednostki i sprawdź, czy zapisana ilość pozostała taka sama.",
+          "question": "Ile wynosi 1,5 oz według tego przelicznika?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Części i małe miary",
+          "text": "Część określa proporcję. Przed nalewaniem ustal, ile wynosi jedna część. W przepisie 2:1:1 są cztery części, więc na 100 ml napoju odmierzysz 50 ml, 25 ml i 25 ml. Objętość chlustu, kropli i łyżki barmańskiej zależy od przyboru. Listki, plastry i całe sztuki nie mają stałego przelicznika na ml.",
+          "practice": "Przypnij przepis do porównania i zmień wielkość porcji. Sprawdź proporcje w laboratorium. Kliknij ołówek obok niestandardowej jednostki i wpisz objętość zmierzoną dla tej próby.",
+          "question": "Ile pierwszego składnika potrzeba na 80 ml napoju w proporcji 2:1:1?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Obie strony miarki barmańskiej",
+          "text": "Podwójna miarka ma dwie różne pojemności i może mieć wewnętrzne oznaczenia mniejszych objętości. Trzymaj ją poziomo. Gdy płyn zbliży się do kreski, dolewaj małymi porcjami. Opróżnij miarkę przed następnym składnikiem. Większe ilości odmierzaj w kilku porcjach lub użyj większej miarki.",
+          "practice": "Uruchom ćwiczenie Margarita. Przeciągnij butelkę nad miarkę i nalej około połowy docelowej ilości. Puść, a potem kilkoma krótkimi naciśnięciami dolej resztę.",
+          "question": "Jak lepiej kontrolować ostatnią część nalewania?",
+          "options": [
+            "Najpierw puść, a potem dolewaj po trochu",
+            "Unieś szyjkę butelki wyżej",
+            "Przechyl miarkę"
+          ]
+        },
+        {
+          "title": "Przeliczanie na większą partię",
+          "text": "Podziel docelową liczbę porcji przez pierwotną, aby wyznaczyć mnożnik. Pomnóż przez niego objętości płynów i sprawdź, czy całość się zmieści. Zaplanuj lód, dekoracje i gazowane dodatki na moment podania. Nawet jeśli w mieszance jest już woda, mieszanie lub wstrząsanie z lodem doda jej więcej.",
+          "practice": "Przelicz Negroni na trzy porcje. Sprawdź miejsce w oryginalnym szkle i w wazie do ponczu. Wróć do jednej porcji i potwierdź, że trzy główne składniki zachowały proporcje.",
+          "question": "Co pozostaje stałe po proporcjonalnym zwiększeniu objętości wszystkich płynów i zachowaniu stopnia rozcieńczenia?",
+          "options": [
+            "Łączna objętość",
+            "Szacowana zawartość alkoholu w procentach",
+            "Łączna ilość czystego alkoholu"
+          ]
+        },
+        {
+          "title": "Objętościowa zawartość alkoholu i rozcieńczenie",
+          "text": "Pomnóż objętość każdego płynu przez zawarty w nim ułamek objętościowy alkoholu i dodaj wyniki, aby oszacować objętość czystego alkoholu. Podziel sumę przez całkowitą objętość płynu wraz z wodą z lodu i wyraź wynik w procentach. Przykładowo 30 ml alkoholu o mocy 40% zawiera około 12 ml czystego alkoholu. Po dodaniu 70 ml bezalkoholowego dodatku moc napoju wyniesie około 12%.",
+          "practice": "Wypróbuj kalkulator rozcieńczenia w tym rozdziale. Nie zmieniaj alkoholu bazowego i zwiększ ilość wody z lodu. Osobno śledź ilość czystego alkoholu i moc napoju.",
+          "question": "Co pozostanie bez zmian po dolaniu samej wody?",
+          "options": [
+            "Objętość czystego alkoholu w napoju",
+            "Końcowa moc napoju",
+            "Łączna objętość płynu"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Lód, temperatura i rozcieńczenie",
+      "intro": "Traktuj lód jak składnik, który topnieje. Obserwuj chłodzenie, ilość wody i powietrza trafiających do napoju oraz zmiany po podaniu.",
+      "goal": "Dobierzesz lód do sposobu podania i rozpoznasz źródła wody w napoju.",
+      "lessons": [
+        {
+          "title": "Kostki, kruszony lód i kule",
+          "text": "Rozdrobnienie tej samej masy lodu zwykle zwiększa powierzchnię kontaktu z płynem. Kruszony lód wypełnia małe przestrzenie i dobrze układa się w wysokich szklankach. Duża kostka lub kula przyciąga wzrok. Znaczenie mają też początkowa temperatura lodu, wilgoć na powierzchni i szybkość mieszania.",
+          "practice": "W wirtualnym barze wypróbuj kostki, kruszony lód i kulę w niskiej szklance. Porównaj poziom płynu i wolne miejsce. Przed każdą zmianą cofnij poprzednią próbę, aby zachować objętość płynu.",
+          "question": "Która postać lodu przy tej samej masie ma zwykle większą powierzchnię kontaktu z płynem?",
+          "options": [
+            "Duża kula",
+            "Drobno kruszony lód",
+            "Obie mają zawsze tę samą powierzchnię"
+          ]
+        },
+        {
+          "title": "Jak lód rozcieńcza napój",
+          "text": "Cieplejszy płyn przekazuje ciepło lodowi. Lód pochłania je, ogrzewając się lub topniejąc. Woda pozostaje w napoju, więc chłodzenie może zwiększyć objętość płynu. Liczą się szkło, temperatura otoczenia i lodu oraz sposób mieszania. Sam czas nie określa ilości stopionego lodu.",
+          "practice": "Odmierz składnik alkoholowy do szklanicy. Dodaj lód i wymieszaj. Zapisz objętość płynu, rozcieńczenie i moc przed mieszaniem i po nim. Temperatura i ilość wody z lodu w wirtualnym barze to szacunki do ćwiczeń.",
+          "question": "Czego przybywa w miarę topnienia lodu, jeśli nic się nie wyleje?",
+          "options": [
+            "Czystego alkoholu",
+            "Cukru",
+            "Wody w napoju"
+          ]
+        },
+        {
+          "title": "Chłodzenie szkła do koktajlu bez lodu",
+          "text": "Schłodzony krótki koktajl pobiera ciepło z ciepłego szkła. Odpowiednie szkło schłodź wcześniej lub napełnij wodą z lodem na czas przygotowania. Przed przecedzeniem napoju opróżnij je całkowicie, aby woda z chłodzenia nie trafiła do koktajlu.",
+          "practice": "Otwórz instruktaż Martini i sprawdź szkło przed schłodzeniem i po nim. Do porównania na żywo użyj czystej wody i dwóch takich samych szklanek. Jedną schłodź, drugą zostaw w temperaturze pokojowej.",
+          "question": "Co zrobić po schłodzeniu szkła wodą z lodem, zanim przecedzisz do niego napój?",
+          "options": [
+            "Usuń cały lód i wodę",
+            "Najpierw dodaj wodę sodową",
+            "Przelej wodę z lodem do shakera"
+          ]
+        },
+        {
+          "title": "Klarowność i napowietrzenie",
+          "text": "Podczas mieszania lód i płyn krążą z niewielkim dopływem powietrza. Wstrząsanie wprawia ciecz w gwałtowny ruch, rozprowadza sok i syrop oraz dodaje powietrza. To, która metoda wprowadzi więcej wody z lodu, zależy od ilości lodu i czasu mieszania.",
+          "practice": "Porównaj lekcje Manhattan i Daiquiri. Kiedy dodajesz lód? Jakiego sitka używasz? Czy w gotowym napoju potrzebne są drobne bąbelki?",
+          "question": "Którą metodę zwykle wybierzesz najpierw dla klarownego napoju z niewielką liczbą bąbelków?",
+          "options": [
+            "Miksowanie w blenderze",
+            "Mieszanie łyżką",
+            "Wstrząsanie bez lodu"
+          ]
+        },
+        {
+          "title": "Świeży lód czy lód z mieszania?",
+          "text": "Sitko przepuszcza płyn i zatrzymuje duże kawałki lodu. Przepis może wymagać świeżego lodu w szklance albo przelania napoju razem z kruszonym lodem użytym do mieszania. Wybór wpływa na poziom płynu, teksturę i dalsze rozcieńczenie. Jeśli na powierzchni nie ma być odłamków lodu, użyj dodatkowo drobnego sitka.",
+          "practice": "Porównaj podanie ginu z tonikiem i Cosmopolitanu. W pustym szkle zaplanuj miejsce na dużą kulę lodu. Zdecyduj, czy przenieść też lód użyty do mieszania.",
+          "question": "Jak zatrzymać odłamki lodu, które przechodzą przez główne sitko?",
+          "options": [
+            "Weź większą szklankę",
+            "Wstrząsaj dalej",
+            "Przytrzymaj drobne sitko nad szkłem do podania"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Smak i tworzenie przepisów",
+      "intro": "Zacznij od równowagi między słodyczą a kwasowością. Osobno zbadaj gorycz, aromat, pełnię i teksturę. Zapisz wnioski z porównania w kontrolowanych warunkach.",
+      "goal": "Opiszesz wariant tak, aby inna osoba mogła go odtworzyć. Oddzielisz szacunki modelu od własnych notatek z degustacji.",
+      "lessons": [
+        {
+          "title": "Słodycz i kwasowość razem",
+          "text": "Równe objętości dwóch soków mogą zawierać różne ilości kwasu i cukru. Likiery jednocześnie dodają cukier, aromat i alkohol. Wypisz źródła słodyczy i kwasowości w przepisie. Aby poznać skutek każdej zmiany, zmieniaj tylko jeden element naraz. Pozostałe składniki i lód pozostaw bez zmian.",
+          "practice": "Otwórz Daiquiri w laboratorium. Przypnij oryginał do porównania i zmień ilość syropu. Zapisz różnicę całkowitej objętości i sprawdź, czy zmienił się też udział soku z limonki.",
+          "question": "Co pozostawić bez zmian, gdy sprawdzasz wpływ większej ilości syropu?",
+          "options": [
+            "Alkohol bazowy, sok i warunki mieszania",
+            "Tylko nazwę przepisu",
+            "Zwiększyć ilości wszystkich składników razem"
+          ]
+        },
+        {
+          "title": "Gorycz, słodycz i finisz",
+          "text": "Chlust bitteru, miarka gorzkiego aperitifu i porcja toniku mają bardzo różne objętości. Aperitif może też dodać sporo słodyczy. Tonik zwiększa objętość i dodaje bąbelków. Suma objętości nie mówi, jak gorzki będzie napój. Aromat cytrusów też jest słabą wskazówką co do kwasowości.",
+          "practice": "Zestaw Americano i Negroni. Znajdź wspólne źródło goryczy i sprawdź, co rozcieńcza każdy napój. Osobno zapisz przewidywania dotyczące finiszu.",
+          "question": "Co zwykle dodaje goryczy i bąbelków w ginie z tonikiem?",
+          "options": [
+            "Skórka cytrusa",
+            "Gin",
+            "Tonik"
+          ]
+        },
+        {
+          "title": "Skąd bierze się aromat",
+          "text": "Na pierwsze wrażenie wpływają mięta przy brzegu szkła, gruczoły olejkowe w skórce cytrusa i lotne związki w napoju. Ściśnij skórkę kolorową stroną do napoju, by na powierzchni pozostał pachnący olejek. Gruba biała warstwa skórki po dłuższym moczeniu może dodać goryczy.",
+          "practice": "Nad niską szklanką wyciśnij olejki ze skórki, potem dodaj dekorację. Porównaj wpływ obu czynności na objętość z dodaniem odmierzonego soku pomarańczowego.",
+          "question": "Która czynność służy głównie dodaniu aromatu przy brzegu szkła?",
+          "options": [
+            "Dodanie znacznie większej ilości wody z lodu",
+            "Ściśnięcie zewnętrznej skórki cytrusa nad napojem",
+            "Dodanie łyżki soli"
+          ]
+        },
+        {
+          "title": "Pełnia i tekstura",
+          "text": "Syrop, słodzony krem kokosowy, gęsty przecier owocowy i białko jaja zmieniają odczucie pełni w ustach. Nasycenie gazem i drobna piana dają różne wrażenia. Zmętnienie może wynikać z miąższu, drobin lodu, kropelek oleju w emulsji lub bąbelków. Przed użyciem drobnego sitka ustal, które składniki i czynności tworzą tę teksturę.",
+          "practice": "Porównaj Espresso Martini i Piña Coladę. Wskaż źródła piany, gęstości i chłodzenia w każdym napoju. Zestaw przybory oraz czynności.",
+          "question": "Która zmiana często zwiększa wrażenie pełni napoju?",
+          "options": [
+            "Dodanie słodzonego kremu kokosowego",
+            "Sama wymiana szpilki koktajlowej",
+            "Wymiana podkładki"
+          ]
+        },
+        {
+          "title": "Wariant klasycznego koktajlu",
+          "text": "Zacznij od konstrukcji koktajlu typu sour, która łączy bazę, źródło kwasowości i słodki składnik. Wypróbuj inny styl bazy bez zmiany pozostałych ilości. Sprawdź, ile cukru i alkoholu oraz jakie aromaty wnosi zamiennik. Zapisz marki, partie i stan lodu nawet przy takich samych ilościach.",
+          "practice": "Utwórz wariant koktajlu Sidecar. Po prawej stronie porównania wypróbuj różne likiery pomarańczowe. Przed zapisaniem zanotuj zmianę i sprawdź, czy można przejść od wariantu do oryginału i z powrotem.",
+          "question": "Co jeszcze zmienia się po zastąpieniu likieru syropem?",
+          "options": [
+            "Oba składniki są zawsze równoważne",
+            "Liczy się tylko kolor",
+            "Zmieniają się zawartość alkoholu i aromat"
+          ]
+        },
+        {
+          "title": "Przewidywania i notatki z degustacji",
+          "text": "Laboratorium szacuje smak na podstawie dostępnych tagów składników. Brak tagów, różnice między markami lub małe dawki koncentratów mogą zaniżyć ocenę danej cechy. Podczas degustacji zapisz aromat, pierwszy łyk, teksturę i finisz. Dodaj temperaturę i czas od przygotowania.",
+          "practice": "Porównaj wykresy słupkowe i kompletność danych obu wersji. Najpierw oznacz przewidywania, a po degustacji zapisz obserwacje osobno. Możesz też porównać dwa bezalkoholowe napoje z wodą sodową i cytrusami.",
+          "question": "Co można stwierdzić, jeśli model nie pokazuje goryczy?",
+          "options": [
+            "Prawdziwy napój nie może być gorzki",
+            "Trzeba sprawdzić tagi i dane składników",
+            "Przepis na pewno wymaga więcej syropu"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Przechowywanie i bezpieczeństwo",
+      "intro": "Przed rozpoczęciem przeczytaj etykiety i sprawdź alergeny. Po pracy zapisz czas otwarcia produktów, umyj przybory i sprawdź warunki przechowywania.",
+      "goal": "Rozpoznasz, kiedy składniki trzeba schłodzić lub wymienić i jak zapobiegać przenoszeniu alergenów.",
+      "lessons": [
+        {
+          "title": "Po otwarciu butelki",
+          "text": "Po otwarciu produktu mogą zmienić się wymagania dotyczące przechowywania. Utlenianie może zmienić smak składników na bazie wina, takich jak wermut. Stosuj zalecenia producenta po otwarciu i szybko schładzaj łatwo psujące się produkty. Na każdym pojemniku opisz zawartość, czas otwarcia lub przygotowania, skład i sposób obróbki. Sam wygląd nie potwierdza bezpieczeństwa.",
+          "practice": "Przygotuj etykiety dla otwartej butelki wermutu i partii świeżego soku. Co jeszcze musisz potwierdzić u producenta lub dostawcy?",
+          "question": "Czym kierować się przy przechowywaniu po otwarciu?",
+          "options": [
+            "Kolorem butelki",
+            "Instrukcjami na produkcie i zasadami bezpieczeństwa żywności",
+            "Ilością pozostałego płynu"
+          ]
+        },
+        {
+          "title": "Soki i domowe syropy",
+          "text": "Przed krojeniem umyj całe owoce i warzywa pod bieżącą wodą. Usuń uszkodzone części i używaj czystych narzędzi. Nieutrwalony sok może zawierać drobnoustroje chorobotwórcze. Na trwałość syropu wpływają ilość cukru, kwasowość i higiena przygotowania. Nie ma jednego terminu przechowywania wszystkich domowych syropów w temperaturze pokojowej. Przygotowuj małe partie i szybko wstawiaj je do lodówki.",
+          "practice": "Znajdź dostępny w okolicy sok pasteryzowany lub poddany równoważnej obróbce. Sprawdź zasady przechowywania po otwarciu. Zaplanuj porcję syropu cukrowego na tę sesję.",
+          "question": "Czy sama klarowność potwierdza bezpieczeństwo nieutrwalonego świeżego soku?",
+          "options": [
+            "Tak, jeśli jest zupełnie klarowny",
+            "Tak, jeśli dodasz cytrynę",
+            "Nie, sprawdź obróbkę i warunki przechowywania"
+          ]
+        },
+        {
+          "title": "Jaja, nabiał i alergeny",
+          "text": "W napojach z jajami bez obróbki cieplnej używaj odpowiednich pasteryzowanych produktów jajecznych. Sprawdź wcześniej nabiał, jaja, orzechy i pozostałe składniki. Czytaj też etykiety zamienników roślinnych. Shaker, sitka i miarki mogą przenieść alergeny do następnego napoju. Zdjęcie dekoracji nie cofnie tego kontaktu.",
+          "practice": "Otwórz Reading Nook i Pinch Hitter. Znajdź w tych dwóch przepisach białko jaja, syrop migdałowy orgeat i wodę po ciecierzycy. Jeśli nie da się potwierdzić, że składniki i narzędzia spełniają potrzeby gościa, wstrzymaj podanie.",
+          "question": "Co zrobić, gdy gość zgłasza alergię?",
+          "options": [
+            "Sprawdzić każdy składnik i zapobiec przeniesieniu alergenów",
+            "Tylko zdjąć dekorację",
+            "Bardziej rozcieńczyć napój"
+          ]
+        },
+        {
+          "title": "Przybory i pojemnik na lód",
+          "text": "Przed kontaktem z żywnością i po nim umyj ręce mydłem pod bieżącą wodą. Pocieraj dłonie przez co najmniej 20 sekund. Umyj blaty, noże, miarki i zdejmowane części sitek. Przy myciu i dezynfekcji stosuj instrukcje producenta. Do lodu używaj czystej szufelki. Nigdy nie nabieraj go szklanką. Jeśli do pojemnika wpadnie rozbite szkło, przerwij pracę, wyrzuć cały zanieczyszczony lód i dokładnie umyj pojemnik przed ponownym napełnieniem.",
+          "practice": "Zorganizuj stanowisko w kolejności podawania. Rozdziel czyste przybory, używane narzędzia i lód do napojów. Sprawdź miejsce odkładania szufelki.",
+          "question": "Czym nabierać lód z pojemnika?",
+          "options": [
+            "Cienką szklanką do podania",
+            "Czystą szufelką do lodu",
+            "Używaną szklanką"
+          ]
+        },
+        {
+          "title": "Ryzyko związane z alkoholem i wybór napojów bezalkoholowych",
+          "text": "Alkohol niesie ryzyko zdrowotne nawet przy niskim stężeniu. Osoby niepełnoletnie, w ciąży lub planujące prowadzenie pojazdu powinny unikać alkoholu. Nigdy nie podejmuj decyzji o prowadzeniu na podstawie szacunków symulatora. Jeśli gość musi całkowicie unikać alkoholu, sprawdź etykietę każdego produktu i użyj osobnych, czystych przyborów.",
+          "practice": "Przećwicz równoważenie soku z limonki, syropu i wody sodowej o potwierdzonym braku alkoholu. Poszukaj w przepisie z likierem łatwych do przeoczenia źródeł alkoholu.",
+          "question": "Czy niska moc napoju świadczy o tym, że można po nim bezpiecznie prowadzić?",
+          "options": [
+            "Tak, przy małej porcji",
+            "Tak, po dodaniu większej ilości lodu",
+            "Nie. Unikaj alkoholu przed prowadzeniem pojazdu"
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Koktajle bezalkoholowe",
+      "intro": "Osobno zaplanuj równowagę smaków, świeżość, aromat i teksturę. Przykłady opierają się na danych z katalogu. Przed podaniem sprawdź etykiety produktów i możliwość przeniesienia śladowych ilości innych składników.",
+      "goal": "Połącz soki, zioła, herbatę lub napoje gazowane w kompozycję o wielu warstwach smaku.",
+      "lessons": [
+        {
+          "title": "Sprawdź każdą butelkę",
+          "text": "W niektórych przepisach bezalkoholowych pomija się jedynie mocny alkohol. Czasami jednak napój nie może zawierać nawet śladowych ilości alkoholu. Piwa imbirowe różnią się składem, a bittery, napoje fermentowane i ekstrakty mogą zawierać alkohol. Zero w katalogu zależy od wprowadzonych danych i dokładności wyświetlania. Przy ścisłych wymogach wybieraj produkty o możliwym do sprawdzenia oznakowaniu i składzie.",
+          "practice": "Otwórz kartę Shirley Temple. Znajdź składnik, którego etykietę trzeba sprawdzić, a następnie przećwicz przygotowanie koktajlu bezpośrednio w szklance w trybie swobodnym.",
+          "question": "Czy sama nazwa „piwo imbirowe” gwarantuje brak alkoholu w produkcie?",
+          "options": [
+            "Nie, trzeba sprawdzić etykietę konkretnego produktu",
+            "Tak",
+            "Wystarczy sprawdzić kolor"
+          ]
+        },
+        {
+          "title": "Czym zastąpić alkohol bazowy",
+          "text": "Po pominięciu alkoholu bazowego ubywa zarówno objętości, jak i smaku. Cierpkość herbaty, lekka goryczka grejpfruta lub ostrość imbiru pomagają zrównoważyć słodycz i kwasowość. Połącz najpierw składniki niegazowane, dolej wodę gazowaną i sprawdź proporcje. Słodzony napój gazowany będzie dodatkowym źródłem cukru.",
+          "practice": "Porównaj oba soki w Temperance Grapefruit Collins. Zmień tylko ilość syropu, sprawdź udział soków i zapisz, jakiego efektu się spodziewasz.",
+          "question": "Co trzeba ponownie ocenić po zastąpieniu wody sodowej słodzonym napojem gazowanym?",
+          "options": [
+            "Długość nóżki kieliszka",
+            "Źródła słodyczy i łączną ilość substancji słodzących",
+            "Długość szpilki koktajlowej"
+          ]
+        },
+        {
+          "title": "Świeży zapach przed pierwszym łykiem",
+          "text": "Ogórek, miętę i rozmaryn można wyczuć jeszcze przed pierwszym łykiem. Lekko przyciśnij ogórek, aby puścił sok. Delikatnie klaśnij, trzymając listki ziół między dłońmi, i umieść je przy brzegu szkła. Dzięki temu w napoju będzie mniej drobin. Korzenny syrop wnosi aromat i cukier, więc kontroluj słodycz na bieżąco.",
+          "practice": "Przygotowując Mango Mule, przećwicz delikatne ugniatanie ogórka i obejrzyj przecedzony koktajl. W połączeniu imbiru, rozmarynu i żurawiny wskaż nuty korzenne, ziołowe i owocowe.",
+          "question": "Jak dodać aromat świeżych ziół, żeby w napoju zostało jak najmniej drobin liści?",
+          "options": [
+            "Zmiksować liście na purée",
+            "Wielokrotnie rozgniatać liście",
+            "Lekko klasnąć z liśćmi między dłońmi i ułożyć je przy brzegu szkła"
+          ]
+        },
+        {
+          "title": "Jak zachować bąbelki i teksturę",
+          "text": "Najpierw wymieszaj gęste purée i syropy. Składniki gazowane schłódź i dodaj na końcu do otwartej szklanki. W gęstym koktajlu delikatnie podnieś mieszaninę łyżką barmańską od dna ku powierzchni. Unikaj gazowanych płynów w zamkniętym shakerze ze względu na ryzyko wzrostu ciśnienia i wykipienia zawartości.",
+          "practice": "W ćwiczeniu Mango Mule wskaż składniki niegazowane. Do którego naczynia należy wlać piwo imbirowe? Porównaj wolne miejsce w szklance z planowaną porcją.",
+          "question": "Kiedy dodać napój gazowany?",
+          "options": [
+            "Przed zamknięciem i wstrząśnięciem",
+            "Przy podawaniu, do otwartej szklanki",
+            "Podczas pracy blendera na wysokich obrotach"
+          ]
+        },
+        {
+          "title": "Własna wersja klasyka",
+          "text": "Za punkt wyjścia do długiego koktajlu przyjmij Collins lub Mule. Dobierz nowy dominujący aromat, zachowując równowagę między kwasowością, słodyczą i nasyceniem gazem. Aby uzyskać pełniejszy smak, spróbuj soku ananasowego i słodzonego kremu kokosowego z lekko gorzkim tonikiem na koniec. Przelicz udział każdego zamiennika w ilości kwasów i cukru oraz objętości napoju.",
+          "practice": "W laboratorium wybierz Painkiller (NA) jako punkt odniesienia. Użyj produktów wyraźnie oznaczonych jako bezalkoholowe. Zapisz powód każdej zamiany, rzeczywiste proporcje, oczekiwaną teksturę i rodzaj szkła, a potem zapisz wariant.",
+          "question": "Co warto zanotować przy pierwszym porównaniu z alkoholowym oryginałem?",
+          "options": [
+            "Zamienniki, proporcje, technikę i oczekiwane różnice",
+            "Tylko nową nazwę",
+            "Tylko kolor szkła"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Jak zachować bąbelki",
+      "why": "W czaszy kieliszka do wina oprócz lodu, ginu i toniku zmieści się dekoracja. Schłódź kieliszek, odlej wodę z topniejącego lodu, dodaj gin i dekorację. Wlej tonik po łyżce barmańskiej i delikatnie zamieszaj jednym ruchem.",
+      "experiment": "Zachowaj ilość ginu, a zmień ilość toniku. Porównaj całkowitą objętość i moc."
+    },
+    "screwdriver": {
+      "title": "Równowaga dwóch składników",
+      "why": "Wódka dostarcza alkoholu, a sok pomarańczowy słodyczy, kwasowości i miąższu. Zgodnie z przepisem zacznij od lodu. Używaj miarki barmańskiej, aby utrzymać te same proporcje w kolejnych porcjach. Ewentualne różnice między sokami zanotuj osobno.",
+      "experiment": "Zmień tylko ilość soku pomarańczowego. Sprawdź, jak kolor zależy od udziału soku w napoju."
+    },
+    "cuba-libre": {
+      "title": "Kwasowość a aromat",
+      "why": "Jasny rum i cola tworzą bazę długiego koktajlu. Kwasowość soku z limonki równoważy słodycz. W wysokiej szklance typu highball zmieści się lód i gazowany dodatek. Po wlaniu coli delikatnie zamieszaj.",
+      "experiment": "Użyj tyle samo coli i dodaj nieco więcej soku z limonki. Porównaj równowagę słodyczy i kwasowości."
+    },
+    "moscow-mule": {
+      "title": "Kiedy dodać limonkę",
+      "why": "Wódka, piwo imbirowe i sok z limonki pełnią różne funkcje. W tym przepisie najpierw połącz wódkę z piwem imbirowym, a potem dodaj sok z limonki i delikatnie zamieszaj. Użyj kubka z nienaruszoną powłoką wewnętrzną odpowiednią do kwaśnych napojów albo podaj koktajl w szkle.",
+      "experiment": "Spróbuj tej samej objętości innego piwa imbirowego o silniejszej lub słabszej ostrości imbiru. Zapisz spostrzeżenia."
+    },
+    "old-fashioned": {
+      "title": "Jak rozprowadzić niewielkie dawki",
+      "why": "Syrop, bittery aromatyczne i opcjonalne bittery pomarańczowe mogą zebrać się na dnie szklanki. Zanim dodasz lód i bourbon, lekko zakręć szklanką, by je połączyć. Zwróć szczególną uwagę na dawki bitterów i ilość wody z lodu.",
+      "experiment": "Nie zmieniaj porcji whiskey. Dodaj lód i porównaj stan koktajlu po krótszym i dłuższym mieszaniu."
+    },
+    "negroni": {
+      "title": "Przygotowanie w szklance do podania",
+      "why": "Gin, Campari i słodki wermut wspólnie tworzą aromat i finisz. Tę wersję przygotuj bezpośrednio w szklance, w której podasz koktajl. Najpierw ją schłódź, dodaj lód i delikatnie mieszaj do równomiernego połączenia składników.",
+      "experiment": "Zastąp gin bourbonem. Porównaj proporcje i technikę z koktajlem Boulevardier."
+    },
+    "manhattan": {
+      "title": "Mieszanie w szklanicy barmańskiej",
+      "why": "Żytnia whiskey, słodki wermut i bittery mogą pozostać klarowne podczas mieszania. Prowadź łyżkę barmańską płynnie po wewnętrznej ściance szklanicy. Przecedź do schłodzonego kieliszka, pozostawiając lód w szklanicy.",
+      "experiment": "Zmień udział słodkiego wermutu i porównaj kolor, moc oraz przewidywaną pełnię koktajlu."
+    },
+    "martini": {
+      "title": "Jak mała porcja zmienia aromat",
+      "why": "O charakterze tej wersji decydują proporcje ginu i wytrawnego wermutu. Bittery pomarańczowe i skórka cytrusa dodają subtelnego aromatu. Schłódź kieliszek, wymieszaj koktajl, odcedź lód i przygotuj skórkę.",
+      "experiment": "Zmień tylko ilość wytrawnego wermutu. Porównaj udział ginu i szacowaną moc."
+    },
+    "daiquiri": {
+      "title": "Wstrząsanie koktajlu sour z trzech składników",
+      "why": "Jasny rum, sok z limonki i syrop pozwalają porównać trzy różne funkcje składników. Najpierw wmieszaj składnik słodzący. Wstrząśnij z lodem i przecedź do schłodzonego kieliszka typu coupe. Lód zostaw w shakerze.",
+      "experiment": "Zachowaj ilość rumu i soku. Zmieniaj ilość syropu małymi porcjami i zanotuj każdą zmianę."
+    },
+    "margarita": {
+      "title": "Sól na połowie brzegu",
+      "why": "Likier pomarańczowy wnosi zarówno słodycz, jak i alkohol. Pokryj solą tylko połowę zewnętrznej strony brzegu kieliszka. Dzięki temu sól nie wpadnie do środka i można porównać smak z obu stron. Odmierz każdy składnik osobno, wstrząśnij z lodem i przecedź.",
+      "experiment": "Pomiń opcjonalny syrop z agawy. Porównaj objętość i źródła słodyczy z oryginałem."
+    },
+    "mojito": {
+      "title": "Jak zadbać o miętę i bąbelki",
+      "why": "Najpierw delikatnie połącz sok z limonki, cukier i miętę. Sprawdź, na których etapach przepisu dodaje się wodę sodową. Lód i mięta zajmują miejsce w szklance. Po dopełnieniu delikatnie unieś mieszaninę łyżką barmańską od dna ku górze.",
+      "experiment": "W oryginale wodę sodową dodaje się dwukrotnie. W ćwiczeniu cała podana w składnikach ilość trafia do szklanki jednorazowo na końcu. Sprawdź wolne miejsce przed dodaniem lodu i po nim. Ustal, kiedy w oryginale wlewa się pierwszą porcję."
+    },
+    "whiskey-sour": {
+      "title": "Skąd bierze się piana?",
+      "why": "Bourbon, sok z cytryny i syrop tworzą podstawę koktajlu sour. Białko jaja zmienia teksturę. Sprawdź w danym przepisie, czy należy je dodać i w jakiej ilości. Przygotowując prawdziwy koktajl, wybierz pasteryzowany produkt jajeczny przeznaczony do spożycia bez obróbki cieplnej.",
+      "experiment": "Porównaj wersje z białkiem i bez niego. Zmiany tekstury zapisz oddzielnie od ewentualnych zmian mocy."
+    },
+    "cosmopolitan": {
+      "title": "Dwa soki w jednym koktajlu",
+      "why": "Cointreau i sok z limonki nadają cytrusowy aromat i kwasowość. Sok żurawinowy wpływa także na kolor. Wstrząśnij soki razem z alkoholem i przecedź do kieliszka koktajlowego.",
+      "experiment": "Zachowaj ilość alkoholu bazowego i likieru. Porównaj różne porcje soku żurawinowego."
+    },
+    "sidecar": {
+      "title": "Funkcje likieru pomarańczowego",
+      "why": "Koniak tworzy bazę, sok z cytryny wnosi kwasowość, a likier pomarańczowy dostarcza alkoholu, słodyczy i aromatu. Schłódź kieliszek, wstrząśnij składniki z lodem i przecedź.",
+      "experiment": "Porównaj koktajle Sidecar i Margarita. Wskaż wspólną budowę receptur, a następnie zaznacz różne alkohole bazowe i źródła kwasowości."
+    },
+    "espresso-martini": {
+      "title": "Równa warstwa drobnej pianki",
+      "why": "Ta wersja zawiera wódkę, likier kawowy, syrop i espresso. Na pianę wpływają stan kawy i sposób wstrząsania. Przygotuj schłodzony kieliszek. Nigdy nie wstrząsaj gorącego płynu w zamkniętym shakerze.",
+      "experiment": "Zmień ilość likieru kawowego. Śledź jednoczesne zmiany słodyczy, smaku kawy i mocy."
+    },
+    "mai-tai": {
+      "title": "Dwa rumy i dwa syropy",
+      "why": "Równe porcje ciemnego rumu i rumu agricole łączą się z pomarańczowym curaçao i sokiem z limonki. 15 ml syropu orgeat nadaje migdałowy aromat, a 7,5 ml syropu cukrowego dodaje słodyczy. Przelej koktajl z shakera razem z lodem, zostawiając na niego dość miejsca w szklance. Wcześniej sprawdź, czy ktoś ma alergię na migdały lub inne składniki.",
+      "experiment": "Dodaj do siebie objętości obu porcji rumu. Utrzymaj tę sumę, zmieniając proporcje rumów."
+    },
+    "pina-colada": {
+      "title": "Miksowanie gęstych składników z lodem",
+      "why": "Sok ananasowy i słodzony krem kokosowy nadają koktajlowi pełnię. Napełnij kielich blendera poniżej kreski maksymalnego poziomu i przed włączeniem załóż pokrywę zgodnie z instrukcją. Na napowietrzony koktajl przygotuj dużą szklankę.",
+      "experiment": "Zmień tylko ilość kremu kokosowego. Porównaj wrażenie gęstości na podstawie wyglądu z rzeczywistą teksturą."
+    },
+    "french-75": {
+      "title": "Wstrząsanie przed dolaniem szampana",
+      "why": "Wstrząśnij gin, sok z cytryny i syrop. Przecedź do smukłego kieliszka do szampana, a dopiero potem dolej szampan, który wnosi alkohol i bąbelki. Zostaw miejsce na pianę i delikatnie zamieszaj.",
+      "experiment": "Zastąp szampan wodą gazowaną o potwierdzonym braku alkoholu. Porównaj zawartość alkoholu w koktajlu. Gin wciąż zawiera alkohol."
+    },
+    "singapore-sling": {
+      "title": "Kontrola długiej listy składników",
+      "why": "Ten przepis łączy gin, kilka likierów, bittery, syrop i soki. Odhaczaj pozycje na liście, zaczynając od niewielkich dawek dodatków smakowych. Na końcu ponownie sprawdź ilości soku ananasowego i soku z limonki. Wstrząsanie napowietrza napój, więc zostaw miejsce na pianę w szklance typu hurricane.",
+      "experiment": "Wybierz jedną z najmniejszych dawek. Porównaj jej udział w całej objętości z przewidywanym wpływem na aromat."
+    },
+    "ramos-fizz": {
+      "title": "Tworzenie piany etapami",
+      "why": "Zacznij od wstrząsania z lodem. Przecedź podwójnie, żeby oddzielić drobiny lodu, a potem wstrząśnij bez lodu, by uzyskać delikatniejszą pianę. Dokładnie odmierz śmietankę, białko jaja i wodę z kwiatów pomarańczy. Nie wlewaj wody sodowej do zamykanego shakera. Dolej ją powoli na sam koniec.",
+      "experiment": "Obserwuj lód i pianę podczas pokazu wstrząsania najpierw z lodem, a następnie bez lodu. Sprawdź czas poszczególnych etapów w oryginalnej instrukcji."
+    },
+    "b-52": {
+      "title": "Trzy wyraźne warstwy",
+      "why": "Schłódź składniki i kieliszek do shotów. Zachowaj kolejność z przepisu, nalewając drugą i trzecią warstwę powoli po łyżce barmańskiej. Rzeczywista gęstość produktu zależy między innymi od zawartości cukru i alkoholu. Pokaz przedstawia warstwy w kolejności nalewania.",
+      "experiment": "Przygotuj te same porcje ponownie, a na koniec zamieszaj. Porównaj wersję warstwową z wymieszaną."
+    },
+    "caipirinha": {
+      "title": "Wyciskanie soku z limonki",
+      "why": "Delikatnie ugnieć limonkę z cukrem na dnie szklanki, by uwolnić sok i odrobinę olejków ze skórki. Zbyt długie rozcieranie białej części skórki może wydobyć gorycz. Dodaj lód, wlej cachaçę i zamieszaj.",
+      "experiment": "Zanotuj sposób pokrojenia limonki i liczbę uciśnięć. Obejrzyj stałe fragmenty w symulacji, a ewentualną gorycz rzeczywistego napoju zapisz osobno."
+    },
+    "bamboo": {
+      "title": "Porównanie dwóch składników na bazie wina",
+      "why": "Bazą tej wersji są sherry fino i wytrawny wermut. Mała dawka bitterów pogłębia aromat. Wymieszaj z lodem, przecedź do schłodzonego kieliszka i wyciśnij olejki ze skórki cytrusa nad powierzchnią.",
+      "experiment": "Porównaj z Martini bazę, moc i zapach przy brzegu kieliszka. Który dodatek występuje w obu recepturach?"
+    },
+    "americano": {
+      "title": "Jak wydłużyć słodko-gorzki aperitif",
+      "why": "Słodki wermut i Campari tworzą bazę. Woda sodowa dodaje objętości i bąbelków. Opis przygotowania może wskazywać inne szkło niż pole z rodzajem szkła. Wybierz takie, które pomieści cały płyn i lód.",
+      "experiment": "Zestaw koktajl z Negroni. Które składniki pozostają te same, a które się zmieniają?"
+    },
+    "bloody-mary": {
+      "title": "Doprawianie wytrawnego koktajlu etapami",
+      "why": "Sok pomidorowy nadaje pełnię. Cytryna, ostry sos i sos Worcestershire pozwalają regulować kwasowość, ostrość i intensywność umami. Oryginalna instrukcja zaleca delikatne wymieszanie w szklanicy barmańskiej, a następnie przelanie do niskiej szklanki typu rocks. Sprawdź jednostki wszystkich małych dawek.",
+      "experiment": "Zmień tylko sok pomidorowy. Sprawdź ilość soli w nowym produkcie, zanim zdecydujesz, czy zachować pierwotną porcję soli."
+    },
+    "paloma": {
+      "title": "Miejsce na gazowany napój grejpfrutowy",
+      "why": "Tequila blanco i sok z limonki tworzą bazę. W oryginale część napoju gazowanego wlewa się na początku przygotowania w szklance, a resztę na końcu. Mieszaj delikatnie. Sprawdź, jak w przepisie wykorzystuje się niewielką porcję soli.",
+      "experiment": "Porównaj dwie porcje z instrukcji z jedną porcją 120 ml gazowanego napoju grejpfrutowego w ćwiczeniu. Instrukcja wymienia też ¼ fl oz soku grejpfrutowego. Ćwiczenie opiera się na liście składników, na której tego soku nie ma."
+    },
+    "aviation": {
+      "title": "Odmierzanie likieru fiołkowego",
+      "why": "Gin i sok z cytryny uzupełniają maraschino i crème de violette. Oba likiery dodają słodyczy i aromatu. Do odmierzania małych porcji użyj miarki barmańskiej z czytelną podziałką. Wstrząśnij i przecedź do schłodzonego kieliszka.",
+      "experiment": "Zmniejsz ilość crème de violette. Zanotuj, czy równocześnie zmieniają się kolor i przewidywany aromat kwiatowy."
+    },
+    "paper-plane": {
+      "title": "Równowaga kilku smaków",
+      "why": "Bourbon, Amaro Nonino, Aperol i sok z cytryny łączą aromaty zbóż ze słodko-gorzkim smakiem i kwasowością. Odmierz każdy składnik, wstrząśnij z lodem i przecedź.",
+      "experiment": "Zmień tylko ilość soku z cytryny. Jak wyjaśnisz zmianę mocy na podstawie objętości czystego alkoholu i całej mieszaniny?"
+    },
+    "boulevardier": {
+      "title": "Inna baza i technika",
+      "why": "Bourbon łączy się ze słodkim wermutem i Campari. Tę wersję wymieszaj w szklanicy barmańskiej i przecedź przed podaniem. Porównując ją z Negroni, sprawdź proporcje i technikę.",
+      "experiment": "Zachowaj ilości obu dodatków, zmień alkohol bazowy, a następnie porównaj wynik z Negroni zapisanym w swoim barze."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Odmierzanie",
+      "definition": "Używaj miarki barmańskiej, aby za każdym razem nalewać tę samą ilość.",
+      "principle": "Kilka dodatkowych mililitrów syropu może zmienić równowagę koktajlu sour. Zanim zaczniesz modyfikować przepis, naucz się powtarzalnie odmierzać porcje.",
+      "scope": "Przy każdej pracy z przepisem i porównywaniu wariantów.",
+      "steps": [
+        "Chwyć miarkę w przewężeniu i sprawdź jednostki oraz kreskę poziomu.",
+        "Najpierw nalewaj szybko, potem zwolnij. Odczytuj poziom na wysokości oczu.",
+        "Przelej całą zawartość miarki do właściwego naczynia, zanim odmierzysz kolejny składnik."
+      ],
+      "error": "Odczytywanie poziomu w przechylonej miarce lub mylenie pojemności obu części.",
+      "caution": "Ćwicz z wodą. Trzy razy odmierz po 15 ml do tej samej szklanki i porównaj wynik z docelowymi 45 ml."
+    },
+    "build": {
+      "name": "Przygotowanie w szkle do podania",
+      "definition": "Dodawaj składniki w odpowiedniej kolejności bezpośrednio do szkła, w którym podasz koktajl.",
+      "principle": "Nie przelewasz płynu między naczyniami, więc kolejność nalewania bezpośrednio wpływa na rozcieńczenie i nasycenie gazem.",
+      "scope": "Gazowane długie koktajle, takie jak Gin & Tonic i Cuba Libre, oraz część krótkich koktajli podawanych w szklankach typu rocks.",
+      "steps": [
+        "Przygotuj szkło i lód zgodnie z przepisem.",
+        "Odmierz alkohol bazowy i dodatki niegazowane.",
+        "Dopełnij napojem gazowanym. W razie potrzeby delikatnie unieś składniki od dna jednym ruchem łyżki barmańskiej."
+      ],
+      "error": "Nalewanie wody sodowej ze zbyt dużej wysokości lub pozostawienie gęstego syropu na dnie.",
+      "caution": "Upewnij się, że szkło pomieści wszystkie składniki i lód z niewielkim zapasem miejsca."
+    },
+    "stir": {
+      "name": "Mieszanie",
+      "definition": "Łyżką barmańską wprawiaj lód i płyn we wspólny ruch w jednym kierunku.",
+      "principle": "Płyn poruszający się w kontakcie z lodem stopniowo się chłodzi i rozcieńcza, wchłaniając bardzo mało powietrza.",
+      "scope": "Klarowne koktajle na bazie mocnych alkoholi, win wzmacnianych i bitterów.",
+      "steps": [
+        "Odmierz składniki i dodaj dużo świeżego lodu.",
+        "Prowadź łyżkę grzbietem przy ściance szklanicy. Obracaj trzonek w palcach, tak by cały lód poruszał się razem.",
+        "Sprawdź temperaturę i rozcieńczenie, a następnie przecedź do szkła do podania."
+      ],
+      "error": "Uderzanie łyżką o lód lub tworzenie wiru, który wciąga drobne bąbelki.",
+      "caution": "Dla miarodajnego porównania zachowaj taki sam lód i tę samą temperaturę początkową. Zmieniaj tylko liczbę obrotów."
+    },
+    "shake": {
+      "name": "Wstrząsanie",
+      "definition": "Szybko przemieszczaj lód, płyn i powietrze w obie strony w zamkniętym shakerze.",
+      "principle": "Koziołkujący lód i przesuwające się względem siebie warstwy płynu szybko rozprowadzają sok i syrop, wprowadzając drobne pęcherzyki powietrza.",
+      "scope": "Krótkie koktajle z sokiem, syropem lub gęstszymi składnikami.",
+      "steps": [
+        "Najpierw wlej składniki niegazowane, a lód dodaj na końcu.",
+        "Sprawdź szczelność. Chwyć oba końce shakera, skieruj go z dala od innych osób i wstrząsaj w obie strony w równym rytmie.",
+        "Otwórz shaker i zgodnie z przepisem przecedź napój lub przelej go razem z lodem."
+      ],
+      "error": "Przepełnienie shakera, przez które lód ma zbyt mało miejsca na ruch.",
+      "caution": "Nigdy nie wstrząsaj gorących ani gazowanych płynów w zamkniętym shakerze. Od razu przelej napój, aby ograniczyć dalsze rozcieńczanie."
+    },
+    "dryShake": {
+      "name": "Wstrząsanie bez lodu",
+      "definition": "Wstrząśnij składnik pieniący z pozostałymi płynami przed dodaniem lodu.",
+      "principle": "Bez lodu i wody z topnienia składniki pieniące, takie jak białko jaja, mogą najpierw dokładnie połączyć się z powietrzem.",
+      "scope": "Koktajle z białkiem lub całym jajem oraz przepisy wymagające wstrząsania bez lodu.",
+      "steps": [
+        "Przygotuj składnik pieniący według przepisu.",
+        "Zamknij shaker bez lodu. Pewnie przytrzymaj połączenie obiema rękami i wstrząśnij.",
+        "Otwórz shaker, dodaj lód, ponownie wstrząśnij i przecedź zgodnie z przepisem."
+      ],
+      "error": "Pominięcie chłodzenia po wstrząsaniu bez lodu lub niezauważenie resztek lodu w shakerze.",
+      "caution": "Do napojów bez obróbki cieplnej używaj pasteryzowanych produktów jajecznych. Ani wstrząsanie bez lodu, ani alkohol nie usuwają ryzyka związanego z surowymi jajami."
+    },
+    "reverseDryShake": {
+      "name": "Wstrząsanie z lodem, a następnie bez lodu",
+      "definition": "Wstrząśnij z lodem, odcedź go, przelej napój z powrotem do pustego shakera i ponownie wstrząśnij bez lodu.",
+      "principle": "Pierwsze wstrząsanie chłodzi i rozcieńcza koktajl. Ostatnie tworzy pianę.",
+      "scope": "Pieniste koktajle, których przepis przewiduje wstrząsanie z lodem przed wstrząsaniem bez lodu.",
+      "steps": [
+        "Wstrząśnij niegazowaną bazę z lodem.",
+        "Przecedź podwójnie do drugiego naczynia i usuń cały lód pozostały w shakerze.",
+        "Przelej koktajl do shakera, wstrząśnij bez lodu i przelej do szkła. Jeśli przepis przewiduje wodę sodową, dolej ją na końcu."
+      ],
+      "error": "Pozostawienie drobin lodu w shakerze lub zamknięcie w nim wody sodowej.",
+      "caution": "Przepisy na ten sam koktajl mogą się różnić. Zachowaj kolejność z wybranej wersji."
+    },
+    "muddle": {
+      "name": "Ugniatanie",
+      "definition": "Dociskaj owoce lub zioła tłuczkiem do dna naczynia, aby uwolnić sok lub aromat.",
+      "principle": "Owoce wymagają nacisku wystarczającego do naruszenia miąższu i uwolnienia soku. Liściom wystarczy delikatny dotyk.",
+      "scope": "Świeże składniki, takie jak cząstki limonki, owoce jagodowe i mięta.",
+      "steps": [
+        "Wybierz solidne naczynie z płaskim dnem.",
+        "Przyciśnij owoce i lekko obróć tłuczek. Liście dociskaj delikatnie.",
+        "Gdy poczujesz aromat ziół lub uzyskasz dość soku, przestań ugniatać i dodaj pozostałe płyny."
+      ],
+      "error": "Rozcieranie ziół na miazgę lub wyciskanie goryczy z białej części skórki cytrusów.",
+      "caution": "Przytrzymuj dłonią dolną część naczynia. Nigdy nie ugniataj składników w cienkim kieliszku na nóżce."
+    },
+    "blend": {
+      "name": "Miksowanie",
+      "definition": "Połącz w blenderze płyny, owoce i lód, aby uzyskać jednolitą teksturę.",
+      "principle": "Mniejsze kryształki lodu mają łącznie większą powierzchnię styku z płynem. Dodawanie lodu partiami pozwala na bieżąco oceniać gęstość i rozcieńczenie.",
+      "scope": "Mrożone koktajle i gęstsze napoje z mleczkiem kokosowym lub owocami.",
+      "steps": [
+        "Sprawdź, czy blender nadaje się do kruszenia lodu. Dodaj płyny i miękkie składniki zgodnie z instrukcją producenta.",
+        "Dodaj część lodu, zabezpiecz pokrywę i krótko miksuj.",
+        "Zatrzymaj blender i sprawdź, jak łatwo płynie mieszanina, zanim dodasz lód lub wznowisz miksowanie."
+      ],
+      "error": "Nadmiar lodu, przez który ostrza obracają się w pustej przestrzeni, albo zbyt długie miksowanie, po którym napój staje się wodnisty.",
+      "caution": "Z otwarciem pokrywy poczekaj do całkowitego zatrzymania ostrzy. Nie wkładaj rąk ani przyborów do pracującego blendera."
+    },
+    "layer": {
+      "name": "Układanie warstw",
+      "definition": "Delikatnie wlej kolejny składnik po grzbiecie łyżki, tak aby pozostał na poprzedniej warstwie.",
+      "principle": "Warstwy utrzymują się dzięki różnicom gęstości i ograniczeniu ruchu płynu. Na kolejność mogą wpływać zawartość cukru i alkoholu oraz temperatura.",
+      "scope": "Krótkie koktajle z wyraźnymi warstwami lub składnikiem unoszącym się na powierzchni, na przykład śmietanką.",
+      "steps": [
+        "Nalej dolną warstwę zgodnie z przepisem. Zbliż grzbiet łyżki barmańskiej do powierzchni płynu.",
+        "Powoli nalewaj cienką strużką po grzbiecie łyżki.",
+        "Unoś łyżkę wraz z podnoszeniem się poziomu płynu. Poczekaj, aż warstwy się ustabilizują, zanim dodasz kolejną."
+      ],
+      "error": "Nalewanie zbyt szybko lub ze zbyt dużej wysokości, przez co strumień przebija poprzednią warstwę.",
+      "caution": "Nawet różne marki tego samego składnika mogą mieć inną gęstość. Symulator pokazuje kolejność dodawania. W prawdziwym szkle zacznij od prób z małymi porcjami."
+    },
+    "strain": {
+      "name": "Cedzenie",
+      "definition": "Przelewając napój do szkła do podania, zatrzymaj sitkiem lód użyty do mieszania.",
+      "principle": "Szybkie oddzielenie lodu spowalnia dalsze rozcieńczanie. Rozmiar otworów decyduje, które drobiny przejdą przez sitko.",
+      "scope": "Koktajle mieszane lub wstrząsane, podawane bez lodu albo na świeżym lodzie.",
+      "steps": [
+        "Przygotuj szkło do podania i świeży lód, jeśli przepis go wymaga.",
+        "Nałóż sitko na naczynie i mocno je przytrzymaj.",
+        "Powoli przechyl naczynie i skieruj równy strumień do szkła."
+      ],
+      "error": "Przechylanie naczynia przed zamocowaniem sitka lub przelanie lodu do koktajlu, który ma być podany bez lodu.",
+      "caution": "Kontroluj strumień i zatrzymaj lód w pierwotnym naczyniu. Nie musisz nalewać z wysoka."
+    },
+    "doubleStrain": {
+      "name": "Podwójne cedzenie",
+      "definition": "Przytrzymaj drobne sitko między głównym sitkiem a szkłem do podania.",
+      "principle": "Pierwsze sitko zatrzyma lód. Drugie wychwyci drobiny owoców, ziół i kryształki lodu.",
+      "scope": "Koktajle wstrząsane, w których zależy ci na gładkiej teksturze lub czystej powierzchni.",
+      "steps": [
+        "Umieść drobne sitko nad szkłem.",
+        "Pewnie przytrzymaj główne sitko na shakerze i skieruj strumień na środek siatki.",
+        "Zwolnij i pozwól, by ostatnie krople spłynęły same."
+      ],
+      "error": "Przepychanie płynu łyżką przez zapchaną siatkę wraz z drobinami, które trafiają do szkła.",
+      "caution": "Jeśli w napoju ma pozostać odrobina miąższu, zgodnie z przepisem użyj tylko jednego sitka."
+    },
+    "chill": {
+      "name": "Schładzanie szkła",
+      "definition": "Schłódź szkło do podania przed wymieszaniem koktajlu.",
+      "principle": "Zimne szkło przekazuje napojowi mniej ciepła. Dzięki temu krótki koktajl podawany bez lodu dłużej pozostaje chłodny.",
+      "scope": "Koktajle podawane po odcedzeniu lodu, na przykład Martini i Manhattan.",
+      "steps": [
+        "Wybierz nieuszkodzone szkło odpowiednie do schładzania.",
+        "Napełnij je wodą z lodem na czas mieszania koktajlu.",
+        "Opróżnij tuż przed nalaniem i sprawdź, czy nie pozostała w środku woda."
+      ],
+      "error": "Pozostawienie wody z lodu w szkle sprawia, że pierwszy łyk jest wodnisty.",
+      "caution": "Przy schładzaniu ciepłego szkła unikaj gwałtownych zmian temperatury."
+    },
+    "rim": {
+      "name": "Dekorowanie brzegu szkła",
+      "definition": "Pokryj solą, cukrem lub inną przyprawą cały zewnętrzny brzeg szkła albo jego połowę.",
+      "principle": "Przyprawa dotyka języka przy pierwszym łyku. Pokrycie połowy brzegu pozwala spróbować koktajlu z dodatkiem i bez niego.",
+      "scope": "Napoje, których przepis przewiduje brzeg pokryty solą, cukrem lub przyprawami.",
+      "steps": [
+        "Rozsyp niewielką ilość przyprawy na czystym, płaskim talerzyku.",
+        "Lekko potrzyj zewnętrzną stronę brzegu cząstką cytrusa.",
+        "Przechyl szkło i przetocz połowę brzegu po przyprawie. Lekko strząśnij luźne ziarenka."
+      ],
+      "error": "Zanurzenie całego brzegu w soku może spowodować przedostanie się cukru lub soli do napoju.",
+      "caution": "Przygotuj brzeg przed nalaniem. Wyrzuć użytą przyprawę i nie wsypuj jej z powrotem do pojemnika."
+    },
+    "ice": {
+      "name": "Dobór lodu",
+      "definition": "W zależności od przepisu i sposobu podania wybierz kostki, kruszony lód lub kulę lodu.",
+      "principle": "Przy tej samej masie mniejsze kawałki lodu mają większą łączną powierzchnię. Na rozcieńczenie wpływają także temperatura początkowa, woda na powierzchni lodu i intensywność ruchu.",
+      "scope": "Kostki do wstrząsania lub mieszania, kruszony lód do mrożonych i długich tropikalnych koktajli, a duże bryły do krótkich koktajli pitych powoli.",
+      "steps": [
+        "Sprawdź, czy lód jest czysty i bezwonny.",
+        "Upewnij się, że lód przejdzie przez otwór naczynia i zostawi miejsce na płyn.",
+        "Dodaj lód szczypcami lub szufelką. Sprawdź, czy przepis wymaga świeżego lodu przy podaniu."
+      ],
+      "error": "Zbyt mała ilość lodu, która szybko się roztapia.",
+      "caution": "Lód przeznaczony do napojów trzymaj oddzielnie od lodu do chłodzenia butelek. Nigdy nie nabieraj lodu szklanką."
+    },
+    "top": {
+      "name": "Dopełnianie napojem gazowanym",
+      "definition": "Wodę sodową, tonik lub wino musujące dodaj jako ostatni płynny składnik.",
+      "principle": "Niska temperatura i delikatne nalewanie pomagają utrzymać dwutlenek węgla rozpuszczony w napoju.",
+      "scope": "Koktajle typu highball i Collins oraz koktajle z winem musującym.",
+      "steps": [
+        "Schłódź składniki i dokończ mieszanie bazy.",
+        "Wlewaj powoli po wewnętrznej ściance szkła i obserwuj podnoszącą się pianę.",
+        "W razie potrzeby jednym delikatnym ruchem łyżki barmańskiej unieś mieszaninę od dna."
+      ],
+      "error": "Wstrząsanie gazowanego dodatku w zamkniętym shakerze lub wielokrotne mieszanie aż do utraty bąbelków.",
+      "caution": "Ilość potrzebna do dopełnienia zależy od szkła, lodu i oczekiwanej mocy napoju."
+    },
+    "foam": {
+      "name": "Tworzenie piany",
+      "definition": "Wstrząsanie wprowadza powietrze, dzięki czemu składniki stabilizujące bąbelki mogą utworzyć warstwę piany.",
+      "principle": "Białko jaja i rozpuszczalne związki w kawie wpływają na tworzenie się i trwałość bąbelków. Pożądana grubość piany zależy od przepisu.",
+      "scope": "Espresso Martini, koktajle sour z białkiem i koktajle typu fizz.",
+      "steps": [
+        "Przygotuj pieniącą się bazę według przepisu i zostaw w shakerze wystarczająco dużo miejsca.",
+        "Wstrząśnij bez lodu lub z lodem, zgodnie z przepisem.",
+        "Przecedź do szkła i przed dekorowaniem poczekaj, aż piana się ustabilizuje."
+      ],
+      "error": "Coraz dłuższe wstrząsanie bez sprawdzania rozcieńczenia i temperatury składników.",
+      "caution": "Do koktajli z jajami używaj pasteryzowanych produktów jajecznych. Wysokość piany w symulatorze służy jedynie do zilustrowania tekstury."
+    },
+    "express": {
+      "name": "Wyciskanie olejków ze skórki",
+      "definition": "Skieruj barwną stronę paska skórki cytrusa ku powierzchni koktajlu i ściśnij go nad napojem, aby uwolnić olejki.",
+      "principle": "Nacisk rozrywa zbiorniczki olejków w skórce. Aromatyczne kropelki osiadają na powierzchni koktajlu i brzegu szkła.",
+      "scope": "Skórka cytryny pasuje do orzeźwiających krótkich koktajli. Pomarańczowa często dopełnia whiskey i słodko-gorzkie koktajle.",
+      "steps": [
+        "Umyj i osusz owoc, a następnie zetnij szeroki, cienki pasek skórki.",
+        "Zwróć barwną stronę ku napojowi i zegnij krawędzie do środka.",
+        "Zależnie od przepisu potrzyj skórką brzeg, dodaj ją do napoju lub wyrzuć."
+      ],
+      "error": "Kierowanie białej strony skórki ku napojowi lub natychmiastowe zanurzenie grubego kawałka skórki.",
+      "caution": "Chroń oczy przed olejkami cytrusowymi. Otwarty ogień nie jest potrzebny."
+    },
+    "prep": {
+      "name": "Przygotowanie składników",
+      "definition": "Przed połączeniem składników umyj je, pokrój, wyciśnij sok, przecedź płyn lub przygotuj syropy.",
+      "principle": "Przygotowanie wszystkiego zawczasu skraca przestoje po dodaniu lodu. Każdą partię świeżego soku lub syropu opisuj osobno.",
+      "scope": "Przepisy ze świeżymi cytrusami, syropami smakowymi, naparami lub złożonymi dekoracjami.",
+      "steps": [
+        "Przeczytaj cały przepis i spisz czynności, które trzeba wykonać wcześniej.",
+        "Przygotuj składniki czystymi narzędziami i trzymaj je oddzielnie.",
+        "Przed odmierzaniem zapisz partię, jednostki i czas przygotowania."
+      ],
+      "error": "Wymiana syropów o różnych stężeniach w równych ilościach lub pominięcie czasu potrzebnego na przygotowanie.",
+      "caution": "Przy dłuższych procesach, takich jak infuzja lub klarowanie, sprawdź oryginalną instrukcję. Symulator korzysta z gotowych składników."
+    },
+    "garnish": {
+      "name": "Dekorowanie",
+      "definition": "Wykończ koktajl skórką cytrusa, ziołami, owocem lub inną dekoracją.",
+      "principle": "Dekoracja wpływa na to, co widzisz i czujesz, zbliżając szkło do ust.",
+      "scope": "Kieruj się przepisem i wybierz dekorację współgrającą ze składnikami.",
+      "steps": [
+        "Przygotuj czyste, jadalne dekoracje.",
+        "Wybierz ozdobę, którą szkło utrzyma, i zaplanuj jej mocowanie.",
+        "Umieść ją blisko nosa, z dala od miejsca, z którego gość będzie pić."
+      ],
+      "error": "Ciężki owoc może zachwiać kieliszkiem na smukłej nóżce. Nadmiar ziół może zagłuszyć główny aromat.",
+      "caution": "Skieruj ostrza szpilek z dala od ust i zostaw część brzegu wolną do picia."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Kieliszek koktajlowy",
+        "description": "Smukła nóżka podtrzymuje czaszę w kształcie odwróconego stożka. Szeroki brzeg przybliża aromaty do nosa, a nóżka chroni czaszę przed ciepłem palców.",
+        "usage": "Do krótkich, schłodzonych koktajli podawanych po odcedzeniu lodu. Najpierw schłódź kieliszek i zostaw trochę miejsca pod brzegiem.",
+        "caution": "Z szerokiej, płytkiej czaszy łatwo wylać napój. Trzymaj kieliszek za nóżkę i nie przepełniaj."
+      },
+      "Lowball": {
+        "name": "Niska szklanka typu rocks",
+        "description": "Niskie, proste ścianki i ciężkie dno obniżają środek ciężkości. Przez otwór zmieści się duża kostka lodu.",
+        "usage": "Do koktajli przygotowywanych na lodzie i krótkich drinków o wyraźnym smaku alkoholu bazowego. Duża kostka ułatwia kontrolę rozcieńczenia w trakcie picia.",
+        "caution": "Przed ugniataniem sprawdź, czy dno jest mocne i bez pęknięć. Dużą kostkę opuść szczypcami wzdłuż wewnętrznej ścianki."
+      },
+      "Highball": {
+        "name": "Wysoka szklanka typu highball",
+        "description": "Wysoka szklanka o prostych ściankach, zwykle węższa od szklanki typu rocks. Mieści kilka kostek lodu jedna nad drugą.",
+        "usage": "Do długich koktajli z mocnym alkoholem i wodą sodową, tonikiem lub sokiem. Wąski otwór zmniejsza powierzchnię płynu wystawioną na działanie powietrza.",
+        "caution": "Zostaw miejsce na składnik gazowany. Na koniec wlej go powoli po wewnętrznej ściance."
+      },
+      "Shot": {
+        "name": "Kieliszek do shotów",
+        "description": "Niewielki kieliszek o grubym dnie i prostych lub lekko rozszerzających się ściankach.",
+        "usage": "Do małych koktajli warstwowych. Oceniaj wysokość każdej warstwy względem brzegu i pozostałych warstw.",
+        "caution": "Jeśli kieliszek nie ma sprawdzonej podziałki, użyj miarki barmańskiej. Przy układaniu warstw trzymaj grzbiet łyżki blisko powierzchni."
+      },
+      "Coupe": {
+        "name": "Kieliszek typu coupe",
+        "description": "Płytka, zaokrąglona czasza rozszerza się nad smukłą nóżką.",
+        "usage": "Do przecedzonych koktajli sour i pienistych krótkich koktajli. Duża powierzchnia pozwala poczuć aromat i zobaczyć pianę.",
+        "caution": "Schłódź kieliszek i zostaw miejsce na piankę. Trzymaj za nóżkę, aby nie ogrzać napoju."
+      },
+      "Margarita": {
+        "name": "Kieliszek do Margarity",
+        "description": "Na nóżce osadzona jest podwójnie wyprofilowana czasza z szerokim brzegiem i głębokim środkiem.",
+        "usage": "Połowę szerokiego brzegu można pokryć solą. Czasza pomieści lodową masę mrożonej Margarity.",
+        "caution": "Zwilż tylko zewnętrzną stronę brzegu. Pozostaw część bez soli, żeby można było wybrać stronę do picia."
+      },
+      "Wine": {
+        "name": "Kieliszek do wina",
+        "description": "Zaokrąglona czasza zwęża się przy brzegu. Długa nóżka łączy ją ze stopką.",
+        "usage": "Do długich koktajli na bazie wina i koktajli typu spritz. W dużej czaszy jest miejsce na lód i owoce.",
+        "caution": "Pojemność podaje się do samego brzegu. Zostaw miejsce, aby zakręcić napojem i poczuć aromat. W cienkim szkle unikaj silnego ugniatania."
+      },
+      "Champagne": {
+        "name": "Kieliszek do szampana typu flet",
+        "description": "Wysoka, wąska czasza na długiej nóżce nadaje kieliszkowi smukłą sylwetkę.",
+        "usage": "Do koktajli dopełnianych winem musującym. W wąskiej czaszy dobrze widać unoszące się bąbelki, a powierzchnia płynu mniej się porusza.",
+        "caution": "Najpierw wlej wymieszaną bazę. Wino musujące dolewaj delikatnie partiami, czekając za każdym razem, aż piana opadnie."
+      },
+      "Hurricane": {
+        "name": "Szklanka typu hurricane",
+        "description": "Zaokrąglona czasza na krótkiej nóżce zwęża się w środku i rozszerza przy brzegu.",
+        "usage": "Do owocowych długich koktajli i koktajli z kruszonym lodem. Rozszerzony brzeg utrzyma duże dekoracje z owoców.",
+        "caution": "Źródło podaje 150 ml w polu pojemności i około 20 US fl oz w opisie. Symulator korzysta z drugiego przybliżenia. Przed nalaniem zmierz pojemność własnego szkła."
+      },
+      "Nick and Nora": {
+        "name": "Kieliszek Nick & Nora",
+        "description": "Głęboka, lekko zaokrąglona czasza na smukłej nóżce zagina się do środka. Brzeg jest węższy niż w kieliszku coupe.",
+        "usage": "Do niewielkich, klarownych koktajli podawanych bez lodu. Węższy brzeg skupia aromaty i ogranicza rozlewanie podczas przenoszenia.",
+        "caution": "Schłódź kieliszek i zostaw przy brzegu miejsce na spiralkę ze skórki. Duże dekoracje zajmują przestrzeń w czaszy."
+      },
+      "Fizzio": {
+        "name": "Kieliszek Fizzio",
+        "description": "Smukła nóżka podtrzymuje szeroką, płaską i płytką czaszę z szerokim brzegiem.",
+        "usage": "Na rozległej powierzchni można równomiernie rozprowadzić drobną piankę lub położyć lekką, pływającą ozdobę.",
+        "caution": "Pojemność zależy od modelu. Uwzględnij objętość płynu, która pozostanie po opadnięciu piany."
+      },
+      "Julep": {
+        "name": "Kubek do julepa",
+        "description": "Metalowy kubek o ściankach lekko rozszerzających się ku górze i wąskim pierścieniu u podstawy. Metal szybko przewodzi ciepło.",
+        "usage": "Często służy do koktajli z miętą i kruszonym lodem. Na zimnym metalu łatwo skrapla się para wodna.",
+        "caution": "Trzymaj kubek za podstawę lub brzeg. Wypełniaj kruszonym lodem partiami, a miętę umieść blisko nosa."
+      },
+      "Absinthe": {
+        "name": "Kieliszek do absyntu",
+        "description": "Czasza rozszerza się nad kulistym lub wąskim zbiorniczkiem tuż nad nóżką.",
+        "usage": "Zbiorniczek ułatwia ocenę proporcji alkoholu i wody. Obserwuj, jak napój mętnieje w trakcie rozcieńczania.",
+        "caution": "Wielkość zbiorniczka zależy od modelu. Przed użyciem sprawdź pojemność miarką barmańską."
+      },
+      "Glass mug": {
+        "name": "Szklany kubek",
+        "description": "Przezroczysty kubek z uchem i grubymi, prostymi ściankami. Przez szkło widać składniki i poziom płynu.",
+        "usage": "Do długich koktajli, gorących napojów i dużych porcji napojów owocowych. Ucho ogranicza przekazywanie ciepła z dłoni.",
+        "caution": "Do gorących napojów wybierz szkło odporne na wysoką temperaturę. Unikaj nagłych zmian temperatury."
+      },
+      "Copper mug": {
+        "name": "Miedziany kubek",
+        "description": "Pękaty metalowy kubek z uchem, często w miedzianym kolorze lub z młotkowaną powierzchnią.",
+        "usage": "Klasyczny wybór do Moscow Mule. Brzeg szybko staje się zimny w dotyku, a w kubku mieści się sporo piwa imbirowego i lodu.",
+        "caution": "Do kwaśnych napojów używaj kubka z odpowiednią powłoką wewnętrzną dopuszczoną do kontaktu z żywnością. Wymień kubek, jeśli powłoka jest uszkodzona."
+      },
+      "Tiki": {
+        "name": "Kubek tiki",
+        "description": "Często wykonany z grubej ceramiki z wypukłym wzorem. Kształt wnętrza zależy od modelu.",
+        "usage": "Do długich tropikalnych koktajli z kruszonym lodem. Mocny brzeg utrzyma kilka owocowych dekoracji.",
+        "caution": "Przez nieprzezroczyste ścianki nie widać poziomu płynu. Zmierz pojemność wodą, zanim wybierzesz ilość lodu."
+      },
+      "Coconut shell": {
+        "name": "Łupina kokosa",
+        "description": "Naturalna łupina o wyraźnej fakturze, nieregularnym wnętrzu i szerokim otworze.",
+        "usage": "Do długich koktajli z kokosem, rumem lub owocami tropikalnymi.",
+        "caution": "Obejrzyj wnętrze i sprawdź stabilność podstawy. Użyj czystej łupiny odpowiedniej do kontaktu z żywnością."
+      },
+      "Double Old Fashioned": {
+        "name": "Szklanka Double Old Fashioned",
+        "description": "Szersza i głębsza od standardowej szklanki typu rocks. Ma równie grube dno i mieści dużą kulę lodu.",
+        "usage": "Do napojów podawanych na lodzie, które wymagają dodatkowego kruszonego lodu lub kilku płynnych dodatków.",
+        "caution": "Większe szkło zapewnia więcej miejsca. Zachowaj podaną w przepisie ilość alkoholu bazowego."
+      },
+      "Martini": {
+        "name": "Kieliszek do Martini",
+        "description": "Smukła nóżka łączy się z szeroką czaszą w kształcie litery V o prostych, rozchylonych ściankach.",
+        "usage": "Do klarownych, schłodzonych krótkich koktajli podawanych po odcedzeniu lodu. Szeroki otwór podkreśla aromat olejków cytrusowych na powierzchni.",
+        "caution": "Po nalaniu napój szybko się ogrzewa. Wyjmij schłodzony kieliszek dopiero po zakończeniu mieszania."
+      },
+      "Collins": {
+        "name": "Szklanka Collins",
+        "description": "Wysoka, smukła szklanka o prostych ściankach, często wyższa od szklanki typu highball z tej samej serii.",
+        "usage": "Do długich koktajli z cytrusami i wodą sodową. Kostki lodu układają się jedna nad drugą, pozostawiając wokół miejsce na gazowany dodatek.",
+        "caution": "Jednym delikatnym ruchem łyżki barmańskiej unieś napój od dna. Wielokrotne energiczne mieszanie uwalnia gaz."
+      },
+      "Punch bowl": {
+        "name": "Waza do ponczu",
+        "description": "Duża, zaokrąglona waza z szerokim otworem i niską stopką. Skalę modelu dobrano tak, aby było widać brzeg i powierzchnię płynu.",
+        "usage": "Do ponczu i koktajli przygotowywanych w większej liczbie porcji. Najpierw wymieszaj bazę. Lód i składniki gazowane dodaj tuż przed rozlaniem do małych szklanek.",
+        "caution": "Przenosząc wazę, podtrzymuj dno. Zostaw miejsce na lód i chochlę. Model przedstawia wazę do podawania, której nie wolno bezpośrednio podgrzewać."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Szklanica barmańska",
+        "description": "Szklanica z ciężkim dnem i dzióbkiem, zwykle używana z długą łyżką barmańską.",
+        "usage": "Odmierz składniki przed dodaniem lodu. Mieszaj wzdłuż wewnętrznej ścianki, a przy nalewaniu zatrzymaj lód sitkiem.",
+        "caution": "Sam dzióbek nie przecedzi koktajlu. Nie uderzaj trzonkiem łyżki w cienkie szkło."
+      },
+      "Shaker": {
+        "name": "Shaker bostoński",
+        "description": "Dwa metalowe kubki o różnych średnicach wlotu po złożeniu tworzą szczelne połączenie.",
+        "usage": "Sprawdź szczelność, pewnie chwyć oba końce i wstrząsaj tak, żeby lód pokonywał całą długość shakera w obie strony.",
+        "caution": "Nigdy nie wstrząsaj gazowanych składników w zamkniętym shakerze. Do odcedzania używaj osobnego sitka."
+      },
+      "Bar spoon": {
+        "name": "Łyżka barmańska",
+        "description": "Mała łyżka z długim, smukłym, skręconym trzonkiem. Niektóre mają na końcu płaski krążek.",
+        "usage": "Prowadź łyżkę grzbietem przy ściance i płynnie obracaj trzonek w palcach. Przy układaniu warstw rozpraszaj strumień na grzbiecie łyżki.",
+        "caution": "Pojemności łyżek barmańskich są różne. Sprawdź objętość, zanim odmierzysz małe porcje."
+      },
+      "Julep Strainer": {
+        "name": "Sitko Julep",
+        "description": "Płytka metalowa miseczka z rzędami otworów i uchwytem wystającym poza brzeg szkła.",
+        "usage": "Włóż je pod kątem do szklanicy barmańskiej. Przytrzymaj i przechyl szklanicę, aby koktajl przepłynął przez otwory.",
+        "caution": "Wokół źle dopasowanego sitka może prześlizgnąć się lód. Sprawdź dopasowanie w pustej szklanicy."
+      },
+      "Hawthorne Strainer": {
+        "name": "Sitko Hawthorne",
+        "description": "Płaska płytka ze spiralną sprężyną pod spodem i wypustkami opartymi na brzegu naczynia.",
+        "usage": "Skieruj sprężynę do wnętrza shakera i przytrzymaj płytkę palcem wskazującym. Zmieniaj odstęp między płytką a ścianką, by regulować przepływ.",
+        "caution": "Nieprzytrzymane sitko może wysunąć się z lodem. Po użyciu zdejmij sprężynę i wypłucz pozostałości miąższu."
+      },
+      "Mesh Strainer": {
+        "name": "Drobne sitko",
+        "description": "Ręczne sitko z gęstej metalowej siatki, zwykle zaokrąglone lub stożkowe.",
+        "usage": "Przytrzymaj nad szkłem do podania, aby wychwycić kryształki lodu, miąższ i drobiny ziół, które przeszły przez pierwsze sitko.",
+        "caution": "Jeżeli sitko się zapełnia, nalewaj wolniej. Silne dociskanie może przepchnąć drobiny do napoju."
+      },
+      "Atomizer": {
+        "name": "Atomizer",
+        "description": "Mała butelka z pompką i dyszą rozpylającą drobną mgiełkę.",
+        "usage": "Rozpyl aromatyczny składnik spożywczy na szkle lub powierzchni napoju. Wypróbuj rozpylacz w pustej szklance, aby ocenić ilość.",
+        "caution": "Używaj osobnego atomizera dopuszczonego do kontaktu z żywnością i opisz zawartość. Rozpylaj z dala od twarzy i ognia."
+      },
+      "Muddler": {
+        "name": "Tłuczek barmański",
+        "description": "Krótkie, masywne narzędzie z płaską lub ząbkowaną końcówką.",
+        "usage": "Chwyć za dolną połowę uchwytu i delikatnie dociskaj składniki w mocnym naczyniu. Do ziół używaj płaskiego końca, przy owocach lekko obróć tłuczek.",
+        "caution": "Mięcie wystarczy lekki nacisk. Ostre ząbki mogą uszkodzić cienkie szkło lub wydobyć gorycz z białej części skórki cytrusa."
+      },
+      "Jigger": {
+        "name": "Podwójna miarka barmańska",
+        "description": "Dwie stożkowe miarki różnej wielkości połączone dnami, często z podziałką wewnątrz.",
+        "usage": "Chwyć miarkę w przewężeniu i trzymaj poziomo. Odczytuj poziom na wysokości oczu, a przy kresce zwolnij. Przed kolejnym pomiarem opróżnij do końca.",
+        "caution": "Sprawdź jednostki i podziałkę. Pojemność pełnej miarki może być różna u różnych producentów."
+      },
+      "Zester": {
+        "name": "Tarka do skórki cytrusów",
+        "description": "Wąska metalowa powierzchnia z małymi, ostro zakończonymi otworami i długim uchwytem.",
+        "usage": "Lekko przesuwaj umyty owoc po tarce, ścierając cienkie wiórki z barwnej części skórki.",
+        "caution": "Przejdź do kolejnego fragmentu, zanim dotrzesz do białej warstwy. Czyść delikatnie szczoteczką zgodnie z kierunkiem ostrzy."
+      },
+      "Channel knife": {
+        "name": "Nożyk do rowkowania",
+        "description": "Narzędzie z krótkim uchwytem i niewielkim, wygiętym ostrzem w kształcie rynienki.",
+        "usage": "Prowadź równym ruchem po cytrusie, aby wyciąć długi, wąski pasek. Nawiń go na pręcik, żeby uformować ozdobną spiralkę.",
+        "caution": "Najpierw osusz skórkę i tnij w kierunku od palców. Zbyt głębokie cięcie zbiera białą warstwę."
+      },
+      "Y Peeler": {
+        "name": "Obieraczka typu Y",
+        "description": "Poziome, ruchome ostrze w ramce w kształcie litery Y.",
+        "usage": "Przytrzymaj umyty owoc i zetnij szeroki, cienki pasek. Zegnij skórkę barwną stroną w kierunku szkła, aby uwolnić olejki.",
+        "caution": "Prowadź ostrze od palców. Gruba biała warstwa utrudnia zginanie skórki."
+      },
+      "Bar knife": {
+        "name": "Nóż barmański",
+        "description": "Nóż z krótkim ostrzem do krojenia owoców i przycinania skórki.",
+        "usage": "Przytrzymaj owoc na antypoślizgowej desce. Pokrój w równe plastry i natnij każdy, aby osadzić go na brzegu szkła.",
+        "caution": "Przycinaj ozdoby na desce. Nie tnij w dłoni ani bezpośrednio na brzegu szkła."
+      },
+      "Ice carving knife": {
+        "name": "Nóż do rzeźbienia w lodzie",
+        "description": "Ostrze z grubym grzbietem do wyrównywania krawędzi dużych bloków lodu.",
+        "usage": "Używaj wydzielonej, antypoślizgowej powierzchni roboczej i środków ochrony. Do domowych ćwiczeń wybierz lód z foremek.",
+        "caution": "Nigdy nie trzymaj lodu w ręce, tnąc w kierunku dłoni. Symulator pokazuje ten nóż wyłącznie po to, by można go było rozpoznać."
+      },
+      "Ice chipper": {
+        "name": "Rozłupywacz do lodu",
+        "description": "Rząd krótkich metalowych zębów osadzonych w mocnym uchwycie.",
+        "usage": "Do rozłupywania dużych kawałków lodu na specjalnie przeznaczonym blacie. Na początek można wybrać gotowy kruszony lód.",
+        "caution": "Chroń się przed odpryskami. Nigdy nie rozbijaj lodu w szklance."
+      },
+      "Ice pick": {
+        "name": "Szpikulec do lodu",
+        "description": "Pojedynczy, smukły metalowy szpic z grubą rękojeścią.",
+        "usage": "Do profesjonalnego rzeźbienia w lodzie. Podczas ćwiczeń wybierz potrzebny kształt lodu i upewnij się, że przejdzie przez otwór szkła.",
+        "caution": "Przed schowaniem załóż osłonę. Nie przytrzymuj lodu gołymi rękami."
+      },
+      "Cocktail smoker": {
+        "name": "Wędzarka do koktajli",
+        "description": "Osobne urządzenie do wytwarzania dymu z pokrywą, które pozostawia w szkle dymny aromat.",
+        "usage": "Używaj tylko wtedy, gdy przepis wymaga dymu. Symulator uwzględnia tę czynność w opisie przygotowania.",
+        "caution": "Przestrzegaj instrukcji producenta i pracuj w odpowiednich warunkach. Trzymaj alkohol z dala od otwartego ognia."
+      },
+      "Juicer": {
+        "name": "Wyciskarka do cytrusów",
+        "description": "Ręczna praska na zawiasie z zaokrągloną głowicą i miseczką z otworami.",
+        "usage": "Włóż połówkę cytrusa zgodnie z instrukcją wyciskarki. Ściskaj równomiernie, a następnie odcedź pestki i większe kawałki miąższu.",
+        "caution": "Nie ściskaj zbyt mocno białej części skórki. Po każdym użyciu usuń resztki miąższu."
+      },
+      "Straight tongs": {
+        "name": "Pęseta do dekoracji",
+        "description": "Długie, smukłe ramiona umożliwiają precyzyjne przenoszenie małych ozdób.",
+        "usage": "Czystymi końcówkami chwyć u nasady spiralkę ze skórki lub jadalny płatek kwiatu i ułóż na brzegu szkła.",
+        "caution": "Nie ściskaj środka delikatnego płatka. Pęsetę trzymaj osobno od szczypiec do lodu."
+      },
+      "Ice tongs": {
+        "name": "Szczypce do lodu",
+        "description": "Sprężyste metalowe szczypce z zakrzywionymi lub ząbkowanymi końcówkami.",
+        "usage": "Pewnie chwyć jeden kawałek lodu. Przed puszczeniem opuść go blisko dna lub powierzchni napoju, aby ograniczyć rozpryski.",
+        "caution": "Po użyciu odłóż szczypce na czystą tackę. Uchwyty nie powinny dotykać lodu przeznaczonego do napojów."
+      },
+      "Cobbler shaker": {
+        "name": "Shaker trzyczęściowy",
+        "description": "Składa się z metalowego kubka, pokrywy z otworami do cedzenia i niewielkiej nakładki.",
+        "usage": "Załóż pokrywę, a następnie nakładkę. Po wstrząśnięciu zdejmij nakładkę i przytrzymaj pokrywę podczas nalewania.",
+        "caution": "Przed otwarciem postaw shaker pionowo. Duża ilość miąższu może zatkać otwory."
+      },
+      "French shaker": {
+        "name": "Shaker francuski",
+        "description": "Metalowy kubek z kopulastą pokrywą, zwykle bez wbudowanego sitka.",
+        "usage": "Załóż pokrywę i sprawdź szczelność. Mocno chwyć oba końce i wstrząśnij. Otwórz i przelej przez sitko Hawthorne.",
+        "caution": "Przy otwieraniu skieruj shaker z dala od innych osób. Nigdy nie wstrząsaj w nim napojów gazowanych."
+      },
+      "Ice scoop": {
+        "name": "Szufelka do lodu",
+        "description": "Głęboka, szeroka szufelka z krótkim uchwytem do nabierania lodu z pojemnika.",
+        "usage": "Przeznaczoną do tego szufelką nabieraj lód partiami i delikatnie przekładaj go do naczynia.",
+        "caution": "Nigdy nie nabieraj lodu szklanką. Szufelkę przechowuj w czystym miejscu poza pojemnikiem z lodem."
+      },
+      "Blender": {
+        "name": "Blender kielichowy",
+        "description": "Kielich z podziałką, pokrywą i ostrzami na dnie, napędzanymi silnikiem.",
+        "usage": "Dodaj płyny, miękkie składniki i lód zgodnie z instrukcją producenta. Zabezpiecz pokrywę, krótko miksuj i sprawdź wielkość kryształków lodu.",
+        "caution": "Sprawdź, czy blender nadaje się do kruszenia lodu. Odłącz zasilanie przed czyszczeniem i nigdy nie wkładaj przyborów do pracującego blendera."
+      },
+      "Cocktail pick": {
+        "name": "Szpilka koktajlowa",
+        "description": "Cienki szpikulec dopuszczony do kontaktu z żywnością, często z małym uchwytem na końcu.",
+        "usage": "Nadziej wiśnie lub oliwki i oprzyj szpilkę na brzegach szkła, by łatwo ją było wyjąć.",
+        "caution": "Skieruj ostrze z dala od miejsca picia. Upewnij się, że krótka szpilka nie zniknie w nieprzezroczystym napoju."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Wstrząsanie",
+        "description": "Energicznie poruszaj shakerem w obie strony, by wymieszać i napowietrzyć koktajl."
+      },
+      "Stir": {
+        "name": "Mieszanie",
+        "description": "Prowadź lód i płyn równym, kolistym ruchem wzdłuż wewnętrznej ścianki szkła."
+      },
+      "Build": {
+        "name": "Przygotowanie w szkle do podania",
+        "description": "Dodawaj składniki w odpowiedniej kolejności bezpośrednio do szkła, w którym podasz koktajl."
+      },
+      "Blend": {
+        "name": "Miksowanie",
+        "description": "Połącz lód i składniki w blenderze do uzyskania gładkiej konsystencji."
+      },
+      "Muddle": {
+        "name": "Ugniatanie",
+        "description": "Przyciśnij owoce lub zioła, by uwolnić sok i aromat."
+      },
+      "Layer": {
+        "name": "Układanie warstw",
+        "description": "Nalewaj płyny powoli po grzbiecie łyżki w kolejności wymaganej dla poszczególnych warstw."
+      }
+    }
+  }
+}

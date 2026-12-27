@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { components } from "@/api/api";
+import { useCalculatorLanguage } from "@/composables/useCalculatorLanguage";
 
 type CalculatorBlock = components["schemas"]["CalculatorBlock"];
 
@@ -8,16 +9,21 @@ interface CalculatorFormulaEvaluation {
     result: string | null;
 }
 
+const calculatorText = useCalculatorLanguage();
 defineProps<{
+    name: string;
     evaluatedBlock: CalculatorFormulaEvaluation;
 }>();
 </script>
 
 <template>
     <div class="calculator__evaluated__block">
-        <header class="calculator__evaluated__block__label">{{ evaluatedBlock.block.label }}:</header>
-        <div class="calculator__evaluated__block__result">{{ evaluatedBlock.block.settings.prefix }} {{ evaluatedBlock.result }} {{ evaluatedBlock.block.settings.suffix }}</div>
-        <small v-show="evaluatedBlock.block.description !== null" class="calculator__evaluated__block__description">{{ evaluatedBlock.block.description }}</small>
+        <header class="calculator__evaluated__block__label">{{ calculatorText(name, evaluatedBlock.block.label) }}:</header>
+        <div v-if="evaluatedBlock.result !== null" class="calculator__evaluated__block__result">
+            {{ evaluatedBlock.block.settings.prefix }} {{ evaluatedBlock.result }} {{ calculatorText(name, evaluatedBlock.block.settings.suffix ?? "") }}
+        </div>
+        <small v-else>{{ $t("nativeUi.calculationUnavailable") }}</small>
+        <small v-show="evaluatedBlock.block.description !== null" class="calculator__evaluated__block__description">{{ calculatorText(name, evaluatedBlock.block.description ?? "") }}</small>
     </div>
 </template>
 

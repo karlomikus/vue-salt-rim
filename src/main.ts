@@ -1,18 +1,17 @@
-import { createApp } from "vue";
+import { createApp, watch, unref } from "vue";
 // @ts-ignore
 import App from "./App.vue";
 import { createI18n } from "vue-i18n";
 import ToastPlugin from "vue-toast-notification";
-// @ts-ignore
-import InstantSearch from "vue-instantsearch/vue3/es";
+import { registerSW } from "virtual:pwa-register";
 import router from "./router";
 import dialog from "./components/Dialog/plugin";
 import "./assets/main.css";
+import "./assets/expand.css";
+import { useTheme } from "./composables/useTheme";
 import AppState from "./AppState";
-import { init } from "@plausible-analytics/tracker";
-import { registerSW } from "virtual:pwa-register";
-import { register as registerSwiperElements } from "swiper/element/bundle";
-import * as Sentry from "@sentry/vue";
+import { messages } from "./locales/messages";
+import { loadLanguage } from "./locales/content";
 
 import en_US from "./locales/en-US";
 import hr_HR from "./locales/hr-HR";
@@ -83,9 +82,9 @@ registerSW({
         window.addEventListener("focus", checkForUpdate);
     },
 });
-registerSwiperElements();
 
-if (window.srConfig.ANALYTICS_DOMAIN && window.srConfig.ANALYTICS_DOMAIN != "") {
+if (window.srConfig.ANALYTICS_DOMAIN) {
+    const { init } = await import("@plausible-analytics/tracker");
     init({
         domain: window.srConfig.ANALYTICS_DOMAIN,
         outboundLinks: true,
@@ -99,19 +98,14 @@ if (!userSelectedLocale) {
     userSelectedLocale = window.srConfig.DEFAULT_LOCALE || "en-US";
 }
 
-const userSelectedTheme = appState.theme;
-if (userSelectedTheme == "dark" && !document.body.classList.contains("dark-theme")) {
-    document.body.classList.add("dark-theme");
-    const metaColor = document.querySelector('meta[name="theme-color"]');
-    if (metaColor) {
-        metaColor.setAttribute("content", "#282238");
-    }
-}
+await loadLanguage(userSelectedLocale);
+useTheme(appState.theme);
 
 const app = createApp(App);
 
-if (window.srConfig.SENTRY_DSN && window.srConfig.SENTRY_DSN != "") {
-    Sentry.init({
+if (window.srConfig.SENTRY_DSN) {
+    const { init } = await import("@sentry/vue");
+    init({
         app,
         release: window.srConfig.VERSION,
         dsn: window.srConfig.SENTRY_DSN,
@@ -150,24 +144,13 @@ const i18n = createI18n({
         "cs-CZ": cs_CZ.datetime,
         "fi-FI": fi_FI.datetime,
     },
-    messages: {
-        "en-US": en_US.messages,
-        "hr-HR": hr_HR.messages,
-        "fr-FR": fr_FR.messages,
-        "de-DE": de_DE.messages,
-        "pl-PL": pl_PL.messages,
-        "it-IT": it_IT.messages,
-        "sv-SE": sv_SE.messages,
-        "zh-CN": zh_CN.messages,
-        "nl-NL": nl_NL.messages,
-        "cs-CZ": cs_CZ.messages,
-        "fi-FI": fi_FI.messages,
-    },
+    messages,
 });
+
+watch(()=>unref(i18n.global.locale), language=>{ document.documentElement.lang=language; },{immediate:true});
 
 app.use(router);
 app.use(dialog);
-app.use(InstantSearch);
 app.use(i18n);
 app.use(ToastPlugin, {
     position: "top",

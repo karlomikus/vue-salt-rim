@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
+import CommonUnits from "@/components/CommonUnits.vue";
 import OverlayLoader from "./../OverlayLoader.vue";
 import AmountInput from "./../AmountInput.vue";
 import { ref } from "vue";
@@ -40,7 +43,7 @@ function cancel(): void {
         <div class="dialog-title">{{ t("ingredient.title") }}</div>
         <div class="selected-ingredient">
             <small>{{ t("ingredient.dialog.current") }}:</small>
-            <p>{{ localPart.ingredient.name }}</p>
+            <p>{{ localName(localPart.ingredient) }}</p>
         </div>
         <div class="ingredient-form-group">
             <div class="form-group">
@@ -48,22 +51,13 @@ function cancel(): void {
                 <AmountInput id="part-amount" v-model="localPart.amount" required></AmountInput>
             </div>
             <div class="form-group" v-if="localPart.amount_max !== undefined">
-                <label class="form-label" for="part-amount-max">{{ t("amount") }} max:</label>
+                <label class="form-label" for="part-amount-max">{{ t("amount") }} {{ $t('ui.max') }}</label>
                 <AmountInput id="part-amount-max" v-model="localPart.amount_max"></AmountInput>
             </div>
             <div class="form-group">
                 <label class="form-label form-label--required" for="part-units">{{ t("units") }}:</label>
                 <input id="part-units" v-model="localPart.units" class="form-input" type="text" list="common-units" required />
-                <datalist id="common-units">
-                    <option>ml</option>
-                    <option>oz</option>
-                    <option>cl</option>
-                    <option>dashes</option>
-                    <option>barspoon</option>
-                    <option>drops</option>
-                    <option>topup</option>
-                    <option>leaves</option>
-                </datalist>
+                <CommonUnits/>
             </div>
         </div>
         <div class="form-group">

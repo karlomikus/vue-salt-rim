@@ -5,7 +5,7 @@
         </div>
         <div class="ingredient-list-item__content">
             <small v-if="resolvedSubtitle" class="ingredient-list-item__subtitle">{{ resolvedSubtitle }}</small>
-            <h5 class="ingredient-list-item__title">{{ ingredient.name }}</h5>
+            <h5 class="ingredient-list-item__title">{{ name(ingredient) }}</h5>
             <slot></slot>
         </div>
     </component>
@@ -13,13 +13,20 @@
 
 <script setup lang="ts">
 import { computed } from "vue";
+import { useBarLanguage } from "@/composables/useBarLanguage";
 import IngredientImage from "@/components/Ingredient/IngredientImage.vue";
 import type { components } from "@/api/api";
 
 type IngredientBasic = components["schemas"]["IngredientBasic"];
 type IngredientImageSize = "default" | "small";
 
-const { ingredient, link = true, subtitle = null, imageUrl = null, size = "small" } = defineProps<{
+const {
+    ingredient,
+    link = true,
+    subtitle = null,
+    imageUrl = null,
+    size = "small",
+} = defineProps<{
     ingredient: IngredientBasic;
     link?: boolean;
     subtitle?: string | null;
@@ -36,7 +43,12 @@ const to = computed(() => {
     return { name: "ingredients.show", params: { id: ingredient.slug } };
 });
 
-const resolvedSubtitle = computed(() => subtitle ?? ingredient.category ?? null);
+const { zh, name, categoryPath } = useBarLanguage();
+const resolvedSubtitle = computed(() => {
+    if (subtitle) return categoryPath(subtitle);
+    if (zh.value && ingredient.zh?.category) return ingredient.zh.category;
+    return ingredient.category ? categoryPath(ingredient.category) : null;
+});
 
 const resolvedImageUrl = computed(() => imageUrl ?? ingredient.image?.url ?? null);
 </script>
@@ -86,7 +98,11 @@ const resolvedImageUrl = computed(() => imageUrl ?? ingredient.image?.url ?? nul
 .ingredient-list-item__subtitle {
     display: block;
     font-size: 0.75rem;
-    color: var(--clr-gray-600);
+    color: var(--clr-gray-700);
+
+    .dark-theme & {
+        color: var(--clr-gray-400);
+    }
 }
 
 .ingredient-list-item__title {

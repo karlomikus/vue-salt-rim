@@ -20,6 +20,7 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref } from "vue";
+import { useI18n } from "vue-i18n";
 import { barBus } from "@/composables/eventBus";
 import type { components } from "@/api/api";
 
@@ -30,6 +31,7 @@ const { bar = {} as Bar, element = "RouterLink" } = defineProps<{
     element?: string;
 }>();
 
+const {t}=useI18n();
 const barRef = ref<Bar>(bar);
 
 const name = computed(() => {
@@ -37,7 +39,7 @@ const name = computed(() => {
 });
 
 const subtitle = computed(() => {
-    return barRef.value.subtitle || "Your personal bar assistant";
+    return barRef.value.subtitle || t("learn.subtitle");
 });
 
 const image = computed(() => {

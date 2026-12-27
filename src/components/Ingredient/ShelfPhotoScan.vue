@@ -1,13 +1,12 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { computed, ref } from "vue";
 import OverlayLoader from "../OverlayLoader.vue";
 import IngredientImage from "./IngredientImage.vue";
 import IngredientFinder from "../IngredientFinder.vue";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
 import SaltRimDialog from "../Dialog/SaltRimDialog.vue";
 import { useI18n } from "vue-i18n";
-import AppState from "@/AppState";
-import { useBasicSearch } from "@/composables/useBasicSearch";
 import { useShelfPhotoScan } from "@/composables/ingredient/useShelfPhotoScan";
 import type { SearchResults } from "@/api/SearchResults";
 
@@ -15,8 +14,6 @@ type SearchResult = SearchResults["ingredient"];
 
 const { t } = useI18n();
 const { isLoading, scanShelf, result, matchUnmatched } = useShelfPhotoScan();
-const appState = new AppState();
-const shouldUseBasicSearch = useBasicSearch();
 const files = ref<File[]>([]);
 const showIngredientDialog = ref(false);
 const unmatchedNameMatch = ref<string | null>(null);
@@ -71,7 +68,7 @@ async function handleIngredientSelected(ingredient: SearchResult) {
                     required
                     @change="onFilesChanged($event)"
                 />
-                <span class="form-input-hint">Images (max: {{ MAX_PHOTOS }}) will be sent to configured AI provider for processing.</span>
+                <span class="form-input-hint">{{ $t('ui.imageLimit') }} {{ MAX_PHOTOS }}{{ $t('ui.aiNotice') }}</span>
             </div>
             <div style="display: flex; gap: var(--gap-size-2); justify-content: flex-end">
                 <button type="submit" class="button button--dark" :disabled="isLoading || files.length < 1 || tooManyPhotos">{{ t("ingredient.shelf-photo-submit") }}</button>
@@ -84,7 +81,7 @@ async function handleIngredientSelected(ingredient: SearchResult) {
                     <ul class="shelf-photo-scan__grid">
                         <li v-for="ingredient in result.stocked" :key="ingredient.id" class="shelf-photo-scan__grid-item">
                             <IngredientImage :image-url="ingredient.image?.url ?? null"></IngredientImage>
-                            <span class="shelf-photo-scan__grid-name">{{ ingredient.name }}</span>
+                            <span class="shelf-photo-scan__grid-name">{{ localName(ingredient) }}</span>
                         </li>
                     </ul>
                 </div>
@@ -111,14 +108,7 @@ async function handleIngredientSelected(ingredient: SearchResult) {
                 <template #dialog>
                     <div class="dialog-title">{{ t("import.manually-match") }}</div>
                     <p style="margin-bottom: 1rem">{{ t("import.manual-match-notice", { name: unmatchedNameMatch }) }}</p>
-                    <IngredientFinderBasic
-                        v-if="shouldUseBasicSearch"
-                        :initial-query="unmatchedNameMatch"
-                        @ingredient-selected="handleIngredientSelected"
-                    ></IngredientFinderBasic>
                     <IngredientFinder
-                        v-else-if="appState.bar.search_token"
-                        :search-token="appState.bar.search_token"
                         :initial-query="unmatchedNameMatch"
                         @ingredient-selected="handleIngredientSelected"
                     ></IngredientFinder>

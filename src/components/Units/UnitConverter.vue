@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const { measured } = useBarLanguage();
 import { ref, provide } from "vue";
-import { unitHandler } from "../../composables/useUnits";
+import type { UnitIngredient } from "../../composables/useUnits";
 import AppState from "../../AppState";
 
 const emit = defineEmits<{
@@ -18,8 +20,8 @@ function updateCurrentUnit(unit: "ml" | "oz" | "cl") {
     emit("unitChanged", currentUnit.value);
 }
 
-function printIngredient(ingredient: any): string {
-    return unitHandler.print(ingredient, currentUnit.value, 1);
+function printIngredient(ingredient: UnitIngredient): string {
+    return measured(ingredient, currentUnit.value, 1);
 }
 
 provide("currentUnit", {

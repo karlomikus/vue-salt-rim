@@ -1,19 +1,6 @@
-const metaThemeColor: Record<string, string> = {
-    dark: "#282238",
-    light: "#564678",
-};
-
-const useTheme = (theme: string): void => {
-    const darkThemeCssClassName = `dark-theme`;
-
-    document.body.classList.remove(darkThemeCssClassName);
-    if (theme === "dark") {
-        document.body.classList.add(darkThemeCssClassName);
-    } else {
-        document.body.classList.remove(darkThemeCssClassName);
-    }
-
+const metaThemeColor: Record<string, string> = { classic: "#271912", dark: "#282238", light: "#564678" };
+export function useTheme(theme: string) {
+    document.body.classList.toggle("dark-theme", theme === "dark" || theme === "classic");
+    document.body.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", metaThemeColor[theme]);
-};
-
-export { useTheme };
+}

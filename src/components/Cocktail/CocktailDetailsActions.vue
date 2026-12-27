@@ -58,7 +58,7 @@
                     />
                 </template>
             </SaltRimDialog>
-            <SaltRimDialog v-model="showAddToMenuDialog">
+            <SaltRimDialog v-if="canManageMenu" v-model="showAddToMenuDialog">
                 <template #trigger>
                     <a
                         class="dropdown-menu__item"
@@ -164,6 +164,7 @@ import Dropdown from "@/components/SaltRimDropdown.vue";
 import NoteDialog from "@/components/Note/NoteDialog.vue";
 import ReviewDialog from "@/components/Review/ReviewDialog.vue";
 import MenuAddDialog from "@/components/Menu/MenuAddDialog.vue";
+import AppState from "@/AppState";
 import IconMore from "@/components/Icons/IconMore.vue";
 import IconExternal from "@/components/Icons/IconExternal.vue";
 import SaltRimSpinner from "@/components/SaltRimSpinner.vue";
@@ -186,6 +187,7 @@ const emit = defineEmits<{
     reviewSaved: [];
 }>();
 const showCollectionDialog = defineModel<boolean>("showCollectionDialog", { default: false });
+const canManageMenu = new AppState().isAdmin();
 const showAddToMenuDialog = ref(false);
 const showNoteDialog = ref(false);
 const showReviewDialog = ref(false);

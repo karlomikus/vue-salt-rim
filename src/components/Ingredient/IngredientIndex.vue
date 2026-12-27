@@ -6,7 +6,9 @@
             <template v-if="showShelfScan">
                 <SaltRimDialog v-model="showShelfPhotoScanDialog">
                     <template #trigger>
-                        <button type="button" class="button button--outline" @click.prevent="showShelfPhotoScanDialog = !showShelfPhotoScanDialog">{{ $t("ingredient.shelf-photo") }}</button>
+                        <button type="button" class="button button--outline" @click.prevent="showShelfPhotoScanDialog = !showShelfPhotoScanDialog">
+                            {{ $t("ingredient.shelf-photo") }}
+                        </button>
                     </template>
                     <template #dialog>
                         <ShelfPhotoScan />
@@ -21,22 +23,23 @@
     <Drawer v-model="showRefinements" :title="$t('filters')">
         <div class="resource-search__refinements__body">
             <Refinement id="sort" :title="$t('sort')" :collapsable="false">
-                <select v-model="draftFilters.sort" class="form-select">
+                <select v-model="draftFilters.sort" class="form-select" :aria-label="t('sort')">
                     <option disabled>{{ $t("sort") }}:</option>
                     <option value="name">{{ $t("name") }}</option>
+                    <option v-if="draftFilters.filter.name" value="relevance">{{ t("catalogBrowse.relevance") }}</option>
                     <option value="created_at">{{ $t("date-added") }}</option>
                     <option value="strength">{{ $t("strength") }}</option>
                     <option value="total_cocktails">{{ $t("total.cocktails") }}</option>
                     <option value="potential_bar_shelf_cocktails">{{ $t("ingredient.potential-bar-shelf-cocktails") }}</option>
                 </select>
-                <select v-model="draftSortDir" class="form-select">
+                <select v-model="draftSortDir" class="form-select" :aria-label="t('sort-direction')">
                     <option disabled>{{ $t("sort-direction") }}:</option>
                     <option value="">{{ $t("sort-asc") }}</option>
                     <option value="-">{{ $t("sort-desc") }}</option>
                 </select>
             </Refinement>
             <Refinement id="per-page" :title="$t('search.results-per-page')" :collapsable="false">
-                <select v-model="draftFilters.per_page" class="form-select">
+                <select v-model="draftFilters.per_page" class="form-select" :aria-label="t('search.results-per-page')">
                     <option disabled>{{ $t("search.results-per-page") }}:</option>
                     <option value="25">25</option>
                     <option value="50">50</option>
@@ -58,7 +61,13 @@
             ></Refinement>
             <Refinement id="origin" v-model="draftFilters.filter.origin" :searchable="true" :title="$t('origin')" :refinements="refineOrigins"></Refinement>
             <Refinement id="distillery" v-model="draftFilters.filter.distillery" :searchable="true" :title="$t('distillery')" :refinements="refineDistilleries"></Refinement>
-            <Refinement id="taste-descriptor" v-model="draftFilters.filter.taste_descriptor" :searchable="true" :title="$t('taste-descriptors')" :refinements="refineTasteDescriptors">
+            <Refinement
+                id="taste-descriptor"
+                v-model="draftFilters.filter.taste_descriptor"
+                :searchable="true"
+                :title="$t('taste-descriptors')"
+                :refinements="refineTasteDescriptors"
+            >
                 <template #extra>
                     <div class="taste-match-mode">
                         <SegmentedControl v-model="draftTasteMatchMode" :options="tasteMatchModeOptions" :aria-label="$t('taste.match-mode')"></SegmentedControl>
@@ -83,7 +92,13 @@
         <div class="resource-search">
             <div class="resource-search__content">
                 <div class="resource-search__content__filter" style="margin-bottom: 1rem">
-                    <button type="button" class="button button--input" @click.prevent="showRefinements = !showRefinements">
+                    <button
+                        type="button"
+                        class="button button--input"
+                        :aria-label="t('filters')"
+                        :aria-expanded="showRefinements"
+                        @click.prevent="showRefinements = !showRefinements"
+                    >
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                             <path fill="none" d="M0 0h24v24H0z" />
                             <path
@@ -95,14 +110,15 @@
                     <input
                         v-model="activeFilters.filter.name"
                         class="form-input"
-                        type="text"
-                        :placeholder="$t('placeholder.search-ingredients')"
-                        @input="debounceIngredientSearch"
-                        @keyup.enter="updateRouterPath"
+                        type="search"
+                        :aria-label="t('placeholder.search-ingredients')"
+                        :placeholder="t('catalogBrowse.ingredientSearch')"
+                        @input="debounceSearch"
+                        @keyup.enter="submitSearch"
                     />
-                    <SaltRimDialog v-model="showAddToMenuDialog">
+                    <SaltRimDialog v-if="appState.isAdmin()" v-model="showAddToMenuDialog">
                         <template #trigger>
-                            <button type="button" class="button button--input" :title="$t('collections.add')" @click.prevent="showAddToMenuDialog = !showAddToMenuDialog">
+                            <button type="button" class="button button--input" :title="$t('menu.add-multiple')" @click.prevent="showAddToMenuDialog = !showAddToMenuDialog">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                                     <path fill="none" d="M0 0h24v24H0z" />
                                     <path
@@ -129,7 +145,7 @@
                     </button>
                 </div>
                 <div>
-                    <IngredientGridContainer v-if="isLoading" class="ingredient-grid-skeletons" aria-busy="true">
+                    <IngredientGridContainer v-if="isLoading && !ingredients.length" class="ingredient-grid-skeletons" aria-busy="true">
                         <div v-for="n in 24" :key="n" class="block-container ingredient-grid-skeleton" aria-hidden="true">
                             <div class="ingredient-grid-skeleton__header">
                                 <SaltRimSkeleton :index="n - 1" :width="45" :height="45" :radius="1" />
@@ -144,10 +160,14 @@
                             </div>
                         </div>
                     </IngredientGridContainer>
-                    <IngredientGridContainer v-if="ingredients.length > 0">
+                    <IngredientGridContainer v-if="ingredients.length > 0" :aria-busy="isLoading">
                         <IngredientGridItem v-for="ingredient in ingredients" :key="ingredient.id" :ingredient="ingredient" />
                     </IngredientGridContainer>
-                    <EmptyState v-if="ingredients.length == 0 && !isLoading" style="margin-top: 1rem">
+                    <EmptyState v-if="loadFailed" style="margin-top: 1rem">
+                        <p role="alert">{{ t("catalogBrowse.error") }}</p>
+                        <button type="button" class="button" @click="refreshIngredients">{{ t("learn.retry") }}</button>
+                    </EmptyState>
+                    <EmptyState v-else-if="ingredients.length == 0 && !isLoading" style="margin-top: 1rem">
                         <template #icon>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
                                 <path
@@ -155,12 +175,13 @@
                                 ></path>
                             </svg>
                         </template>
-                        <strong>{{ $t("ingredients-not-found") }}</strong><br>
-                        Try adjusting your search or filters to find what you need.<br>
+                        <strong>{{ $t("ingredients-not-found") }}</strong
+                        ><br />
+                        {{ $t("ui.tryFilter") }}<br />
                         <a href="#" @click.prevent="clearRefinements">{{ $t("clear-filters") }}</a>
                     </EmptyState>
                 </div>
-                <Pagination v-if="meta" :meta="meta" @page-changed="handlePageChange"></Pagination>
+                <Pagination v-if="meta?.total && !loadFailed" :meta="meta" @page-changed="handlePageChange"></Pagination>
             </div>
         </div>
     </div>
@@ -176,27 +197,29 @@ import Drawer from "./../Drawer.vue";
 import Refinement, { type RefinementRange } from "./../Search/SearchRefinement.vue";
 import SegmentedControl from "./../SegmentedControl.vue";
 import Pagination, { type PaginationMeta } from "./../Search/SearchPagination.vue";
-import qs from "qs";
+import { catalogQuery, filterEnabled, useCatalogQuery } from "@/composables/useCatalogQuery";
 import EmptyState from "./../EmptyState.vue";
 import AppState from "../../AppState";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import { useTitle } from "@/composables/title";
-import { computed, ref, watch } from "vue";
+import { computed, ref, watch, onBeforeUnmount } from "vue";
 import type { components, operations } from "@/api/api";
-import { useI18n } from "vue-i18n";
+import { useBarLanguage } from "@/composables/useBarLanguage";
 import { useRoute, useRouter, type LocationQueryRaw } from "vue-router";
 import ShelfPhotoScan from "./ShelfPhotoScan.vue";
 import SaltRimSkeleton from "../SaltRimSkeleton.vue";
 
-type IngredientQuery = operations["listIngredients"]["parameters"]["query"];
+type IngredientQuery = NonNullable<operations["listIngredients"]["parameters"]["query"]>;
 type Ingredient = components["schemas"]["Ingredient"];
 
-const { t } = useI18n();
+const { t, name, term } = useBarLanguage();
 const route = useRoute();
 const router = useRouter();
 
 const appState = new AppState();
 const isLoading = ref(false);
+const loadFailed = ref(false);
+let lastRequest = 0;
 const showRefinements = ref(false);
 const showAddToMenuDialog = ref(false);
 const showShelfPhotoScanDialog = ref(false);
@@ -204,7 +227,6 @@ const sortDir = ref("");
 const draftSortDir = ref("");
 const meta = ref<PaginationMeta | null>(null);
 const ingredients = ref<Ingredient[]>([]);
-const queryTimer = ref<number | null>(null);
 const availableRefinements = ref({
     categories: [] as Ingredient[],
     origins: [] as { name: string }[],
@@ -217,10 +239,10 @@ const availableRefinements = ref({
         { name: t("ingredient.complex"), active: false, id: "complex" },
     ],
     strength: [
-        { name: t("non-alcoholic"), min: 0, max: 0, id: "strength_non_alcoholic" },
+        { name: "0% " + t("ABV"), min: 0, max: 0, id: "strength_zero" },
         { name: "<= 20%", min: null, max: 20, id: "strength_weak" },
         { name: "20% - 40%", min: 20, max: 40, id: "strength_medium" },
-        { name: ">= 40", min: 40, max: null, id: "strength_strong" },
+        { name: "≥ 40%", min: 40, max: null, id: "strength_strong" },
     ],
 });
 const defaultRefinements = {
@@ -229,6 +251,7 @@ const defaultRefinements = {
     page: 1,
     filter: {
         name: null as string | null,
+        catalog_id: null as string | null,
         descendants_of: [] as string[],
         origin: [] as string[],
         distillery: [] as string[],
@@ -256,6 +279,21 @@ function cloneFilters(filters: typeof defaultRefinements) {
     return JSON.parse(JSON.stringify(filters)) as typeof defaultRefinements;
 }
 
+const { debounceSearch, submitSearch, cancelSearch } = useCatalogQuery(() => {
+    const filters = activeFilters.value;
+    filters.filter.name = filters.filter.name?.trim() || null;
+    if (filters.sort === "name" && !sortDir.value && filters.filter.name) filters.sort = "relevance";
+    if (filters.sort === "relevance" && !filters.filter.name) {
+        filters.sort = "name";
+        sortDir.value = "";
+    }
+    handlePageChange(1);
+});
+
+onBeforeUnmount(() => {
+    lastRequest++;
+});
+
 watch(
     () => route.query,
     () => {
@@ -272,7 +310,7 @@ const refineCategories = computed(() => {
         return {
             id: c.id,
             value: c.id,
-            name: c.name,
+            name: name(c),
         };
     });
 });
@@ -302,7 +340,7 @@ const refineTasteDescriptors = computed(() => {
         return {
             id: d.name,
             value: d.name,
-            name: d.name,
+            name: term(d.name, "taste_descriptors"),
         };
     });
 });
@@ -390,21 +428,17 @@ const showShelfScan = computed(() => {
 });
 
 function queryToState() {
-    const queryString = qs.parse(window.location.search.replace(/^\?/, "")) as IngredientQuery;
-    if (!queryString) {
-        return;
-    }
-
-    if (queryString.sort) {
-        sortDir.value = queryString.sort.startsWith("-") ? "-" : "";
-    }
+    cancelSearch();
+    const queryString = catalogQuery(route.fullPath) as IngredientQuery;
+    sortDir.value = queryString.sort?.startsWith("-") ? "-" : "";
 
     activeFilters.value = {
-        sort: queryString.sort?.replace(/^-/, "") || defaultRefinements.sort,
+        sort: queryString.sort?.replace(/^-/, "") || (queryString.filter?.name ? "relevance" : defaultRefinements.sort),
         per_page: queryString.per_page || defaultRefinements.per_page,
         page: queryString.page || defaultRefinements.page,
         filter: {
             name: queryString.filter?.name || null,
+            catalog_id: queryString.filter?.catalog_id ?? null,
             descendants_of: queryString.filter?.descendants_of?.split(",") || [],
             origin: queryString.filter?.origin ? String(queryString.filter.origin).split(",") : [],
             distillery: queryString.filter?.distillery ? String(queryString.filter.distillery).split(",") : [],
@@ -413,11 +447,11 @@ function queryToState() {
                 ? (String(queryString.filter?.taste_descriptor_match) as "any" | "all")
                 : null,
             parent_ingredient_id: queryString.filter?.parent_ingredient_id?.split(",") || [],
-            on_shelf: Boolean(queryString.filter?.on_shelf),
-            bar_shelf: Boolean(queryString.filter?.bar_shelf),
-            main_ingredients: Boolean(queryString.filter?.main_ingredients),
-            on_shopping_list: Boolean(queryString.filter?.on_shopping_list),
-            complex: Boolean(queryString.filter?.complex),
+            on_shelf: filterEnabled(queryString.filter?.on_shelf),
+            bar_shelf: filterEnabled(queryString.filter?.bar_shelf),
+            main_ingredients: filterEnabled(queryString.filter?.main_ingredients),
+            on_shopping_list: filterEnabled(queryString.filter?.on_shopping_list),
+            complex: filterEnabled(queryString.filter?.complex),
             strength:
                 queryString.filter?.strength_min || queryString.filter?.strength_max
                     ? {
@@ -440,6 +474,7 @@ function stateToQuery(): IngredientQuery {
     query.sort = `${sortDir.value}${activeFilters.value.sort}`;
     query.filter = {
         name: activeFilters.value.filter.name || undefined,
+        catalog_id: activeFilters.value.filter.catalog_id ?? undefined,
         descendants_of: activeFilters.value.filter.descendants_of.length > 0 ? activeFilters.value.filter.descendants_of.join(",") : undefined,
         origin: activeFilters.value.filter.origin.length > 0 ? activeFilters.value.filter.origin.join(",") : undefined,
         distillery: activeFilters.value.filter.distillery.length > 0 ? activeFilters.value.filter.distillery.join(",") : undefined,
@@ -451,8 +486,8 @@ function stateToQuery(): IngredientQuery {
         main_ingredients: activeFilters.value.filter.main_ingredients || undefined,
         on_shopping_list: activeFilters.value.filter.on_shopping_list || undefined,
         complex: activeFilters.value.filter.complex || undefined,
-        strength_min: activeFilters.value.filter.strength?.min || undefined,
-        strength_max: activeFilters.value.filter.strength?.max || undefined,
+        strength_min: activeFilters.value.filter.strength?.min ?? undefined,
+        strength_max: activeFilters.value.filter.strength?.max ?? undefined,
         user_rating_min: activeFilters.value.filter.user_rating_min ?? undefined,
         average_rating_min: activeFilters.value.filter.average_rating_min ?? undefined,
         review_recommendation: activeFilters.value.filter.review_recommendation.length > 0 ? activeFilters.value.filter.review_recommendation.join(",") : undefined,
@@ -462,7 +497,8 @@ function stateToQuery(): IngredientQuery {
 }
 
 async function refreshIngredients() {
-    ingredients.value = [];
+    const request = ++lastRequest;
+    loadFailed.value = false;
     const query = {
         ...stateToQuery(),
         include: "images,ancestors",
@@ -471,6 +507,7 @@ async function refreshIngredients() {
     isLoading.value = true;
     try {
         const resp = await BarAssistantClient.getIngredients(query);
+        if (request !== lastRequest) return;
         if (resp) {
             ingredients.value = resp.data ?? [];
             availableRefinements.value.origins = resp.meta?.filters?.origins ?? [];
@@ -483,8 +520,14 @@ async function refreshIngredients() {
                 total: resp?.meta?.total || 0,
             };
         }
+    } catch {
+        if (request === lastRequest) {
+            ingredients.value = [];
+            loadFailed.value = true;
+            meta.value = null;
+        }
     } finally {
-        isLoading.value = false;
+        if (request === lastRequest) isLoading.value = false;
     }
 }
 
@@ -516,18 +559,8 @@ function handlePageChange(toPage: number) {
     updateRouterPath();
 }
 
-function debounceIngredientSearch() {
-    if (queryTimer.value) {
-        clearTimeout(queryTimer.value);
-    }
-
-    queryTimer.value = setTimeout(() => {
-        activeFilters.value.page = 1;
-        updateRouterPath();
-    }, 300);
-}
-
 function clearRefinements() {
+    cancelSearch();
     activeFilters.value = structuredClone(defaultRefinements);
     sortDir.value = "";
     meta.value = null;
@@ -535,7 +568,7 @@ function clearRefinements() {
 }
 
 async function fetchRefinements() {
-    availableRefinements.value.categories = (await BarAssistantClient.getIngredients({ "filter[parent_ingredient_id]": "null" }))?.data ?? [];
+    availableRefinements.value.categories = (await BarAssistantClient.getIngredients({ "filter[parent_ingredient_id]": "null", per_page: 500 }))?.data ?? [];
 }
 
 function init() {

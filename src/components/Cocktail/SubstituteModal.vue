@@ -3,14 +3,7 @@
         <OverlayLoader v-if="isLoading" />
         <div class="dialog-title">{{ $t("ingredient.dialog.select-substitutes") }}</div>
         <p style="margin-bottom: 1rem">{{ $t("ingredient.dialog.select-substitutes-for", { name: cocktailIngredient.ingredient.name }) }}</p>
-        <IngredientFinderBasic
-            v-if="shouldUseBasicSearch"
-            :selected-ingredients="selectedSubstitutes.map((s) => s.ingredient.id)"
-            @ingredient-selected="selectIngredient"
-        ></IngredientFinderBasic>
         <IngredientFinder
-            v-else-if="!shouldUseBasicSearch && appState.bar.search_token"
-            :search-token="appState.bar.search_token"
             :selected-ingredients="selectedSubstitutes.map((s) => s.ingredient.id)"
             @ingredient-selected="selectIngredient"
         ></IngredientFinder>
@@ -18,7 +11,7 @@
             <h4>{{ $t("substitutes") }}:</h4>
             <div v-for="(substitute, index) in selectedSubstitutes" :key="substitute.ingredient.id" class="substitutes__substitute">
                 <div class="substitutes__substitute__name">
-                    <h5>{{ substitute.ingredient.name }}</h5>
+                    <h5>{{ localName(substitute.ingredient) }}</h5>
                     <div class="substitutes__substitute__actions">
                         <a href="#" @click.prevent="toggleAmountDisplay(substitute)">{{ $t("edit-amounts") }}</a>
                         &middot;
@@ -37,14 +30,6 @@
                     <div class="form-group">
                         <label class="form-label" :for="'sub-ingredient-units-' + substitute.ingredient.id">{{ $t("units") }}:</label>
                         <input :id="'sub-ingredient-units-' + substitute.ingredient.id" v-model="substitute.units" class="form-input" type="text" list="common-units" />
-                        <datalist id="common-units">
-                            <option>ml</option>
-                            <option>oz</option>
-                            <option>cl</option>
-                            <option>dashes</option>
-                            <option>barspoon</option>
-                            <option>drops</option>
-                        </datalist>
                     </div>
                 </div>
                 <div v-if="index != selectedSubstitutes.length - 1" class="substitutes__substitute__separator">{{ $t("or") }}</div>
@@ -56,29 +41,28 @@
         <div class="dialog-actions">
             <button type="submit" class="button button--dark" :disabled="isLoading">{{ $t("save") }}</button>
         </div>
+    <CommonUnits/>
     </form>
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
+import CommonUnits from "@/components/CommonUnits.vue";
 import { ref } from "vue";
 import OverlayLoader from "./../OverlayLoader.vue";
 import IngredientFinder from "./../IngredientFinder.vue";
 import AmountInput from "./../AmountInput.vue";
 import type { SearchResults } from "@/api/SearchResults";
 import type { components } from "@/api/api";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
-import { useBasicSearch } from "@/composables/useBasicSearch";
-import AppState from "@/AppState";
 
 type CocktailIngredient = components["schemas"]["CocktailIngredient"];
 type CocktailIngredientSubstitute = components["schemas"]["CocktailIngredientSubstitute"];
 type IngredientSearchResult = SearchResults["ingredient"];
 
-const shouldUseBasicSearch = useBasicSearch();
 const props = defineProps<{
     value: CocktailIngredient;
 }>();
-const appState = new AppState();
 const isLoading = ref(false);
 const amountDisplayTracker = ref<number[]>([]);
 const cocktailIngredient = ref<CocktailIngredient>(props.value);
@@ -93,11 +77,7 @@ function selectIngredient(item: IngredientSearchResult) {
     }
 
     selectedSubstitutes.value.push({
-        ingredient: {
-            name: item.name,
-            id: item.id,
-            slug: item.slug,
-        },
+        ingredient: item,
         amount: null,
         amount_max: null,
         units: null,

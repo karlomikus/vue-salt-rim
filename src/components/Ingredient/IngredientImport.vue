@@ -56,7 +56,7 @@ async function importIngredients() {
         <PageHeader>
             {{ t("ingredient.import") }}
         </PageHeader>
-        <SubscriptionCheck>Subscribe to "Mixologist" plan to unlock bulk ingredient import!</SubscriptionCheck>
+        <SubscriptionCheck>{{ $t('ui.upgradeBatch') }}</SubscriptionCheck>
         <h3 class="form-section-title">{{ t("import.type") }}</h3>
         <div class="block-container block-container--padded">
             <div class="form-group">
@@ -67,29 +67,29 @@ async function importIngredients() {
                 </div>
             </div>
             <div class="ingredient-csv-import-notice">
-                <p>Source CSV has the following guidelines:</p>
+                <p>{{ $t('ui.csvRules') }}</p>
                 <ul>
-                    <li>It is recommended to use UTF-8 charset</li>
+                    <li>{{ $t('ui.encoding') }}</li>
                     <li>
-                        It must contain header row with the following field names: <code>name</code>, <code>strength</code>, <code>description</code>, <code>origin</code>,
+                        {{ $t('ui.columns') }} <code>name</code>, <code>strength</code>, <code>description</code>, <code>origin</code>,
                         <code>color</code>, <code>sugar_g_per_ml</code>, <code>acidity</code>, <code>distillery</code>
                     </li>
-                    <li>Header row field names are not case sensitive</li>
-                    <li>Header row fields are not order sensitive</li>
-                    <li>Fields must be comma <code>,</code> separated</li>
-                    <li>Use double quotes <code>"</code> if you need to enclose strings</li>
-                    <li>Data can have empty fields</li>
-                    <li>Number of fields must match the number of columns</li>
-                    <li>Categories will be matched by name, if they do not exist, they will be created</li>
-                    <li>Depending on server configuration, import can be run in the background once started</li>
+                    <li>{{ $t('ui.ignoreCase') }}</li>
+                    <li>{{ $t('ui.anyOrder') }}</li>
+                    <li>{{ $t('ui.separateBy') }} <code>,</code> {{ $t('ui.separator') }}</li>
+                    <li>{{ $t('ui.quoteStart') }} <code>"</code> {{ $t('ui.quoteEnd') }}</li>
+                    <li>{{ $t('ui.emptyFields') }}</li>
+                    <li>{{ $t('ui.matchColumns') }}</li>
+                    <li>{{ $t('ui.autoCategory') }}</li>
+                    <li>{{ $t('ui.backgroundImport') }}</li>
                 </ul>
-                <p>Here is an example of valid CSV:</p>
+                <p>{{ $t('ui.csvExample') }}</p>
                 <div class="ingredient-csv-import-notice__example">
                     name,strength,description,origin,color,sugar_g_per_ml,acidity,distillery
                     <br />
-                    Campari,40,Bitter liquer,Italy,#008800,,,
+                    {{t("ui.csvSyrup")}}
                     <br />
-                    Whiskey,,,,,,,
+                    {{t("ui.csvCitrus")}}
                 </div>
             </div>
             <div v-if="importType === 'file'" class="form-group">

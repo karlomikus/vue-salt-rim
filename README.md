@@ -68,7 +68,13 @@ $ docker run -d \
 
 *This steps will build Salt Rim into a static webpage.*
 
-1. Clone the repository
+1. Clone this repository. From its root, check out the starter knowledge used by the recipe catalog and Academy.
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse --branch v5 https://github.com/bar-assistant/data.git resources/data
+git -C resources/data sparse-checkout set knowledge
+```
+
 2. Install the dependencies
 
 ``` bash
@@ -113,6 +119,22 @@ This project is tested with BrowserStack.
 You can use Crowdin Bar Assistant project, and this will automaticall pull new languages.
 
 <a title="Crowdin" target="_blank" href="https://crowdin.com/project/bar-assistant"><img src="https://badges.crowdin.net/bar-assistant/localized.svg"></a>
+
+### Catalog and Academy checks
+
+Salt Rim uses the same [starter knowledge](https://github.com/bar-assistant/data/tree/v5/knowledge) as the API. Only the `knowledge/` directory is needed for the client. The Docker build argument `BAR_ASSISTANT_DATA` accepts a Git URL ending in `#<ref>:knowledge`. Use the same data revision for both builds. The client bundles its catalog assets and makes no runtime requests to GitHub.
+
+Run `bun run type-check`, `bun run test:unit --run` and `bun run build` after installing dependencies. The language checks are `node scripts/audit-ui.mjs` and `node scripts/audit-content.mjs`.
+
+For browser checks, use a disposable local installation with registration enabled, `DEFAULT_LOCALE=zh-CN` and same-origin routes for `/bar` and `/search`. Set `BAR_TEST_URL` to its origin including the port. The tests create users, bars, recipes and inventory. Use Node.js 24 and a Playwright Chromium installation, or set `BAR_BROWSER=chrome` to use Chrome.
+
+```sh
+bunx playwright test --config playwright.config.ts
+node tests/languages.e2e.ts
+node tests/academy-settings.e2e.ts
+```
+
+The Academy demonstrations and bar studio use [Three.js](public/licenses/three.txt). The models and sound effects are generated at runtime. The counter textures can be regenerated with `scripts/bake-counter.mjs`. The home page still life is an AI-generated illustration. The application does not require an image generation service.
 
 ## License
 

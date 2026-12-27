@@ -63,7 +63,7 @@
                     <a v-if="idx < categories.length - 1" href="#" @click.prevent="moveCategoryDown(idx)">{{ t("menu.move-category-down") }}</a>
                     <label class="form-checkbox" :for="'toggle-menu-category-display-' + idx">
                         <input :id="'toggle-menu-category-display-' + idx" v-model="category.is_enabled" type="checkbox" :value="true" />
-                        <span>Show category</span>
+                        <span>{{ $t('ui.showCategory') }}</span>
                     </label>
                 </div>
                 <div ref="cocktailsList" class="menu-category-cocktails" :data-category-idx="idx">
@@ -72,11 +72,11 @@
                         <div class="menu-category__cocktail__content">
                             <div>
                                 <RouterLink :to="{ name: item.type == 'cocktail' ? 'cocktails.show' : 'ingredients.show', params: { id: item.id } }" class="sr-list-item-title">
-                                    <h4 class="sr-list-item-title menu-category__cocktail__content__title">{{ item.name }}</h4>
+                                    <h4 class="sr-list-item-title menu-category__cocktail__content__title">{{ localName(item) }}</h4>
                                 </RouterLink>
                                 <p>
-                                    <span class="menu-item-type chip" :class="{ 'chip--alternate': item.type == 'cocktail' }">{{ item.type }}</span>
-                                    {{ item.description }}
+                                    <span class="menu-item-type chip" :class="{ 'chip--alternate': item.type == 'cocktail' }">{{ t(item.type === "cocktail" ? "cocktail.cocktails" : "ingredient.ingredients") }}</span>
+                                    {{ localText(item,'description') }}
                                 </p>
                                 <a href="#" @click.prevent="copyCurrency(item.price.currency)">{{ t("menu.copy-currency") }}</a> &middot;
                                 <template v-if="item.type == 'cocktail'">
@@ -103,7 +103,7 @@
                                 <a href="#" @click.prevent="removeItem(category, item)">{{ t("remove") }}</a>
                                 <label class="form-checkbox" :for="'bar-inventory-aware' + idx + '-' + cidx">
                                     <input :id="'bar-inventory-aware' + idx + '-' + cidx" v-model="item.is_bar_inventory_aware" type="checkbox" :value="true" />
-                                    <span>Hide when not in bar shelf</span>
+                                    <span>{{ $t('ui.hideAbsent') }}</span>
                                 </label>
                             </div>
                             <div class="menu-category__cocktail__content__price">
@@ -126,13 +126,7 @@
                         </a>
                     </template>
                     <template #dialog>
-                        <CocktailFinderBasic
-                            v-if="shouldUseBasicSearch"
-                            @cocktail-selected="(cocktail) => selectCocktail(cocktail, category, idx)"
-                            @closed="showCocktailFinder[idx] = false"
-                        ></CocktailFinderBasic>
                         <CocktailFinder
-                            v-else
                             @cocktail-selected="(cocktail) => selectCocktail(cocktail, category, idx)"
                             @closed="showCocktailFinder[idx] = false"
                         ></CocktailFinder>
@@ -147,13 +141,7 @@
                     </template>
                     <template #dialog>
                         <div class="dialog-title">{{ t("ingredient.ingredients") }}</div>
-                        <IngredientFinderBasic
-                            v-if="shouldUseBasicSearch"
-                            @ingredient-selected="(ingredient) => selectIngredient(ingredient, category, idx)"
-                        ></IngredientFinderBasic>
                         <IngredientFinder
-                            v-else-if="!shouldUseBasicSearch && appState.bar.search_token"
-                            :search-token="appState.bar.search_token"
                             @ingredient-selected="(ingredient) => selectIngredient(ingredient, category, idx)"
                         ></IngredientFinder>
                         <div class="dialog-actions">
@@ -175,6 +163,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText}=useBarLanguage();
 import { ref, nextTick, computed } from "vue";
 import PageHeader from "../PageHeader.vue";
 import Sortable from "sortablejs";
@@ -192,9 +182,6 @@ import { useSaltRimToast } from "@/composables/toast";
 import type { components } from "@/api/api";
 import type { SearchResults } from "@/api/SearchResults";
 import { useConfirm } from "@/composables/confirm";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
-import { useBasicSearch } from "@/composables/useBasicSearch";
-import CocktailFinderBasic from "../CocktailFinderBasic.vue";
 
 type Menu = components["schemas"]["Menu"];
 type MenuRequest = components["schemas"]["MenuRequest"];
@@ -203,7 +190,6 @@ type MenuItem = components["schemas"]["Menu"]["categories"][0]["items"][0];
 type CocktailSearchResult = SearchResults["cocktail"];
 type IngredientSearchResult = SearchResults["ingredient"];
 
-const shouldUseBasicSearch = useBasicSearch();
 const { t } = useI18n();
 const toast = useSaltRimToast();
 const confirm = useConfirm();
@@ -257,7 +243,7 @@ function addItemToCategory(item: MenuItem, category: MenuCategories[0]) {
 
 function selectCocktail(cocktail: CocktailSearchResult, category: MenuCategories[0], finderIdx: number) {
     if (cocktailMenuItems.value.findIndex((c) => c.id == cocktail.id) >= 0) {
-        toast.default(t("menu.cocktail-already-added", { name: cocktail.name }));
+        toast.default(t("menu.cocktail-already-added", { name: localName(cocktail) }));
 
         return;
     }
@@ -268,9 +254,11 @@ function selectCocktail(cocktail: CocktailSearchResult, category: MenuCategories
         {
             id: cocktail.id,
             name: cocktail.name,
+            name_zh:cocktail.zh?.name,
             type: "cocktail",
             sort: 0,
             description: cocktail.short_ingredients.join(", "),
+            description_zh: cocktail.short_ingredients_zh?.join("、"),
             is_bar_inventory_aware: false,
             price: {
                 price: 0,
@@ -282,12 +270,12 @@ function selectCocktail(cocktail: CocktailSearchResult, category: MenuCategories
         category,
     );
 
-    toast.default(t("menu.cocktail-added", { name: cocktail.name }));
+    toast.default(t("menu.cocktail-added", { name: localName(cocktail) }));
 }
 
 function selectIngredient(ingredient: IngredientSearchResult, category: MenuCategories[0], finderIdx: number) {
     if (ingredientMenuItems.value.findIndex((c) => c.id == ingredient.id) >= 0) {
-        toast.default(t("menu.cocktail-already-added", { name: ingredient.name }));
+        toast.default(t("menu.cocktail-already-added", { name: localName(ingredient) }));
 
         return;
     }
@@ -298,6 +286,7 @@ function selectIngredient(ingredient: IngredientSearchResult, category: MenuCate
         {
             id: ingredient.id,
             name: ingredient.name,
+            name_zh:ingredient.zh?.name,
             type: "ingredient",
             sort: 0,
             description: ingredient.category ?? "",
@@ -312,12 +301,12 @@ function selectIngredient(ingredient: IngredientSearchResult, category: MenuCate
         category,
     );
 
-    toast.default(t("menu.cocktail-added", { name: ingredient.name }));
+    toast.default(t("menu.cocktail-added", { name: localName(ingredient) }));
 }
 
 function addCategory(name: string) {
     if (!name) {
-        name = "Category name " + (categories.value.length + 1);
+        name = t("nativeUi.category", { number: categories.value.length + 1 });
     }
 
     const category = {
@@ -390,7 +379,7 @@ function moveCategoryDown(idx: number) {
 }
 
 function removeItem(category: MenuCategories[0], item: MenuItem) {
-    confirm.show(t("menu.delete-cocktail-confirm", { name: item.name }), {
+    confirm.show(t("menu.delete-cocktail-confirm", { name:localName(item) }), {
         onResolved: (dialog: any) => {
             dialog.close();
             toast.default(t("menu.cocktail-removed"));
@@ -518,6 +507,7 @@ function quickAddShelf() {
                     {
                         id: cocktail.id,
                         name: cocktail.name,
+            name_zh:cocktail.zh?.name,
                         type: "cocktail",
                         sort: 0,
                         description: cocktail?.short_ingredients?.join(", ") ?? "",

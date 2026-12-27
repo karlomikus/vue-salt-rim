@@ -33,7 +33,7 @@
                 </svg>
                 {{ $t("ingredient.clone-as-variety") }}
             </RouterLink>
-            <SaltRimDialog v-if="ingredient.access?.can_edit" v-model="showAddToMenuDialog">
+            <SaltRimDialog v-if="canManageMenu" v-model="showAddToMenuDialog">
                 <template #trigger>
                     <a class="dropdown-menu__item" href="#" @click.prevent="showAddToMenuDialog = true; closeDropdown()">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18">
@@ -87,6 +87,7 @@ import Dropdown from "@/components/SaltRimDropdown.vue";
 import IconMore from "@/components/Icons/IconMore.vue";
 import SaltRimDialog from "@/components/Dialog/SaltRimDialog.vue";
 import MenuAddDialog from "@/components/Menu/MenuAddDialog.vue";
+import AppState from "@/AppState";
 
 type Ingredient = components["schemas"]["Ingredient"];
 
@@ -96,6 +97,7 @@ const props = defineProps<{
     currentUserReview: IngredientReview | null;
 }>();
 const emit = defineEmits<{ delete: []; writeReview: [] }>();
+const canManageMenu = new AppState().isAdmin();
 const showAddToMenuDialog = ref(false);
 const showDeleteSeparator = computed(() => {
     return Boolean(props.ingredient.access?.can_delete && (props.ingredient.access?.can_edit || (props.canReview && !props.currentUserReview)));

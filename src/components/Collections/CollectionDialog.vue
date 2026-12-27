@@ -3,7 +3,7 @@
         <OverlayLoader v-if="isLoading" />
         <div class="dialog-title">{{ title }}</div>
         <div class="dialog-content">
-            <SubscriptionCheck v-if="collections.length >= 3">Subscribe to "Mixologist" plan to create unlimited collections!</SubscriptionCheck>
+            <SubscriptionCheck v-if="collections.length >= 3">{{ $t('ui.upgradeCollections') }}</SubscriptionCheck>
             <form action="">
                 <div class="form-group">
                     <label class="form-label" for="dialog-collection-id">{{ $t("collections.collection") }}:</label>

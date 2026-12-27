@@ -45,11 +45,11 @@
     </div>
     <div v-else>
         <PageHeader>
-            {{ ingredient.name }}
+            {{ label(ingredient as Ingredient) }}
             <small :title="$t('added-on-by', { date: createdDate, name: ingredient.created_user?.name })">
                 <template v-if="ingredient.hierarchy">
                     <template v-for="(ancestor, index) in ingredient.hierarchy.ancestors" :key="ancestor.id">
-                        <RouterLink :to="{ name: 'ingredients', query: { 'filter[descendants_of]': ancestor.id } }">{{ ancestor.name }}</RouterLink>
+                        <RouterLink :to="{ name: 'ingredients', query: { 'filter[descendants_of]': ancestor.id } }">{{ label(ancestor) }}</RouterLink>
                         <template v-if="index + 1 !== ingredient.hierarchy?.ancestors?.length"> > </template>
                     </template>
                 </template>
@@ -125,18 +125,18 @@
                 </div>
             </div>
             <div class="ingredient-details__column-content">
+                <IngredientProfile :ingredient="ingredient as Ingredient" @refresh="refreshIngredient"/>
                 <div class="block-container block-container--padded">
-                    <h3 class="block-container__title">{{ t("facts") }}</h3>
+                    <h3 class="block-container__title">{{ t("nativeUi.ingredientFacts") }}</h3>
                     <IngredientDetailsFacts v-if="ingredient" :ingredient="ingredient" @rating-changed="onRatingChanged"></IngredientDetailsFacts>
-                    <h2 class="block-container__title">{{ $t("description") }}</h2>
-                    <div v-html="parsedDescription" class="has-markdown"></div>
+                    <div v-if="parsedDescription" v-html="parsedDescription" class="has-markdown"></div>
                     <ul class="ingredient-details__more">
                         <OverlayLoader v-if="isLoadingExtra" />
                         <li v-if="ingredient.ingredient_parts?.length">
                             <strong>{{ $t("contains-ingredients") }}: </strong>
                             <template v-for="(part, index) in ingredient.ingredient_parts" :key="part.ingredient.id">
                                 <RouterLink :to="{ name: 'ingredients.show', params: { id: part.ingredient.slug } }"
-                                    >{{ part.ingredient.name }}{{ formatPartUnits(part) }}</RouterLink
+                                    >{{ label(part.ingredient) }}{{ formatPartUnits(part) }}</RouterLink
                                 ><template v-if="index + 1 !== ingredient.ingredient_parts.length">, </template>
                             </template>
                         </li>
@@ -147,16 +147,16 @@
                             >
                         </li>
                         <li v-if="ingredient.can_be_substituted_with?.length">
-                            <strong>{{ $t("ingredient.used_as_substitute_for") }}: </strong>
+                            <strong>{{ $t("ingredient.can_be_substituted_with") }}: </strong>
                             <template v-for="(ing, index) in ingredient.can_be_substituted_with" :key="ing.id">
-                                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{ ing.name }}</RouterLink
+                                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{ label(ing) }}</RouterLink
                                 ><template v-if="index + 1 !== ingredient.can_be_substituted_with.length">, </template>
                             </template>
                         </li>
                         <li v-if="ingredient.used_as_substitute_for?.length">
-                            <strong>{{ $t("ingredient.can_be_substituted_with") }}: </strong>
+                            <strong>{{ $t("ingredient.used_as_substitute_for") }}: </strong>
                             <template v-for="(ing, index) in ingredient.used_as_substitute_for" :key="ing.id">
-                                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{ ing.name }}</RouterLink
+                                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{ label(ing) }}</RouterLink
                                 ><template v-if="index + 1 !== ingredient.used_as_substitute_for.length">, </template>
                             </template>
                         </li>
@@ -165,7 +165,7 @@
                 <IngredientCocktails
                     v-if="ingredient.id"
                     :ingredient-id="ingredient.id"
-                    :ingredient-name="ingredient.name ?? ''"
+                    :ingredient-name="label(ingredient as Ingredient)"
                     :in-bar-shelf="ingredient.in_bar_shelf"
                     :cocktails-count="ingredient.cocktails_count"
                     :cocktails-as-substitute-count="ingredient.cocktails_as_substitute_count"
@@ -218,6 +218,9 @@
 </template>
 
 <script setup lang="ts">
+import IngredientProfile from "@/components/Knowledge/IngredientProfile.vue";
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const { name: label, text, measured } = useBarLanguage();
 import { ref, computed, watch } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import { unitHandler } from "@/composables/useUnits";
@@ -301,10 +304,10 @@ async function refreshIngredient() {
     try {
         const resp = await BarAssistantClient.getIngredient(route.params.id.toString());
         if (!resp || !resp.data) {
-            throw new Error(t("ingredient.not-found"));
+            throw new Error(t("ingredients-not-found"));
         }
         ingredient.value = resp.data;
-        useTitle(ingredient.value.name ?? "");
+        useTitle(label(resp.data));
     } catch (e: any) {
         toast.default(e.message);
         isLoadingIngredient.value = false;
@@ -392,7 +395,7 @@ function deleteIngredient() {
             isLoadingIngredient.value = true;
             BarAssistantClient.deleteIngredient(ingredient.value.id)
                 .then(() => {
-                    toast.default(`Ingredient "${ingredient.value.name}" successfully removed`);
+                    toast.default(t("learn.deleteIngredient",{name:label(ingredient.value as Ingredient)}));
                     router.push({ name: "ingredients" });
                     isLoadingIngredient.value = false;
                 })
@@ -411,7 +414,7 @@ function formatPartUnits(part: components["schemas"]["IngredientPart"]) {
 
     return (
         " " +
-        unitHandler.print(
+        measured(
             {
                 amount: part.amount,
                 amount_max: part.amount_max,
@@ -431,11 +434,12 @@ const mainIngredientImage = computed(() => {
 });
 
 const parsedDescription = computed(() => {
-    if (!ingredient.value.description) {
+    const source = text(ingredient.value, "description");
+    if (!source) {
         return null;
     }
 
-    return micromark(ingredient.value.description);
+    return micromark(source);
 });
 
 const createdDate = computed(() => {
@@ -755,7 +759,7 @@ watch(
 }
 
 .ingredient-reviews__empty {
-    opacity: 0.65;
+    opacity: 0.7;
     margin: 0;
 }
 </style>

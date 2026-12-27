@@ -48,9 +48,7 @@ export function useShelfPhotoScan() {
             result.value.unmatched = result.value.unmatched.filter((unmatched) => unmatched !== name);
             if (!result.value.stocked.some((stocked) => stocked.id === ingredient.id)) {
                 result.value.stocked.push({
-                    id: ingredient.id,
-                    slug: ingredient.slug,
-                    name: ingredient.name,
+                    ...ingredient,
                     image: {
                         id: 0,
                         file_path: ingredient.image_url ?? "",

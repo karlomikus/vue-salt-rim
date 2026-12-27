@@ -32,7 +32,7 @@
                     <tbody>
                         <tr v-for="method in methods" :key="method.id">
                             <td>
-                                <a href="#" @click.prevent="openDialog($t('cocktail-methods.edit'), method)">{{ method.name }}</a>
+                                <a href="#" @click.prevent="openDialog($t('cocktail-methods.edit'), method)">{{ localName(method) }}</a>
                             </td>
                             <td>{{ method.dilution_percentage }}%</td>
                             <td style="text-align: right">
@@ -50,6 +50,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import OverlayLoader from "./../OverlayLoader.vue";
 import PageHeader from "./../PageHeader.vue";
 import Navigation from "./../Settings/SettingsNavigation.vue";

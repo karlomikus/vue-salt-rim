@@ -30,7 +30,7 @@
                     <tbody>
                         <tr v-for="tag in tags" :key="tag.id">
                             <td>
-                                <a href="#" @click.prevent="openDialog($t('tag.edit'), tag)">{{ tag.name }}</a>
+                                <a href="#" @click.prevent="openDialog($t('tag.edit'), tag)">{{localTerm(tag.name,'tags')}}</a>
                             </td>
                             <td>{{ tag.cocktails_count }}</td>
                             <td style="text-align: right">
@@ -48,6 +48,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {term:localTerm}=useBarLanguage();
 import { ref } from "vue";
 import { useI18n } from "vue-i18n";
 import OverlayLoader from "@/components/OverlayLoader.vue";

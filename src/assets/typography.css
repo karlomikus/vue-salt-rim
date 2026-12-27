@@ -50,7 +50,7 @@
         }
         & dt {
             font-weight: var(--fw-bold);
-            color: var(--clr-gray-600);
+            color: var(--clr-gray-700);
             /*&:after {
                 content: ":";
             }*/

@@ -5,9 +5,11 @@
             <span class="rating__empty" aria-hidden="true">☆</span>
             <span class="rating__filled" :style="{ width: `${fillPercent(val)}%` }" aria-hidden="true">★</span>
             <button
+                v-if="val > min"
                 class="rating__half rating__half--left"
                 type="button"
-                :aria-label="`Rate ${val - 0.5} stars`"
+                :aria-label="t('nativeUi.rate', { stars: val - 0.5 })"
+                :aria-pressed="currentRating === val - 0.5"
                 :disabled="isLoading"
                 @pointerenter="previewRating = val - 0.5"
                 @focus="previewRating = val - 0.5"
@@ -17,7 +19,8 @@
             <button
                 class="rating__half rating__half--right"
                 type="button"
-                :aria-label="`Rate ${val} stars`"
+                :aria-label="t('nativeUi.rate', { stars: val })"
+                :aria-pressed="currentRating === val"
                 :disabled="isLoading"
                 @pointerenter="previewRating = val"
                 @focus="previewRating = val"
@@ -97,7 +100,7 @@ async function rate(rating: number) {
 }
 
 watch(
-    () => props.id,
+    () => [props.id, props.rating],
     () => {
         currentRating.value = props.rating;
     },
@@ -161,6 +164,10 @@ watch(
 
 .rating__half--right {
     right: 0;
+}
+
+.rating__star:first-of-type .rating__half--right {
+    width: 100%;
 }
 
 .rating__half:focus-visible {

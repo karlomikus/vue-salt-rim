@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {term:localTerm}=useBarLanguage();
 import { ref, computed } from "vue";
 import { useI18n } from "vue-i18n";
 import EmptyState from "../EmptyState.vue";
@@ -19,7 +21,7 @@ const filteredDescriptors = computed<TasteDescriptor[]>(() => {
         return props.options;
     }
 
-    return props.options.filter((descriptor) => descriptor.name.toLowerCase().includes(term));
+    return props.options.filter((descriptor) => [descriptor.name,localTerm(descriptor.name,'taste_descriptors')].join(' ').toLowerCase().includes(term));
 });
 
 const groupOrder = ["taste", "family", "flavor", "mouthfeel", "body", "finish", "profile"] as const;
@@ -86,7 +88,7 @@ function removeDescriptor(name: string): void {
                         :class="{ 'taste-descriptor-selector__option--selected': isSelected(descriptor) }"
                         @click="toggleDescriptor(descriptor)"
                     >
-                        {{ descriptor.name }}
+                        {{localTerm(descriptor.name,'taste_descriptors')}}
                     </button>
                 </div>
             </div>

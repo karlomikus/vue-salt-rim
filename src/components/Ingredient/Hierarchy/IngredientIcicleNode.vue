@@ -11,7 +11,7 @@
         >
             <span class="node-content">
                 <RouterLink :to="{ name: 'ingredients.show', params: { id: node.ingredient.slug } }">
-                    {{ node.ingredient.name }} <template v-if="node.children.length > 0"> ({{ node.children.length }})</template>
+                    {{ localName(node.ingredient) }} <template v-if="node.children.length > 0"> ({{ node.children.length }})</template>
                 </RouterLink>
             </span>
         </div>
@@ -22,6 +22,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import type { components } from "@/api/api";
 import { computed, inject, type ComputedRef, type Ref } from "vue";
 type IngredientTree = components["schemas"]["IngredientTree"];

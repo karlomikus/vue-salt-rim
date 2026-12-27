@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {term:localTerm}=useBarLanguage();
 import { ref, computed } from "vue";
 import { useFloating, offset, flip, shift, autoUpdate } from "@floating-ui/vue";
 
@@ -45,7 +47,7 @@ const filteredOptions = computed<TagOption[]>(() => {
 
     return props.options
         .filter((option) => !model.value.includes(option.name))
-        .filter((option) => option.name.toLowerCase().includes(currentOption.value.toLowerCase()))
+        .filter((option) => [option.name,localTerm(option.name,'tags')].join(' ').toLowerCase().includes(currentOption.value.toLowerCase()))
         .slice(0, props.maxShownOptions);
 });
 
@@ -149,7 +151,7 @@ function handleBlur(e: FocusEvent): void {
     <div class="form-input form-multiselect" :class="{ 'form-input--focus': isFocused }" @click="focusInput">
         <div class="form-multiselect__options">
             <div v-for="option in model" :key="option" class="form-multiselect__selected-option">
-                {{ option }}
+                {{localTerm(option,'tags')}}
                 <button
                     type="button"
                     class="button selected-option__close"
@@ -193,7 +195,7 @@ function handleBlur(e: FocusEvent): void {
                             @click.prevent="selectOption(option[props.labelKey] as string)"
                             @mouseover="currentFocusedDropdownOption = option"
                         >
-                            {{ option.name }}
+                            {{localTerm(option.name,'tags')}}
                         </a>
                     </div>
                 </div>

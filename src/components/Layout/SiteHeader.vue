@@ -19,8 +19,7 @@
                                 </button>
                             </template>
                             <template #dialog>
-                                <SiteAutocompleteBasic v-if="shouldUseBasicSearch" @close-autocomplete="showSearchDialog = false"></SiteAutocompleteBasic>
-                                <SiteAutocomplete v-else @close-autocomplete="showSearchDialog = false"></SiteAutocomplete>
+                                <SiteAutocomplete @close-autocomplete="showSearchDialog = false"></SiteAutocomplete>
                             </template>
                         </SaltRimDialog>
                     </template>
@@ -66,10 +65,11 @@
         </header>
         <nav v-if="appState.bar.id" class="subnavigation-bar">
             <div class="subnavigation-bar__nav">
-                <RouterLink :to="{ name: 'home' }" exact-active-class="current-nav">{{ t("bars.bar") }}</RouterLink>
+                <RouterLink :to="{ name: 'home' }" exact-active-class="current-nav">{{ t("learn.home") }}</RouterLink>
                 <RouterLink :to="{ name: 'cocktails' }" :class="{ 'current-nav': route.path.startsWith('/cocktails') }">{{ t("cocktail.cocktails") }}</RouterLink>
+                <RouterLink v-if="appState.academyEnabled" to="/academy" :class="{ 'current-nav': route.path.startsWith('/academy') }">{{ t("learn.academy") }}</RouterLink>
                 <RouterLink :to="{ name: 'ingredients' }" :class="{ 'current-nav': route.path.startsWith('/ingredients') }">{{ t("ingredient.ingredients") }}</RouterLink>
-                <RouterLink :to="{ name: 'shopping-list.index' }" :class="{ 'current-nav': route.path.startsWith('/shopping-list') }">{{ t("your-shopping-list") }}</RouterLink>
+                <RouterLink :to="{ name: 'shopping-list.index' }" :class="{ 'current-nav': route.path.startsWith('/shopping-list') }">{{ t("shopping-list") }}</RouterLink>
                 <RouterLink :to="{ name: 'collections.cocktails' }" :class="{ 'current-nav': route.path.startsWith('/collections') }">{{ t("collections.title") }}</RouterLink>
                 <RouterLink v-if="appState.isAdmin()" :to="{ name: 'menu' }" :class="{ 'current-nav': route.path.startsWith('/menu') }">{{ t("menu.title") }}</RouterLink>
                 <RouterLink :to="{ name: 'calculators.index' }" :class="{ 'current-nav': route.path.startsWith('/calculators') }">{{ t("calculators.title") }}</RouterLink>
@@ -85,22 +85,20 @@ import { useI18n } from "vue-i18n";
 import { useRouter, useRoute } from "vue-router";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import AppState from "@/AppState";
+import { useNavigationState } from "@/composables/useAppState";
 import { dialogBus } from "@/composables/eventBus";
 import { useTheme } from "@/composables/useTheme";
-import { useBasicSearch } from "@/composables/useBasicSearch";
 import SaltRimDialog from "@/components/Dialog/SaltRimDialog.vue";
 import SiteLogo from "@/components/Layout/SiteLogo.vue";
 import SaltRimDropdown from "@/components/SaltRimDropdown.vue";
 import SiteAutocomplete from "@/components/SiteAutocomplete.vue";
-import SiteAutocompleteBasic from "@/components/SiteAutocompleteBasic.vue";
 
 const { t } = useI18n();
 const router = useRouter();
 const route = useRoute();
 
-const appState = new AppState();
+const appState = useNavigationState();
 const showSearchDialog = ref(false);
-const shouldUseBasicSearch = useBasicSearch();
 
 function logout() {
     dialogBus.emit("requestConfirm", {

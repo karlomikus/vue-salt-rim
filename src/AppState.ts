@@ -125,6 +125,10 @@ class AppState {
         this._getStorage().removeItem(this._key);
     }
 
+    get academyEnabled(): boolean {
+        return !!this.bar.settings?.academy_enabled;
+    }
+
     isAdmin() {
         return this.bar && this.bar.id && this.bar.access.role_id == 1;
     }

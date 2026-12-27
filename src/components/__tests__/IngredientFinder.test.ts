@@ -2,9 +2,12 @@
 import { afterEach, expect, test, vi } from "vitest";
 import { flushPromises, mount, type VueWrapper } from "@vue/test-utils";
 import { nextTick } from "vue";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
+import IngredientFinder from "../IngredientFinder.vue";
 
-vi.mock("vue-i18n", () => ({ useI18n: () => ({ t: (key: string) => key }) }));
+vi.mock("@/composables/useBarLanguage", () => ({
+    useBarLanguage: () => ({ t: (key: string) => key, name: (item: { name: string }) => item.name }),
+}));
+vi.mock("@/AppState", () => ({ default: class { bar = { id: 1 }; } }));
 vi.mock("@/api/BarAssistantClient", () => ({
     default: {
         getIngredients: vi.fn<() => Promise<{ data: never[] }>>().mockResolvedValue({ data: [] }),
@@ -22,16 +25,18 @@ let outsideInput: HTMLInputElement | undefined;
 afterEach(() => {
     wrapper?.unmount();
     outsideInput?.remove();
+    vi.unstubAllGlobals();
 });
 
 test("focuses the search input on mount without stealing focus on re-render", async () => {
+    vi.stubGlobal("srConfig", { MEILISEARCH_URL: "" });
     outsideInput = document.createElement("input");
     document.body.appendChild(outsideInput);
 
-    wrapper = mount(IngredientFinderBasic, {
+    wrapper = mount(IngredientFinder, {
         attachTo: document.body,
         props: { selectedIngredients: [] },
-        global: { stubs: { IngredientImage: true, OverlayLoader: true } },
+        global: { stubs: { CatalogSearchHit: true } },
     });
     await flushPromises();
     await nextTick();

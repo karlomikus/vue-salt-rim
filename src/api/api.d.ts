@@ -867,7 +867,7 @@ export interface paths {
         put?: never;
         /**
          * Generate link
-         * @description Generates a publicly accessible download link for the export. The link will be valid for 1 minute by default.
+         * @description Generates a publicly accessible download link for the export. The link will be valid for 1 hour.
          */
         post: operations["generateExportDownloadLink"];
         delete?: never;
@@ -1396,6 +1396,46 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/cocktails/{id}/knowledge": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /**
+         * Correct the bar’s Chinese text, difficulty or preparation steps
+         * @description Omitted sections are retained. Send null for a section to revert to automatic generation. Steps must account for the recipe exactly, in any order.
+         */
+        patch: operations["editCocktailKnowledge"];
+        trace?: never;
+    };
+    "/ingredients/{id}/knowledge": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        /**
+         * Correct Chinese ingredient text in a single bar
+         * @description Send null to reset the translation to the catalog entry. Other source fields remain untouched.
+         */
+        patch: operations["editIngredientKnowledge"];
+        trace?: never;
+    };
     "/members": {
         parameters: {
             query?: never;
@@ -1787,7 +1827,7 @@ export interface paths {
          * Show price category
          * @description Show a single price category
          */
-        get: operations["10017aa4f043f641c210bafc56092997"];
+        get: operations["showPriceCategory"];
         /**
          * Update price category
          * @description Update a single price category
@@ -2520,6 +2560,8 @@ export interface components {
                 slug: string;
                 /** @example Spirits */
                 name: string;
+                /** @example 烈酒 */
+                name_zh: string | null;
                 /** @example 12 */
                 ingredients_count: number;
             }[];
@@ -2638,10 +2680,12 @@ export interface components {
             top_bar_cocktails: {
                 /** @example 1 */
                 id: number;
-                /** @example gin */
+                /** @example old-fashioned */
                 slug: string;
-                /** @example Gin */
+                /** @example Old Fashioned */
                 name: string;
+                /** @example 古典 */
+                name_zh: string | null;
                 /** @example 1 */
                 avg_rating: number;
                 /** @example 1 */
@@ -2650,10 +2694,12 @@ export interface components {
             top_member_ingredients: {
                 /** @example 1 */
                 id: number;
-                /** @example old-fashioned */
+                /** @example gin */
                 slug: string;
-                /** @example Old Fashioned */
+                /** @example Gin */
                 name: string;
+                /** @example 金酒 */
+                name_zh: string | null;
                 /** @example 3 */
                 cocktails_count: number;
             }[];
@@ -2745,6 +2791,17 @@ export interface components {
         };
         /** @description Minimal cocktail information */
         CocktailBasic: {
+            /** @description Stable upstream identifier within the bar */
+            catalog_id?: string | null;
+            zh?: components["schemas"]["CocktailTranslation"] | null;
+            /** @enum {integer} */
+            difficulty?: 1 | 2 | 3;
+            techniques?: string[];
+            bases?: string[];
+            flavors?: string[];
+            tools?: string[];
+            /** @enum {string} */
+            simulation?: "guided" | "assisted" | "manual";
             /**
              * @description The ID of the cocktail
              * @example 1
@@ -2762,6 +2819,8 @@ export interface components {
             name: string;
             /** @description List of short ingredient names */
             short_ingredients?: string[];
+            /** @description Chinese ingredient names in recipe order, retaining untranslated original names */
+            short_ingredients_zh?: string[];
             image?: components["schemas"]["Image"];
         };
         /** @description Cocktail ingredient */
@@ -2845,6 +2904,7 @@ export interface components {
         };
         /** @description Cocktail method resource */
         CocktailMethod: {
+            zh?: components["schemas"]["GearTranslation"] | null;
             /**
              * @description Cocktail method ID
              * @example 1
@@ -2894,6 +2954,24 @@ export interface components {
         };
         /** @description Cocktail resource */
         Cocktail: {
+            /** @description Stable upstream identifier within the bar */
+            catalog_id: string | null;
+            zh: components["schemas"]["CocktailTranslation"] | null;
+            /** @enum {integer} */
+            difficulty: 1 | 2 | 3;
+            techniques: string[];
+            bases: string[];
+            flavors: string[];
+            tools: string[];
+            /** @enum {string} */
+            simulation: "guided" | "assisted" | "manual";
+            difficulty_profile: components["schemas"]["DifficultyProfile"];
+            steps: components["schemas"]["PreparationStep"][];
+            /** @description Practice-only estimate in ml, independent of the bar method dilution. Invalidated by ingredient or method changes. */
+            practice_water_ml: number | null;
+            steps_manual: boolean;
+            steps_stale: boolean;
+            simulation_notes: string[];
             /**
              * @description Cocktail ID
              * @example 1
@@ -3232,6 +3310,7 @@ export interface components {
         };
         /** @description Represents glassware */
         Glass: {
+            zh?: components["schemas"]["GearTranslation"] | null;
             /**
              * @description The ID of the glassware
              * @example 1
@@ -3306,6 +3385,11 @@ export interface components {
         };
         /** @description Minimal ingredient information */
         IngredientBasic: {
+            /** @description Stable upstream identifier within the bar */
+            catalog_id: string | null;
+            zh: components["schemas"]["IngredientTranslation"] | null;
+            strength: number;
+            units: string | null;
             /**
              * @description The ID of the ingredient
              * @example 1
@@ -3325,7 +3409,7 @@ export interface components {
              * @description The color of the ingredient
              * @example #FFFFFF
              */
-            color?: string | null;
+            color: string | null;
             /**
              * @description The category of the ingredient
              * @example Spirits > Gin
@@ -3378,6 +3462,9 @@ export interface components {
         };
         /** @description Represents an ingredient */
         Ingredient: {
+            /** @description Stable upstream identifier within the bar */
+            catalog_id: string | null;
+            zh: components["schemas"]["IngredientTranslation"] | null;
             /**
              * @description The ID of the ingredient
              * @example 1
@@ -3516,7 +3603,7 @@ export interface components {
              * @description The units of the ingredient
              * @example ml
              */
-            units?: string | null;
+            units: string | null;
             /** @description Rating summary for the ingredient */
             rating?: {
                 /**
@@ -3653,13 +3740,13 @@ export interface components {
                 /** @example 1 */
                 sort: number;
                 price: components["schemas"]["Price"];
-                /**
-                 * @description Cocktail name
-                 * @example Cocktail name
-                 */
+                /** @example Cocktail name */
                 name: string;
+                name_zh?: string | null;
+                description_zh?: string | null;
                 /** @example Cocktail description */
                 description: string | null;
+                in_shelf?: boolean;
                 /**
                  * @description Indicates if the item is in the bar inventory
                  * @example false
@@ -3715,6 +3802,8 @@ export interface components {
                     slug?: string | null;
                     /** @example Cocktail name */
                     name: string;
+                    name_zh?: string | null;
+                    description_zh?: string | null;
                     description: string | null;
                     /** @description Image URL */
                     image?: string | null;
@@ -3908,6 +3997,7 @@ export interface components {
         };
         /** @description Public details about a cocktail */
         PublicCocktailResource: {
+            zh?: components["schemas"]["CocktailTranslation"] | null;
             /**
              * @description Unique string that can be used to reference a specific cocktail.
              * @example cocktail-name-1
@@ -4004,6 +4094,7 @@ export interface components {
             author?: string | null;
             /** @description List of ingredients required to make the cocktail */
             ingredients: {
+                name_zh?: string | null;
                 /**
                  * @description Name of the ingredient
                  * @example Gin
@@ -4040,6 +4131,7 @@ export interface components {
                 note: string | null;
                 /** @description List of substitute ingredients that can be used in place of this ingredient */
                 substitutes: {
+                    name_zh?: string | null;
                     /**
                      * @description Name of the substitute ingredient
                      * @example Vodka
@@ -4264,7 +4356,7 @@ export interface components {
             };
             subscription: components["schemas"]["Subscription"] | null;
         };
-        /** @description Represents a user taste profile with favorite and negative tags, and favorite ingredients */
+        /** @description Represents a user taste profile with favorite and disliked tags and the ABV distribution of preferred cocktails */
         UserTasteProfile: {
             favorite_tags: {
                 /** @example Tropical */
@@ -4275,7 +4367,7 @@ export interface components {
                  */
                 weight: number;
             }[];
-            disliked_tags?: {
+            disliked_tags: {
                 /** @example Tropical */
                 name: string;
                 /**
@@ -4286,7 +4378,7 @@ export interface components {
             }[];
             abv_distribution: {
                 /**
-                 * @description low: 0–10%, medium: >10–20%, high: >20%
+                 * @description low: 0–13%, medium: >13–20%, high: >20%
                  * @example medium
                  * @enum {string}
                  */
@@ -4308,6 +4400,7 @@ export interface components {
         };
         /** @description Represents a utensil with basic information */
         Utensil: {
+            zh?: components["schemas"]["GearTranslation"] | null;
             /**
              * @description The ID of the utensil
              * @example 1
@@ -4323,6 +4416,33 @@ export interface components {
              * @example Used to shake ingredients
              */
             description: string | null;
+        };
+        /** @description An instruction referencing an ingredient in this bar. Transfer after measuring moves the jigger contents and does not consume the ingredient twice. Duration is in seconds only when specified. */
+        PreparationStep: {
+            step: number;
+            /** @enum {string} */
+            action: "measure" | "pour" | "transfer" | "ice" | "shake" | "dryShake" | "stir" | "muddle" | "blend" | "layer" | "strain" | "doubleStrain" | "chill" | "rim" | "top" | "express" | "garnish" | "finish";
+            ingredient_id: number | null;
+            amount: number | null;
+            amount_max: number | null;
+            units: string | null;
+            /** @enum {string|null} */
+            source: "glass" | "jigger" | "shaker" | "mixing" | "blender" | null;
+            /** @enum {string} */
+            target: "glass" | "jigger" | "shaker" | "mixing" | "blender";
+            tool: string | null;
+            duration: number | null;
+            /** @description Practice ice displacement in ml. Only for ice actions without an ingredient. Not a recipe quantity or melted water. */
+            ice_ml?: number;
+            /**
+             * @description Simulated ice shape. Only for ice actions without an ingredient.
+             * @enum {string}
+             */
+            ice_kind?: "cube" | "block" | "crushed" | "sphere";
+            description_zh: string;
+            caution: string | null;
+            optional: boolean;
+            alternatives: string[];
         };
         /** @enum {string} */
         AbilityEnum: "cocktails.read" | "cocktails.write" | "cocktails.import" | "ingredients.read" | "ingredients.write" | "bars.read" | "bars.write" | "menu.read" | "menu.write";
@@ -4364,6 +4484,8 @@ export interface components {
              * @enum {string}
              */
             standard_drink_region?: "us" | "uk";
+            /** @description Enable Academy for this bar. Enabled on creation by default. Omit on update to keep the current setting. */
+            academy_enabled?: boolean;
             /** @description Enable users with invite code to join this bar. Default `false`. */
             enable_invites?: boolean;
             /** @description List of data that the bar will start with. Cocktails cannot be imported without ingredients. */
@@ -4382,6 +4504,11 @@ export interface components {
              * @enum {string}
              */
             standard_drink_region?: "us" | "uk";
+            /**
+             * @description Whether Academy, the bar studio and the recipe lab are available in this bar.
+             * @default true
+             */
+            academy_enabled: boolean;
         };
         CalculatorBlockRequest: {
             label: string;
@@ -4483,7 +4610,7 @@ export interface components {
             /** @example 1 */
             glass_id?: number | null;
             /** @example 1 */
-            method_id?: number | null;
+            cocktail_method_id?: number | null;
             tags?: string[];
             ingredients?: components["schemas"]["CocktailIngredientRequest"][];
             /** @description List of existing image ids */
@@ -4498,6 +4625,25 @@ export interface components {
             author?: string | null;
             /** @example American Bar, London */
             origin_bar?: string | null;
+            /** @description POST only. Store a complete plan atomically with its recipe. Every ingredient, amount, unit and optional flag must match the recipe. To edit an existing plan use PATCH /cocktails/{id}/knowledge. */
+            preparation_steps?: components["schemas"]["PreparationStep"][];
+            /** @description POST only. Optional estimated water from the practice session in ml. Does not alter the recipe ABV or method. */
+            practice_water_ml?: number | null;
+        };
+        /** @description Simplified Chinese text. Missing fields use the bar’s original text. */
+        CocktailTranslation: {
+            name?: string;
+            aliases?: string[];
+            /** @enum {string} */
+            naming?: "common" | "editorial" | "retained";
+            description?: string;
+            instructions?: string;
+            garnish?: string | null;
+            tip?: string;
+            flavor?: string[];
+            ingredient_notes?: {
+                [key: string]: string;
+            };
         };
         CollectionRequest: {
             /**
@@ -4543,6 +4689,16 @@ export interface components {
             /** @example freshly squeezed */
             note?: string | null;
         };
+        /** @description The automatic score is retained even after a manual level correction. */
+        DifficultyProfile: {
+            score: number;
+            /** @enum {integer} */
+            level: 1 | 2 | 3;
+            reasons: string[];
+            version: string;
+            manual: boolean;
+            insufficient: boolean;
+        };
         ExportRequest: {
             type?: components["schemas"]["ExportTypeEnum"];
             units?: components["schemas"]["ForceUnitConvertEnum"];
@@ -4558,6 +4714,11 @@ export interface components {
             token?: string;
             /** @example 2024-08-12T16:40:26+00:00 */
             expires?: string;
+        };
+        GearTranslation: {
+            name: string;
+            model: string;
+            description: string;
         };
         GlassRequest: {
             /** @example Lowball */
@@ -4610,9 +4771,13 @@ export interface components {
             description?: string | null;
         };
         /** @description Ingredient recommendation with number of potential cocktails */
-        IngredientRecommend: components["schemas"]["IngredientBasic"] & {
+        IngredientRecommend: {
+            id: number;
+            slug: string;
+            name: string;
+            name_zh: string | null;
             /** @example 10 */
-            potential_cocktails?: number;
+            potential_cocktails: number;
         };
         IngredientRequest: {
             /** @example Gin */
@@ -4675,6 +4840,22 @@ export interface components {
              */
             recommendation?: "avoid" | "decent" | "recommend" | null;
         };
+        /** @description Simplified Chinese text and illustrative properties. Estimated colors are not ingredient measurements. */
+        IngredientTranslation: {
+            name?: string;
+            aliases?: string[];
+            /** @enum {string} */
+            naming?: "common" | "editorial" | "retained";
+            description?: string;
+            category?: string;
+            uses?: string;
+            storage?: string;
+            flavor?: string[];
+            estimated_color?: string | null;
+            strength_unverified?: boolean;
+            /** @enum {string} */
+            vessel?: "spirit" | "liqueur" | "bitters" | "juice" | "syrup" | "soda" | "wine" | "solid" | "other";
+        };
         LoginRequest: {
             /**
              * Format: email
@@ -4694,7 +4875,7 @@ export interface components {
             sort: number;
             name: string;
             items: components["schemas"]["MenuItemRequest"][];
-            isEnabled?: boolean;
+            is_enabled?: boolean;
         };
         MenuItemRequest: {
             /** @example 1 */
@@ -4939,6 +5120,21 @@ export interface components {
              * @example Shake
              */
             method?: string | null;
+            /**
+             * @description Year the cocktail was created
+             * @example 1919
+             */
+            year?: number | null;
+            /**
+             * @description Author of the recipe
+             * @example John Doe
+             */
+            author?: string | null;
+            /**
+             * @description Bar where the cocktail originated
+             * @example Death&Co
+             */
+            origin_bar?: string | null;
             /** @description List of cocktail images */
             images?: {
                 /**
@@ -6641,7 +6837,23 @@ export interface operations {
                 filter?: {
                     /** @description Filter by cocktail ID(s) */
                     id?: string;
-                    /** @description Filter by cocktail names(s) (fuzzy search) */
+                    /** @description Stable official recipe ID(s), comma separated */
+                    catalog_id?: string;
+                    /** @description One or more levels 1–3 */
+                    difficulty?: string;
+                    /** @description Preparation technique IDs, for example shake or doubleStrain */
+                    technique?: string;
+                    /** @description Chinese flavor terms */
+                    flavor?: string;
+                    /** @description English utensil names, including those inferred from the recipe */
+                    tool?: string;
+                    /** @description Utensil IDs in this bar, including inferred utensils */
+                    utensil_id?: string;
+                    /** @description Primary spirit or ancestor catalog IDs, for example gin or whiskey */
+                    base?: string;
+                    /** @description Simulation support level (guided, assisted, manual) */
+                    simulation?: string;
+                    /** @description Fuzzy Chinese or English name, alias or related term */
                     name?: string;
                     /** @description Filter by cocktail ingredient names(s) (fuzzy search) */
                     ingredient_name?: string;
@@ -6681,9 +6893,9 @@ export interface operations {
                     average_rating_min?: number;
                     /** @description Filter by less than or equal average rating */
                     average_rating_max?: number;
-                    /** @description Filter by greater than or equal ABV */
+                    /** @description Minimum recipe ABV in percentage points, inclusive (e.g. 20 for 20% vol) */
                     abv_min?: number;
-                    /** @description Filter by less than or equal ABV */
+                    /** @description Maximum recipe ABV in percentage points, inclusive (e.g. 20 for 20% vol) */
                     abv_max?: number;
                     /** @description Filter by greater than or equal recipe year */
                     year_min?: number;
@@ -6708,7 +6920,7 @@ export interface operations {
                     /** @description Show only cocktails that bar can't make */
                     locked_bar_cocktails?: boolean;
                 };
-                /** @description Sort by attributes. Available attributes: `name`, `created_at`, `average_rating`, `user_rating`, `abv`, `year`, `total_ingredients`, `reviews_count`, `missing_ingredients`, `missing_bar_ingredients`, `favorited_at`, `random`. */
+                /** @description Sort by attributes. Available attributes: `relevance` (exact and partial Chinese/English name matches for `filter[name]`), `name`, `difficulty`, `created_at`, `average_rating`, `user_rating`, `abv`, `year`, `total_ingredients`, `reviews_count`, `missing_ingredients`, `missing_bar_ingredients`, `favorited_at`, `random`. */
                 sort?: string;
                 /** @description Include additional relationships. Available relations: `glass`, `method`, `user`, `navigation`, `utensils`, `createdUser`, `updatedUser`, `images`, `tags`, `ingredients.ingredient`, `ratings`. */
                 include?: string;
@@ -6929,7 +7141,7 @@ export interface operations {
         };
         responses: {
             /** @description Successful response */
-            200: {
+            204: {
                 headers: {
                     /** @description Max number of attempts. */
                     "x-ratelimit-limit"?: number;
@@ -6937,11 +7149,7 @@ export interface operations {
                     "x-ratelimit-remaining"?: number;
                     [name: string]: unknown;
                 };
-                content: {
-                    "application/json": {
-                        data: components["schemas"]["Cocktail"];
-                    };
-                };
+                content?: never;
             };
             /** @description You are not authorized for this action. */
             403: {
@@ -9407,6 +9615,19 @@ export interface operations {
                     };
                 };
             };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
             /** @description Reached rate limit. */
             429: {
                 headers: {
@@ -9539,7 +9760,9 @@ export interface operations {
                 filter?: {
                     /** @description Filter by ingredient id(s) */
                     id?: string;
-                    /** @description Filter by ingredient name(s) (fuzzy search) */
+                    /** @description Stable official ingredient ID(s), comma separated */
+                    catalog_id?: string;
+                    /** @description Fuzzy Chinese or English name, alias or related term */
                     name?: string;
                     /** @description Filter by ingredient name(s) (exact match) */
                     name_exact?: string;
@@ -9564,12 +9787,12 @@ export interface operations {
                     bar_shelf?: boolean;
                     /**
                      * Format: float
-                     * @description Show only ingredients with strength greater than or equal to given value
+                     * @description Minimum ABV in percentage points, inclusive (e.g. 40 for 40% vol)
                      */
                     strength_min?: number;
                     /**
                      * Format: float
-                     * @description Show only ingredients with strength less than or equal to given value
+                     * @description Maximum ABV in percentage points, inclusive (e.g. 40 for 40% vol)
                      */
                     strength_max?: number;
                     /**
@@ -9593,9 +9816,12 @@ export interface operations {
                     /** @description Show all descendants of given ingredient(s) */
                     descendants_of?: string;
                 };
-                /** @description Sort by attributes. Available attributes: `name`, `created_at`, `strength`, `total_cocktails`. */
+                /** @description Sort by attributes. Available attributes: `relevance` (exact and partial Chinese/English name matches for `filter[name]`), `name`, `created_at`, `strength`, `total_cocktails`. */
                 sort?: string;
-                /** @description Include additional relationships. Available relations: `parentIngredient`, `varieties`, `prices`, `ingredientParts`, `descendants`, `ancestors`, `images`. */
+                /**
+                 * @description Comma-separated parentIngredient, prices, tasteDescriptors, substitutes (can_be_substituted_with and used_as_substitute_for), ingredientParts, descendants, ancestors, images.
+                 * @example prices,tasteDescriptors,substitutes
+                 */
                 include?: string;
             };
             header?: {
@@ -9728,6 +9954,19 @@ export interface operations {
                     };
                 };
             };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
         };
     };
     showIngredient: {
@@ -9840,6 +10079,19 @@ export interface operations {
                     "application/json": {
                         data?: components["schemas"]["APIError"];
                     };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
                 };
             };
         };
@@ -10594,6 +10846,171 @@ export interface operations {
                     "application/json": {
                         data?: components["schemas"]["APIError"];
                     };
+                };
+            };
+        };
+    };
+    editCocktailKnowledge: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Database id of a bar. */
+                "Bar-Assistant-Bar-Id"?: number;
+            };
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": {
+                    /** @enum {integer|null} */
+                    difficulty?: 1 | 2 | 3 | null;
+                    steps?: components["schemas"]["PreparationStep"][] | null;
+                    zh?: components["schemas"]["CocktailTranslation"] | null;
+                };
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["Cocktail"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
+        };
+    };
+    editIngredientKnowledge: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Database id of a bar. */
+                "Bar-Assistant-Bar-Id"?: number;
+            };
+            path: {
+                /** @description Database id of a resource */
+                id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": {
+                    zh?: components["schemas"]["IngredientTranslation"] | null;
+                };
+            };
+        };
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data: components["schemas"]["Ingredient"];
+                    };
+                };
+            };
+            /** @description You are not authorized for this action. */
+            403: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Resource record not found. */
+            404: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": {
+                        data?: components["schemas"]["APIError"];
+                    };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
                 };
             };
         };
@@ -11668,7 +12085,7 @@ export interface operations {
         };
         responses: {
             /** @description Successful response */
-            200: {
+            204: {
                 headers: {
                     /** @description Max number of attempts. */
                     "x-ratelimit-limit"?: number;
@@ -11676,11 +12093,7 @@ export interface operations {
                     "x-ratelimit-remaining"?: number;
                     [name: string]: unknown;
                 };
-                content: {
-                    "application/json": {
-                        data: components["schemas"]["Menu"];
-                    };
-                };
+                content?: never;
             };
             /** @description You are not authorized for this action. */
             403: {
@@ -12165,7 +12578,7 @@ export interface operations {
             };
         };
     };
-    "10017aa4f043f641c210bafc56092997": {
+    showPriceCategory: {
         parameters: {
             query?: never;
             header?: never;
@@ -12762,20 +13175,20 @@ export interface operations {
                             total?: number;
                             filters?: {
                                 collections: {
-                                    id?: number;
-                                    name?: string;
+                                    id: number;
+                                    name: string;
                                 }[];
                                 tags: {
-                                    id?: number;
-                                    name?: string;
+                                    id: number;
+                                    name: string;
                                 }[];
                                 glasses: {
-                                    id?: number;
-                                    name?: string;
+                                    id: number;
+                                    name: string;
                                 }[];
                                 methods: {
-                                    id?: number;
-                                    name?: string;
+                                    id: number;
+                                    name: string;
                                 }[];
                             };
                         };
@@ -13588,6 +14001,19 @@ export interface operations {
                     };
                 };
             };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
+                };
+            };
         };
     };
     batchDeleteShoppingListIngredients: {
@@ -13648,6 +14074,19 @@ export interface operations {
                     "application/json": {
                         data?: components["schemas"]["APIError"];
                     };
+                };
+            };
+            /** @description Request validation failed. */
+            422: {
+                headers: {
+                    /** @description Max number of attempts. */
+                    "x-ratelimit-limit"?: number;
+                    /** @description Remaining number of attempts. */
+                    "x-ratelimit-remaining"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ValidationError"];
                 };
             };
         };

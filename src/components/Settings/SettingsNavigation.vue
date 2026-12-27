@@ -7,8 +7,11 @@
         <template v-if="showBilling === true">
             <RouterLink :to="{ name: 'settings.billing' }">{{ t("billing.title") }}</RouterLink>
         </template>
-        <template v-if="appState.isAdmin()">
+        <template v-if="appState.bar.access?.can_edit">
             <h3 class="page-subtitle">{{ appState.bar.name }}</h3>
+            <RouterLink :to="{ name: 'bars.form', query: { id: appState.bar.id } }">{{ t("bars.settings") }}</RouterLink>
+        </template>
+        <template v-if="appState.isAdmin()">
             <RouterLink :to="{ name: 'settings.users' }">{{ t("users.title") }}</RouterLink>
             <RouterLink :to="{ name: 'settings.glasses' }">{{ t("glass-type.types") }}</RouterLink>
             <RouterLink :to="{ name: 'settings.tags' }">{{ t("tag.tags") }}</RouterLink>
@@ -47,5 +50,22 @@ const showBilling: boolean = window.srConfig.BILLING_ENABLED;
 .settings-nav a.router-link-exact-active {
     background-color: var(--sn-clr-bg-hover);
     color: #fff;
+}
+@media (max-width: 750px) {
+    .settings-nav {
+        flex-flow: row wrap;
+        gap: var(--gap-size-1);
+    }
+
+    .settings-nav .page-subtitle {
+        flex-basis: 100%;
+        margin: 0.5rem 0 0;
+    }
+
+    .settings-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+    }
 }
 </style>

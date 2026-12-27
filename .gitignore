@@ -7,3 +7,6 @@ public/config.js
 spec.yml
 .pi/
 .eslintcache
+/resources/data/
+/test-results/
+/playwright-report/

@@ -1,7 +1,9 @@
+import { loadLanguage } from "@/locales/content";
 import BarAssistantClient from "@/api/BarAssistantClient";
+import {useTheme} from "./useTheme";
 import AppState from "@/AppState";
 
-const useAuth = async (token: string): Promise<string> => {
+const useAuth = async (token: string, locale: { value: string }): Promise<string> => {
     const appState = new AppState();
     appState.setToken(token);
 
@@ -15,11 +17,14 @@ const useAuth = async (token: string): Promise<string> => {
         appState.setUser(profile);
 
         if (profile.settings?.language) {
+            await loadLanguage(profile.settings.language);
             appState.setLanguage(profile.settings.language);
+            locale.value = profile.settings.language;
         }
 
         if (profile.settings?.theme) {
             appState.setTheme(profile.settings.theme);
+            useTheme(profile.settings.theme);
         }
     } catch (e: any) {
         appState.forgetUser();

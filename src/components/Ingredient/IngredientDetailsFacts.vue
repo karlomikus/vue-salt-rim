@@ -17,12 +17,12 @@
                 <dd>
                     <div>
                         <template v-for="(descriptor, index) in ingredient.taste_descriptors" :key="descriptor.id">
-                            {{ descriptor.name }}<template v-if="index + 1 !== ingredient.taste_descriptors.length">, </template>
+                            {{ term(descriptor.name,"taste_descriptors") }}<template v-if="index + 1 !== ingredient.taste_descriptors.length">, </template>
                         </template>
                     </div>
                 </dd>
             </template>
-            <template v-if="ingredient.strength && ingredient.strength > 0">
+            <template v-if="ingredient.strength != null && !ingredient.zh?.strength_unverified">
                 <dt>{{ t("ABV") }}</dt>
                 <dd>
                     <abbr :title="t('ABV-definition')">{{ ingredient.strength + "%" }}</abbr>
@@ -32,12 +32,12 @@
             </template>
             <template v-else>
                 <dt>{{ t("ABV") }}</dt>
-                <dd>{{ t("non-alcoholic") }}</dd>
+                <dd>{{ t("learn.unknown") }}</dd>
             </template>
             <template v-if="ingredient.origin">
                 <dt>{{ t("origin") }}</dt>
                 <dd>
-                    <RouterLink :to="{ name: 'ingredients', query: { 'filter[origin]': ingredient.origin } }">{{ ingredient.origin }}</RouterLink>
+                    <RouterLink :to="{ name: 'ingredients', query: { 'filter[origin]': ingredient.origin } }">{{ term(ingredient.origin,'origins') }}</RouterLink>
                 </dd>
             </template>
             <template v-if="ingredient.distillery">
@@ -46,19 +46,21 @@
                     <RouterLink :to="{ name: 'ingredients', query: { 'filter[distillery]': ingredient.distillery } }">{{ ingredient.distillery }}</RouterLink>
                 </dd>
             </template>
-            <template v-if="ingredient.sugar_g_per_ml">
+            <template v-if="ingredient.sugar_g_per_ml != null">
                 <dt>{{ t("sweetness") }}</dt>
-                <dd>{{ ingredient.sugar_g_per_ml }} g/l</dd>
+                <dd>{{ ingredient.sugar_g_per_ml }} <small>{{ t("nativeUi.verifyQuantity") }}</small></dd>
             </template>
-            <template v-if="ingredient.acidity">
-                <dt>{{ t("acidity") }}</dt>
-                <dd>{{ ingredient.acidity }} g/l</dd>
+            <template v-if="ingredient.acidity != null">
+                <dt>{{ t("nativeUi.rawAcidity") }}</dt>
+                <dd>{{ ingredient.acidity }} <small>{{ t("nativeUi.verifyQuantity") }}</small></dd>
             </template>
         </dl>
     </div>
 </template>
 
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const {term}=useBarLanguage();
 import { computed } from "vue";
 import type { components } from "@/api/api";
 import Rating from "@/components/RatingActions.vue";

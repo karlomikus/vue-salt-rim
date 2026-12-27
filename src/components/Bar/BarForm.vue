@@ -1,6 +1,6 @@
 <template>
-    <form @submit.prevent="submit">
-        <OverlayLoader v-if="isLoading"></OverlayLoader>
+    <OverlayLoader v-if="isLoading" />
+    <form v-if="!editId || bar.id" @submit.prevent="submit">
         <PageHeader>
             {{ $t("bars.bar") }}
         </PageHeader>
@@ -14,8 +14,6 @@
                     class="form-input"
                     type="text"
                     required
-                    @input="skipSlugGenerationFromName == false ? updateSlug($event) : true"
-                    @blur="skipSlugGenerationFromName = true"
                 />
             </div>
             <div class="form-group">
@@ -33,6 +31,14 @@
                 <div v-else>
                     <button type="button" class="button button--outline" @click="runBarDatapackSync"><OverlayLoader v-if="isDataSyncRunning" />{{ $t("bars.sync-data") }}</button>
                 </div>
+            </div>
+            <div class="form-group">
+                <SaltRimCheckbox
+                    id="toggle-academy"
+                    v-model="bar.settings.academy_enabled"
+                    :label="$t('bars.enable-academy')"
+                    :description="$t('bars.academy-description')"
+                />
             </div>
             <div class="sr-grid sr-grid--2-col">
                 <div class="form-group">
@@ -59,7 +65,8 @@
             </div>
             <div class="form-group">
                 <label class="form-label" for="slug">{{ $t("bar.url") }}:</label>
-                <input id="slug" v-model="bar.slug" class="form-input" type="text" @blur="updateSlug" />
+                <input id="slug" v-model.trim="bar.slug" class="form-input" type="text" pattern="(?![0-9]+$)[\p{L}\p{N}_\-]+" :title="t('learn.slugNote')" />
+                <small>{{ t("learn.slugNote") }}</small>
                 <p class="form-input-hint">
                     {{ $t("bar.url-menu-hint") }} <span v-show="urlWithSlug">{{ $t("bar.url-help", { url: urlWithSlug }) }}</span>
                 </p>
@@ -69,10 +76,6 @@
                 <textarea id="description" v-model="bar.description" rows="5" class="form-input"></textarea>
             </div>
             <div class="form-group">
-                <!-- <label class="form-checkbox" for="toggle-invite">
-                    <input id="toggle-invite" v-model="enableInvites" type="checkbox" :value="true">
-                    <span>{{ $t('bars.enable-invites') }}</span>
-                </label> -->
                 <SaltRimCheckbox
                     id="toggle-invite"
                     v-model="enableInvites"
@@ -108,7 +111,6 @@ import { useConfirm } from "@/composables/confirm";
 import AppState from "../../AppState";
 import OverlayLoader from "./../OverlayLoader.vue";
 import PageHeader from "./../PageHeader.vue";
-import slug from "slug";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import ImageUpload from "../ImageUpload.vue";
 import { barBus } from "@/composables/eventBus";
@@ -121,19 +123,22 @@ type BarRequest = components["schemas"]["BarRequest"];
 type BarOptionsEnum = components["schemas"]["BarOptionsEnum"];
 
 const toast = useSaltRimToast();
-const { t } = useI18n();
+const { t,locale } = useI18n();
 const route = useRoute();
 const router = useRouter();
+const editId = route.query.id;
 const uploader = useImageUpload();
 const bar = ref<Bar>({
     settings: {
         standard_drink_region: "uk",
+        academy_enabled: true,
+        default_units:"ml",
+        default_currency:locale.value==="zh-CN"?"CNY":undefined,
     },
 } as Bar);
 const confirm = useConfirm();
 const imagesUpload = useTemplateRef("imagesUpload");
 const isLoading = ref(false);
-const skipSlugGenerationFromName = ref(false);
 const selectedOptions = ref<BarOptionsEnum>("cocktails");
 const enableInvites = ref(true);
 const isOptimizationRunning = ref(false);
@@ -153,30 +158,18 @@ const urlWithSlug = computed(() => {
         return null;
     }
 
-    return `${window.location.origin}/bars/${slug(bar.value.slug)}`;
+    return `${window.location.origin}/bars/${bar.value.slug}`;
 });
 
-function updateSlug(e: any) {
-    if (bar.value.id) {
-        return;
-    }
-
-    bar.value.slug = slug(e.target.value);
-}
-
 async function submit() {
-    let postSlug = null;
-    if (bar.value.slug) {
-        postSlug = slug(bar.value.slug);
-    }
-
     const postData = {
         name: bar.value.name,
         subtitle: bar.value.subtitle,
         description: bar.value.description,
         enable_invites: enableInvites.value,
+        academy_enabled: bar.value.settings.academy_enabled,
         is_public: bar.value.is_public,
-        slug: postSlug,
+        slug: bar.value.slug || null,
         default_units: bar.value.settings.default_units,
         default_currency: bar.value.settings.default_currency,
         standard_drink_region: bar.value.settings.standard_drink_region,
@@ -196,9 +189,11 @@ async function submit() {
             await BarAssistantClient.updateBar(bar.value.id, postData);
             const data = (await BarAssistantClient.getBar(bar.value.id))?.data;
             if (data) {
-                appState.setBar(data);
+                if (data.id === appState.bar.id) {
+                    appState.setBar(data);
+                    barBus.emit("barUpdated", data);
+                }
                 toast.default(t("bars.edit-success", { name: data.name }));
-                barBus.emit("barUpdated", data);
                 router.push({ name: "bars" });
             }
         } catch (e: any) {
@@ -214,7 +209,7 @@ async function submit() {
         try {
             const barId = (await BarAssistantClient.saveBar(postData)) ?? null;
             if (barId) {
-                toast.default(t("bars.add-success", { name: "TODO" }));
+                toast.default(t("bars.add-success", { name: bar.value.name }));
                 router.push({ name: "bars" });
             }
         } catch (e: any) {
@@ -252,15 +247,19 @@ async function runBarDatapackSync() {
 async function init() {
     useTitle(t("bars.bar"));
 
-    const barId = route.query.id || null;
-
-    if (barId) {
+    if (editId) {
         isLoading.value = true;
         try {
-            bar.value = (await BarAssistantClient.getBar(parseInt(barId.toString())))?.data ?? ({} as Bar);
-            enableInvites.value = bar.value.invite_code != null;
+            const data = (await BarAssistantClient.getBar(Number(editId)))?.data;
+            if (!data?.access.can_edit) {
+                toast.error(t("nativeUi.adminOnly"));
+                return router.replace({ name: "bars" });
+            }
+            bar.value = data;
+            enableInvites.value = data.invite_code != null;
         } catch (e: any) {
             toast.error(e.message);
+            router.replace({ name: "bars" });
         } finally {
             isLoading.value = false;
         }
@@ -269,3 +268,9 @@ async function init() {
 
 init();
 </script>
+
+<style scoped>
+.dark-theme form :deep(.form-input-hint) {
+    color: var(--clr-gray-300);
+}
+</style>

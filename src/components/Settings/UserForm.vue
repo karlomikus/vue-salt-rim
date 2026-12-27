@@ -40,7 +40,7 @@ const toast = useSaltRimToast();
 const emit = defineEmits<{ userDialogClosed: [] }>();
 
 const isLoading = ref(false);
-const user = ref<UserState>({ ...props.sourceUser, role: props.sourceUser?.role ?? {} });
+const user = ref<UserState>({ ...props.sourceUser, role: { ...props.sourceUser.role } });
 const roles = [
     { id: 1, name: t("roles.name.Admin"), description: t("roles.description.Admin") },
     { id: 3, name: t("roles.name.General"), description: t("roles.description.General") },
@@ -57,7 +57,7 @@ function submit() {
     } else if (selectedRoleId === 4) {
         roleId = 4;
     } else {
-        toast.error("Please select a valid member role.");
+        toast.error(t("ui.chooseRole"));
         return;
     }
 
@@ -74,7 +74,7 @@ function submit() {
                 emit("userDialogClosed");
             })
             .catch(() => {
-                toast.error("Unable to update a member.");
+                toast.error(t("ui.memberError"));
             })
             .finally(() => {
                 isLoading.value = false;
@@ -91,7 +91,7 @@ function submit() {
                 emit("userDialogClosed");
             })
             .catch(() => {
-                toast.error("Unable to add a member. Make sure the user exists and is not already a member.");
+                toast.error(t("ui.addMemberError"));
             })
             .finally(() => {
                 isLoading.value = false;

@@ -2,7 +2,7 @@
     <div>
         <OverlayLoader v-if="isLoading" />
         <div class="dialog-title">{{ t("public-dialog.title") }}</div>
-        <SubscriptionCheck>Subscribe to "Mixologist" plan to share your cocktail recipes!</SubscriptionCheck>
+        <SubscriptionCheck>{{ $t('ui.upgradeLinks') }}</SubscriptionCheck>
         <p class="public-url">{{ publicUrl }}</p>
         <p v-show="publicData.public_at != null">{{ t("public-dialog.public_at", { date: createdDate }) }}</p>
         <div class="dialog-actions" style="margin-top: 1rem">

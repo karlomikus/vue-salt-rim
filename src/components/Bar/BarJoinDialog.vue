@@ -32,9 +32,7 @@ const emit = defineEmits<{ dialogClosed: []; barJoined: [] }>();
 const inviteCode = ref<string | null>((route.params.invite as string) || null);
 
 async function submit() {
-    try {
-        await joinBar(inviteCode.value ?? "");
-    } finally {
+    if (await joinBar(inviteCode.value?.trim() ?? "")) {
         emit("dialogClosed");
         emit("barJoined");
     }

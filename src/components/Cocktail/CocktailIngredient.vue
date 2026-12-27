@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { computed } from "vue";
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const { name, ingredientNote, measured }=useBarLanguage();
 import type { components } from "@/api/api";
-import { unitHandler } from "@/composables/useUnits";
 import { useI18n } from "vue-i18n";
 import CocktailIngredientStatus from "@/components/Cocktail/CocktailIngredientStatus.vue";
 
@@ -13,10 +15,12 @@ interface Props {
     scaleFactor: number;
     units: string;
     shoppingList: ShoppingList[];
+    zhNote?:string;
 }
 
 const { t } = useI18n();
-const { cocktailIngredient, scaleFactor = 1, units = "ml", shoppingList = [] } = defineProps<Props>();
+const { cocktailIngredient, scaleFactor = 1, units = "ml", shoppingList = [], zhNote } = defineProps<Props>();
+const note = computed(() => ingredientNote(cocktailIngredient.note, zhNote));
 
 function showComplexStatus(ing: CocktailIngredient) {
     return !ing.in_bar_shelf && !ing.in_bar_shelf_as_substitute && !ing.in_bar_shelf_as_complex_ingredient;
@@ -31,7 +35,7 @@ function showComplexCanBeMadeStatus(ing: CocktailIngredient) {
 }
 
 function buildSubstituteString(sub: CocktailIngredientSubstitute) {
-    return new String(sub.ingredient.name + " " + unitHandler.print(sub, units, scaleFactor)).trim();
+    return (name(sub.ingredient) + " " + measured(sub,units,scaleFactor)).trim();
 }
 </script>
 
@@ -44,11 +48,11 @@ function buildSubstituteString(sub: CocktailIngredientSubstitute) {
                 :to="{ name: 'ingredients.show', params: { id: cocktailIngredient.ingredient.slug } }"
                 data-ingredient="preferred"
             >
-                {{ cocktailIngredient.ingredient.name }}
-                <span v-if="cocktailIngredient.note" class="cocktail-ingredients__flags__flag">&ndash; {{ cocktailIngredient.note }}</span>
+                {{ name(cocktailIngredient.ingredient) }}
+                <span v-if="note" class="cocktail-ingredients__flags__flag">&ndash; {{ note }}</span>
                 <small v-if="cocktailIngredient.optional">({{ t("optional") }})</small>
             </RouterLink>
-            <div class="cocktail-ingredients__ingredient__amount">{{ unitHandler.print(cocktailIngredient, units, scaleFactor) }}</div>
+            <div class="cocktail-ingredients__ingredient__amount">{{ measured(cocktailIngredient,units,scaleFactor) }}</div>
         </div>
         <div class="cocktail-ingredients__flags">
             <div v-if="cocktailIngredient.substitutes && cocktailIngredient.substitutes.length > 0" class="cocktail-ingredients__flags__flag">
@@ -74,7 +78,7 @@ function buildSubstituteString(sub: CocktailIngredientSubstitute) {
                 &middot; {{ t("available-variants") }}:
                 <template v-for="(variant, index) in cocktailIngredient.variants_in_shelf" :key="variant.id">
                     <RouterLink :to="{ name: 'ingredients.show', params: { id: variant.slug } }" data-ingredient="variant">
-                        {{ variant.name }}
+                        {{ name(variant) }}
                     </RouterLink>
                     <template v-if="index + 1 !== cocktailIngredient.variants_in_shelf.length">, </template>
                 </template>

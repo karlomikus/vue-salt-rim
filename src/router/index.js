@@ -1,10 +1,15 @@
-import { createRouter, createWebHistory } from "vue-router";
+import { createRouter, createWebHistory, START_LOCATION } from "vue-router";
 import qs from "qs";
 import AppState from "../AppState";
+import BarAssistantClient from "@/api/BarAssistantClient";
+import { barBus } from "@/composables/eventBus";
+import { useSaltRimToast } from "@/composables/toast";
+import { activeMessages } from "@/locales/messages";
 
 const router = createRouter({
     history: createWebHistory(),
     scrollBehavior(to, from, savedPosition) {
+        if (to.name === "academy" && to.params.unit === "technique" && to.path === from.path) return false;
         if (savedPosition) {
             return new Promise((resolve) => {
                 setTimeout(() => {
@@ -105,6 +110,17 @@ const router = createRouter({
                     meta: { requiresBar: true },
                 },
                 {
+                    path: "/academy",
+                    component: () => import("../academy/AcademyLayout.vue"),
+                    meta: { requiresBar: true, requiresAcademy: true },
+                    children: [
+                        { path: "studio", name: "studio", component: () => import("../views/StudioView.vue") },
+                        { path: "lab", name: "lab", component: () => import("../views/LabView.vue") },
+                        { path: "gear/:id?", name: "gear", component: () => import("../views/GearView.vue") },
+                        { path: ":unit?/:topic?", name: "academy", component: () => import("../views/AcademyView.vue") },
+                    ],
+                },
+                {
                     path: "/cocktails",
                     name: "cocktails",
                     component: () => import("../views/CocktailsView.vue"),
@@ -114,13 +130,13 @@ const router = createRouter({
                     path: "/cocktails/form",
                     name: "cocktails.form",
                     component: () => import("../views/CocktailsFormView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresEditor: true },
                 },
                 {
                     path: "/cocktails/scrape",
                     name: "cocktails.scrape",
                     component: () => import("../views/CocktailsScrapeView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresEditor: true },
                 },
                 {
                     path: "/cocktails/:id",
@@ -138,13 +154,13 @@ const router = createRouter({
                     path: "/ingredients/form",
                     name: "ingredients.form",
                     component: () => import("../views/IngredientFormView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresEditor: true },
                 },
                 {
                     path: "/ingredients/import",
                     name: "ingredients.import",
                     component: () => import("../views/IngredientImport.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresEditor: true },
                 },
                 {
                     path: "/ingredients",
@@ -165,31 +181,32 @@ const router = createRouter({
                 {
                     path: "/settings/billing",
                     name: "settings.billing",
+                    beforeEnter: () => new AppState().isBillingEnabled() || {name:"settings.profile"},
                     component: () => import("../views/SettingsBillingView.vue"),
                 },
                 {
                     path: "/settings/glasses",
                     name: "settings.glasses",
                     component: () => import("../views/SettingsGlassesView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/settings/users",
                     name: "settings.users",
                     component: () => import("../views/SettingsUsersView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/settings/tags",
                     name: "settings.tags",
                     component: () => import("../views/SettingsTagsView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/settings/cocktail-methods",
                     name: "settings.cocktail-methods",
                     component: () => import("../views/SettingsCocktailMethodsView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/collections/cocktail",
@@ -207,13 +224,13 @@ const router = createRouter({
                     path: "/settings/utensils",
                     name: "settings.utensils",
                     component: () => import("../views/SettingsUtensilsView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/settings/price-categories",
                     name: "settings.price-categories",
                     component: () => import("../views/SettingsPriceCategoriesView.vue"),
-                    meta: { requiresBar: true },
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/settings/tokens",
@@ -249,21 +266,25 @@ const router = createRouter({
                     path: "/menu",
                     name: "menu",
                     component: () => import("../views/MenuView.vue"),
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
                 {
                     path: "/shopping-list",
                     name: "shopping-list.index",
                     component: () => import("../views/ShoppingListView.vue"),
+                    meta: { requiresBar: true },
                 },
                 {
                     path: "/calculators",
                     name: "calculators.index",
                     component: () => import("../views/CalculatorsIndex.vue"),
+                    meta: { requiresBar: true },
                 },
                 {
                     path: "/calculators/form",
                     name: "calculators.form",
                     component: () => import("../views/CalculatorFormView.vue"),
+                    meta: { requiresBar: true, requiresAdmin: true },
                 },
             ],
         },
@@ -280,6 +301,7 @@ const router = createRouter({
                     path: "shopping-list",
                     name: "print.shopping-list",
                     component: () => import("../views/ShelfShoppingListPrintView.vue"),
+                    meta: { requiresBar: true },
                 },
             ],
         },
@@ -308,7 +330,7 @@ const router = createRouter({
     ],
 });
 
-router.beforeEach(async (to) => {
+router.beforeEach(async (to, from) => {
     const requiresAuth = to.meta.requiresAuth ?? true;
     const requiresBar = to.meta.requiresBar ?? false;
     const appState = new AppState();
@@ -320,17 +342,40 @@ router.beforeEach(async (to) => {
         };
     }
 
-    if (requiresBar && !appState.bar.id) {
-        return {
-            name: "bars",
-        };
+    if (requiresAuth && !appState.hasUserInfo()) {
+        return { path: "/login", query: { redirect: to.fullPath } };
     }
 
-    if (requiresAuth && !appState.hasUserInfo()) {
-        return {
-            path: "/login",
-            query: { redirect: to.fullPath },
-        };
+    // A bar admin can change access while another member has the app open.
+    const checkBar = from === START_LOCATION || (to.meta.requiresAcademy && to.path !== from.path);
+    if (checkBar && requiresAuth && appState.bar.id && !["bars", "bars.join", "bars.form"].includes(to.name)) {
+        try {
+            const membership = (await BarAssistantClient.getBar(appState.bar.id)).data;
+            const academyChanged = membership.settings.academy_enabled !== appState.academyEnabled;
+            appState.setBar(membership);
+            if (academyChanged) barBus.emit("barUpdated", membership);
+        } catch (error) {
+            if (error.status === 403 || error.status === 404) {
+                appState.forgetBar();
+                barBus.emit("barUpdated", appState.bar);
+            }
+            useSaltRimToast().error(error.message);
+            return { name: "bars" };
+        }
+    }
+
+    if (requiresBar && !appState.bar.id) {
+        return { name: "bars" };
+    }
+
+    if (to.meta.requiresAcademy && !appState.academyEnabled) {
+        return { name: "home", replace: true };
+    }
+
+    if ((to.meta.requiresAdmin && !appState.isAdmin()) || (to.meta.requiresEditor && appState.isGuest())) {
+        const copy = activeMessages().nativeUi;
+        useSaltRimToast().error(to.meta.requiresAdmin ? copy.adminOnly : copy.editorOnly);
+        return { name: "home" };
     }
 });
 

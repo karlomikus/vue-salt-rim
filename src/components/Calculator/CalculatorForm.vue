@@ -324,7 +324,7 @@ async function save(): Promise<void> {
                                 />
                             </div>
                             <div class="form-group">
-                                <label class="form-label" :for="'calc-evaluation-decimal-places-' + evaluation.block.sort">Decimal places</label>
+                                <label class="form-label" :for="'calc-evaluation-decimal-places-' + evaluation.block.sort">{{ $t('ui.precision') }}</label>
                                 <input
                                     :id="'calc-evaluation-decimal-places-' + evaluation.block.sort"
                                     class="form-input form-input--small"

@@ -1,6 +1,6 @@
 <template>
     <div class="cocktail-thumb">
-        <img :src="mainCocktailImageUrl" alt="Smaller image of cocktail" />
+        <img :src="mainCocktailImageUrl" :alt="$t('ui.thumbnail')" />
     </div>
 </template>
 <script setup lang="ts">

@@ -16,6 +16,15 @@ jobs:
     - name: Checkout repository
       uses: actions/checkout@v7
 
+    - name: Check out starter knowledge
+      uses: actions/checkout@v7
+      with:
+        repository: bar-assistant/data
+        ref: v5
+        path: resources/data
+        sparse-checkout: knowledge
+        persist-credentials: false
+
     - name: Set up Bun
       uses: oven-sh/setup-bun@v2
       with:

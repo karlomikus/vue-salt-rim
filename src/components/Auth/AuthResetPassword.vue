@@ -1,19 +1,19 @@
 <template>
     <div class="login-page">
-        <SiteLogo></SiteLogo>
+        <AuthBrand />
         <form @submit.prevent="requestPasswordReset">
             <OverlayLoader v-if="isLoading"></OverlayLoader>
             <h2 style="margin-bottom: 1rem">{{ $t("auth.reset-password") }}</h2>
             <div class="form-group">
-                <label class="form-label form-label--required" for="email">{{ $t("email") }}:</label>
+                <label class="form-label form-label--required" for="email">{{ $t("email") }}</label>
                 <input id="email" v-model="reset.email" class="form-input" type="email" required />
             </div>
             <div class="form-group">
-                <label class="form-label form-label--required" for="password">{{ $t("password") }}:</label>
+                <label class="form-label form-label--required" for="password">{{ $t("password") }}</label>
                 <input id="password" v-model="reset.password" class="form-input" type="password" required />
             </div>
             <div class="form-group">
-                <label class="form-label form-label--required" for="password-repeat">{{ $t("repeat-password") }}:</label>
+                <label class="form-label form-label--required" for="password-repeat">{{ $t("repeat-password") }}</label>
                 <input id="password-repeat" v-model="reset.passwordRepeat" class="form-input" type="password" required />
             </div>
             <div style="text-align: right; margin-top: 20px">
@@ -30,7 +30,7 @@ import { useRoute, useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
-import SiteLogo from "@/components/Layout/SiteLogo.vue";
+import AuthBrand from "./AuthBrand.vue";
 import { useSaltRimToast } from "@/composables/toast";
 
 const route = useRoute();

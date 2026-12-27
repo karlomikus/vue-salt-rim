@@ -17,8 +17,8 @@
                     <img v-if="option.images && option.images?.length > 0" :src="option.images[0].url ?? ''" alt="" />
                 </div>
                 <div>
-                    <h4 class="sr-list-item-title">{{ option.name }}</h4>
-                    <p>{{ option.description }}</p>
+                    <h4 class="sr-list-item-title">{{ localName(option) }}</h4>
+                    <p>{{ localText(option,'description') }}</p>
                 </div>
             </a>
         </div>
@@ -26,6 +26,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText}=useBarLanguage();
 import type { components } from "@/api/api";
 import { computed, onMounted, ref, useTemplateRef } from "vue";
 import { useI18n } from "vue-i18n";
@@ -56,7 +58,7 @@ const filteredOptions = computed(() => {
     }
     const term = searchTerm.value.toLowerCase();
 
-    return props.options.filter((option) => option.name.toLowerCase().includes(term));
+    return props.options.filter((option) => [localName(option), option.name, option.zh?.name].join(' ').toLowerCase().includes(term));
 });
 
 onMounted(() => {

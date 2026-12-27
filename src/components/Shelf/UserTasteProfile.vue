@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, ref } from "vue";
+import { useBarLanguage } from "@/composables/useBarLanguage";
+import { computed } from "vue";
 import type { components } from "@/api/api";
-import OverlayLoader from "../OverlayLoader.vue";
+const { term: localTerm, t } = useBarLanguage();
 
 type UserTasteProfile = components["schemas"]["UserTasteProfile"];
 
@@ -9,12 +10,10 @@ const props = defineProps<{
     profile: UserTasteProfile | null;
 }>();
 
-const isLoading = ref(false);
-
 const favoriteTags = computed(() => [...(props.profile?.favorite_tags ?? [])]);
 const dislikedTags = computed(() => [...(props.profile?.disliked_tags ?? [])]);
 
-const averageAbv = computed(() => props.profile?.average_abv ?? 0);
+const averageAbv = computed(() => props.profile?.average_abv);
 
 const abvDistribution = computed(() => {
     const buckets = props.profile?.abv_distribution ?? [];
@@ -68,52 +67,49 @@ function bucketColor(bucket: string) {
 
 <template>
     <div class="block-container block-taste-profile">
-        <OverlayLoader v-if="isLoading"></OverlayLoader>
-
         <div class="taste-header">
-            <p class="taste-subtitle">A snapshot of total cocktails in your disliked tags, favorite tags and alcohol strength mix.</p>
+            <p class="taste-subtitle">{{ $t("ui.tastesDescription") }}</p>
         </div>
 
         <section class="taste-section">
-            <div v-if="sortedDislikedTags.length > 0 || sortedFavoriteTags.length > 0" class="bar-chart" role="img" aria-label="Taste profile tags bar chart">
+            <div v-if="sortedDislikedTags.length > 0 || sortedFavoriteTags.length > 0" class="bar-chart" role="img" :aria-label="$t('ui.tasteChart')">
                 <div class="bar-chart__negative">
-                    <h4 class="bar-chart__title">Disliked tags</h4>
+                    <h4 class="bar-chart__title">{{ $t("ui.dislikes") }}</h4>
                     <div v-for="tag in sortedDislikedTags" :key="tag.name" class="bar-row">
-                        <span class="bar-row__label bar-row__label--negative">{{ tag.name }} ({{ tag.weight }})</span>
+                        <span class="bar-row__label bar-row__label--negative">{{ localTerm(tag.name, "tags") }} ({{ tag.weight }})</span>
                         <div class="bar-row__bar bar-row__bar--negative" :style="{ width: barWidth(tag.weight, 'negative') }"></div>
                     </div>
                 </div>
                 <div class="bar-chart__divider"></div>
                 <div class="bar-chart__positive">
-                    <h4 class="bar-chart__title">Liked tags</h4>
+                    <h4 class="bar-chart__title">{{ $t("ui.likes") }}</h4>
                     <div v-for="tag in sortedFavoriteTags" :key="tag.name" class="bar-row">
-                        <span class="bar-row__label bar-row__label--positive">{{ tag.name }} ({{ tag.weight }})</span>
+                        <span class="bar-row__label bar-row__label--positive">{{ localTerm(tag.name, "tags") }} ({{ tag.weight }})</span>
                         <div class="bar-row__bar bar-row__bar--positive" :style="{ width: barWidth(tag.weight, 'positive') }"></div>
                     </div>
                 </div>
             </div>
-            <small class="taste-empty" v-else>No tag data available.</small>
+            <small class="taste-empty" v-else>{{ $t("ui.noTags") }}</small>
         </section>
 
         <section class="taste-section">
             <div class="taste-section__stat">
-                <h2>{{ averageAbv.toFixed(1) }}%</h2>
-                Preferred ABV
+                <h2>{{ averageAbv == null ? "—" : averageAbv.toFixed(1) + "%" }}</h2>
+                {{ $t("ui.preferredStrength") }}
             </div>
-            <h4 class="taste-section__title"></h4>
-            <div v-if="abvDistribution.length" class="abv-bar" role="img" aria-label="ABV distribution">
+            <div v-if="abvDistribution.length" class="abv-bar" role="img" :aria-label="$t('ui.strengthChart')">
                 <div
                     v-for="bucket in abvDistribution"
                     :key="bucket.bucket"
                     class="abv-bar__segment"
                     :style="{ width: `${bucket.ratio * 100}%`, backgroundColor: bucketColor(bucket.bucket) }"
-                    :title="`${bucket.bucket}: ${formatPercent(bucket.ratio)} (${bucket.count})`"
+                    :title="`${t('ui.preference.' + bucket.bucket)} · ${formatPercent(bucket.ratio)} (${bucket.count})`"
                 ></div>
             </div>
             <ul v-if="abvDistribution.length" class="distribution-list">
                 <li v-for="bucket in abvDistribution" :key="`abv-${bucket.bucket}`" class="distribution-item">
                     <span class="distribution-dot" :style="{ backgroundColor: bucketColor(bucket.bucket) }"></span>
-                    <span class="distribution-name">{{ bucket.bucket }}</span>
+                    <span class="distribution-name">{{ t("ui.preference." + bucket.bucket) }}</span>
                     <span class="distribution-value">{{ formatPercent(bucket.ratio) }}</span>
                 </li>
             </ul>
@@ -133,41 +129,13 @@ function bucketColor(bucket: string) {
     gap: 0.25rem;
 }
 
-.taste-title {
-    margin: 0;
-    line-height: 1.2;
-}
-
-.taste-stat {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    padding: 0.75rem;
-    border-radius: 0.75rem;
-    background: var(--clr-gray-100, #f3f5f8);
-}
-
-.taste-stat__label {
-    color: var(--clr-gray-700);
-}
-
-.taste-stat__value {
-    font-size: 1.3rem;
-    line-height: 1;
-}
-
 .taste-section {
     display: grid;
     gap: 0.5rem;
 }
 
-.taste-section__title {
-    margin: 0;
-    font-size: 1rem;
-}
-
 .taste-empty {
-    color: var(--clr-gray-700);
+    color: var(--muted);
 }
 
 .bar-chart {

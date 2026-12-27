@@ -2,7 +2,7 @@
     <li class="public-cocktail-recipe__ingredients__ingredient">
         <div class="public-cocktail-recipe__ingredients__ingredient__name">
             <div>
-                {{ cocktailIngredient.name }}
+                {{ localName(cocktailIngredient) }}
                 <template v-if="cocktailIngredient.optional">({{ $t("optional") }})</template>
             </div>
             <div v-if="cocktailIngredient.note" class="public-cocktail-recipe__ingredients__secondary">
@@ -15,7 +15,8 @@
 </template>
 
 <script setup lang="ts">
-import { unitHandler } from "@/composables/useUnits";
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,measured}=useBarLanguage();
 import { computed } from "vue";
 import type { components } from "@/api/api";
 
@@ -32,13 +33,13 @@ const {
 }>();
 
 const amount = computed(() => {
-    return unitHandler.print(cocktailIngredient, units, scaleFactor);
+    return measured(cocktailIngredient, units, scaleFactor);
 });
 
 const substitutes = computed(() => {
     return cocktailIngredient.substitutes
         .map((sub) => {
-            return `${sub.name} ${unitHandler.print(sub, units, scaleFactor)}`.trim();
+            return `${localName(sub)} ${measured(sub, units, scaleFactor)}`.trim();
         })
         .join(", ");
 });

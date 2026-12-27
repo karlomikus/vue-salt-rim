@@ -8,7 +8,7 @@
         </div>
         <ul class="cocktail-price__ingredients">
             <li v-for="ingredient in cocktailPrice.prices_per_ingredient" :key="ingredient.ingredient.id">
-                {{ ingredient.ingredient.name }} &middot; {{ unitHandler.formatPrice(ingredient.price_per_use.price, ingredient.price_per_use.currency) }}
+                {{ localName(ingredient.ingredient) }} &middot; {{ unitHandler.formatPrice(ingredient.price_per_use.price, ingredient.price_per_use.currency) }}
                 <small>/{{ $t("price.per-use") }} ({{ ingredient.units }})</small>
             </li>
             <li class="cocktail-price__missing-note" v-if="cocktailPrice.missing_prices_count > 0">{{ $t("price.missing-prices") }}</li>
@@ -17,6 +17,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { unitHandler } from "@/composables/useUnits";
 import type { components } from "@/api/api";
 

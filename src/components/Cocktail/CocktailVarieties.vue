@@ -6,8 +6,8 @@
                     <ImageThumb :image="cocktail.image"></ImageThumb>
                 </template>
                 <template #content>
-                    <h5 class="sr-list-item-title">{{ cocktail.name }}</h5>
-                    <p v-if="cocktail.short_ingredients && cocktail.short_ingredients?.length > 0">{{ cocktail.short_ingredients?.join(", ") }}</p>
+                    <h5 class="sr-list-item-title">{{ name(cocktail) }}</h5>
+                    <p v-if="cocktail.short_ingredients && cocktail.short_ingredients?.length > 0">{{ shortNames(cocktail).join(separator) }}</p>
                 </template>
             </ListItemContainer>
         </div>
@@ -18,6 +18,8 @@
 </template>
 
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const { name, shortNames, separator }=useBarLanguage();
 import EmptyState from "../EmptyState.vue";
 import type { components } from "@/api/api";
 import ListItemContainer from "../ListItemContainer.vue";

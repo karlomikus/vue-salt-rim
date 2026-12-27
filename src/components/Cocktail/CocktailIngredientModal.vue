@@ -1,4 +1,7 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
+import CommonUnits from "@/components/CommonUnits.vue";
 import OverlayLoader from "./../OverlayLoader.vue";
 import IngredientFinder from "./../IngredientFinder.vue";
 import AmountInput from "./../AmountInput.vue";
@@ -8,10 +11,7 @@ import { useI18n } from "vue-i18n";
 import AppState from "@/AppState";
 import type { SearchResults } from "@/api/SearchResults";
 import { unitHandler } from "@/composables/useUnits";
-import { useBasicSearch } from "@/composables/useBasicSearch";
-import IngredientFinderBasic from "../IngredientFinderBasic.vue";
 
-const shouldUseBasicSearch = useBasicSearch();
 const appState = new AppState();
 const { t } = useI18n();
 type CocktailIngredient = components["schemas"]["CocktailIngredient"];
@@ -47,11 +47,7 @@ function cancel(): void {
 
 function selectIngredient(item: SearchResultIngredient): void {
     localCocktailIngredient.value.units = item.units ?? appState.defaultUnit;
-    localCocktailIngredient.value.ingredient = {
-        id: item.id,
-        slug: item.slug,
-        name: item.name,
-    };
+    localCocktailIngredient.value.ingredient = item;
 }
 </script>
 <template>
@@ -61,20 +57,13 @@ function selectIngredient(item: SearchResultIngredient): void {
         <p style="margin: 0 0 1rem 0">
             {{ t("ingredient.units-help") }}
         </p>
-        <IngredientFinderBasic
-            v-if="shouldUseBasicSearch"
-            :selected-ingredients="[localCocktailIngredient.ingredient.id]"
-            @ingredient-selected="selectIngredient"
-        ></IngredientFinderBasic>
         <IngredientFinder
-            v-else-if="!shouldUseBasicSearch && appState.bar.search_token"
-            :search-token="appState.bar.search_token"
             :selected-ingredients="[localCocktailIngredient.ingredient.id]"
             @ingredient-selected="selectIngredient"
         ></IngredientFinder>
         <div class="selected-ingredient">
             <small>{{ t("ingredient.dialog.current") }}:</small>
-            <p>{{ localCocktailIngredient.ingredient.name }}</p>
+            <p>{{ localName(localCocktailIngredient.ingredient) }}</p>
         </div>
         <label class="form-checkbox">
             <input v-model="localCocktailIngredient.optional" type="checkbox" />
@@ -90,22 +79,13 @@ function selectIngredient(item: SearchResultIngredient): void {
                 <AmountInput id="ingredient-amount" v-model="localCocktailIngredient.amount" required></AmountInput>
             </div>
             <div class="form-group" v-if="localCocktailIngredient.amount_max !== undefined">
-                <label class="form-label" for="ingredient-amount-max">{{ t("amount") }} max:</label>
+                <label class="form-label" for="ingredient-amount-max">{{ t("amount") }} {{ $t('ui.max') }}</label>
                 <AmountInput id="ingredient-amount-max" v-model="localCocktailIngredient.amount_max"></AmountInput>
             </div>
             <div class="form-group">
                 <label class="form-label form-label--required" for="ingredient-units">{{ t("units") }}:</label>
                 <input id="ingredient-units" v-model="localCocktailIngredient.units" class="form-input" type="text" list="common-units" required />
-                <datalist id="common-units">
-                    <option>ml</option>
-                    <option>oz</option>
-                    <option>cl</option>
-                    <option>dashes</option>
-                    <option>barspoon</option>
-                    <option>drops</option>
-                    <option>topup</option>
-                    <option>leaves</option>
-                </datalist>
+                <CommonUnits/>
             </div>
         </div>
         <div class="form-group">
