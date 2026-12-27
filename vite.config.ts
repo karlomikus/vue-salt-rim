@@ -8,7 +8,7 @@ const manifest = {
     short_name: 'Bar Assistant',
     description: 'Bar assistant is a self hosted application for managing your home bar.',
     theme_color: '#564678',
-    orientation: "portrait",
+    orientation: "any",
     icons: [
         {
             "src": 'icons/pwa256.png',
@@ -71,6 +71,7 @@ export default defineConfig({
     })],
     resolve: {
         alias: {
+            '@catalog': fileURLToPath(new URL('./resources/data/knowledge', import.meta.url)),
             '@': fileURLToPath(new URL('./src', import.meta.url))
         }
     }

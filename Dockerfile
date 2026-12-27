@@ -7,6 +7,8 @@ WORKDIR /app
 COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
 COPY . .
+ARG BAR_ASSISTANT_DATA=https://github.com/bar-assistant/data.git#v5:knowledge
+ADD "$BAR_ASSISTANT_DATA" ./resources/data/knowledge
 
 RUN sed -i "s/{{VERSION}}/$BUILD_VERSION/g" ./docker/config.js
 
@@ -41,6 +43,8 @@ COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
 
 COPY . .
+ARG BAR_ASSISTANT_DATA=https://github.com/bar-assistant/data.git#v5:knowledge
+ADD "$BAR_ASSISTANT_DATA" ./resources/data/knowledge
 
 EXPOSE 5173
 

@@ -12,3 +12,6 @@ public/config.js
 Dockerfile
 .dockerignore
 crowdin.yml
+/resources/data
+/test-results
+/playwright-report
