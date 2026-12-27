@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "composite": false,
+    "noEmit": true,
+    "types": ["node", "vite/client"],
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true
+  },
+  "include": ["env.d.ts", "tests/**/*.ts", "scripts/*.ts", "src/**/__tests__/*.ts"],
+  "exclude": []
+}
