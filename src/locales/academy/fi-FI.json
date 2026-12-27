@@ -1,0 +1,1310 @@
+{
+    "chapters": {
+        "start": {
+            "title": "Drinkin rakenne",
+            "intro": "Aloita reseptin lukeminen drinkin pohjasta. Selvitä, mistä juoma saa täyteläisyytensä, makeutensa, hapokkuutensa ja arominsa. Miten jää ja koristeet vaikuttavat ensikulaukseen?",
+            "goal": "Lue resepti itsenäisesti ja valitse harjoiteltava drinkki.",
+            "lessons": [
+                {
+                    "title": "Gin & Tonicin reseptin lukeminen",
+                    "text": "Drinkki syntyy, kun vähintään kaksi ainesta yhdistetään tietyllä tavalla. Gin & Tonicissa gini tuo katajanmarjojen ja muiden kasvien aromeja. Tonic tuo makeutta, karvautta, kuplia ja tilavuutta. Jää jäähdyttää juomaa ja sulaa siihen vähitellen. Sama ainesten yhteispeli on tärkeää alkoholittomassa drinkissä.",
+                    "practice": "Avaa Gin & Tonic ja peitä valmistusohjeet. Mistä kuplat tulevat? Mikä muuttuu jatkuvasti jään sulaessa?",
+                    "question": "Mikä vapauttaa eniten hiilidioksidia?",
+                    "options": [
+                        "Tarjoilulasin esijäähdytys",
+                        "Tonicin kaataminen nopeasti edestakaisin",
+                        "Baarimitan ottaminen valmiiksi esille"
+                    ]
+                },
+                {
+                    "title": "Drinkkien luokittelu",
+                    "text": "Pitkissä drinkeissä on usein runsaasti mehua tai hiilihapollista mikseriä, ja niitä voi siemailla rauhassa. Lyhyet drinkit ovat pienempiä ja ne tarjoillaan usein jäähdytetystä lasista. Sour yhdistää pohjan, happaman aineksen ja makeutuksen. Highballissa pohjaan lisätään sitä suurempi määrä hiilihapollista mikseriä. Drinkki voi kuulua moneen ryhmään.",
+                    "practice": "Vertaa Screwdriveria ja Daiquiria. Luokittele ne ensin annoskoon ja sitten makean ja happaman tasapainon perusteella. Päädytkö samaan luokitukseen?",
+                    "question": "Mistä suurin osa Daiquirin hapokkuudesta tulee?",
+                    "options": [
+                        "Rommi",
+                        "Siirappi",
+                        "Limemehu"
+                    ]
+                },
+                {
+                    "title": "Pohja, makuaineet ja koristeet",
+                    "text": "Pohja antaa yleensä drinkille sen rungon ja luonteen. Likööreillä, mehuilla ja katkeroilla säädetään makeutta, hapokkuutta, karvautta ja aromia. Myös koristeet vaikuttavat makuun. Sitrusöljy jää pinnalle ja mintunoksa tuo tuoksun lähelle nenää. Selvitä kunkin aineksen tehtävä ennen kuin vaihdat sen toiseen.",
+                    "practice": "Vertaa Negronia ja Old Fashionedia. Kiinnitä huomiota Camparin ja cocktailkatkeroiden määriin. Kumpi vaikuttaa myös merkittävästi drinkin runkoon?",
+                    "question": "Mikä koristeessa vaikuttaa suoraan siihen, mitä haistat?",
+                    "options": [
+                        "Sitrusöljyt ja tuoreet yrtit",
+                        "Metallitikun pituus",
+                        "Etiketin kirjasintyyppi"
+                    ]
+                },
+                {
+                    "title": "Klassikot ja muunnelmat",
+                    "text": "Resepti voi vaihdella aikakauden, baarin tai valmistajan mukaan. Tietosivulla näet tähän baariin tallennetut ainekset, ohjeet ja lähteen. Klassikko antaa yhteisen lähtökohdan. Anna jokaiselle muunnelmalle oma nimi ja kirjaa, mitä muutit ja miksi.",
+                    "practice": "Avaa Negroni reseptilaboratoriossa. Säilytä alkuperäinen vertailua varten ja korvaa gini viskillä. Avaa Boulevardier ja vertaa mittasuhteita ja valmistustapoja.",
+                    "question": "Mitkä tiedot auttavat valmistamaan muunnelman uudelleen?",
+                    "options": [
+                        "Merkintä siitä, että drinkki maistui hyvältä",
+                        "Alkuperäinen resepti, käytetyt määrät ja muutosten syyt",
+                        "Pelkkä lasin väri"
+                    ]
+                },
+                {
+                    "title": "Valmistaudu tarjoiluun",
+                    "text": "Lue resepti kokonaan ennen aloittamista. Tarkista, mitkä valmistelut vievät aikaa ja mitä koristeita ja valinnaisia aineksia tarvitaan. Puhdista työtila, ota lasit ja välineet esille ja tarkista ainekset. Esijäähdytä lasi, mittaa ainekset ja lisää jää ohjeen mukaan. Työskentele tasaisesti lisättyäsi jään. Tarkista täyttöaste, jään muoto ja koristeet ennen tarjoilua.",
+                    "practice": "Valitse aloittelijan resepti. Noudata ohjeita kerran ja yritä sitten itsenäisessä tilassa ohjeet piilotettuina. Vertaa käyttämiäsi määriä rivi riviltä.",
+                    "question": "Minkä tulee olla valmiina ennen jään lisäämistä?",
+                    "options": [
+                        "Kaatamisen keskeyttäminen sitruspuristimen etsimiseksi",
+                        "Jään jättäminen lämpimään lasiin",
+                        "Mehun ja koristeiden valmistelu"
+                    ]
+                }
+            ]
+        },
+        "spirits": {
+            "title": "Kuusi pohja-alkoholia",
+            "intro": "Saman ryhmän kaksi tislettä voivat maistua aivan erilaisilta. Vertaa niitä reseptissä ja selvitä, miten raaka-aineet ja valmistustapa vaikuttavat aromeihin.",
+            "goal": "Tunnista kunkin kuuden pohja-alkoholin tehtävä ja suunnittele koe, jossa vertaat alkuperäistä ja korvaavaa ainesta rinnakkain.",
+            "lessons": [
+                {
+                    "title": "Gini ja katajanmarja",
+                    "text": "Katajanmarja antaa ginille tunnusomaisen aromin. Muut kasviainekset, kuten sitrushedelmien kuoret ja korianterinsiemenet, tuovat jokaiseen giniin oman tasapainonsa sitrusta, mausteita ja yrttejä. Kuivassa Martinissa pienikin muutos vermutissa tai sitruskuoressa erottuu.",
+                    "practice": "Pidä vermutin ja sulamisveden määrät vakioina Martinissa. Vertaa yhtä suuria määriä kahta erityylistä giniä. Tarkista ensin alkoholipitoisuus tilavuusprosentteina ja lue sitten kummankin ginin ainesosatiedot.",
+                    "question": "Mitä aromia ginistä kannattaa etsiä ensin?",
+                    "options": [
+                        "Katajanmarja",
+                        "Karamelli",
+                        "Kookos"
+                    ]
+                },
+                {
+                    "title": "Vodka mietoaromisena pohjana",
+                    "text": "Vodkaa voidaan tislata käyneestä viljasta, perunasta tai muista raaka-aineista. Pitkälle viety tislaus tekee monista vodkista mietoaromisia, mutta raaka-aineet ja käsittely voivat silti vaikuttaa suutuntumaan. Screwdriverissa korostuvat appelsiinimehun tuoreus sekä makean ja happaman tasapaino.",
+                    "practice": "Aseta Screwdriver ja Cosmopolitan rinnakkain. Mitkä ainekset antavat Cosmopolitanille sen hedelmäiset aromit ja hapokkuuden?",
+                    "question": "Mitä tarkistat ennen kuin vaihdat maustettuun vodkaan?",
+                    "options": [
+                        "Pullon korkeuden",
+                        "Lisätyt aromit, sokerin ja alkoholipitoisuuden",
+                        "Etiketin värin"
+                    ]
+                },
+                {
+                    "title": "Rommi ja sokeriruoko",
+                    "text": "Rommi valmistetaan käyneistä sokeriruokotuotteista, kuten tuoreesta sokeriruokomehusta tai melassista. Käyminen, tislaus ja kypsytys muovaavat hedelmien, yrttien, mausteiden ja tammen aromeja. Pelkkä väri kertoo vähän iästä tai makeudesta. Daiquirissa vaalea rommi yhdistetään usein limeen. Mai-Taissa voit kokeilla usean rommin sekoitusta.",
+                    "practice": "Lue Mai-Tain kummankin rommin tiedot. Pidä puhtaan alkoholin ja mehun määrät vakioina. Mitä aromeja saatat menettää, jos käytät vain yhtä rommia?",
+                    "question": "Voiko rommin kypsytysajan päätellä pelkästä väristä?",
+                    "options": [
+                        "Kyllä, aina",
+                        "Tummempi rommi on aina vanhempaa",
+                        "Ei, tarkista valmistajan tiedot"
+                    ]
+                },
+                {
+                    "title": "Tequila Palomassa",
+                    "text": "Tequilaa valmistetaan sinisestä agaavesta määrätyillä alueilla Meksikossa. Valmistajat käsittelevät agaaven sydämet, käyttävät sokerit alkoholiksi ja tislaavat saadun nesteen. Blanco-tequilassa on usein kasvisten, pippurin ja kypsennetyn agaaven vivahteita. Tynnyrikypsytys voi tuoda vaniljan ja tammen aromeja. Tarkista sitruksen ja makeuden tasapaino uudelleen, kun vaihdat tequilatyyliä.",
+                    "practice": "Vertaa Margaritaa ja Palomaa. Molemmissa käytetään tequilaa. Mistä kumpikin drinkki saa makeutta ja mistä tilavuutta?",
+                    "question": "Mistä kasvista tequila valmistetaan?",
+                    "options": [
+                        "Sinisestä agaavesta",
+                        "Katajasta",
+                        "Sokeriruo’osta"
+                    ]
+                },
+                {
+                    "title": "Viski, vilja ja tammi",
+                    "text": "Viskin valmistuksessa viljan tärkkelys muutetaan sokereiksi. Käymisen ja tislauksen jälkeen tisle kypsytetään puutynnyreissä. Ruisviski voi olla mausteista ja kuivaa. Bourbonissa on usein vaniljan ja karamellin vivahteita. Joissakin skotlantilaisissa viskeissä erottuu selvä turvesavu. Myös valmistaja ja tynnyri vaikuttavat lopputulokseen.",
+                    "practice": "Käytä vertailukohtana Manhattania tai Old Fashionedia. Vaihda vain viski. Kirjaa odottamasi viljan, tammen ja mausteiden vivahteet ja tarkista sitten, mitä arviosta puuttuu.",
+                    "question": "Miten saat esiin juuri kahden viskin välisen eron?",
+                    "options": [
+                        "Muuttamalla samalla katkeroita, sokeria ja jäätä",
+                        "Pitämällä muut ainekset ja valmistustavan samoina",
+                        "Käyttämällä samaa lasinalusta ja vaihtamalla kaiken muun"
+                    ]
+                },
+                {
+                    "title": "Brandy ja konjakki",
+                    "text": "Brandy tislataan viinistä tai muusta käyneestä hedelmäpohjasta. Konjakki on rypälebrandyä, jota tuotetaan rajatulla alueella tarkkojen valmistussääntöjen mukaan. Hedelmät, tislaus ja kypsytys voivat antaa kuivattujen hedelmien, kukkien, pähkinöiden ja puun vivahteita. Sidecarissa yhdistyvät konjakki, appelsiinilikööri ja sitruunamehu.",
+                    "practice": "Avaa Sidecarin kaikkien kolmen aineksen tiedot. Vähennä appelsiiniliköörin määrää neljänneksellä. Arvioi, miten makeus ja puhtaan alkoholin määrä muuttuvat.",
+                    "question": "Mitkä asiat voivat muuttua samalla, kun vähennät appelsiinilikööriä?",
+                    "options": [
+                        "Vain väri",
+                        "Vain hapokkuus",
+                        "Makeus, appelsiinin aromi ja puhtaan alkoholin määrä"
+                    ]
+                }
+            ]
+        },
+        "mixers": {
+            "title": "Mikserit ja maku",
+            "intro": "Yksi mikseri voi vaikuttaa useaan asiaan kerralla. Selvitä kunkin aineksen vaikutus ennen kuin vaihdat sen tai vähennät sen määrää.",
+            "goal": "Selitä liköörien, katkeroiden, mehujen, siirappien, yrttien, hiilihapollisten mikserien ja emulsion muodostumista edistävien ainesten tehtävät.",
+            "lessons": [
+                {
+                    "title": "Liköörien alkoholi",
+                    "text": "Liköörit tuovat alkoholia, makeutta ja aromia. Appelsiini-, kahvi-, pähkinä- ja yrttiliköörien sokeripitoisuus ja vahvuus vaihtelevat paljon. Siirappi voi korvata osan makeudesta. Samalla muuttuvat myös alkoholipitoisuus, aromi ja täyteläisyys.",
+                    "practice": "Pidä Sidecar vertailukohtana. Korvaa appelsiinilikööri tilavuudeltaan yhtä suurella määrällä siirappia. Vertaa lukuja maistamatta ja kirjaa, mitä makuja arvelet menettäväsi.",
+                    "question": "Riittääkö pelkkä sokeripitoisuus liköörin korvaajan arviointiin?",
+                    "options": [
+                        "Tarkista myös alkoholipitoisuus ja aromi",
+                        "Kyllä, sokeripitoisuus riittää",
+                        "Vain värillä on merkitystä"
+                    ]
+                },
+                {
+                    "title": "Katkerot ja tiiviit maut",
+                    "text": "Katkeroiden maku tulee usein yrteistä, puunkuoresta, juurista tai mausteista. Pienikin annos voi erottua selvästi. Tilkan koko riippuu pullon suuaukosta ja kaatoliikkeestä. Sovellus arvioi määrän. Käytä samaa pulloa, kulmaa ja liikettä, jotta annos toistuu samanlaisena. Osa katkeroista sisältää alkoholia. Tarkista etiketti, jos juoman täytyy olla täysin alkoholiton.",
+                    "practice": "Lue Old Fashionedin kummankin katkeron tiedot. Merkitse pientä annosta varten muistiin yksikkö ja pullon suuaukon tyyppi ennen mittaamista.",
+                    "question": "Miten saat saman annoksen katkeroa joka kerta?",
+                    "options": [
+                        "Vaihtamalla pulloon, jonka suuaukko on suurempi",
+                        "Käyttämällä samaa suuaukkoa ja liikettä sekä laskemalla tilkat",
+                        "Arvioimalla pelkän värin perusteella"
+                    ]
+                },
+                {
+                    "title": "Tuoremehun hapot, sokeri ja hedelmäliha",
+                    "text": "Sitruuna-, lime- ja appelsiinimehu tuovat kaikki sitrusaromia. Hapokkuus ja liuenneiden sokereiden määrä vaihtelevat lajikkeen, kypsyyden ja erän mukaan. Hedelmälihan siivilöinti muuttaa suutuntumaa. Pese hedelmä kokonaisena ennen leikkaamista, jotta kuoren lika ei päädy veitseen tai mehuun.",
+                    "practice": "Vertaa Daiquiria ja Whiskey Souria. Arvioi, mitä tapahtuu, jos korvaat limemehun sitruunamehulla. Kirjaa ennakkoarvio ja mahdolliset mittaukset erikseen.",
+                    "question": "Miksi kahden eri mehun yhtä suuret tilavuudet voivat vaatia erilaisia säätöjä?",
+                    "options": [
+                        "Lasit ovat erimerkkisiä",
+                        "Nesteiden on painettava yhtä paljon",
+                        "Hapokkuus, sokeripitoisuus ja aromit voivat vaihdella"
+                    ]
+                },
+                {
+                    "title": "Sokeriliemen pitoisuus ja annostelu",
+                    "text": "Sokeriliemi antaa tasaisesti sekoittuvaa makeutta. Kirjaa, mittaatko sokerin ja veden painon vai tilavuuden mukaan. Kun molemmat painavat yhtä paljon, noin puolet liemen painosta on sokeria. Jos sokeria on painoltaan kaksinkertainen määrä veteen nähden, osuus on noin kaksi kolmasosaa. Liemien tiheydet eroavat toisistaan, joten pelkkä painoprosentti ei kerro, montako grammaa sokeria millilitrassa on.",
+                    "practice": "Laske sokerin painoprosentti ensin seokselle, jossa on 100 g sokeria ja 100 g vettä, ja sitten seokselle, jossa on 100 g sokeria ja 50 g vettä. Vertaa reseptilaboratoriossa yhtä suuria tilavuuksia kumpaakin lientä.",
+                    "question": "Sekoitat 100 g sokeria ja 50 g vettä. Jos hävikkiä ei ole, montako painoprosenttia seoksesta on sokeria?",
+                    "options": [
+                        "67 %",
+                        "50 %",
+                        "33 %"
+                    ]
+                },
+                {
+                    "title": "Kuinka paljon pintaa kannattaa paljastaa?",
+                    "text": "Minttu luovuttaa arominsa helposti. Kevyt läpsäytys, varovainen painallus ja pitkä murskaus vapauttavat eri määriä vihreää makua ja lehdenpaloja. Viipalointi, jauhaminen ja uuttaminen vaikuttavat siihen, kuinka nopeasti inkivääri, kaneli ja tähtianis luovuttavat makuaan. Valitse käsittelytapa aineksen ja reseptin mukaan.",
+                    "practice": "Vertaa Mojitoa ja Caipirinhaa. Miten toisessa reseptissä säästetään lehtiä ja toisessa käsitellään limeä?",
+                    "question": "Miten vältät mintunlehden palat juomassa?",
+                    "options": [
+                        "Murskaa lehtiä, kunnes niistä tulee tahnaa",
+                        "Läpsäytä lehtiä kevyesti tai käsittele niitä varoen ohjeen mukaan",
+                        "Jauha lehdet moneen kertaan"
+                    ]
+                },
+                {
+                    "title": "Milloin kuplat lisätään?",
+                    "text": "Soodavesi tuo kuplia ja laimentaa juomaa. Tonic lisää usein makeutta ja karvautta, ginger ale mausteisuutta. Kylmä mikseri ja rauhallinen kaato auttavat säilyttämään hiilihapon. Jos resepti vaatii ravistamista, ravista ensin valmiiksi ja avaa ravistin ennen hiilihapollisen mikserin lisäämistä.",
+                    "practice": "Avaa French 75. Seuraa samppanjan kulkua pullosta lasiin ja varmista, ettei sitä päädy suljettuun ravistimeen.",
+                    "question": "Milloin kuohuva aines lisätään tähän drinkkiin?",
+                    "options": [
+                        "Kaada se ravistimeen, sulje kansi ja ravista",
+                        "Ravista sitä voimakkaasti muiden ainesten kanssa",
+                        "Avaa ravistin, siivilöi ja täytä sitten ohjeen mukaan"
+                    ]
+                },
+                {
+                    "title": "Maitotuotteet, valkuainen ja kasvipohjaiset vaahdot",
+                    "text": "Kerma lisää täyteläisyyttä. Valkuaisen ja aquafaban suuret molekyylit auttavat pitämään vaahdon vakaana. Tuotteiden sokeri- ja rasvapitoisuus sekä kyky muodostaa emulsio vaihtelevat. Kysy allergioista etukäteen. Jos reseptiin tulee kypsentämätöntä kananmunaa, valitse siihen käyttöön sopiva pastöroitu munatuote.",
+                    "practice": "Avaa Ramos Fizz. Selvitä, miten kerma, valkuainen ja soodavesi kukin vaikuttavat rakenteeseen. Vertaa vaahtoa ennen kuivaravistusta ja sen jälkeen.",
+                    "question": "Voiko simuloidun vaahdon korkeudesta päätellä, onko oikea juoma turvallinen?",
+                    "options": [
+                        "Ei, ainekset ja hygienia on silti tarkistettava",
+                        "Kyllä, mitä enemmän vaahtoa, sitä turvallisempi juoma",
+                        "Alkoholin lisääminen riittää"
+                    ]
+                }
+            ]
+        },
+        "equipment": {
+            "title": "Lasit ja välineet",
+            "intro": "Valitse lasi tarjoilutavan ja välineet ainesten rakenteen perusteella. Kierrä oppaan malleja ja tutki sisäpintoja, reunoja, siivilöiden reikiä ja kahvoja.",
+            "goal": "Selvitä, mitä astioita, siivilöitä ja puhdistusvaiheita resepti edellyttää.",
+            "lessons": [
+                {
+                    "title": "Tarjoilulasin valinta",
+                    "text": "Lasin jalasta saa otteen koskematta maljaan. Jalallisia laseja käytetään usein lyhyisiin drinkkeihin, jotka siivilöidään eroon jäästä ja tarjoillaan heti. Matalaan ja leveään rocks-lasiin mahtuu suuri jääpala. Highball- ja Collins-laseissa on tilaa jäälle ja suuremmalle juomamäärälle. Samannimiset lasit voivat olla erikokoisia.",
+                    "practice": "Vertaa martini- ja Old Fashioned -laseja. Arvioi nesteen ja jään tarvitsema tila ennen kuin tarkistat asian lasioppaasta.",
+                    "question": "Mitä tarkistat ensin, kun tarjoilet lyhyen drinkin suuren jääpallon kanssa?",
+                    "options": [
+                        "Lasin jalan pituuden",
+                        "Suuaukon sisähalkaisijan ja nesteelle jäävän tilan",
+                        "Onko sinulla cocktailtikkua"
+                    ]
+                },
+                {
+                    "title": "Tilaa jäälle, kuplille ja koristeille",
+                    "text": "Neste, jää, hedelmäliha ja vaahto vievät kaikki tilaa. Jätä reunan alle varaa, jotta lasia on helppo kantaa ja siitä on helppo juoda. Varmista happamia juomia varten, että kuparimukin sisäpinta on päällystetty tarkoitukseen sopivalla elintarvikekelpoisella materiaalilla. Poista haljenneet tai lohjenneet lasit käytöstä.",
+                    "practice": "Valitse virtuaalibaarissa kuparimuki. Lisää jää ennen nesteen mittaamista mukiin. Tarkista jäljellä oleva tila, vaihda pienempään lasiin ja seuraa tilavuusvaroitusta.",
+                    "question": "Mitä tarkistat ennen limemehun tarjoilemista kuparimukissa?",
+                    "options": [
+                        "Kaikissa juomaan koskevissa pinnoissa on tarkoitukseen sopiva pinnoite",
+                        "Kuinka kiiltävä mukin ulkopinta on",
+                        "Kahvan pituuden"
+                    ]
+                },
+                {
+                    "title": "Ravistimet ja sekoituslasit",
+                    "text": "Boston-ravistimen kaksi osaa painetaan hieman vinoon toisiinsa nähden, jotta liitos on tiivis. Lisäksi tarvitset erillisen siivilän. Kolmiosaisessa cobbler-ravistimessa on sisäänrakennettu siivilä ja pieni korkki. Ranskalaisessa ravistimessa on metallikuppi ja kupolimainen kansi. Sekoituslasi jää avoimeksi. Leveä suuaukko antaa lusikalle tilaa kiertää ja nokka ohjaa kaatoa.",
+                    "practice": "Kierrä oppaan kaikkia kolmea ravistinta. Etsi malli, jossa on sisäänrakennettu siivilä. Valitse sitten välineet kirkkaiden ainesten hämmentämiseen.",
+                    "question": "Millä pidät yleensä jäät poissa lasista, kun kaadat Boston-ravistimesta?",
+                    "options": [
+                        "Sitruspuristimella",
+                        "Jääkauhalla",
+                        "Siivilällä"
+                    ]
+                },
+                {
+                    "title": "Siivilät ja käsityövälineet",
+                    "text": "Hawthorne-siivilän jousi asettuu ravistimen suuaukkoa vasten ja pidättää suuret jääpalat. Lusikanmuotoista julep-siivilää käytetään usein sekoituslasin kanssa. Hienosiivilä kerää pienet jäähileet ja hedelmälihan. Käytä murskainta paineluun, baarilusikkaa hämmentämiseen ja baarimittaa mittaamiseen.",
+                    "practice": "Avaa Blackberry Whiskey Smashin tuplasiivilöinnin mallisuoritus. Valitse ensin varsinainen siivilä ja tarkista sitten, mihin hienosiivilä asetetaan.",
+                    "question": "Miten saat talteen ensimmäisen siivilän läpäisseen hienon hedelmälihan?",
+                    "options": [
+                        "Pidä hienosiivilää kaatosuihkun alla",
+                        "Ravista nopeammin ja kaada suoraan lasiin",
+                        "Lisää vielä yksi jääpala"
+                    ]
+                },
+                {
+                    "title": "Välineiden puhdistus ja säilytys",
+                    "text": "Pese kädet ja puhdista työtaso ennen aloittamista. Käytä juomiin tulevalle jäälle omaa jääkauhaa. Poista välineistä kaikki kananmunan, maidon ja pähkinöiden jäämät ennen seuraavan drinkin valmistamista. Pura ja pese siivilät, tiivisteet ja liitokset valmistajan ohjeiden mukaan. Huuhtele hyvin ja anna kuivua ilmavasti ennen säilytystä. Irrota tehosekoittimen pistoke pistorasiasta ennen puhdistusta.",
+                    "practice": "Valitse valkuaista sisältävä resepti. Luettele kaikki munaan koskevat välineet ja järjestä ne puhdistusjärjestykseen. Muista myös siivilän jousi.",
+                    "question": "Mihin jäämiä kertyy helpoimmin drinkkien valmistuksen välillä?",
+                    "options": [
+                        "Lasinalustan kuviointiin",
+                        "Siivilän saumoihin ja jousen kierteisiin",
+                        "Baarin valokatkaisimeen"
+                    ]
+                }
+            ]
+        },
+        "measure": {
+            "title": "Mittaaminen ja määrien muuttaminen",
+            "intro": "Erota toisistaan määrät, yksiköt, valinnaiset ainekset ja valmistustapa. Lue alkuperäiset yksiköt ja tarkista muunnostapa ennen kuin vaihdat yksikköä.",
+            "goal": "Mittaa tarkasti, vertaa kahta sekoitussuhdetta ja selitä, miten tilavuus vaikuttaa alkoholipitoisuuteen.",
+            "lessons": [
+                {
+                    "title": "Millilitrat, senttilitrat ja nesteunssit",
+                    "text": "Yksi senttilitra (1 cl) on 10 ml. Bar Assistant käyttää baarityössä tavallista pyöristystä, jossa 1 oz vastaa 30 ml:aa. Tässä 1½ oz on siis 45 ml. Jos baarimittasi on merkitty tarkan tilavuuden mukaan, käytä oikeassa kaadossa sen merkintöjä. Nesteunssi mittaa tilavuutta, painoyksikkönä käytetty unssi massaa.",
+                    "practice": "Vaihda reseptisivulla yksiköiden ml, cl ja oz välillä. Seuraa yhtä ainesta. Palaa alkuperäiseen yksikköön ja varmista, ettei tallennettu määrä ole muuttunut.",
+                    "question": "Paljonko 1,5 oz on tällä muunnostavalla?",
+                    "options": [
+                        "15 ml",
+                        "45 ml",
+                        "60 ml"
+                    ]
+                },
+                {
+                    "title": "Osat ja pienet mitat",
+                    "text": "Osa ilmaisee suhdetta. Päätä yhden osan koko ennen kaatamista. Suhteessa 2:1:1 on neljä osaa, joten 100 ml:n drinkkiin tarvitaan 50 ml, 25 ml ja 25 ml. Tilkkojen, tippojen ja baarilusikallisten koko riippuu välineestä. Lehtiä, viipaleita tai kokonaisia kappaleita ei voi muuntaa millilitroiksi yhdellä yleispätevällä kertoimella.",
+                    "practice": "Säilytä resepti vertailua varten ja muuta annoskokoa. Tarkista mittasuhteet reseptilaboratoriossa. Valitse kynä sellaisen yksikön vierestä, jolla ei ole vakiotilavuutta, ja syötä tätä koetta varten mittaamasi tilavuus.",
+                    "question": "Paljonko ensimmäistä ainesta tarvitaan 80 ml:n drinkkiin suhteessa 2:1:1?",
+                    "options": [
+                        "20 ml",
+                        "30 ml",
+                        "40 ml"
+                    ]
+                },
+                {
+                    "title": "Baarimitan molemmat päät",
+                    "text": "Kaksipäisen baarimitan päihin mahtuu eri määrä nestettä. Sisäpinnalla voi olla pienempiä mittaviivoja. Pidä mitta suorassa ja lisää loput pienissä erissä nestepinnan lähestyessä viivaa. Tyhjennä mitta kokonaan ennen seuraavaa ainesta. Jaa suuret määrät useaan kaatoon tai käytä suurempaa mittaa.",
+                    "practice": "Aloita Margarita-harjoitus. Vedä pullo baarimitan ylle ja pidä sitä siinä, kunnes noin puolet tavoitemäärästä on kaadettu. Vapauta pullo ja lisää loput lyhyillä painalluksilla.",
+                    "question": "Miten hallitset kaatoa paremmin lähellä tavoitemäärää?",
+                    "options": [
+                        "Vapauta ensin ja lisää sitten vähän kerrallaan",
+                        "Nosta pullonkaulaa ylemmäs",
+                        "Kallista baarimittaa"
+                    ]
+                },
+                {
+                    "title": "Määrien muuttaminen ja usean annoksen valmistelu",
+                    "text": "Jaa haluttu annosmäärä alkuperäisellä annosmäärällä, niin saat muuntokertoimen. Muuta kaikkien nesteiden määriä samalla kertoimella ja tarkista, että erä mahtuu astiaan. Varaa jää, koristeet ja hiilihapolliset ainekset tarjoiluhetkeen. Jos seoksessa on jo vettä, ravistaminen tai hämmentäminen jään kanssa lisää sitä entisestään.",
+                    "practice": "Muuta Negronin annosmäärä kolmeksi. Tarkista käytettävissä oleva tila alkuperäisessä lasissa ja boolimaljassa. Palaa yhteen annokseen ja varmista, että kolmen pääaineksen suhteet pysyvät samoina.",
+                    "question": "Mikä pysyy samana, jos kaikkien nesteiden määriä muutetaan samassa suhteessa ja laimennusprosentti säilyy ennallaan?",
+                    "options": [
+                        "Kokonaistilavuus",
+                        "Arvioitu alkoholipitoisuus",
+                        "Puhtaan alkoholin kokonaismäärä"
+                    ]
+                },
+                {
+                    "title": "Alkoholipitoisuus ja laimennus",
+                    "text": "Kerro kunkin nesteen tilavuus sen alkoholin osuudella desimaalilukuna. Laske tulokset yhteen, niin saat arvion puhtaan alkoholin tilavuudesta. Jaa summa nesteen kokonaistilavuudella sulamisvesi mukaan lukien. Ilmaise tulos prosentteina, niin saat valmiin juoman alkoholipitoisuuden. Esimerkiksi 30 ml väkevää juomaa, jonka alkoholipitoisuus on 40 %, sisältää noin 12 ml puhdasta alkoholia. Kun lisäät 70 ml alkoholitonta mikseriä, pitoisuus on noin 12 %.",
+                    "practice": "Kokeile tämän luvun laimennuslaskuria. Pidä väkevä alkoholi ennallaan ja lisää sulamisveden määrää. Seuraa erikseen puhtaan alkoholin määrää ja alkoholipitoisuutta.",
+                    "question": "Mikä pysyy ennallaan, kun lisäät pelkkää vettä?",
+                    "options": [
+                        "Juomassa jo olevan puhtaan alkoholin tilavuus",
+                        "Valmiin drinkin alkoholipitoisuus",
+                        "Nesteen kokonaistilavuus"
+                    ]
+                }
+            ]
+        },
+        "ice": {
+            "title": "Jää, lämpötila ja laimennus",
+            "intro": "Ajattele jäätä sulavana aineksena. Seuraa juoman jäähtymistä, siihen sekoittuvan veden ja ilman määrää ja tarjoilun jälkeisiä muutoksia.",
+            "goal": "Valitse jää tarjoilutavan mukaan ja selvitä, mistä juoman vesi on peräisin.",
+            "lessons": [
+                {
+                    "title": "Jääpalat, jäämurska ja jääpallot",
+                    "text": "Kun samanpainoinen jää jaetaan pienempiin paloihin, nestettä vasten on yleensä enemmän jääpintaa. Jäämurska täyttää pienet välit ja pakkautuu hyvin korkeaan lasiin. Suuri jääpala tai jääpallo toimii katseenvangitsijana. Myös jään alkulämpötila, pinnan kosteus ja sekoitusnopeus vaikuttavat lopputulokseen.",
+                    "practice": "Kokeile virtuaalibaarin rocks-lasissa jääpaloja, jäämurskaa ja jääpalloa. Vertaa nestepinnan korkeutta ja jäljellä olevaa tilaa. Kumoa kukin kokeilu ennen vaihtoa, jotta nestemäärä pysyy samana.",
+                    "question": "Kun jää painaa yhtä paljon, millä vaihtoehdolla on yleensä suurin kosketuspinta nesteeseen?",
+                    "options": [
+                        "Suurella jääpallolla",
+                        "Hienolla jäämurskalla",
+                        "Kosketuspinta on aina sama"
+                    ]
+                },
+                {
+                    "title": "Miten jää laimentaa drinkkiä",
+                    "text": "Jäätä lämpimämpi neste luovuttaa lämpöä jäälle. Jää sitoo lämpöä lämmetessään tai sulaessaan. Sulamisvesi jää drinkkiin, joten jäähdytys voi myös kasvattaa nesteen tilavuutta. Lasi, huoneen ja jään lämpötila sekä sekoitustapa vaikuttavat kaikki. Pelkkä aika ei kerro, kuinka paljon jäätä on sulanut.",
+                    "practice": "Mittaa alkoholipitoinen aines sekoituslasiin. Lisää jää ja hämmennä. Kirjaa nesteen tilavuus, laimennus ja alkoholipitoisuus ennen hämmentämistä ja sen jälkeen. Virtuaalibaarin lämpötila ja sulamisvesimäärä ovat harjoitteluun tarkoitettuja arvioita.",
+                    "question": "Mikä lisääntyy jään sulaessa, jos mitään ei läiky?",
+                    "options": [
+                        "Puhtaan alkoholin tilavuus",
+                        "Sokerin massa",
+                        "Veden määrä juomassa"
+                    ]
+                },
+                {
+                    "title": "Lasin esijäähdytys ilman jäitä tarjoiltavaa drinkkiä varten",
+                    "text": "Jäähdytetty lyhyt drinkki imee lämpöä lämpimästä lasista. Esijäähdytä tarkoitukseen sopiva lasi tai täytä tarjoilulasi jäävedellä valmistuksen ajaksi. Tyhjennä lasi kokonaan ennen siivilöintiä, jottei jäähdytysvesi päädy juomaan.",
+                    "practice": "Avaa Martinin ohjattu harjoitus ja tarkista lasi ennen jäähdytystä ja sen jälkeen. Tee oikea vertailu pelkällä vedellä. Jäähdytä toinen kahdesta samanlaisesta lasista ja jätä toinen huoneenlämpöön.",
+                    "question": "Mitä teet jäävedellä jäähdyttämisen jälkeen ennen drinkin siivilöintiä?",
+                    "options": [
+                        "Tyhjennän kaiken jään ja veden",
+                        "Lisään ensin soodavettä",
+                        "Kaadan jääveden ravistimeen"
+                    ]
+                },
+                {
+                    "title": "Kirkkaus ja ilmavuus",
+                    "text": "Hämmentäminen kierrättää jäätä ja nestettä sekoittamatta joukkoon juuri ilmaa. Ravistettaessa neste loiskuu, mehu ja siirappi leviävät ja mukaan sekoittuu ilmaa. Jään määrä ja sekoitusaika ratkaisevat, kummalla menetelmällä kertyy enemmän sulamisvettä.",
+                    "practice": "Vertaa Manhattanin ja Daiquirin oppitunteja. Milloin jää lisätään? Mitä siivilää käytetään? Tarvitaanko valmiissa drinkissä pieniä kuplia?",
+                    "question": "Mitä menetelmää kokeilisit yleensä ensin kirkkaaseen drinkkiin, jossa on hyvin vähän kuplia?",
+                    "options": [
+                        "Tehosekoitusta",
+                        "Hämmentämistä",
+                        "Kuivaravistusta"
+                    ]
+                },
+                {
+                    "title": "Uutta jäätä vai sekoituksessa käytettyä jäätä?",
+                    "text": "Siivilä päästää nesteen läpi mutta pidättää suuret jääpalat. Resepti voi edellyttää uutta jäätä tarjoilulasiin tai juoman kaatamista lasiin yhdessä sekoituksessa käytetyn jäämurskan kanssa. Valinta vaikuttaa täyttöasteeseen, rakenteeseen ja laimenemisen jatkumiseen. Käytä hienosiivilää, kun haluat pinnan ilman jäähileitä.",
+                    "practice": "Vertaa Gin & Tonicin ja Cosmopolitanin tarjoilutapoja. Varaa tyhjään lasiin tilaa suurelle jääpallolle ja päätä sitten, kaadatko myös sekoituksessa käytetyt jäät lasiin.",
+                    "question": "Miten saat kiinni varsinaisen siivilän läpäisevät jäähileet?",
+                    "options": [
+                        "Käytän suurempaa lasia",
+                        "Jatkan ravistamista",
+                        "Pidän hienosiivilää tarjoilulasin yllä"
+                    ]
+                }
+            ]
+        },
+        "flavor": {
+            "title": "Maku ja reseptin suunnittelu",
+            "intro": "Aloita makean ja happaman tasapainosta. Tutki erikseen karvautta, tuoksua, täyteläisyyttä ja rakennetta. Kirjaa sitten, mitä opit hallitusta vertailusta.",
+            "goal": "Kirjoita muunnelmasta resepti, jonka toinenkin voi toistaa. Pidä mallin arviot erillään omista maistelumuistiinpanoistasi.",
+            "lessons": [
+                {
+                    "title": "Makeuden ja hapokkuuden seuranta rinnakkain",
+                    "text": "Yhtä suuret määrät kahta mehua voivat sisältää eri määrän happoja ja sokeria. Liköörit lisäävät samalla kertaa sokeria, aromia ja alkoholia. Luettele reseptin makeuden ja hapokkuuden lähteet. Muuta vain yhtä asiaa kerrallaan ja pidä muut ainekset sekä jää vakioina, jotta erotat kunkin muutoksen vaikutuksen.",
+                    "practice": "Avaa Daiquiri reseptilaboratoriossa. Säilytä alkuperäinen vertailua varten ja muuta siirapin määrää. Kirjaa kokonaistilavuuden muutos ja tarkista, muuttuuko myös limemehun osuus.",
+                    "question": "Mitä pidät ennallaan kokeillessasi siirapin lisäämisen vaikutusta?",
+                    "options": [
+                        "Pohja-alkoholin, mehun ja sekoitusolosuhteet",
+                        "Vain reseptin nimen",
+                        "Lisään kaikkien ainesten määrää samalla kertaa"
+                    ]
+                },
+                {
+                    "title": "Karvaus, makeus ja jälkimaku",
+                    "text": "Tilkka cocktailkatkeroa, mitallinen karvasta aperitiivia ja annos tonicia ovat hyvin erilaisia määriä. Aperitiivi voi tuoda myös runsaasti makeutta. Tonic lisää tilavuutta ja kuplia. Tilavuuksien summasta ei voi päätellä drinkin karvautta. Myös sitrusaromi kertoo vain vähän hapokkuudesta.",
+                    "practice": "Aseta Americano ja Negroni rinnakkain. Tunnista niiden yhteinen karvauden lähde ja selvitä, miten kumpikin drinkki laimenee. Kirjaa erillinen ennakkoarvio jälkimausta.",
+                    "question": "Mistä Gin & Tonic yleensä saa sekä karvautta että kuplia?",
+                    "options": [
+                        "Sitruskuoresta",
+                        "Ginistä",
+                        "Tonicista"
+                    ]
+                },
+                {
+                    "title": "Mistä aromi syntyy?",
+                    "text": "Minttu lasin reunalla, sitruskuoren öljyrauhaset ja nesteen haihtuvat yhdisteet muovaavat ensivaikutelmaa. Purista kuorta värillinen puoli juomaa kohti niin, että pinnalle jää tuoksuvaa öljyä. Paksu valkoinen kuorikerros voi luovuttaa karvautta, jos sen jättää juomaan uuttumaan.",
+                    "practice": "Purista sitruskuoresta öljyä rocks-lasin yllä ja lisää koriste. Vertaa kummankin työvaiheen vaikutusta tilavuuteen siihen, mitä tapahtuu, kun mittaat lasiin appelsiinimehua.",
+                    "question": "Mikä tuo ennen kaikkea tuoksua lasin reunalle?",
+                    "options": [
+                        "Runsas sulamisveden lisäys",
+                        "Öljyn puristaminen sitruskuoren ulkopinnasta juoman päälle",
+                        "Lusikallinen suolaa"
+                    ]
+                },
+                {
+                    "title": "Täyteläisyys ja rakenne",
+                    "text": "Siirappi, makeutettu kookoskerma, paksu hedelmäsose ja valkuainen vaikuttavat siihen, miten täyteläiseltä juoma tuntuu suussa. Hiilihappo ja hieno vaahto tuntuvat erilaisilta. Sameassa juomassa voi olla hedelmälihaa, jäähileitä, emulgoituneita öljypisaroita tai kuplia. Selvitä, mistä aineksista ja työvaiheista rakenne syntyy ennen kuin päätät, käytätkö hienosiivilää.",
+                    "practice": "Vertaa Espresso Martinia ja Piña Coladaa. Selvitä, mistä kumpikin saa vaahtoa, paksuutta ja viileyttä. Vertaa käytettyjä välineitä ja työvaiheita.",
+                    "question": "Mikä tekee drinkin suutuntumasta usein täyteläisemmän?",
+                    "options": [
+                        "Makeutetun kookoskerman lisääminen",
+                        "Pelkän cocktailtikun vaihtaminen",
+                        "Lasinalustan vaihtaminen"
+                    ]
+                },
+                {
+                    "title": "Klassikon muuntelu",
+                    "text": "Aloita sourin rakenteesta, jossa yhdistyvät pohja, hapon lähde ja makeutus. Kokeile toisentyylistä pohjaa ja pidä muut määrät vakioina. Selvitä, mitä sokeria, aromeja ja alkoholia korvaava aines tuo. Kirjaa merkit, valmistuserät ja jään kunto, vaikka määrät pysyisivät samoina.",
+                    "practice": "Tee Sidecarista muunnelma. Kokeile vertailun oikealla puolella kutakin appelsiinilikööriä vuorotellen. Kirjaa muutokset ennen tallentamista. Tarkista sitten, että löydät muunnelmasta alkuperäiseen reseptiin ja päinvastoin.",
+                    "question": "Mikä muu muuttuu, kun korvaat liköörin siirapilla?",
+                    "options": [
+                        "Ne vastaavat aina toisiaan",
+                        "Vain värillä on merkitystä",
+                        "Sekä alkoholipitoisuus että aromi muuttuvat"
+                    ]
+                },
+                {
+                    "title": "Ennakkoarviot ja maistelumuistiinpanot",
+                    "text": "Reseptilaboratorio arvioi makua käytettävissä olevien ainesosatunnisteiden perusteella. Puuttuvat tunnisteet, merkkien erot tai pienet määrät väkeviä makuaineita voivat saada mallin aliarvioimaan makua. Kirjaa maistellessasi tuoksu, ensikulaus, rakenne ja jälkimaku. Lisää lämpötila ja juoman seisomisaika.",
+                    "practice": "Vertaa kahden version pylväskaavioita ja tietojen kattavuutta. Merkitse ensin ennakkoarvio ja kirjaa havainnot erikseen maistelun jälkeen. Voit myös verrata kahta alkoholitonta juomaa, joissa on soodavettä ja sitrusta.",
+                    "question": "Mitä voit päätellä, jos malli ei näytä karvautta?",
+                    "options": [
+                        "Oikea drinkki ei voi maistua karvaalta",
+                        "Ainesten tunnisteet ja tiedot on tarkistettava",
+                        "Resepti tarvitsee varmasti lisää siirappia"
+                    ]
+                }
+            ]
+        },
+        "safety": {
+            "title": "Säilytys ja turvallisuus",
+            "intro": "Lue etiketit ja tarkista allergeenit ennen aloittamista. Merkitse lopuksi muistiin, milloin tuotteet avattiin, puhdista välineet ja tarkista säilytysolosuhteet.",
+            "goal": "Tunnista, milloin ainekset on siirrettävä kylmään, miten allergeenien tahaton siirtyminen estetään ja milloin tuote on vaihdettava.",
+            "lessons": [
+                {
+                    "title": "Pullon avaamisen jälkeen",
+                    "text": "Tuotteen säilytysohje voi muuttua avaamisen jälkeen. Hapettuminen voi muuttaa viinipohjaisten ainesten, kuten vermutin, makua. Noudata valmistajan ohjetta avatun tuotteen säilytyksestä ja siirrä helposti pilaantuvat tuotteet viipymättä jääkaappiin. Merkitse jokaiseen astiaan sisältö, avaamis- tai valmistusajankohta, ainekset ja käsittelytapa. Pelkkä ulkonäkö ei osoita tuotetta turvalliseksi.",
+                    "practice": "Laadi säilytysmerkinnät avatulle vermuttipullolle ja erälle tuoremehua. Mitä sinun pitää vielä varmistaa valmistajalta tai toimittajalta?",
+                    "question": "Mikä ohjaa tuotteen säilytystä avaamisen jälkeen?",
+                    "options": [
+                        "Pullon väri",
+                        "Tuotteen ohjeet ja elintarviketurvallisuuden vaatimukset",
+                        "Jäljellä olevan nesteen määrä"
+                    ]
+                },
+                {
+                    "title": "Mehut ja kotitekoiset siirapit",
+                    "text": "Huuhtele hedelmät ja vihannekset kokonaisina juoksevalla vedellä ennen leikkaamista. Poista vaurioituneet osat ja käytä puhtaita välineitä. Käsittelemätön mehu voi sisältää taudinaiheuttajia. Sokeripitoisuus, happamuus ja valmistushygienia vaikuttavat siirapin säilyvyyteen. Kaikille kotitekoisille siirapeille ei ole yhtä yleispätevää säilytysaikaa huoneenlämmössä. Valmista pieniä eriä ja siirrä ne viipymättä jääkaappiin.",
+                    "practice": "Etsi lähikaupasta pastöroitu tai vastaavalla tavalla käsitelty mehu. Tarkista avatun tuotteen säilytysohjeet. Suunnittele tähän harjoitukseen sopiva määrä sokerilientä.",
+                    "question": "Voiko käsittelemättömän tuoremehun turvallisuuden päätellä pelkästä kirkkaudesta?",
+                    "options": [
+                        "Kyllä, jos se on täysin kirkasta",
+                        "Kyllä, jos lisäät sitruunaa",
+                        "Ei, tarkista käsittely ja säilytysolosuhteet"
+                    ]
+                },
+                {
+                    "title": "Kananmunat, maitotuotteet ja allergeenit",
+                    "text": "Valitse kypsentämätöntä kananmunaa sisältäviin juomiin siihen käyttöön sopivia pastöroituja munatuotteita. Tarkista maitotuotteet, kananmunat, pähkinät ja muut ainekset etukäteen. Lue myös kasvipohjaisten vaihtoehtojen etiketit. Ravistimet, siivilät ja baarimitat voivat siirtää allergeeneja seuraavaan drinkkiin. Koristeen poistaminen jälkikäteen ei poista jo tapahtunutta kosketusta.",
+                    "practice": "Avaa Reading Nook- ja Pinch Hitter -reseptit. Etsi niistä valkuainen, orgeat ja aquafaba. Keskeytä tarjoilu, jos et pysty varmistamaan ainesten ja välineiden sopivuutta vieraalle.",
+                    "question": "Mitä teet, kun joku kertoo allergiasta?",
+                    "options": [
+                        "Tarkistan jokaisen aineksen ja estän allergeenien siirtymisen",
+                        "Poistan vain koristeen",
+                        "Laimennan juomaa lisää"
+                    ]
+                },
+                {
+                    "title": "Välineet ja jääastia",
+                    "text": "Pese kädet saippualla ja juoksevalla vedellä ennen elintarvikkeiden käsittelyä ja sen jälkeen. Hankaa vähintään 20 sekuntia. Puhdista työtasot, veitset, baarimitat ja siivilöiden irrotettavat osat. Noudata tuotteiden puhdistus- ja desinfiointiohjeita. Käytä tarjoilujäälle puhdasta kauhaa. Älä koskaan ota jäätä lasilla. Jos jääastiaan särkyy lasia, lopeta astian käyttö, hävitä kaikki jää, johon on voinut joutua siruja, ja puhdista astia perusteellisesti ennen täyttämistä.",
+                    "practice": "Järjestä työpiste tarjoilujärjestykseen. Pidä puhtaat välineet, käytetyt välineet ja tarjoilujää erillään. Tarkista jääkauhan säilytyspaikka.",
+                    "question": "Millä otat jäätä jääastiasta?",
+                    "options": [
+                        "Ohutseinäisellä tarjoilulasilla",
+                        "Puhtaalla jääkauhalla",
+                        "Käytetyllä juomalasilla"
+                    ]
+                },
+                {
+                    "title": "Alkoholin riskit ja alkoholittomat vaihtoehdot",
+                    "text": "Alkoholiin liittyy terveysriskejä pienilläkin alkoholipitoisuuksilla. Alaikäisten, raskaana olevien ja ajamaan aikovien tulee välttää alkoholia. Älä koskaan päätä ajokunnostasi simulaattorin arvioiden perusteella. Jos vieraan on vältettävä alkoholia kokonaan, tarkista jokaisen tuotteen etiketti ja käytä erillisiä, puhtaita välineitä.",
+                    "practice": "Harjoittele tasapainottamaan limemehua, siirappia ja soodavettä, joiden alkoholittomuuden olet varmistanut. Etsi likööriä sisältävästä reseptistä helposti huomaamatta jääviä alkoholin lähteitä.",
+                    "question": "Voiko pienestä alkoholipitoisuudesta päätellä, että juomisen jälkeen on turvallista ajaa?",
+                    "options": [
+                        "Kyllä, jos annos on pieni",
+                        "Kyllä, jos lisäät jäätä",
+                        "Ei. Vältä alkoholia ennen ajamista"
+                    ]
+                }
+            ]
+        },
+        "zero": {
+            "title": "Alkoholittomat drinkit",
+            "intro": "Suunnittele tasapaino, raikkaus, aromi ja rakenne erikseen. Esimerkit perustuvat luettelon tietoihin. Tarkista tuotteiden omat etiketit ja selvitä, onko aineita voinut siirtyä tahattomasti tuotteesta toiseen ennen tarjoilua.",
+            "goal": "Rakenna moniulotteinen makuprofiili mehulla, yrteillä, teellä tai hiilihapollisilla miksereillä.",
+            "lessons": [
+                {
+                    "title": "Tarkista jokainen pullo",
+                    "text": "Joistakin alkoholittomiksi nimetyistä resepteistä on vain jätetty väkevä alkoholi pois. Toisissa juomissa ei saa olla lainkaan alkoholia. Inkiväärioluissa on tuote-eroja. Katkerot, käymisteitse valmistetut juomat ja uutteet voivat sisältää alkoholia. Luettelossa näkyvä nolla riippuu syötetyistä tiedoista ja näyttötarkkuudesta. Jos vaatimukset ovat ehdottomat, käytä tuotteita, joiden etiketti ja ainesosat voidaan varmistaa.",
+                    "practice": "Lue Shirley Templen reseptikortti. Etsi aines, jonka etiketti on tarkistettava itse tuotteesta. Harjoittele sitten drinkin kokoamista vapaassa tilassa.",
+                    "question": "Kertooko pelkkä nimi ”inkivääriolut”, ettei tuotteessa ole alkoholia?",
+                    "options": [
+                        "Ei, tarkista kyseisen tuotteen etiketti",
+                        "Kyllä",
+                        "Väri riittää"
+                    ]
+                },
+                {
+                    "title": "Pohja-alkoholin antaman rakenteen korvaaminen",
+                    "text": "Kun jätät pohja-alkoholin pois, menetät tilavuutta ja makua. Kokeile teen supistavaa tuntua, greipin kevyttä karvautta tai inkiväärin potkua makean ja happaman tasapainottamiseen. Sekoita ensin hiilihapottomat ainekset, lisää kuplavesi ja tarkista suhteet. Makeutettu virvoitusjuoma muuttaa myös sokerin lähteitä.",
+                    "practice": "Vertaa Temperance Grapefruit Collinsin kahta mehua. Muuta vain siirappia, tarkista mehun osuus ja kirjaa ennakkoarviosi lopputuloksesta.",
+                    "question": "Mitä tarkistat uudelleen, kun korvaat soodaveden makeutetulla virvoitusjuomalla?",
+                    "options": [
+                        "Lasin jalan pituuden",
+                        "Makeuden lähteet ja makeutuksen kokonaismäärän",
+                        "Cocktailtikun pituuden"
+                    ]
+                },
+                {
+                    "title": "Raikkaat aromit ennen ensikulausta",
+                    "text": "Kurkun, mintun ja rosmariinin tuoksut huomaa jo ennen juomista. Painele kurkkua varovasti, jotta siitä irtoaa mehua. Läpsäytä yrttien lehtiä kevyesti ja aseta ne lähelle reunaa, jotta palasia ei päädy nesteeseen. Maustettu siirappi lisää aromin lisäksi sokeria, joten tarkkaile makeutta työn edetessä.",
+                    "practice": "Harjoittele kurkun kevyttä painelua Mango Mulessa ja tutki siivilöityä juomaa. Tunnista inkiväärin, rosmariinin ja karpalon yhdistelmästä mausteiset, yrttiset ja hedelmäiset vivahteet.",
+                    "question": "Miten saat tuoreiden yrttien tuoksun juomaan mahdollisimman vähillä lehdenpaloilla?",
+                    "options": [
+                        "Soseutan lehdet",
+                        "Nuijin lehtiä toistuvasti",
+                        "Läpsäytän lehtiä kevyesti ja asetan ne reunan lähelle"
+                    ]
+                },
+                {
+                    "title": "Kuplien ja rakenteen säilyttäminen",
+                    "text": "Sekoita paksut soseet ja siirapit ensin. Jäähdytä kuplivat ainekset ja lisää ne viimeiseksi avoimeen lasiin. Jos juoma on paksua, nosta seosta varovasti baarilusikalla pohjalta pintaan, jotta se jakautuu tasaisesti. Älä laita hiilihapollista nestettä suljettuun ravistimeen, jotta paine ei kasva eikä juoma kuohu yli.",
+                    "practice": "Tunnista Mango Mule -harjoituksen hiilihapottomat ainekset. Mihin astiaan inkivääriolut kaadetaan? Vertaa lasiin jäänyttä tilaa suunniteltuun kaatomäärään.",
+                    "question": "Milloin lisäät kuplivan juoman?",
+                    "options": [
+                        "Ennen ravistimen sulkemista ja ravistamista",
+                        "Tarjoiltaessa avoimeen lasiin",
+                        "Tehosekoittimen käydessä suurella nopeudella"
+                    ]
+                },
+                {
+                    "title": "Klassikon soveltaminen",
+                    "text": "Ota pitkän drinkin lähtökohdaksi Collins tai Mule. Valitse uusi pääaromi ja säilytä happamuuden, makeuden ja kuplivuuden tasapaino. Kokeile täyteläisempään juomaan ananasmehua ja makeutettua kookoskermaa sekä tonicin kevyesti karvasta jälkimakua. Laske jokaisen vaihdon yhteydessä uudelleen, kuinka paljon aines tuo happoa, sokeria ja tilavuutta.",
+                    "practice": "Käytä reseptilaboratoriossa vertailukohtana Painkiller (NA) -reseptiä. Valitse selvästi alkoholittomiksi merkittyjä aineksia. Kirjaa jokaisen vaihdon syy, todelliset mittasuhteet, odotettu rakenne ja lasivalinta. Tallenna sitten muunnelma.",
+                    "question": "Mitä on hyödyllisintä kirjata, kun vertaat muunnelmaa ensimmäisen kerran alkoholipitoiseen alkuperäisversioon?",
+                    "options": [
+                        "Vaihdot, mittasuhteet, valmistustapa ja odotetut erot",
+                        "Vain uusi nimi",
+                        "Vain lasin väri"
+                    ]
+                }
+            ]
+        }
+    },
+    "classics": {
+        "gin-tonic": {
+            "title": "Kuplien säilyttäminen",
+            "why": "Viinilasin maljaan mahtuvat jää, gini ja tonic sekä koriste. Jäähdytä lasi, valuta sulamisvesi pois ja lisää gini sekä koriste. Valuta tonic baarilusikkaa pitkin ja viimeistele hämmentämällä varovasti yksi kierros.",
+            "experiment": "Pidä gini ennallaan ja muuta tonicia. Vertaa kokonaistilavuutta ja alkoholipitoisuutta."
+        },
+        "screwdriver": {
+            "title": "Kahden aineksen tasapaino",
+            "why": "Vodka tuo alkoholin ja appelsiinimehu makeutta, hapokkuutta ja hedelmälihaa. Resepti alkaa jäästä. Mittaa baarimitalla, jotta sekoitussuhde säilyy erästä toiseen samana. Kirjaa mehun mahdolliset erot erikseen.",
+            "experiment": "Muuta vain appelsiinimehun määrää. Vertaa väriä mehun osuuteen juomassa."
+        },
+        "cuba-libre": {
+            "title": "Hapokkuuden ja aromin erottaminen",
+            "why": "Vaalea rommi ja kola muodostavat pitkän drinkin. Limemehun kirpeys tasapainottaa makeutta. Highball-lasissa on tilaa jäälle ja kuplivalle mikserille. Hämmennä varovasti lisätessäsi kolan.",
+            "experiment": "Pidä kolan määrä ennallaan ja tee muunnelma hiukan runsaammalla limemehulla. Vertaa makean ja happaman tasapainoa."
+        },
+        "moscow-mule": {
+            "title": "Milloin lime lisätään?",
+            "why": "Vodkalla, inkiväärioluella ja limemehulla on kullakin oma tehtävänsä. Yhdistä tässä reseptissä ensin vodka ja inkivääriolut. Lisää sitten limemehu ja hämmennä kevyesti. Valitse muki, jonka ehjä sisäpinnoite soveltuu happamille juomille, tai tarjoile lasista.",
+            "experiment": "Kokeile samaa määrää toista inkivääriolutta, jossa inkivääri on tulisempaa tai miedompaa. Kirjaa havaintosi."
+        },
+        "old-fashioned": {
+            "title": "Pienten määrien jakaminen tasaisesti",
+            "why": "Siirappi, aromikatkero ja valinnainen appelsiinikatkero voivat kerääntyä lasin pohjalle. Pyöräytä lasia varovasti, jotta ne sekoittuvat ennen jään ja bourbonin lisäämistä. Kiinnitä huomiota katkerotilkkoihin ja sulamisveteen.",
+            "experiment": "Pidä viskin määrä vakiona. Lisää jäätä ja vertaa drinkin tilaa kahden eripituisen hämmennyksen jälkeen."
+        },
+        "negroni": {
+            "title": "Kokoaminen tarjoilulasiin",
+            "why": "Gini, Campari ja makea vermutti muodostavat yhdessä tuoksun ja jälkimaun. Kokoa drinkki suoraan lasiin. Jäähdytä lasi, lisää jää ja hämmennä aineksia varovasti, kunnes seos on tasainen.",
+            "experiment": "Vaihda gini bourboniin. Vertaa mittasuhteita ja valmistustapaa Boulevardieriin."
+        },
+        "manhattan": {
+            "title": "Hämmentäminen sekoituslasissa",
+            "why": "Ruisviski, makea vermutti ja cocktailkatkerot voivat säilyä kirkkaina sekoitettaessa. Kuljeta baarilusikkaa tasaisesti sisäseinämää pitkin. Siivilöi jäähdytettyyn lasiin ja jätä jää sekoituslasiin.",
+            "experiment": "Muuta makean vermutin osuutta ja vertaa väriä, alkoholipitoisuutta ja odotettua täyteläisyyttä."
+        },
+        "martini": {
+            "title": "Pienen lisäyksen vaikutus tuoksuun",
+            "why": "Ginin ja kuivan vermutin tasapaino määrittää tätä versiota. Appelsiinikatkero ja sitruskuori tuovat hienovaraisia aromeja. Jäähdytä tarjoilulasi, hämmennä juoma, siivilöi jää pois ja valmistele sitten kuori.",
+            "experiment": "Muuta vain kuivan vermutin määrää. Vertaa ginin osuutta ja arvioitua alkoholipitoisuutta."
+        },
+        "daiquiri": {
+            "title": "Kolmen aineksen sourin ravistaminen",
+            "why": "Vertaa vaalean rommin, limemehun ja siirapin kolmea eri tehtävää. Sekoita makeutus joukkoon ensin. Ravista jäiden kanssa ja siivilöi jäähdytettyyn coupe-lasiin. Jätä jäät ravistimeen.",
+            "experiment": "Pidä rommi ja mehu ennallaan. Muuta siirapin määrää pienin askelin ja kirjaa jokainen muutos."
+        },
+        "margarita": {
+            "title": "Suolaa puolelle reunalle",
+            "why": "Appelsiinilikööri tuo makeutta ja alkoholia. Suolaa vain lasin reunan ulkopuoli puolikkaan kierroksen matkalta, jotta suola ei päädy juomaan ja voit vertailla puolia. Mittaa jokainen aines erikseen, ravista jäiden kanssa ja siivilöi.",
+            "experiment": "Jätä valinnainen agavesiirappi pois. Vertaa tilavuutta ja makeuden lähteitä alkuperäiseen."
+        },
+        "mojito": {
+            "title": "Mintun ja kuplien säilyttäminen",
+            "why": "Yhdistä ensin limemehu, sokeri ja minttu varovasti. Huomaa, missä vaiheissa reseptiin lisätään soodavettä. Jää ja minttu vievät tilaa lasissa. Kun olet täyttänyt lasin, nostele seosta kevyesti baarilusikalla.",
+            "experiment": "Alkuperäisessä ohjeessa soodavesi lisätään kahdessa erässä. Harjoituksessa koko ilmoitettu määrä kaadetaan kerralla lopuksi. Tarkista tila ennen ja jälkeen jään lisäämisen ja selvitä, mihin vaiheeseen ensimmäinen kaato kuuluu."
+        },
+        "whiskey-sour": {
+            "title": "Mistä vaahto syntyy?",
+            "why": "Bourbon, sitruunamehu ja siirappi muodostavat sourin. Valkuainen muuttaa rakennetta. Tarkista käytössä olevasta reseptistä, kuuluuko siihen valkuaista ja kuinka paljon. Valitse oikeaan juomaan pastöroitu munatuote, joka sopii käytettäväksi kuumentamatta.",
+            "experiment": "Vertaa versioita valkuaisen kanssa ja ilman. Kirjaa rakenteen erot erillään mahdollisista alkoholipitoisuuden muutoksista."
+        },
+        "cosmopolitan": {
+            "title": "Kaksi mehua samassa drinkissä",
+            "why": "Cointreau ja limemehu tuovat sitrusaromia ja hapokkuutta. Karpalomehu vaikuttaa myös väriin. Ravista mehut ja alkoholijuomat yhdessä ja siivilöi cocktaillasiin.",
+            "experiment": "Pidä pohja-alkoholi ja likööri ennallaan. Vertaa eri määriä karpalomehua."
+        },
+        "sidecar": {
+            "title": "Appelsiiniliköörin tehtävät",
+            "why": "Konjakki muodostaa pohjan, sitruunamehu tuo hapokkuutta ja appelsiinilikööri alkoholia, makeutta ja aromia. Jäähdytä lasi, ravista jäiden kanssa ja siivilöi.",
+            "experiment": "Vertaa Sidecaria ja Margaritaa. Tunnista yhteinen rakenne ja merkitse sitten eri pohja-alkoholit ja happamuuden lähteet."
+        },
+        "espresso-martini": {
+            "title": "Tasainen kerros hienoa vaahtoa",
+            "why": "Tähän versioon tulee vodkaa, kahvilikööriä, siirappia ja espressoa. Kahvin ominaisuudet ja ravistustapa vaikuttavat vaahtoon. Varaa jäähdytetty lasi valmiiksi. Älä koskaan ravista kuumaa nestettä suljetussa ravistimessa.",
+            "experiment": "Säädä kahviliköörin määrää. Seuraa, miten makeus, kahvin maku ja alkoholipitoisuus muuttuvat yhdessä."
+        },
+        "mai-tai": {
+            "title": "Kaksi rommia ja kaksi siirappia",
+            "why": "Yhdistä yhtä suuret määrät tummaa rommia ja rhum agricolea appelsiinicuraçaoon ja limemehuun. Orgeat tuo mantelin aromia 15 ml:n annoksena ja 7,5 ml sokerilientä lisää makeutta. Kaada juoma suoraan ravistimesta jäineen ja varaa lasiin riittävästi tilaa. Kysy etukäteen manteli- ja muista allergioista.",
+            "experiment": "Laske rommien määrät yhteen. Pidä kokonaismäärä vakiona ja muuta rommien keskinäistä suhdetta."
+        },
+        "pina-colada": {
+            "title": "Paksujen ainesten ja jään sekoittaminen tehosekoittimessa",
+            "why": "Ananasmehu ja makeutettu kookoskerma antavat juomalle täyteläisyyttä. Pidä määrä tehosekoittimen kannun enimmäisrajan alapuolella ja aseta kansi ohjeen mukaan ennen sekoittamista. Varaa ilmavalle juomalle suuri lasi.",
+            "experiment": "Muuta vain makeutetun kookoskerman määrää. Vertaa juoman silmämääräistä paksuutta todellisuudessa havaitsemaasi rakenteeseen."
+        },
+        "french-75": {
+            "title": "Ravista ennen samppanjan lisäämistä",
+            "why": "Ravista gini, sitruunamehu ja siirappi. Siivilöi korkeaan, kapeaan samppanjalasiin ja lisää sitten samppanja, joka tuo sekä alkoholia että kuplia. Jätä tilaa vaahdolle ja hämmennä varovasti.",
+            "experiment": "Korvaa samppanja kuplavedellä, jonka alkoholittomuuden olet varmistanut. Vertaa alkoholipitoisuutta. Gini sisältää edelleen alkoholia."
+        },
+        "singapore-sling": {
+            "title": "Pitkän ainesluettelon tarkistaminen",
+            "why": "Reseptissä yhdistyvät gini, useat liköörit, katkerot, siirappi ja mehut. Käytä tarkistuslistaa ja mittaa pienet makuainemäärät ensin. Tarkista lopuksi ananas- ja limemehun määrät vielä kerran. Ravistaminen sekoittaa juomaan ilmaa, joten jätä hurricane-lasiin tilaa vaahdolle.",
+            "experiment": "Valitse yksi pienimmistä annoksista. Vertaa sen osuutta kokonaistilavuudesta sen todennäköiseen vaikutukseen aromissa."
+        },
+        "ramos-fizz": {
+            "title": "Vaahdon rakentaminen vaiheittain",
+            "why": "Ravista ensin jäiden kanssa. Poista jäähileet tuplasiivilöinnillä ja hienonna sitten vaahtoa ravistamalla ilman jäitä. Mittaa kerma, valkuainen ja appelsiininkukkavesi huolellisesti. Pidä soodavesi poissa suljetusta ravistimesta ja lisää se hitaasti lopuksi.",
+            "experiment": "Seuraa jäätä ja vaahtoa käänteisen kuivaravistuksen mallisuorituksessa. Vertaa kunkin vaiheen ajoitusta alkuperäisiin ohjeisiin."
+        },
+        "b-52": {
+            "title": "Kolmen kerroksen pitäminen erillään",
+            "why": "Jäähdytä ainekset ja shottilasi. Noudata reseptin järjestystä ja kaada toinen ja kolmas kerros hitaasti baarilusikan kautta. Sokeri- ja alkoholipitoisuus vaikuttavat kunkin tuotteen todelliseen tiheyteen. Mallisuorituksessa kerrokset näkyvät kaatojärjestyksessä.",
+            "experiment": "Toista samoilla määrillä ja hämmennä lopuksi. Vertaa kerrostettua ja sekoitettua lopputulosta."
+        },
+        "caipirinha": {
+            "title": "Mehun puristaminen limestä",
+            "why": "Painele limeä ja sokeria varovasti lasin pohjalla, jotta limestä irtoaa mehua ja hieman kuoren öljyjä. Kuoren valkoisen osan liian pitkä hiertäminen voi tuoda karvautta. Lisää jää, kaada joukkoon cachaça ja hämmennä.",
+            "experiment": "Kirjaa, miten leikkasit limen ja kuinka monta kertaa painoit sitä. Tarkastele kiinteitä paloja simulaatiossa ja merkitse todellisen juoman mahdollinen karvaus erikseen."
+        },
+        "bamboo": {
+            "title": "Kahden viinipohjaisen aineksen vertailu",
+            "why": "Fino-sherry ja kuiva vermutti muodostavat tämän version pohjan. Pieni määrä katkeroa syventää aromia. Hämmennä jäiden kanssa, siivilöi jäähdytettyyn lasiin ja purista sitruskuoresta öljyä juoman pinnalle.",
+            "experiment": "Vertaa pohjaa, alkoholipitoisuutta ja lasin reunan tuoksua Martiniin. Mikä makuaine yhdistää juomia?"
+        },
+        "americano": {
+            "title": "Karvasmakean aperitiivin pidentäminen",
+            "why": "Makea vermutti ja Campari muodostavat pohjan. Soodavesi tuo tilavuutta ja kuplia. Kirjallinen ohje ja lasityyppikenttä voivat erota toisistaan. Valitse lasi, johon kaikki neste ja jää mahtuvat.",
+            "experiment": "Aseta drinkki Negronin viereen. Mitkä ainekset ovat samat ja mitkä vaihtuvat?"
+        },
+        "bloody-mary": {
+            "title": "Suolaisten mausteiden lisääminen vaiheittain",
+            "why": "Tomaattimehu tuo täyteläisyyttä. Sitruuna, tulinen kastike ja worcesterkastike säätävät hapokkuutta, tulisuutta ja suolaista makua. Alkuperäisessä ohjeessa juomaa hämmennetään varovasti sekoituslasissa ja kaadetaan rocks-lasiin. Tarkista kunkin pienen määrän mittayksikkö.",
+            "experiment": "Vaihda vain tomaattimehu. Tarkista uuden tuotteen suolapitoisuus ennen kuin päätät, pidätkö alkuperäisen suolamäärän."
+        },
+        "paloma": {
+            "title": "Tilaa greippilimonaadille",
+            "why": "Blanco-tequila ja limemehu muodostavat pohjan. Alkuperäisessä ohjeessa osa limonaadista lisätään alussa ja loput lopussa. Sekoita varovasti. Tarkista, miten reseptin pieni suolamäärä käytetään.",
+            "experiment": "Vertaa ohjeen kahta kaatoa harjoituksen yhteen 120 ml:n greippilimonaadikaatoon. Ohjeessa mainitaan myös ¼ fl oz greippimehua. Harjoitus noudattaa ainesluetteloa, josta mehu puuttuu."
+        },
+        "aviation": {
+            "title": "Orvokkiliköörin mittaaminen",
+            "why": "Ginin ja sitruunamehun rinnalla maraschino ja orvokkilikööri tuovat kumpikin makeutta ja aromia. Käytä pienille liköörimäärille selvästi merkittyä baarimittaa. Ravista ja siivilöi jäähdytettyyn lasiin.",
+            "experiment": "Vähennä orvokkiliköörin määrää. Kirjaa, muuttuvatko väri ja arvioitu kukkainen aromi samassa tahdissa."
+        },
+        "paper-plane": {
+            "title": "Monen maun tasapaino",
+            "why": "Bourbon, Amaro Nonino, Aperol ja sitruunamehu yhdistävät viljan aromeja, karvasmakeita makuja ja hapokkuutta. Mittaa jokainen aines, ravista jäiden kanssa ja siivilöi.",
+            "experiment": "Muuta vain sitruunamehun määrää. Osaatko selittää alkoholipitoisuuden muutoksen puhtaan alkoholin määrän ja nesteen kokonaistilavuuden avulla?"
+        },
+        "boulevardier": {
+            "title": "Eri pohja ja valmistustapa",
+            "why": "Bourbon yhdistetään makeaan vermuttiin ja Campariin. Hämmennä tämä versio sekoituslasissa ja siivilöi tarjoiluun. Kun vertaat sitä Negroniin, huomioi sekä mittasuhteet että valmistustapa.",
+            "experiment": "Pidä molempien makuaineiden määrät vakioina ja vaihda pohja-alkoholi. Vertaa tulosta baariisi tallennettuun Negroniin."
+        }
+    },
+    "techniques": {
+        "measure": {
+            "name": "Mittaaminen",
+            "definition": "Mittaa baarimitalla joka kerta sama määrä.",
+            "principle": "Muutama ylimääräinen millilitra siirappia voi muuttaa sourin tasapainoa. Varmista kaatojen tasaisuus ennen reseptin säätämistä.",
+            "scope": "Aina kun valmistat drinkin reseptistä tai vertaat muunnelmia.",
+            "steps": [
+                "Tartu baarimitan kapeaan keskikohtaan ja tarkista yksiköt ja täyttöviiva.",
+                "Kaada aluksi nopeasti ja hidasta sitten. Lue nestepinnan taso silmien korkeudelta.",
+                "Tyhjennä baarimitta oikeaan astiaan ennen seuraavan aineksen mittaamista."
+            ],
+            "error": "Mitan lukeminen vinossa asennossa tai päiden tilavuuksien sekoittaminen.",
+            "caution": "Harjoittele vedellä. Mittaa samaan lasiin kolme kertaa 15 ml ja tarkista, kuinka lähelle 45 ml:aa pääsit."
+        },
+        "build": {
+            "name": "Kokoaminen lasiin",
+            "definition": "Lisää ainekset järjestyksessä suoraan tarjoilulasiin.",
+            "principle": "Juomaa ei siirretä astiasta toiseen, joten kaatojärjestys vaikuttaa suoraan laimennukseen ja hiilihapon säilymiseen.",
+            "scope": "Kuplivat pitkät drinkit, kuten Gin & Tonic ja Cuba Libre, ja eräät rocks-lasista tarjoiltavat lyhyet drinkit.",
+            "steps": [
+                "Valmistele lasi ja jää ohjeen mukaan.",
+                "Mittaa pohja-alkoholi ja hiilihapottomat mikserit.",
+                "Täytä lopuksi hiilihapollisella mikserillä. Nosta seosta tarvittaessa kerran kevyesti pohjalta baarilusikalla."
+            ],
+            "error": "Virvoitusjuoman kaataminen liian korkealta tai paksun siirapin jättäminen pohjalle.",
+            "caution": "Varmista, että ainekset ja jää mahtuvat lasiin ja tilaa jää hieman yli."
+        },
+        "stir": {
+            "name": "Hämmentäminen",
+            "definition": "Pyöritä jäätä ja nestettä yhdessä samaan suuntaan baarilusikalla.",
+            "principle": "Nesteen liikkuessa jäätä vasten juoma jäähtyy ja laimenee vähitellen. Ilmaa sekoittuu joukkoon vain vähän.",
+            "scope": "Kirkkaat drinkit, joissa on väkeviä alkoholijuomia, väkevöityjä viinejä ja katkeroita.",
+            "steps": [
+                "Mittaa ainekset ja lisää runsaasti tuoretta jäätä.",
+                "Pidä lusikan selkä lasia vasten. Pyöritä vartta sormiesi välissä niin, että jää kiertää yhtenä kokonaisuutena.",
+                "Tarkista lämpötila ja laimennus ja siivilöi sitten tarjoilulasiin."
+            ],
+            "error": "Lusikan kolistelu jäätä vasten tai pieniä kuplia imaisevan pyörteen synnyttäminen.",
+            "caution": "Pidä jää ja alkulämpötila samoina, jotta vertailu on tasapuolinen. Muuta vain kierrosten määrää."
+        },
+        "shake": {
+            "name": "Ravistaminen",
+            "definition": "Liikuta jäätä, nestettä ja ilmaa nopeasti edestakaisin suljetussa ravistimessa.",
+            "principle": "Pyörivä jää ja toistensa ohi liikkuvat nestekerrokset levittävät mehun ja siirapin nopeasti ja sekoittavat joukkoon pieniä ilmakuplia.",
+            "scope": "Lyhyet drinkit, joissa on mehua, siirappia tai paksumpia aineksia.",
+            "steps": [
+                "Lisää ensin hiilihapottomat ainekset ja viimeiseksi jää.",
+                "Tarkista tiiviys. Ota kiinni molemmista päistä, suuntaa ravistin poispäin muista ja ravista edestakaisin tasaisessa rytmissä.",
+                "Avaa ravistin ja siivilöi juoma tai kaada se jäineen ohjeen mukaan."
+            ],
+            "error": "Ravistimen täyttäminen niin täyteen, ettei jää mahdu liikkumaan.",
+            "caution": "Älä koskaan ravista kuumia tai hiilihapollisia nesteitä suljetussa ravistimessa. Kaada juoma heti ravistamisen jälkeen, jotta se ei laimene enempää kuin on tarpeen."
+        },
+        "dryShake": {
+            "name": "Kuivaravistus",
+            "definition": "Ravista vaahtoava aines muiden nesteiden kanssa ennen jään lisäämistä.",
+            "principle": "Ilman jäätä ja sulamisvettä vaahtoavat ainekset, kuten valkuainen, sekoittuvat ensin kunnolla ilman kanssa.",
+            "scope": "Valkuaista tai kokonaista kananmunaa sisältävät drinkit sekä kuivaravistusta edellyttävät reseptit.",
+            "steps": [
+                "Valmistele vaahtoava aines ohjeen mukaan.",
+                "Sulje ravistin ilman jäitä. Pidä liitosta tukevasti kiinni molemmin käsin ja ravista.",
+                "Avaa ravistin, lisää jää, ravista uudelleen ja siivilöi ohjeen mukaan."
+            ],
+            "error": "Jäähdytyksen unohtaminen kuivaravistuksen jälkeen tai ravistimeen jääneen jään huomaamatta jättäminen.",
+            "caution": "Käytä pastöroituja munatuotteita juomissa, joita ei kuumenneta. Kuivaravistus tai alkoholi ei tee raa’asta munasta turvallista."
+        },
+        "reverseDryShake": {
+            "name": "Käänteinen kuivaravistus",
+            "definition": "Ravista jäiden kanssa ja siivilöi jää pois. Kaada juoma takaisin tyhjään ravistimeen ja ravista uudelleen ilman jäitä.",
+            "principle": "Ensimmäinen ravistus jäähdyttää ja laimentaa juomaa. Viimeinen ravistus muodostaa vaahdon.",
+            "scope": "Vaahtoavat drinkit, joiden ohjeessa ravistetaan jäiden kanssa ennen kuivaravistusta.",
+            "steps": [
+                "Ravista hiilihapoton pohja jäiden kanssa.",
+                "Tuplasiivilöi toiseen astiaan ja poista ravistimeen jäänyt jää.",
+                "Kaada juoma takaisin ravistimeen, kuivaravista ja kaada lasiin. Lisää soodavesi lopuksi, jos se kuuluu reseptiin."
+            ],
+            "error": "Jäähileiden jättäminen ravistimeen tai ravistimen sulkeminen soodaveden lisäämisen jälkeen.",
+            "caution": "Saman drinkin reseptit voivat poiketa toisistaan. Noudata valitsemasi version työjärjestystä."
+        },
+        "muddle": {
+            "name": "Kevyt murskaaminen",
+            "definition": "Painele hedelmiä tai yrttejä murskaimella astian pohjaa vasten, jotta niistä irtoaa mehua tai aromia.",
+            "principle": "Hedelmälihan rikkoutuminen ja mehun irtoaminen vaativat riittävästi painetta. Lehdistä aromi irtoaa jo kevyellä kosketuksella.",
+            "scope": "Tuoreet ainekset, kuten limelohkot, marjat ja minttu.",
+            "steps": [
+                "Valitse tukeva, tasapohjainen astia.",
+                "Paina hedelmää alaspäin ja kierrä hiukan. Painele lehtiä kevyesti.",
+                "Lopeta, kun tunnet yrttien tuoksun tai mehua on riittävästi. Lisää sitten loput nesteet."
+            ],
+            "error": "Yrttien jauhaminen soseeksi tai karvaiden aineiden irrottaminen sitruskuoren valkoisesta osasta.",
+            "caution": "Tue astian alaosaa kämmenelläsi. Älä koskaan murskaa aineksia ohutseinäisessä jalallisessa lasissa."
+        },
+        "blend": {
+            "name": "Sekoittaminen tehosekoittimella",
+            "definition": "Sekoita nesteet, hedelmät ja jää tehosekoittimessa tasaiseksi.",
+            "principle": "Pienempien jääkiteiden kosketuspinta nesteeseen on suurempi. Kun lisäät jäätä erissä, voit tarkistaa paksuuden ja laimennuksen työn edetessä.",
+            "scope": "Jäiset juomat ja kookosmaitoa tai hedelmää sisältävät paksummat seokset.",
+            "steps": [
+                "Tarkista, että tehosekoitin soveltuu jään murskaamiseen. Lisää nesteet ja pehmeät ainekset valmistajan ohjeen mukaan.",
+                "Lisää hieman jäätä, kiinnitä kansi ja sekoita lyhyesti.",
+                "Pysäytä tehosekoitin ja tarkista seoksen juoksevuus ennen kuin lisäät jäätä tai jatkat sekoittamista."
+            ],
+            "error": "Liian suuri jäämäärä, jolloin terät pyörivät tyhjää, tai niin pitkä sekoitus, että juoma vetistyy.",
+            "caution": "Odota ennen kannen avaamista, että terät ovat täysin pysähtyneet. Älä työnnä käsiä tai välineitä käynnissä olevaan tehosekoittimeen."
+        },
+        "layer": {
+            "name": "Kerrostaminen",
+            "definition": "Kaada seuraava aines varovasti lusikan selän kautta edellisen kerroksen päälle.",
+            "principle": "Kerrokset pysyvät erillään tiheyserojen ja vähäisen liikkeen ansiosta. Sokeri, alkoholipitoisuus ja lämpötila voivat kaikki vaikuttaa järjestykseen.",
+            "scope": "Lyhyet drinkit, joissa on selviä kerroksia tai pinnalla kelluva kerros, esimerkiksi kermaa.",
+            "steps": [
+                "Kaada pohjakerros ohjeen mukaan. Aseta baarilusikan selkä lähelle pintaa.",
+                "Valuta ohut noro hitaasti lusikan selkää pitkin.",
+                "Nosta lusikkaa nestepinnan noustessa. Anna kerrosten asettua ennen seuraavan lisäämistä."
+            ],
+            "error": "Liian nopea kaato tai liian suuri kaatokorkeus, jolloin suihku läpäisee edellisen kerroksen.",
+            "caution": "Saman aineksen eri merkkienkin tiheys voi vaihdella. Simulaattori näyttää kerrokset lisäysjärjestyksessä. Kokeile oikeassa lasissa pienillä määrillä."
+        },
+        "strain": {
+            "name": "Siivilöinti",
+            "definition": "Pidätä sekoituksessa käytetty jää siivilällä, kun kaadat juoman tarjoilulasiin.",
+            "principle": "Jään nopea poistaminen hidastaa laimenemista. Aukkojen koko määrää, mitkä hiukkaset pääsevät läpi.",
+            "scope": "Hämmennetyt tai ravistetut drinkit, jotka tarjoillaan ilman jäitä tai uusien jäiden kanssa.",
+            "steps": [
+                "Ota tarjoilulasi ja reseptissä mahdollisesti tarvittava uusi jää valmiiksi.",
+                "Aseta siivilä astian suulle ja pidä se tukevasti paikallaan.",
+                "Kallista astiaa hitaasti ja ohjaa tasainen suihku lasiin."
+            ],
+            "error": "Astian kallistaminen ennen siivilän varmistamista tai sekoitusjään kaataminen ilman jäitä tarjoiltavaan juomaan.",
+            "caution": "Pidä kaato hallittuna ja jää sekoitusastiassa. Korkealta kaataminen on tarpeetonta."
+        },
+        "doubleStrain": {
+            "name": "Tuplasiivilöinti",
+            "definition": "Pidä hienosiivilää varsinaisen siivilän ja tarjoilulasin välissä.",
+            "principle": "Ensimmäinen siivilä pidättää jään. Toinen kerää pienet hedelmä- ja yrttipalat sekä jääkiteet.",
+            "scope": "Ravistetut drinkit, joihin halutaan sileä rakenne tai puhdas pinta.",
+            "steps": [
+                "Aseta hienosiivilä lasin ylle.",
+                "Pidä varsinainen siivilä tukevasti ravistimen suulla ja kaada hienosiivilän keskelle.",
+                "Hidasta kaatoa ja anna viimeisten pisaroiden valua itsestään."
+            ],
+            "error": "Nesteen painaminen lusikalla tukkeutuneen siivilän läpi, jolloin lasiin päätyy pieniä hiukkasia.",
+            "caution": "Jos juomaan on tarkoitus jäädä hedelmälihaa, käytä vain yhtä siivilää reseptin mukaan."
+        },
+        "chill": {
+            "name": "Esijäähdytys",
+            "definition": "Jäähdytä tarjoilulasi ennen drinkin sekoittamista.",
+            "principle": "Esijäähdytetty lasi luovuttaa juomaan vähemmän lämpöä. Näin lyhyt, ilman jäitä tarjoiltava drinkki pysyy pidempään kylmänä.",
+            "scope": "Drinkit, joista jää siivilöidään pois, kuten Martini ja Manhattan.",
+            "steps": [
+                "Valitse ehjä lasi, joka kestää jäähdyttämistä.",
+                "Täytä se jäävedellä sekoittamisen ajaksi.",
+                "Tyhjennä lasi juuri ennen kaatamista ja tarkista, ettei pohjalle jää vettä."
+            ],
+            "error": "Lasiin jäänyt sulamisvesi vetistää ensikulauksen.",
+            "caution": "Vältä äkillisiä lämpötilan muutoksia jäähdyttäessäsi lämmintä lasia."
+        },
+        "rim": {
+            "name": "Lasin reunan koristelu",
+            "definition": "Päällystä lasin ulkoreuna kokonaan tai puoliksi suolalla, sokerilla tai muulla mausteella.",
+            "principle": "Mauste osuu kieleen jo ensimmäisellä kulauksella. Jos koristelet vain puolet reunasta, voit maistaa juomaa mausteen kanssa ja ilman.",
+            "scope": "Drinkit, joiden reunaan tulee suolaa, sokeria tai mausteita.",
+            "steps": [
+                "Levitä hieman maustetta puhtaalle, matalalle lautaselle.",
+                "Hiero sitruslohkoa kevyesti lasin reunan ulkopintaa vasten.",
+                "Kallista lasia ja pyöräytä puolet reunasta mausteessa. Napauta irtojyvät pois."
+            ],
+            "error": "Jos kastat koko reunan mehuun, suolaa tai sokeria voi päätyä juomaan.",
+            "caution": "Valmistele reuna ennen kaatamista. Hävitä käytetty mauste äläkä palauta sitä purkkiin."
+        },
+        "ice": {
+            "name": "Jään valinta",
+            "definition": "Valitse jääpalat, jäämurska tai jääpallo reseptin ja tarjoilutavan mukaan.",
+            "principle": "Samalla painolla pienemmillä jääpaloilla on enemmän pinta-alaa. Myös alkulämpötila, pinnan vesi ja liike vaikuttavat laimennukseen.",
+            "scope": "Jääpalat ravistamiseen tai hämmentämiseen, jäämurska jäisiin ja trooppisiin pitkiin drinkkeihin ja suuret palat hitaasti siemailtaviin lyhyisiin drinkkeihin.",
+            "steps": [
+                "Varmista, että jää on puhdasta ja hajutonta.",
+                "Tarkista, että jää mahtuu lasin suuaukosta ja juomalle jää tilaa.",
+                "Lisää jää pihdeillä tai jääkauhalla. Tarkista, vaatiiko resepti uutta jäätä tarjoiluun."
+            ],
+            "error": "Niin pieni jäämäärä, että se sulaa nopeasti pois.",
+            "caution": "Pidä juomiin tuleva jää erillään pullojen jäähdytysjäästä. Älä koskaan ota jäätä lasilla."
+        },
+        "top": {
+            "name": "Täyttäminen lopuksi",
+            "definition": "Lisää soodavesi, tonic tai kuohuviini viimeisenä nesteenä.",
+            "principle": "Kylmyys ja varovainen käsittely auttavat pitämään hiilidioksidin liuenneena.",
+            "scope": "Highball- ja Collins-drinkit sekä kuohuviinidrinkit.",
+            "steps": [
+                "Jäähdytä ainekset ja sekoita pohja valmiiksi.",
+                "Kaada hitaasti lasin sisäreunaa pitkin ja seuraa vaahdon nousua.",
+                "Nosta seosta tarvittaessa kerran kevyesti pohjalta baarilusikalla."
+            ],
+            "error": "Hiilihapollisen mikserin ravistaminen suljetussa ravistimessa tai jatkuva hämmentäminen, kunnes kuplat katoavat.",
+            "caution": "Täyttöön tarvittava määrä riippuu lasista, jäästä ja halutusta vahvuudesta."
+        },
+        "foam": {
+            "name": "Vaahdon muodostaminen",
+            "definition": "Ravista juomaan ilmaa, jotta kuplia vakauttavat ainekset voivat muodostaa vaahtokerroksen.",
+            "principle": "Valkuainen ja kahvin liukoiset yhdisteet vaikuttavat kuplien muodostumiseen ja kestoon. Sopiva vaahtokerroksen paksuus vaihtelee resepteittäin.",
+            "scope": "Espresso Martinit, valkuaista sisältävät sourit ja fizz-drinkit.",
+            "steps": [
+                "Valmistele vaahtoava pohja ohjeen mukaan ja jätä ravistimeen riittävästi tilaa.",
+                "Kuivaravista tai ravista jäiden kanssa reseptin mukaan.",
+                "Siivilöi lasiin ja anna vaahdon asettua ennen koristelua."
+            ],
+            "error": "Yhä pidempi ravistaminen tarkistamatta laimennusta tai ainesten lämpötilaa.",
+            "caution": "Käytä kananmunaa sisältävissä juomissa pastöroituja munatuotteita. Simulaattorin vaahdon korkeus havainnollistaa vain rakennetta."
+        },
+        "express": {
+            "name": "Öljyn puristaminen sitruskuoresta",
+            "definition": "Purista sitruskuorisuikaletta juoman yllä värillinen puoli pintaa kohti, jotta öljyt vapautuvat.",
+            "principle": "Puristaminen rikkoo kuoren öljyrauhaset ja vapauttaa tuoksuvia öljyjä juoman pinnalle ja lasin reunalle.",
+            "scope": "Sitruunankuori sopii raikkaisiin lyhyisiin drinkkeihin. Appelsiininkuori täydentää usein viskiä ja karvasmakeita drinkkejä.",
+            "steps": [
+                "Pese ja kuivaa hedelmä ja leikkaa kuoresta leveä, ohut suikale.",
+                "Suuntaa värillinen puoli juomaa kohti ja taivuta reunat sisäänpäin.",
+                "Hiero kuorella reunaa, lisää kuori juomaan tai hävitä se ohjeen mukaan."
+            ],
+            "error": "Valkoisen puolen suuntaaminen juomaan päin tai paksun kuorenpalan upottaminen heti nesteeseen.",
+            "caution": "Varo sitrusöljyn joutumista silmiin. Avotulta ei tarvita."
+        },
+        "prep": {
+            "name": "Esivalmistelu",
+            "definition": "Puhdista, leikkaa, purista mehu, siivilöi tai valmista siirapit ennen drinkin kokoamista.",
+            "principle": "Kun kaikki on valmiina, työ etenee jään lisäämisen jälkeen viiveettä. Pidä jokaisesta tuoremehu- tai siirappierästä erilliset muistiinpanot.",
+            "scope": "Reseptit, joihin kuuluu tuoreita sitrushedelmiä, maustesiirappeja, uutteita tai työläitä koristeita.",
+            "steps": [
+                "Lue koko resepti ja luettele etukäteen tehtävät työvaiheet.",
+                "Käytä valmisteluun puhtaita välineitä ja pidä ainekset erillään.",
+                "Kirjaa erä, yksiköt ja valmistusaika ennen mittaamista."
+            ],
+            "error": "Siirapin vaihtaminen yhtä suureen määrään erivahvuista siirappia tai esivalmisteluun kuluvan ajan unohtaminen.",
+            "caution": "Tarkista aikaa vievät vaiheet, kuten uuttaminen ja kirkastaminen, alkuperäisohjeesta. Simulaattori käyttää valmiiksi käsiteltyjä aineksia."
+        },
+        "garnish": {
+            "name": "Koristelu",
+            "definition": "Viimeistele drinkki sitruskuorella, yrteillä, hedelmällä tai muulla koristeella.",
+            "principle": "Koriste vaikuttaa siihen, mitä näet ja haistat nostaessasi lasin huulillesi.",
+            "scope": "Noudata reseptiä ja valitse aineksia täydentävä koriste.",
+            "steps": [
+                "Valmistele puhtaat ja syötävät koristeet.",
+                "Valitse koriste, jonka lasi jaksaa kannatella, ja päätä, miten se kiinnitetään.",
+                "Aseta koriste lähelle nenää ja pois siltä puolelta, jolta juodaan."
+            ],
+            "error": "Painava hedelmä voi horjuttaa siroa jalallista lasia. Liian runsaat yrtit voivat peittää pääaromin.",
+            "caution": "Suuntaa terävät tikut poispäin huulista ja jätä osa reunasta vapaaksi juomista varten."
+        }
+    },
+    "gear": {
+        "glasses": {
+            "Cocktail": {
+                "name": "Cocktaillasi",
+                "description": "Siro jalka kannattelee ylösalaisin käännetyn kartion muotoista maljaa. Leveä reuna tuo aromit lähelle nenää ja jalka pitää lämpimät sormet irti maljasta.",
+                "usage": "Jäähdytetyille lyhyille drinkeille, joista jää siivilöidään pois. Esijäähdytä lasi ja jätä hieman tilaa reunan alle.",
+                "caution": "Leveästä, matalasta maljasta läikkyy helposti. Pidä kiinni jalasta ja varo täyttämästä liikaa."
+            },
+            "Lowball": {
+                "name": "Rocks-lasi",
+                "description": "Matalat, suorat seinämät ja painava pohja pitävät lasin painopisteen alhaalla. Suuaukosta mahtuu suuri jääpala.",
+                "usage": "Jäiden päälle koottaville juomille ja lyhyille drinkeille, joissa pohja-alkoholi korostuu. Suuri jääpala auttaa hallitsemaan laimenemista siemailun aikana.",
+                "caution": "Varmista ennen murskaamista, että pohja on tukeva ja ehjä. Laske suuri jääpala pihdeillä sisäseinämää pitkin."
+            },
+            "Highball": {
+                "name": "Highball-lasi",
+                "description": "Korkea, suoraseinäinen lasi on yleensä rocks-lasia kapeampi. Siihen mahtuu useita jääpaloja päällekkäin.",
+                "usage": "Pitkille drinkeille, joissa väkevään alkoholiin yhdistetään soodavettä, tonicia tai mehua. Kapea suuaukko pienentää nesteen kosketuspintaa ilmaan.",
+                "caution": "Jätä kuplivalle mikserille tilaa ja valuta se lopuksi hitaasti lasin sisäseinämää pitkin."
+            },
+            "Shot": {
+                "name": "Shottilasi",
+                "description": "Pieni, paksupohjainen lasi, jonka seinämät ovat suorat tai levenevät hieman ylöspäin.",
+                "usage": "Pienille kerrostetuille drinkeille. Tarkkaile kunkin kerroksen paksuutta suhteessa reunaan ja muihin kerroksiin.",
+                "caution": "Käytä baarimittaa, jos lasissa ei ole kalibroituja mittamerkkejä. Pidä lusikan selkä lähellä pintaa kerrostaessasi."
+            },
+            "Coupe": {
+                "name": "Coupe-lasi",
+                "description": "Matala, pyöreä malja kaartuu ulospäin siron jalan päällä.",
+                "usage": "Siivilöidyille soureille tai vaahtoaville lyhyille drinkeille. Laajan pinnan ansiosta tuoksun aistii ja vaahdon näkee helposti.",
+                "caution": "Jäähdytä lasi etukäteen ja jätä tilaa vaahdolle. Pidä kiinni jalasta, jotta juoma säilyy viileänä."
+            },
+            "Margarita": {
+                "name": "Margaritalasi",
+                "description": "Jalan varassa oleva malja kaartuu kahdessa osassa. Siinä on leveä ulkoreuna ja syvä keskiosa.",
+                "usage": "Leveän reunan voi suolata puoliksi, ja maljaan mahtuu jäisen Margaritan sohjoinen seos.",
+                "caution": "Kostuta vain reunan ulkopinta. Jätä osa reunasta paljaaksi, jotta vieras voi valita, mistä kohdasta juo."
+            },
+            "Wine": {
+                "name": "Viinilasi",
+                "description": "Pyöreä malja kapenee reunaa kohti ja lepää pitkän varren ja jalustan päällä.",
+                "usage": "Viinipohjaisille pitkille drinkeille ja spritzeille. Tilavaan maljaan mahtuu jäätä ja hedelmiä.",
+                "caution": "Tilavuus mitataan reunaan asti. Jätä tilaa pyöräyttämiseen ja tuoksun aistimiseen. Vältä voimakasta murskaamista ohuessa lasissa."
+            },
+            "Champagne": {
+                "name": "Kapea samppanjalasi",
+                "description": "Korkea, kapea malja ja pitkä jalka antavat lasille sen pystysuuntaisen muodon.",
+                "usage": "Kuohuviinillä viimeisteltäville drinkeille. Kapea malja tuo nousevat kuplat esiin ja rajoittaa nesteen pinnan liikettä.",
+                "caution": "Kaada sekoitettu pohja ensin. Lisää kuohuviini varovasti erissä ja anna vaahdon laskea välillä."
+            },
+            "Hurricane": {
+                "name": "Hurricane-lasi",
+                "description": "Lyhyt jalka kannattelee pyöreää maljaa, joka kapenee keskeltä ja levenee reunaa kohti.",
+                "usage": "Hedelmäisille pitkille drinkeille ja jäämurskaa sisältäville juomille. Levenevä reuna kannattelee suuria hedelmäkoristeita.",
+                "caution": "Lähteen tilavuuskentässä lukee 150 ml ja kuvauksessa noin 20 yhdysvaltalaista nesteunssia. Simulaattori käyttää jälkimmäistä arviota. Mittaa oman lasisi tilavuus ennen kaatamista."
+            },
+            "Nick and Nora": {
+                "name": "Nick & Nora -lasi",
+                "description": "Siron jalan päällä on syvä, pehmeästi sisään kaartuva malja. Reuna on kapeampi kuin coupe-lasissa.",
+                "usage": "Pienille, kirkkaille drinkeille ilman jäitä. Kapeampi reuna keskittää aromit ja vähentää läikkymistä kannettaessa.",
+                "caution": "Esijäähdytä lasi ja jätä reunalle tilaa sitruskuorikierteelle. Suuret koristeet vievät tilaa maljassa."
+            },
+            "Fizzio": {
+                "name": "Fizzio-lasi",
+                "description": "Siro jalka kannattelee leveää, laakeaa ja matalaa maljaa, jonka suuaukko on avara.",
+                "usage": "Laajalle pinnalle voi levittää tasaisen kerroksen hienoa vaahtoa tai asettaa kevyen koristeen kellumaan.",
+                "caution": "Tilavuus vaihtelee malleittain. Ota huomioon jäljelle jäävän nesteen määrä vaahdon asetuttua."
+            },
+            "Julep": {
+                "name": "Julep-pikari",
+                "description": "Metallipikari levenee hieman reunaa kohti, ja pohjassa on kapea rengas. Metalli johtaa lämpöä nopeasti.",
+                "usage": "Käytetään usein mintun ja jäämurskan kanssa. Kylmälle metallipinnalle tiivistyy helposti kosteutta.",
+                "caution": "Tartu pohjaan tai reunaan. Pakkaa jäämurska erissä ja aseta minttu lähelle nenää."
+            },
+            "Absinthe": {
+                "name": "Absinttilasi",
+                "description": "Heti jalan yläpuolella on pyöreä tai kapea mittaosa, jonka yläpuolella malja levenee.",
+                "usage": "Mittaosa auttaa arvioimaan tisleen ja veden suhdetta. Seuraa juoman samentumista laimennuksen aikana.",
+                "caution": "Mittaosan koko vaihtelee. Tarkista tilavuus baarimitalla ennen käyttöä."
+            },
+            "Glass mug": {
+                "name": "Lasimuki",
+                "description": "Läpinäkyvä muki, jossa on paksut, suorat seinämät ja kahva. Lasin läpi näet ainekset ja täyttöasteen.",
+                "usage": "Pitkille drinkeille, kuumille juomille tai runsaille hedelmäjuomille. Kahva vähentää lämmön siirtymistä kädestä juomaan.",
+                "caution": "Varmista kuumia juomia varten, että lasi kestää kuumuutta. Vältä äkillisiä lämpötilan muutoksia."
+            },
+            "Copper mug": {
+                "name": "Kuparimuki",
+                "description": "Pyöreä, kahvallinen metallimuki, jonka pinta on usein kuparinvärinen tai vasaroitu.",
+                "usage": "Moscow Mulen klassinen tarjoiluastia. Reuna tuntuu nopeasti kylmältä, ja mukiin mahtuu runsaasti inkivääriolutta ja jäätä.",
+                "caution": "Käytä happamille juomille mukia, jossa on tarkoitukseen sopiva elintarvikekelpoinen sisäpinnoite. Vaihda muki, jos pinnoite on vaurioitunut."
+            },
+            "Tiki": {
+                "name": "Tikimuki",
+                "description": "Usein paksua, kohokuvioitua keramiikkaa. Sisäpuolen muoto vaihtelee.",
+                "usage": "Trooppisille pitkille drinkeille, joissa käytetään jäämurskaa. Tukeva reuna kannattelee useita hedelmäkoristeita.",
+                "caution": "Läpinäkymättömät seinämät peittävät täyttöasteen. Mittaa tilavuus vedellä ennen kuin päätät jään määrästä."
+            },
+            "Coconut shell": {
+                "name": "Kookospähkinän kuori",
+                "description": "Luonnostaan karheapintainen kuori, jonka sisus on epäsäännöllinen ja suuaukko leveä.",
+                "usage": "Pitkille drinkeille, joissa korostuvat kookos, rommi tai trooppiset hedelmät.",
+                "caution": "Tarkista sisäpuoli ja varmista, että kuori seisoo vakaasti. Käytä puhdasta, elintarvikekäyttöön sopivaa kuorta."
+            },
+            "Double Old Fashioned": {
+                "name": "Suuri Old Fashioned -lasi",
+                "description": "Tavallista rocks-lasia leveämpi ja syvempi. Pohja on yhtä paksu ja lasiin mahtuu suuri jääpallo.",
+                "usage": "Jäiden kanssa tarjoiltaville drinkeille, joihin tulee reilusti jäämurskaa tai useita miksereitä.",
+                "caution": "Suurempi lasi antaa lisää tilaa. Pidä väkevän alkoholin määrä reseptin mukaisena."
+            },
+            "Martini": {
+                "name": "Martinilasi",
+                "description": "Siro jalka yhdistyy leveään V-muotoiseen maljaan, jonka suorat seinämät levenevät ylöspäin.",
+                "usage": "Kirkkaille, jäähdytetyille lyhyille drinkeille, joista jää siivilöidään pois. Leveä suuaukko korostaa pinnan sitrusöljyjä.",
+                "caution": "Juoma lämpenee nopeasti lasiin kaatamisen jälkeen. Hämmennä valmiiksi ennen kuin otat jäähdytetyn lasin esille."
+            },
+            "Collins": {
+                "name": "Collins-lasi",
+                "description": "Korkea, kapea ja suoraseinäinen lasi, usein saman sarjan highball-lasia korkeampi.",
+                "usage": "Pitkille drinkeille, joissa on sitrusta ja soodavettä. Jääpalat asettuvat siististi päällekkäin ja ympärille jää tilaa kuplivalle mikserille.",
+                "caution": "Nosta seosta kerran kevyesti pohjalta baarilusikalla. Toistuva voimakas hämmentäminen vapauttaa hiilidioksidia."
+            },
+            "Punch bowl": {
+                "name": "Boolimalja",
+                "description": "Suuri, pyöreä malja, jossa on leveä suuaukko ja matala jalka. Mallia on pienennetty niin, että sekä reuna että pinta näkyvät.",
+                "usage": "Boolille tai usean annoksen erille. Sekoita pohja ensin ja lisää jää ja kuplivat ainekset juuri ennen tarjoilua pieniin laseihin.",
+                "caution": "Tue maljaa pohjasta kantaessasi. Jätä tilaa jäälle ja kauhalle. Malli esittää tarjoilumaljaa, jota ei saa lämmittää suoraan lämmönlähteellä."
+            }
+        },
+        "utensils": {
+            "Mixing glass": {
+                "name": "Sekoituslasi",
+                "description": "Painavapohjainen lasi, jossa on kaatonokka. Sen kanssa käytetään yleensä pitkää baarilusikkaa.",
+                "usage": "Mittaa ainekset ennen jään lisäämistä. Hämmennä sisäseinämää pitkin ja pidätä jää kaataessasi siivilällä.",
+                "caution": "Pelkkä nokka ei siivilöi juomaa. Varo iskemästä lusikan vartta ohutta lasia vasten."
+            },
+            "Shaker": {
+                "name": "Boston-ravistin",
+                "description": "Kaksi metallikuppia, joiden suuaukot ovat erikokoiset, liittyvät toisiinsa tiiviisti.",
+                "usage": "Tarkista tiiviys, tartu molempiin päihin tukevasti ja ravista niin, että jää liikkuu edestakaisin ravistimen koko pituudelta.",
+                "caution": "Älä koskaan ravista hiilihapollisia aineksia suljetussa ravistimessa. Käytä kaataessasi erillistä siivilää."
+            },
+            "Bar spoon": {
+                "name": "Baarilusikka",
+                "description": "Pieni lusikka, jossa on pitkä, kapea ja kierteinen varsi. Joissakin malleissa on toisessa päässä litteä levy.",
+                "usage": "Pidä lusikan selkä lasia vasten ja pyöritä vartta pehmeästi sormien välissä. Hajauta kaatosuihku kerrostaessasi lusikan selällä.",
+                "caution": "Baarilusikoiden tilavuus vaihtelee. Tarkista se ennen pienten määrien mittaamista."
+            },
+            "Julep Strainer": {
+                "name": "Julep-siivilä",
+                "description": "Matala metallikulho, jossa on reikiä riveissä ja reunan yli ulottuva kahva.",
+                "usage": "Aseta siivilä vinoon sekoituslasin sisään. Pidä se paikallaan ja kallista lasia niin, että juoma virtaa reikien läpi.",
+                "caution": "Jos siivilä istuu huonosti, jää voi luiskahtaa reunan ohi. Kokeile sopivuutta ensin tyhjässä lasissa."
+            },
+            "Hawthorne Strainer": {
+                "name": "Hawthorne-siivilä",
+                "description": "Litteä levy, jonka alapinnalla on kierrejousi ja sivuilla reunaan tukeutuvat ulokkeet.",
+                "usage": "Suuntaa jousi ravistimen sisään ja pidä levyä paikallaan etusormella. Säädä virtausta muuttamalla levyn ja seinämän välistä rakoa.",
+                "caution": "Irrallinen siivilä voi luiskahtaa jään mukana pois. Irrota jousi käytön jälkeen ja huuhtele hedelmäliha pois."
+            },
+            "Mesh Strainer": {
+                "name": "Hienosiivilä",
+                "description": "Kädessä pidettävä, yleensä pyöreä tai kartiomainen siivilä, jossa on tiheä metalliverkko.",
+                "usage": "Pidä siivilää tarjoilulasin yllä, jotta se kerää ensimmäisen siivilän läpäisseet jääkiteet, hedelmälihan ja yrttipalat.",
+                "caution": "Hidasta kaatoa siivilän täyttyessä. Voimakas painelu voi työntää pieniä hiukkasia juomaan."
+            },
+            "Atomizer": {
+                "name": "Sumutinpullo",
+                "description": "Pieni pullo, jossa on pumppu ja hienojakoista sumua tuottava suutin.",
+                "usage": "Sumuta elintarvikekelpoista aromaattista ainesta lasiin tai juoman pinnalle. Arvioi annos kokeilemalla sumutusta tyhjään lasiin.",
+                "caution": "Käytä tarkoitukseen varattua elintarvikekelpoista sumutinta ja merkitse sen sisältö. Suuntaa suihke poispäin kasvoista ja liekeistä."
+            },
+            "Muddler": {
+                "name": "Murskain",
+                "description": "Lyhyt, tukeva väline, jonka pää on tasainen tai hammastettu.",
+                "usage": "Tartu varren alaosaan ja painele varovasti tukevassa astiassa. Käytä yrteille tasaista päätä ja kierrä hieman hedelmiä painaessasi.",
+                "caution": "Mintulle riittää kevyt painallus. Terävät hampaat voivat vahingoittaa ohutta lasia tai irrottaa karvautta sitruskuoren valkoisesta osasta."
+            },
+            "Jigger": {
+                "name": "Kaksipäinen baarimitta",
+                "description": "Kaksi erikokoista kartiomaista mittaa on yhdistetty pohjistaan. Sisäpinnalla on usein mittaviivoja.",
+                "usage": "Tartu keskikohtaan ja pidä mitta suorassa. Lue pinta silmien korkeudelta ja hidasta kaatoa viivan lähellä. Tyhjennä kokonaan ennen uutta mittausta.",
+                "caution": "Tarkista yksiköt ja merkinnät. Täyden mitan tilavuus voi vaihdella merkeittäin."
+            },
+            "Zester": {
+                "name": "Sitrusraastin",
+                "description": "Kapea metallinen raastinpinta, jossa on pieniä teräväreunaisia reikiä ja pitkä kahva.",
+                "usage": "Vedä pestyä sitrushedelmää kevyesti raastinta pitkin, jotta värillisestä kuoresta irtoaa ohuita suikaleita.",
+                "caution": "Vaihda kohtaa ennen valkoista kerrosta. Puhdista varovasti harjalla terien suuntaisesti."
+            },
+            "Channel knife": {
+                "name": "Koristekuorintaveitsi",
+                "description": "Lyhytvartinen väline, jonka terässä on pieni kaareva ura.",
+                "usage": "Vedä veistä tasaisesti sitrushedelmän pintaa pitkin, jotta saat pitkän ja kapean suikaleen. Kiedo suikale tangon ympärille koristekierteeksi.",
+                "caution": "Kuivaa kuori ensin ja leikkaa poispäin sormistasi. Liian syvä leikkaus ottaa mukaan valkoista kerrosta."
+            },
+            "Y Peeler": {
+                "name": "Y-kuorimaveitsi",
+                "description": "Vaakasuora, kääntyvä terä on kiinnitetty Y:n muotoiseen runkoon.",
+                "usage": "Pidä pesty hedelmä paikallaan ja leikkaa leveä, ohut suikale. Taivuta kuorta värillinen puoli lasia kohti, jotta öljyt vapautuvat.",
+                "caution": "Kuori poispäin sormistasi. Liika valkoinen osa tekee suikaleesta vaikeasti taivutettavan."
+            },
+            "Bar knife": {
+                "name": "Baariveitsi",
+                "description": "Lyhytteräinen veitsi hedelmien viipalointiin ja kuorten siistimiseen.",
+                "usage": "Pidä hedelmä tukevasti luistamattomalla leikkuulaudalla. Leikkaa tasaisia viipaleita ja tee kuhunkin viilto lasin reunaa varten.",
+                "caution": "Pidä koriste leikkuulaudalla leikatessasi. Älä siisti sitä kämmenellä tai suoraan lasin reunalla."
+            },
+            "Ice carving knife": {
+                "name": "Jäänveistoveitsi",
+                "description": "Paksuhamarainen veitsi suurten jäälohkareiden reunojen muotoiluun.",
+                "usage": "Käytä tarkoitukseen varattua luistamatonta työtasoa ja suojavarusteita. Käytä kotiharjoittelussa muotissa jäädytettyä jäätä.",
+                "caution": "Älä koskaan pidä jäätä kädessäsi ja leikkaa kohti kämmentä. Simulaattori näyttää välineen vain tunnistamista varten."
+            },
+            "Ice chipper": {
+                "name": "Jäähaarukka",
+                "description": "Tukevaan kahvaan kiinnitetty rivi lyhyitä metallipiikkejä.",
+                "usage": "Suurten jääpalojen halkaisuun tarkoitukseen varatulla työtasolla. Aloittelija voi käyttää valmista jäämurskaa.",
+                "caution": "Suojaudu lentäviltä jääsiruilta. Älä koskaan riko jäätä lasin sisällä."
+            },
+            "Ice pick": {
+                "name": "Jääpiikki",
+                "description": "Yksi kapea metallipiikki ja paksu kahva.",
+                "usage": "Ammattimaiseen jäänveistoon. Valitse harjoitellessasi tarvitsemasi jäämuoto ja tarkista, että se mahtuu lasin suuaukosta.",
+                "caution": "Kiinnitä suojus ennen säilytystä. Älä tue jäätä paljain käsin."
+            },
+            "Cocktail smoker": {
+                "name": "Drinkkisavustin",
+                "description": "Erillinen savustuslaite ja kupu, jotka jättävät lasiin savuisen aromin.",
+                "usage": "Käytä vain, jos reseptissä edellytetään savustusta. Simulaattorissa vaihe mainitaan kirjallisissa ohjeissa.",
+                "caution": "Noudata valmistajan ohjeita sopivassa ympäristössä. Pidä alkoholi poissa avotulen läheltä."
+            },
+            "Juicer": {
+                "name": "Sitruspuristin",
+                "description": "Saranoitu puristin, jossa on pyöristetty puristinpää ja rei’itetty kuppi.",
+                "usage": "Aseta sitruspuolikas puristimeen käyttöohjeen mukaan. Purista tasaisesti ja siivilöi sitten pois siemenet ja karkeat hedelmälihan palat.",
+                "caution": "Älä purista kuoren valkoista osaa liian voimakkaasti. Poista hedelmäliha jokaisen käytön jälkeen."
+            },
+            "Straight tongs": {
+                "name": "Koristelupinsetit",
+                "description": "Pitkät, kapeat varret pienten koristeiden tarkkaan käsittelyyn.",
+                "usage": "Tartu puhtailla kärjillä kuorikierteen tai syötävän terälehden tyveen ja aseta koriste reunalle.",
+                "caution": "Älä purista herkkää terälehteä keskeltä. Pidä pinsetit erillään jääpihdeistä."
+            },
+            "Ice tongs": {
+                "name": "Jääpihdit",
+                "description": "Joustavat metallipihdit, joiden kärjet ovat kaarevat tai hammastetut.",
+                "usage": "Ota tukeva ote yhdestä jääpalasta ja laske se lähelle lasin pohjaa tai juoman pintaa ennen irrottamista, jotta juoma ei roisku.",
+                "caution": "Laske pihdit käytön jälkeen puhtaalle tarjottimelle. Pidä kahvat erossa tarjoilujäästä."
+            },
+            "Cobbler shaker": {
+                "name": "Cobbler-ravistin",
+                "description": "Kolmiosainen ravistin, jossa on metallikuppi, siivilärei’illä varustettu kansi ja pieni korkki.",
+                "usage": "Kiinnitä ensin kansi ja sitten korkki. Irrota korkki ravistamisen jälkeen ja pidä kantta paikallaan kaataessasi.",
+                "caution": "Nosta ravistin pystyasentoon ennen avaamista. Runsas hedelmäliha voi tukkia reiät."
+            },
+            "French shaker": {
+                "name": "Ranskalainen ravistin",
+                "description": "Metallikuppi ja kupolimainen kansi, yleensä ilman sisäänrakennettua siivilää.",
+                "usage": "Kiinnitä kansi ja tarkista tiiviys. Ota tukeva ote molemmista päistä ja ravista. Avaa ja kaada Hawthorne-siivilän läpi.",
+                "caution": "Suuntaa ravistin avatessasi poispäin muista. Älä koskaan ravista siinä hiilihapollisia juomia."
+            },
+            "Ice scoop": {
+                "name": "Jääkauha",
+                "description": "Syvä, leveä ja lyhytvartinen kauha jään ottamiseen jääastiasta.",
+                "usage": "Ota jäätä erissä vain tähän käyttöön varatulla kauhalla ja laske se varovasti astiaan.",
+                "caution": "Älä koskaan ota jäätä lasilla. Säilytä kauhaa puhtaassa paikassa jääastian ulkopuolella."
+            },
+            "Blender": {
+                "name": "Tehosekoitin",
+                "description": "Kannellinen mitta-asteikolla varustettu kannu, terät pohjassa ja moottori.",
+                "usage": "Lisää nesteet, pehmeät ainekset ja jää valmistajan ohjeen mukaan. Kiinnitä kansi, sekoita lyhyesti ja tarkista jääkiteiden koko.",
+                "caution": "Tarkista, että tehosekoitin soveltuu jään murskaamiseen. Irrota pistoke ennen puhdistusta äläkä koskaan aseta välineitä käynnissä olevaan tehosekoittimeen."
+            },
+            "Cocktail pick": {
+                "name": "Cocktailtikku",
+                "description": "Ohut elintarvikekelpoinen tikku, jonka toisessa päässä on usein pieni kahva.",
+                "usage": "Pujota tikkuun kirsikoita tai oliiveja ja aseta tikku poikittain lasin reunalle, jotta se on helppo poistaa.",
+                "caution": "Suuntaa kärki poispäin juomakohdasta. Varmista, ettei lyhyt tikku voi kadota läpinäkymättömään juomaan."
+            }
+        },
+        "methods": {
+            "Shake": {
+                "name": "Ravista",
+                "description": "Ravista reippaasti edestakaisin ravistimessa, jotta ainekset sekoittuvat ja juomaan pääsee ilmaa."
+            },
+            "Stir": {
+                "name": "Hämmennä",
+                "description": "Kierrätä jäätä ja nestettä tasaisesti lasin sisäseinämää pitkin."
+            },
+            "Build": {
+                "name": "Kokoa lasiin",
+                "description": "Lisää ainekset järjestyksessä suoraan tarjoilulasiin."
+            },
+            "Blend": {
+                "name": "Sekoita tehosekoittimella",
+                "description": "Sekoita jää ja ainekset tehosekoittimessa tasaiseksi."
+            },
+            "Muddle": {
+                "name": "Murskaa kevyesti",
+                "description": "Painele hedelmiä tai yrttejä, jotta niistä irtoaa mehua ja aromia."
+            },
+            "Layer": {
+                "name": "Kerrosta",
+                "description": "Kaada kukin neste hitaasti lusikan selän kautta kerrosten edellyttämässä järjestyksessä."
+            }
+        }
+    }
+}

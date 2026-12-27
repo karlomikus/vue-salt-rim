@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Anatomy of a cocktail",
+      "intro": "Read a recipe from the base up. Find what gives the drink its body, what shapes its sweetness, acidity and aroma, and how ice and garnish change the first sip.",
+      "goal": "Read a recipe on your own and choose a drink to practice.",
+      "lessons": [
+        {
+          "title": "Reading a Gin & Tonic recipe",
+          "text": "A cocktail combines two or more ingredients using a particular method. In a Gin & Tonic, gin brings juniper and other botanical aromas. Tonic adds sweetness, bitterness, bubbles and volume. Ice cools the drink and gradually melts into it. The same relationships matter in an alcohol-free drink.",
+          "practice": "Open the Gin & Tonic and cover the instructions. Identify the source of the bubbles. What keeps changing as the ice melts?",
+          "question": "Which action releases the most carbonation?",
+          "options": [
+            "Chilling the serving glass",
+            "Pouring tonic rapidly back and forth",
+            "Setting out the jigger in advance"
+          ]
+        },
+        {
+          "title": "How drinks are grouped",
+          "text": "Long drinks often contain plenty of juice or a sparkling mixer and invite slow sipping. Short drinks are smaller and often served in a chilled glass. A sour combines a base, an acid and a sweetener. A highball pairs a base with a larger pour of sparkling mixer. A drink can fit more than one category.",
+          "practice": "Compare the Screwdriver and the Daiquiri. Group them first by serving size, then by how they balance sweet and sour. Do the groupings agree?",
+          "question": "What supplies most of the acidity in a Daiquiri?",
+          "options": [
+            "Rum",
+            "Syrup",
+            "Lime juice"
+          ]
+        },
+        {
+          "title": "The base, the modifiers and the garnish",
+          "text": "The base usually gives a drink its body and identity. Modifiers such as liqueurs, juices and bitters adjust sweetness, acidity, bitterness and aroma. Garnishes contribute flavor too. Citrus oil lingers on the surface, while a mint sprig brings its scent close to your nose. Identify each ingredient’s role before replacing it.",
+          "practice": "Compare a Negroni with an Old Fashioned. Note the amounts of Campari and bitters. Which one also makes a substantial contribution to the body of the drink?",
+          "question": "Which part of a garnish directly affects what you smell?",
+          "options": [
+            "Citrus oils and fresh herbs",
+            "The length of the metal pick",
+            "The typeface on the label"
+          ]
+        },
+        {
+          "title": "Classics and variations",
+          "text": "A recipe can change with the era, the bar or the person making it. The details page shows the ingredients, instructions and source saved in this bar. A classic gives you a shared starting point. Give each variation its own name and record what you changed and why.",
+          "practice": "Open the Negroni in the lab. Keep the original for comparison and replace the gin with whiskey. Open the Boulevardier and compare the ratios and methods.",
+          "question": "Which record will help you reproduce a variation?",
+          "options": [
+            "A note that it tasted good",
+            "The original recipe, actual amounts and reasons for the changes",
+            "The color of the glass alone"
+          ]
+        },
+        {
+          "title": "Getting ready to serve",
+          "text": "Read the whole recipe before you start. Look for long prep times, garnishes and optional ingredients. Clean the work area, gather glassware and tools, and check your ingredients. Then chill the glass, measure and add ice as directed. Work steadily once the ice goes in. Check the fill level, ice shape and garnish before serving.",
+          "practice": "Choose a beginner recipe. Follow the steps once, then try it again in independent mode with the instructions hidden. Compare the amounts you used line by line.",
+          "question": "What should you finish before adding ice?",
+          "options": [
+            "Stopping mid-pour to look for a juicer",
+            "Leaving ice to sit in a warm glass",
+            "Preparing the juice and garnishes"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Six base spirits",
+      "intro": "Two spirits in the same family can taste quite different. Compare them in a recipe and trace their aromas back to the raw materials and production methods.",
+      "goal": "Identify the role of each of the six base spirits and plan a side-by-side substitution test.",
+      "lessons": [
+        {
+          "title": "Gin and juniper",
+          "text": "Juniper defines the aroma of gin. Other botanicals, such as citrus peel and coriander seed, give each gin its own balance of citrus, spice and herbal notes. In a dry Martini, even small changes in the vermouth or the citrus peel stand out.",
+          "practice": "In a Martini, keep the vermouth and meltwater constant. Compare equal pours of two styles of gin. Check their alcohol by volume (ABV) first, then read their ingredient profiles.",
+          "question": "Which aroma should you look for first in gin?",
+          "options": [
+            "Juniper",
+            "Caramel",
+            "Coconut"
+          ]
+        },
+        {
+          "title": "Vodka as a subtle base",
+          "text": "Vodka can be distilled from fermented grain, potatoes or other raw materials. Extensive distillation leaves many vodkas with a light aroma, though the ingredients and processing can still affect texture. In a Screwdriver, the freshness and sweet-tart balance of the orange juice stand out.",
+          "practice": "Put the Screwdriver and Cosmopolitan side by side. Which ingredients give the Cosmopolitan its fruit aromas and acidity?",
+          "question": "What should you check before switching to flavored vodka?",
+          "options": [
+            "The height of the bottle",
+            "Added flavors, sugar and ABV",
+            "The color of the label"
+          ]
+        },
+        {
+          "title": "Rum and sugarcane",
+          "text": "Rum comes from fermented sugarcane products such as fresh cane juice or molasses. Fermentation, distillation and aging shape its fruit, herbal, spice and oak notes. Color alone tells you little about age or sweetness. The Daiquiri often pairs light rum with lime. The Mai-Tai gives you a chance to work with a blend of rums.",
+          "practice": "Read the profiles of both rums in the Mai-Tai. Keep the amount of pure alcohol and juice constant. Which aromas might you lose by using just one rum?",
+          "question": "Can color alone tell you how long a rum has aged?",
+          "options": [
+            "Yes, always",
+            "Darker rum is always older",
+            "No, check the producer’s information"
+          ]
+        },
+        {
+          "title": "Tequila in a Paloma",
+          "text": "Tequila is made from blue agave in designated regions of Mexico. Producers process the agave hearts, ferment the sugars and distill the resulting liquid. Blanco tequila often shows vegetal, peppery and cooked agave notes. Barrel aging can add vanilla and oak. Revisit the citrus and sweetness when you switch styles.",
+          "practice": "Compare the Margarita and the Paloma. Both use tequila. Identify what adds sweetness and what contributes volume in each drink.",
+          "question": "Which plant is used to make tequila?",
+          "options": [
+            "Blue agave",
+            "Juniper",
+            "Sugarcane"
+          ]
+        },
+        {
+          "title": "Whiskey, grain and oak",
+          "text": "To make whiskey, producers convert grain starches to sugars, ferment, distill and age the spirit in wood. Rye can taste spicy and dry. Bourbon often suggests vanilla and caramel. Some Scotch whiskies have pronounced peat smoke. The producer and the barrel also influence the result.",
+          "practice": "Use a Manhattan or an Old Fashioned as your reference. Change only the whiskey. Write down the grain, oak and spice notes you expect, then check what the estimate leaves out.",
+          "question": "How can you isolate the difference between two whiskeys?",
+          "options": [
+            "Change the bitters, sugar and ice at the same time",
+            "Keep the other ingredients and the method the same",
+            "Use the same coaster and change everything else"
+          ]
+        },
+        {
+          "title": "Brandy and Cognac",
+          "text": "Brandy is distilled from wine or another fermented fruit base. Cognac is a grape brandy made in a specified region under defined production rules. The fruit, distillation and aging can contribute dried fruit, floral, nutty and woody notes. The Sidecar combines Cognac, orange liqueur and lemon juice.",
+          "practice": "Open all three Sidecar ingredients. Reduce the orange liqueur by a quarter. Predict what will happen to both sweetness and the amount of pure alcohol.",
+          "question": "What can change together when you reduce the orange liqueur?",
+          "options": [
+            "Color alone",
+            "Acidity alone",
+            "Sweetness, orange aroma and pure alcohol content"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Mixers and flavor",
+      "intro": "One mixer can affect several things at once. Identify what each ingredient contributes before you replace it or reduce the pour.",
+      "goal": "Explain the roles of liqueurs, bitters, juice, syrups, herbs, carbonated mixers and ingredients that help emulsify a drink.",
+      "lessons": [
+        {
+          "title": "The alcohol in liqueurs",
+          "text": "Liqueurs add alcohol, sweetness and aroma. Orange, coffee, nut and herbal liqueurs vary widely in sugar content and strength. Syrup may replace some of the sweetness, but the swap also changes the alcohol content, aroma and body.",
+          "practice": "Keep a Sidecar as your reference. Replace the orange liqueur with an equal volume of syrup. Compare the figures without tasting and list the flavors you expect to lose.",
+          "question": "Is sugar content enough to judge a substitute for a liqueur?",
+          "options": [
+            "Check ABV and aroma as well",
+            "Yes, sugar is enough",
+            "Only the color matters"
+          ]
+        },
+        {
+          "title": "Bitters and concentrated flavors",
+          "text": "Bitters often draw their flavor from herbs, bark, roots or spices. Even a small dose can stand out. The volume of a dash depends on the bottle opening and how you move it. The app estimates this volume. For repeatable pours, use the same bottle, angle and motion. Some bitters contain alcohol, so check the label for a strictly alcohol-free drink.",
+          "practice": "Read the profiles of the two bitters in the Old Fashioned. For a small dose, record the unit and the type of bottle opening before measuring.",
+          "question": "How can you reproduce a dose of bitters?",
+          "options": [
+            "Switch to a bottle with a larger opening",
+            "Use the same opening and motion, and count the dashes",
+            "Judge by color alone"
+          ]
+        },
+        {
+          "title": "Acid, sugar and pulp in fresh juice",
+          "text": "Lemon, lime and orange juice all add citrus aroma. Acidity and dissolved sugars vary with variety, ripeness and batch. Straining out pulp changes the texture. Wash whole fruit before cutting and keep dirt from the peel off the knife and out of the juice.",
+          "practice": "Compare a Daiquiri and a Whiskey Sour. Predict the effect of replacing lime juice with lemon juice. Record the prediction and any measurements separately.",
+          "question": "Why might equal volumes of two juices need different adjustments?",
+          "options": [
+            "The glasses come from different brands",
+            "The liquids must have identical mass",
+            "Their acidity, sugar and aromas can differ"
+          ]
+        },
+        {
+          "title": "Syrup concentration and dose",
+          "text": "Simple syrup adds sweetness that mixes evenly. Note whether you measure sugar and water by weight or volume. Equal weights give you a syrup that is about half sugar by weight. With twice as much sugar as water, it is about two-thirds sugar. The syrups have different densities, so the sugar percentage by weight alone cannot tell you how many grams of sugar each ml contains.",
+          "practice": "Calculate the sugar percentage by weight for 100 g sugar with 100 g water, then for 100 g sugar with 50 g water. Compare equal volumes of the two syrups in the lab.",
+          "question": "With no losses, what percentage by weight of a mixture of 100 g sugar and 50 g water is sugar?",
+          "options": [
+            "67%",
+            "50%",
+            "33%"
+          ]
+        },
+        {
+          "title": "How much surface to expose",
+          "text": "Mint releases its aroma easily. A light slap, a gentle press and prolonged crushing produce different amounts of green flavor and leaf fragments. Slicing, grinding and steeping change how quickly ginger, cinnamon and star anise release flavor. Match the preparation to the ingredient and the recipe.",
+          "practice": "Compare a Mojito with a Caipirinha. How does one recipe protect the leaves, and how does the other handle the lime?",
+          "question": "How can you keep mint fragments out of the drink?",
+          "options": [
+            "Keep muddling until the leaves form a paste",
+            "Give the leaves a light slap or handle them gently as directed",
+            "Grind the leaves repeatedly"
+          ]
+        },
+        {
+          "title": "When to add bubbles",
+          "text": "Soda water adds bubbles and dilution. Tonic often contributes sweetness and bitterness, while ginger ale adds spice. Cold mixers and a gentle pour help retain carbon dioxide. When a recipe calls for shaking, finish the shake and open the shaker before adding any carbonated mixer.",
+          "practice": "Open the French 75. Follow the Champagne from bottle to glass and check that it stays out of the sealed shaker.",
+          "question": "When does the sparkling ingredient go into this drink?",
+          "options": [
+            "Seal the shaker with it inside, then shake",
+            "Shake it vigorously with everything else",
+            "Open the shaker, strain, then top up as directed"
+          ]
+        },
+        {
+          "title": "Dairy, egg whites and plant-based foams",
+          "text": "Cream adds body. Large molecules in egg whites and aquafaba help stabilize foam. Products vary in sugar, fat and how well they emulsify. Ask about allergies in advance. For recipes that use uncooked egg, choose pasteurized egg products suitable for that use.",
+          "practice": "Open the Ramos Fizz. Identify what cream, egg white and soda water each contribute to the texture. Compare the foam before and after dry shaking.",
+          "question": "Can the height of simulated foam tell you whether a real drink is safe?",
+          "options": [
+            "No, you still need to check ingredients and hygiene",
+            "Yes, more foam means a safer drink",
+            "Adding alcohol is enough"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Glassware and tools",
+      "intro": "Choose a glass for the way you plan to serve the drink and tools for the textures of the ingredients. Rotate the models in the guide to inspect the inside walls, rims, strainer holes and grips.",
+      "goal": "Work out the containers, strainers and cleanup steps a recipe requires.",
+      "lessons": [
+        {
+          "title": "Choosing the right serving glass",
+          "text": "A stem lets you hold the glass away from the bowl. Stemmed glasses often hold short drinks strained off the ice and served immediately. A low, wide rocks glass takes a large cube. Highball and Collins glasses leave room for ice and longer pours. Glasses with the same name can have different capacities.",
+          "practice": "Compare the Martini and Old Fashioned glasses. Estimate how much room the liquid and ice need before checking the glassware guide.",
+          "question": "What should you check first for a short drink served over a large ice sphere?",
+          "options": [
+            "The stem length",
+            "The inside diameter of the rim and the space left for liquid",
+            "Whether you have a cocktail pick"
+          ]
+        },
+        {
+          "title": "Room for ice, bubbles and garnish",
+          "text": "Liquid, ice, pulp and foam all take up space. Leave room below the rim so the drink is easy to carry and sip. For acidic drinks, check that the inside of a copper mug has a suitable food-safe lining. Stop using any glass with a crack or chip.",
+          "practice": "Select a copper mug at the workbench. Add ice before measuring in the liquid. Compare the remaining space before switching to a smaller glass, and watch for the capacity warning.",
+          "question": "What should you check before serving lime juice in a copper mug?",
+          "options": [
+            "A suitable lining wherever the drink touches the mug",
+            "How shiny the outside is",
+            "The length of the handle"
+          ]
+        },
+        {
+          "title": "Shakers and mixing glasses",
+          "text": "The two halves of a Boston shaker seal at a slight angle and require a separate strainer. A three-piece cobbler shaker has a built-in strainer and a small cap. A French shaker has a tin and a domed lid. A mixing glass stays open. Its wide mouth gives the spoon room to turn, and its spout guides the pour.",
+          "practice": "Rotate all three shakers in the guide. Find the one with a built-in strainer, then choose a set of tools for stirring clear ingredients.",
+          "question": "What do you usually need to hold back ice when pouring from a Boston shaker?",
+          "options": [
+            "A citrus press",
+            "An ice scoop",
+            "A strainer"
+          ]
+        },
+        {
+          "title": "Strainers and hand tools",
+          "text": "The spring on a Hawthorne strainer fits against the mouth of a shaker and holds back large pieces of ice. A spoon-shaped julep strainer often pairs with a mixing glass. A fine mesh strainer catches smaller ice chips and pulp. Use a muddler to press, a bar spoon to stir and a jigger to measure.",
+          "practice": "Open the double-straining demonstration for the Blackberry Whiskey Smash. Pick the main strainer first, then check where the fine mesh strainer goes.",
+          "question": "How can you catch fine pulp that gets through the first strainer?",
+          "options": [
+            "Hold a fine mesh strainer in the path of the pour",
+            "Shake faster and pour directly",
+            "Add another ice cube"
+          ]
+        },
+        {
+          "title": "Cleaning and storing tools",
+          "text": "Clean your hands and the work surface before starting. Use a dedicated scoop for ice that will go into drinks. Remove all traces of egg, milk and nuts from tools before making another drink. Follow the manufacturer’s instructions to take apart and wash strainers, seals and joints. Rinse well and air-dry before storing. Unplug the blender before cleaning it.",
+          "practice": "Choose a recipe with egg white. List every tool that touches the egg, then put them in cleaning order. Include the strainer spring.",
+          "question": "Where is residue most likely to hide between drinks?",
+          "options": [
+            "The pattern on a coaster",
+            "Strainer seams and spring coils",
+            "The bar light switch"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Measuring and scaling",
+      "intro": "Separate the quantities, units, optional ingredients and method. Read the original units first and check the conversion convention before changing them.",
+      "goal": "Measure accurately, compare two ratios and explain how volume affects alcohol concentration.",
+      "lessons": [
+        {
+          "title": "Milliliters, centiliters and fluid ounces",
+          "text": "One centiliter (1 cl) equals 10 ml. Bar Assistant uses a common bartending convention that treats 1 oz as 30 ml, so 1½ oz counts as 45 ml here. If your jigger is marked with its exact capacity, use those markings for a real pour. A fluid ounce measures volume, while an ounce by weight measures mass.",
+          "practice": "On a recipe page, switch between ml, cl and oz. Follow one ingredient, then return to the original unit and verify that its saved amount is unchanged.",
+          "question": "Using this convention, how much is 1.5 oz?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Parts and small measures",
+          "text": "A part expresses a ratio. Decide how large one part is before pouring. A 2:1:1 recipe has four parts, so a 100 ml drink takes 50 ml, 25 ml and 25 ml. Dashes, drops and barspoons depend on the tool. Leaves, slices and whole items have no universal conversion to ml.",
+          "practice": "Keep a recipe for comparison and change its serving size. Check the proportions in the lab. Select the pencil beside a nonstandard unit to enter the volume you measured for this trial.",
+          "question": "For an 80 ml drink in a 2:1:1 ratio, how much of the first ingredient do you need?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Both ends of a jigger",
+          "text": "A double jigger has two different capacities and may have smaller measures marked inside. Hold it level and add a little at a time as you approach the mark. Empty it completely before measuring the next ingredient. Split larger quantities into several pours or use a larger measure.",
+          "practice": "Start the Margarita exercise. Drag the bottle over the jigger. Release it at about half the target amount, then use short presses to reach the mark.",
+          "question": "Which action gives you more control near the target?",
+          "options": [
+            "Release, then add a little at a time",
+            "Raise the neck of the bottle higher",
+            "Tilt the jigger"
+          ]
+        },
+        {
+          "title": "Scaling and batching",
+          "text": "Divide the desired servings by the original servings to find the scale factor. Scale the liquids together and check that the batch fits. Plan ice, garnishes and carbonated ingredients for service. If the batch already contains water, shaking or stirring with ice will add more.",
+          "practice": "Scale the Negroni to three servings. Check the space available in the original glass and in a punch bowl. Return to one serving and verify that the three main ingredients keep the same proportions.",
+          "question": "If all liquids scale together and the dilution rate stays the same, what stays constant?",
+          "options": [
+            "Total volume",
+            "Estimated ABV",
+            "Total amount of pure alcohol"
+          ]
+        },
+        {
+          "title": "Alcohol by volume and dilution",
+          "text": "Multiply each liquid volume by its alcohol fraction, then add the results to estimate the volume of pure alcohol. Divide that sum by the total liquid volume, including meltwater, and express the result as a percentage to get the finished ABV. For example, 30 ml of a 40% ABV spirit contains about 12 ml of pure alcohol. Add 70 ml of alcohol-free mixer and the drink is about 12% ABV.",
+          "practice": "Try the dilution calculator in this chapter. Keep the spirit unchanged and increase the meltwater. Track the amount of pure alcohol and ABV separately.",
+          "question": "What stays the same when you add only water?",
+          "options": [
+            "The volume of pure alcohol already in the drink",
+            "The finished ABV",
+            "The total liquid volume"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Ice, temperature and dilution",
+      "intro": "Think of ice as an ingredient that melts. Track how the drink cools, how much water and air it picks up, and what changes after serving.",
+      "goal": "Choose ice for the way a drink is served and identify where the water in the drink comes from.",
+      "lessons": [
+        {
+          "title": "Cubes, crushed ice and spheres",
+          "text": "Breaking a given mass of ice into smaller pieces usually exposes more surface to the liquid. Crushed ice fills small gaps and packs well into tall drinks. A large cube or sphere gives the drink a clear focal point. The starting temperature of the ice, surface moisture and speed of mixing also affect the result.",
+          "practice": "Try cubes, crushed ice and a sphere in a rocks glass at the workbench. Compare the liquid level and the space left. Undo each trial before switching so the liquid volume stays the same.",
+          "question": "For equal masses of ice, which usually exposes more surface to the liquid?",
+          "options": [
+            "A large sphere",
+            "Finely crushed ice",
+            "Both always expose the same area"
+          ]
+        },
+        {
+          "title": "How ice dilutes a drink",
+          "text": "A warmer liquid transfers heat to the ice. The ice absorbs that heat as it warms or melts. Meltwater stays in the drink, so cooling can also increase the liquid volume. The glass, room temperature, ice temperature and mixing technique all matter. A timer alone cannot tell you how much ice melted.",
+          "practice": "Measure an alcoholic ingredient into the mixing glass. Add ice and stir. Record the liquid volume, dilution and ABV before and after stirring. Temperature and meltwater at the workbench are estimates for practice.",
+          "question": "If nothing spills, what increases as the ice melts?",
+          "options": [
+            "The volume of pure alcohol",
+            "The mass of sugar",
+            "The amount of water in the drink"
+          ]
+        },
+        {
+          "title": "Chilling a glass for a drink served up",
+          "text": "A chilled short drink absorbs heat from a warm glass. Pre-chill suitable glassware or fill the serving glass with ice water while you make the drink. Empty it completely before straining so the chilling water stays out of the recipe.",
+          "practice": "Open the Martini tutorial and check the glass before and after chilling. For a real comparison with plain water, chill one of two identical glasses and leave the other at room temperature.",
+          "question": "After chilling with ice water, what should you do before straining the drink?",
+          "options": [
+            "Empty all the ice and water",
+            "Add soda water first",
+            "Pour the ice water into the shaker"
+          ]
+        },
+        {
+          "title": "Clarity and aeration",
+          "text": "Stirring circulates ice and liquid with little aeration. Shaking tumbles the liquid, dispersing juice and syrup and mixing in air. Either method can introduce more meltwater than the other, depending on the amount of ice and the mixing time.",
+          "practice": "Compare the Manhattan and Daiquiri lessons. When does the ice go in? Which strainer is used? Does the finished drink need fine bubbles?",
+          "question": "Which method would you usually try first for a clear drink with very few bubbles?",
+          "options": [
+            "Blending",
+            "Stirring",
+            "Dry shaking"
+          ]
+        },
+        {
+          "title": "Fresh ice or mixing ice?",
+          "text": "A strainer lets liquid through and holds back large pieces of ice. A recipe may call for fresh ice in the serving glass or for pouring the drink with its crushed mixing ice. The choice affects the fill level, texture and further dilution. Use a fine mesh strainer when you want a surface free of ice chips.",
+          "practice": "Compare how a Gin & Tonic and a Cosmopolitan are served. Allow room in an empty glass for a large ice sphere, then decide whether to carry the mixing ice into the glass.",
+          "question": "How can you catch ice chips that pass through the main strainer?",
+          "options": [
+            "Use a larger glass",
+            "Keep shaking",
+            "Hold a fine mesh strainer above the serving glass"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Flavor and recipe design",
+      "intro": "Start with the balance of sweet and sour. Explore bitterness, aroma, body and texture separately, then record what you learn from a controlled comparison.",
+      "goal": "Write a variation that someone else can reproduce, with model estimates and actual tasting notes kept separate.",
+      "lessons": [
+        {
+          "title": "Tracking sweet and sour together",
+          "text": "Equal volumes of two juices may contain different amounts of acid and sugar. Liqueurs add sugar, aroma and alcohol together. List the sources of sweetness and acidity in the recipe. To understand each change, adjust just one thing at a time, keeping the other ingredients and the ice constant.",
+          "practice": "Open the Daiquiri in the lab. Keep the original as a reference and change the syrup volume. Record the change in total volume and check whether the proportion of lime juice changes too.",
+          "question": "What should stay constant when you test the effect of adding more syrup?",
+          "options": [
+            "The base spirit, juice and mixing conditions",
+            "Only the recipe name",
+            "Increase every ingredient together"
+          ]
+        },
+        {
+          "title": "Bitterness, sweetness and the finish",
+          "text": "A dash of bitters, a pour of bitter aperitif and a serving of tonic are very different doses. An aperitif may also add considerable sweetness. Tonic adds volume and carbonation. Adding up these volumes cannot tell you how bitter the drink will taste. Citrus aroma is also a poor guide to acidity.",
+          "practice": "Set an Americano beside a Negroni. Find their shared source of bitterness and trace how each drink is diluted. Write a separate prediction for the finish.",
+          "question": "What usually adds both bitterness and bubbles to a Gin & Tonic?",
+          "options": [
+            "Citrus peel",
+            "Gin",
+            "Tonic water"
+          ]
+        },
+        {
+          "title": "Where aroma comes from",
+          "text": "Mint at the rim, oil glands in citrus zest and volatile compounds in the liquid all shape your first impression. Squeeze the colored side of the peel toward the drink to leave fragrant oil on the surface. A thick layer of white pith can contribute bitterness if left to steep.",
+          "practice": "Express a citrus peel over a rocks glass, then add a garnish. Compare how each action affects volume with what happens when you measure in orange juice.",
+          "question": "Which action mainly adds aroma at the rim?",
+          "options": [
+            "Adding much more meltwater",
+            "Squeezing the outer citrus peel over the drink",
+            "Adding a spoonful of salt"
+          ]
+        },
+        {
+          "title": "Body and texture",
+          "text": "Syrup, cream of coconut, thick fruit purée and egg white change how full a drink feels in the mouth. Carbonation and fine foam create different sensations. A cloudy drink may contain pulp, tiny ice chips, emulsified oil droplets or bubbles. Identify the ingredients and steps behind that texture before deciding whether to fine-strain.",
+          "practice": "Compare the Espresso Martini and Piña Colada. Find the sources of foam, thickness and cooling in each drink. Compare the tools and actions involved.",
+          "question": "Which change will often make a drink feel fuller?",
+          "options": [
+            "Adding cream of coconut",
+            "Changing only the cocktail pick",
+            "Switching the coaster"
+          ]
+        },
+        {
+          "title": "Building a variation on a classic",
+          "text": "Start with the structure of a sour, which combines a base, a source of acid and a sweetener. Try a different style of base while keeping the other quantities fixed. Check what sugar, aromas and alcohol the replacement adds. Record brands, batches and ice conditions, even if the quantities stay the same.",
+          "practice": "Create a Sidecar variation. Try each orange liqueur on the right side of the comparison. Note what you changed before saving, then check that you can find the original from the variation and vice versa.",
+          "question": "What else changes when you replace a liqueur with syrup?",
+          "options": [
+            "The two are always equivalent",
+            "Only color matters",
+            "Alcohol content and aroma both change"
+          ]
+        },
+        {
+          "title": "Predictions and tasting notes",
+          "text": "The lab estimates flavor from the ingredient tags it has. Missing tags, brand differences or small doses of concentrated ingredients can make it underestimate a flavor. When tasting, record aroma, first sip, texture and finish. Add the temperature and how long the drink stood.",
+          "practice": "Compare the bar charts and data coverage for two versions. Label your prediction first and record observations separately after tasting. You can also compare two alcohol-free drinks made with soda water and citrus.",
+          "question": "If the model shows no bitterness, what can you conclude?",
+          "options": [
+            "The real drink cannot taste bitter",
+            "You need to check the ingredient tags and records",
+            "The recipe definitely needs more syrup"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Storage and safety",
+      "intro": "Read labels and check allergens before starting. When you finish, record when products were opened, clean the tools and check storage conditions.",
+      "goal": "Recognize when to refrigerate ingredients, prevent allergen cross-contact or replace a product.",
+      "lessons": [
+        {
+          "title": "After opening a bottle",
+          "text": "Opening a product can change how it needs to be stored. Oxidation can alter the flavor of wine-based ingredients such as vermouth. Follow the producer’s storage directions after opening and refrigerate perishables promptly. Label each container with its contents, opening or preparation time, ingredients and processing method. Appearance alone cannot establish safety.",
+          "practice": "Write storage labels for an opened bottle of vermouth and a batch of fresh juice. What do you still need to confirm with the producer or supplier?",
+          "question": "What should guide storage after opening?",
+          "options": [
+            "The color of the bottle",
+            "Product instructions and food safety requirements",
+            "How much liquid remains"
+          ]
+        },
+        {
+          "title": "Juice and homemade syrups",
+          "text": "Rinse whole produce under running water before cutting. Remove damaged portions and use clean tools. Untreated juice can carry pathogens. Sugar concentration, acidity and preparation hygiene affect how long syrup keeps. No single room-temperature shelf life applies to every homemade syrup. Make small batches and refrigerate them promptly.",
+          "practice": "Find a locally available pasteurized juice or one with an equivalent treatment. Check the storage directions after opening. Plan a batch of simple syrup sized for this session.",
+          "question": "Can clarity alone establish that untreated fresh juice is safe?",
+          "options": [
+            "Yes, if it is completely clear",
+            "Yes, if you add lemon",
+            "No, check the treatment and storage conditions"
+          ]
+        },
+        {
+          "title": "Eggs, dairy and allergens",
+          "text": "For drinks with uncooked egg, choose pasteurized egg products suitable for that use. Check dairy, egg, nut and other ingredients in advance. Read the labels of plant-based alternatives too. Shakers, strainers and jiggers can carry allergens into the next drink. Removing a garnish cannot undo that contact.",
+          "practice": "Open Reading Nook and Pinch Hitter. Find the egg white, orgeat and aquafaba across the two recipes. If you cannot verify that ingredients and tools meet the guest’s needs, stop service.",
+          "question": "What should you do when someone tells you about an allergy?",
+          "options": [
+            "Verify every ingredient and prevent cross-contact",
+            "Just remove the garnish",
+            "Dilute the drink further"
+          ]
+        },
+        {
+          "title": "Tools and the ice bin",
+          "text": "Wash your hands with soap and running water before and after handling food. Scrub for at least 20 seconds. Clean work surfaces, knives, jiggers and removable strainer parts. Follow product instructions for cleaning and sanitizing. Use a clean scoop for serving ice. Never scoop ice with a glass. If glass breaks into the bin, stop using it, discard all affected ice and thoroughly clean the bin before refilling it.",
+          "practice": "Arrange the station in serving order. Keep clean tools, used tools and serving ice separate. Check where the ice scoop rests.",
+          "question": "What should you use to take ice from the bin?",
+          "options": [
+            "A thin serving glass",
+            "A clean ice scoop",
+            "A used drinking glass"
+          ]
+        },
+        {
+          "title": "Alcohol risks and alcohol-free choices",
+          "text": "Alcohol carries health risks even at a low ABV. People who are underage, pregnant or planning to drive should avoid drinking alcohol. Never use simulator estimates to decide whether you can drive. If a guest needs to avoid alcohol completely, verify every product label and use clean, separate tools.",
+          "practice": "Practice balancing lime juice, syrup and soda water confirmed to be alcohol-free. Look through a recipe with liqueur for sources of alcohol that are easy to miss.",
+          "question": "Can a low ABV tell you that it is safe to drive after drinking?",
+          "options": [
+            "Yes, for a small serving",
+            "Yes, if you add extra ice",
+            "No. Avoid alcohol before driving"
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Alcohol-free cocktails",
+      "intro": "Design for balance, freshness, aroma and texture separately. The examples use catalog data. Check actual product labels and possible cross-contact before serving.",
+      "goal": "Build a layered flavor profile with juice, herbs, tea or carbonated mixers.",
+      "lessons": [
+        {
+          "title": "Check every bottle",
+          "text": "Some recipes called alcohol-free simply omit spirits. Other drinks need to contain no alcohol at all. Ginger beer varies by product, and bitters, fermented drinks and extracts may contain alcohol. A zero in the catalog depends on the data entered and the precision displayed. For strict requirements, use products with verifiable labels and ingredients.",
+          "practice": "Read the Shirley Temple recipe card. Find an ingredient whose actual label you need to check, then practice building the drink in free mode.",
+          "question": "Does the name “ginger beer” alone tell you that the product contains no alcohol?",
+          "options": [
+            "No, check the specific product label",
+            "Yes",
+            "Its color is enough"
+          ]
+        },
+        {
+          "title": "Replacing the structure a spirit adds",
+          "text": "Leaving out a spirit removes volume and flavor. Try the astringency of tea, the slight bitterness of grapefruit or the spice of ginger to support the balance of sweet and sour. Combine the still ingredients first, add sparkling water and check the ratios. Sweetened soda will also change where the sugar comes from.",
+          "practice": "Compare the two juices in the Temperance Grapefruit Collins. Change only the syrup, check the proportion of juice and write a prediction about the result.",
+          "question": "What needs another look if you replace soda water with sweetened soda?",
+          "options": [
+            "The stem length",
+            "The sources of sweetness and the total amount of sweetener",
+            "The length of the cocktail pick"
+          ]
+        },
+        {
+          "title": "Fresh aromas before the first sip",
+          "text": "Cucumber, mint and rosemary contribute aromas you can smell before drinking. Press cucumber gently to release its juice. Lightly slap herb leaves and set them near the rim to avoid fragments in the liquid. Spiced syrup adds sugar along with aroma, so check the sweetness as you go.",
+          "practice": "Practice pressing cucumber gently in the Mango Mule and inspect the strained drink. For a combination of ginger, rosemary and cranberry, identify the spicy, herbal and fruity notes.",
+          "question": "How can you add fresh herb aroma with very few leaf fragments?",
+          "options": [
+            "Purée the leaves",
+            "Pound the leaves repeatedly",
+            "Slap the leaves lightly and place them near the rim"
+          ]
+        },
+        {
+          "title": "Keeping bubbles and texture",
+          "text": "Mix thick purées and syrups first. Chill sparkling ingredients and add them last to an open glass. For a thick drink, gently lift the mixture with a bar spoon to distribute it from bottom to top. Keep carbonated liquids out of a sealed shaker to avoid pressure buildup and overflow.",
+          "practice": "Identify the still ingredients in the Mango Mule exercise. Which vessel should receive the ginger beer? Compare the space left in the glass with the planned pour.",
+          "question": "At what stage should you add a sparkling drink?",
+          "options": [
+            "Before sealing and shaking",
+            "When serving in an open glass",
+            "While the blender is running at high speed"
+          ]
+        },
+        {
+          "title": "Adapting a classic",
+          "text": "Use a Collins or Mule as a starting point for a long drink. Keep the balance of acid, sweetness and carbonation while choosing a new lead aroma. For a richer drink, try pineapple juice and cream of coconut with a slightly bitter tonic finish. Recalculate the acid, sugar and volume that each replacement contributes.",
+          "practice": "Use Painkiller (NA) as your reference in the lab. Choose ingredients clearly labeled alcohol-free. Record the reason for each substitution, actual ratios, expected texture and glassware, then save a variation.",
+          "question": "What is most useful to record in your first comparison with an alcoholic original?",
+          "options": [
+            "Substitutions, ratios, method and expected differences",
+            "Only the new name",
+            "Only the color of the glass"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Keeping the fizz",
+      "why": "A wine glass holds the ice, gin and tonic with room in the bowl for a garnish. Chill the glass, drain the meltwater, then add the gin and garnish. Guide the tonic down a bar spoon and finish with one gentle stir.",
+      "experiment": "Keep the gin constant and change the tonic. Compare the total volume and ABV."
+    },
+    "screwdriver": {
+      "title": "Balancing a two-ingredient drink",
+      "why": "Vodka supplies the alcohol. Orange juice adds sweetness, acidity and pulp. The recipe starts with ice. Measure with a jigger to keep the ratio consistent across batches, and note any differences in the juice separately.",
+      "experiment": "Change only the amount of orange juice. Compare the color with the proportion of juice in the drink."
+    },
+    "cuba-libre": {
+      "title": "Separating acidity from aroma",
+      "why": "Light rum and cola make a long drink. Lime juice adds tartness to balance the sweetness. A highball glass leaves room for ice and the sparkling mixer. Stir gently when the cola goes in.",
+      "experiment": "Keep the cola constant and make a variation with a little more lime juice. Compare the sweet-tart balance."
+    },
+    "moscow-mule": {
+      "title": "When to add the lime",
+      "why": "Vodka, ginger beer and lime juice each play a different role. This recipe combines vodka and ginger beer first, then adds lime juice and calls for a gentle stir. Use a mug with an intact lining suitable for acidic drinks, or serve in glass.",
+      "experiment": "Try the same volume of a different ginger beer with more or less ginger heat. Record what you notice."
+    },
+    "old-fashioned": {
+      "title": "Distributing small doses",
+      "why": "The syrup, aromatic bitters and optional orange bitters can collect at the bottom of the glass. Swirl gently to mix them before adding the ice and bourbon. Pay close attention to the dashes of bitters and the water from the ice.",
+      "experiment": "Keep the whiskey pour fixed. Add ice and compare the state of the drink after two different stirring times."
+    },
+    "negroni": {
+      "title": "Building in the serving glass",
+      "why": "Gin, Campari and sweet vermouth shape the aroma and finish together. This recipe calls for building in the glass. Chill it first, add ice and stir the ingredients gently until evenly mixed.",
+      "experiment": "Replace the gin with bourbon. Compare the ratios and method with the Boulevardier."
+    },
+    "manhattan": {
+      "title": "Stirring in a mixing glass",
+      "why": "Rye whiskey, sweet vermouth and bitters can stay clear as they mix. Guide the bar spoon smoothly around the inside wall. Strain into a chilled glass, leaving the mixing ice behind.",
+      "experiment": "Change the proportion of sweet vermouth and compare color, ABV and expected body."
+    },
+    "martini": {
+      "title": "How a small pour changes aroma",
+      "why": "The balance of gin and dry vermouth defines this version. Orange bitters and citrus peel add subtle aromas. Chill the serving glass, stir the drink, strain off the ice, then prepare the peel.",
+      "experiment": "Change only the amount of dry vermouth. Compare the proportion of gin and the estimated ABV."
+    },
+    "daiquiri": {
+      "title": "Shaking a three-part sour",
+      "why": "Light rum, lime juice and syrup give you three distinct roles to compare. Mix in the sweetener first. Shake with ice and strain into a chilled coupe, leaving the mixing ice behind.",
+      "experiment": "Hold the rum and juice constant. Change the syrup in small increments and record each change in your notes."
+    },
+    "margarita": {
+      "title": "A half rim of salt",
+      "why": "Orange liqueur contributes both sweetness and alcohol. Salt only half the outside of the rim to keep salt out of the drink and let you compare both sides. Measure each ingredient separately, shake with ice and strain.",
+      "experiment": "Omit the optional agave syrup. Compare the volume and sources of sweetness with the original version."
+    },
+    "mojito": {
+      "title": "Protecting mint and bubbles",
+      "why": "Gently combine the lime juice, sugar and mint first. Notice where the recipe adds soda water in stages. Ice and mint take up room in the glass. After topping up, use a gentle lifting motion with the bar spoon.",
+      "experiment": "The original adds soda water twice. The exercise combines the single listed quantity into one final pour. Check the space left before and after adding ice and find where the first pour belongs."
+    },
+    "whiskey-sour": {
+      "title": "What makes the foam?",
+      "why": "Bourbon, lemon juice and syrup form the sour. Egg white changes the texture. Follow the current recipe for its amount and whether to include it. For a real drink, choose a pasteurized egg product suitable for uncooked use.",
+      "experiment": "Compare versions with and without egg white. Record the differences in texture separately from any changes in ABV."
+    },
+    "cosmopolitan": {
+      "title": "Two juices in one drink",
+      "why": "Cointreau and lime juice bring citrus aroma and acidity. Cranberry juice also changes the color. Shake the juice and spirits together and strain into a cocktail glass.",
+      "experiment": "Keep the base spirit and liqueur constant. Compare different pours of cranberry juice."
+    },
+    "sidecar": {
+      "title": "The roles of orange liqueur",
+      "why": "Cognac forms the base, lemon juice adds acidity, and orange liqueur contributes alcohol, sweetness and aroma. Chill the glass, shake with ice and strain.",
+      "experiment": "Compare the Sidecar and Margarita. Identify their shared structure, then mark the different base spirits and sources of acid."
+    },
+    "espresso-martini": {
+      "title": "An even layer of fine foam",
+      "why": "This version uses vodka, coffee liqueur, syrup and espresso. The condition of the coffee and the way you shake affect the foam. Have a chilled glass ready. Never shake hot liquid in a sealed shaker.",
+      "experiment": "Adjust the coffee liqueur. Track how sweetness, coffee flavor and ABV change together."
+    },
+    "mai-tai": {
+      "title": "Two rums and two syrups",
+      "why": "Equal pours of dark rum and rhum agricole pair with orange curaçao and lime juice. Orgeat adds almond aroma at 15 ml, while 7.5 ml of simple syrup adds sweetness. Pour the drink straight from the shaker with its ice, leaving enough space in the glass. Check for almond and other allergies in advance.",
+      "experiment": "Add up the two rum pours. Keep that total fixed while adjusting the ratio between them."
+    },
+    "pina-colada": {
+      "title": "Blending thick ingredients with ice",
+      "why": "Pineapple juice and sweetened cream of coconut give this drink body. Stay below the blender jar’s maximum fill level and fit the lid as directed before blending. Use a large glass for the airy result.",
+      "experiment": "Change only the amount of cream of coconut. Compare how thick the drink looks with the texture you actually observe."
+    },
+    "french-75": {
+      "title": "Shaking before adding Champagne",
+      "why": "Shake the gin, lemon juice and syrup. Strain into a Champagne flute before adding the Champagne, which supplies both alcohol and bubbles. Leave space for foam and stir gently.",
+      "experiment": "Replace the Champagne with sparkling water confirmed to be alcohol-free. Compare the alcohol content. The gin still contains alcohol."
+    },
+    "singapore-sling": {
+      "title": "Checking a long ingredient list",
+      "why": "This recipe combines gin, several liqueurs, bitters, syrup and juices. Work through a checklist, measuring the small flavoring doses first. Double-check the pineapple and lime juices at the end. Shaking adds air, so leave room for foam in the hurricane glass.",
+      "experiment": "Choose one of the smallest doses. Compare its share of the total volume with its likely contribution to the aroma."
+    },
+    "ramos-fizz": {
+      "title": "Building foam in stages",
+      "why": "Shake with ice first. Double strain to remove ice chips, then shake without ice to refine the foam. Measure the cream, egg white and orange flower water carefully. Keep soda water out of the sealed shaker and pour it in slowly at the end.",
+      "experiment": "Watch the ice and foam during the reverse dry shake demonstration. Check the timing of each stage against the original instructions."
+    },
+    "b-52": {
+      "title": "Keeping three layers distinct",
+      "why": "Chill the ingredients and shot glass. Follow the recipe order, pouring the second and third layers slowly over a bar spoon. Sugar content and ABV affect the actual density of each product. The demonstration displays layers in pouring order.",
+      "experiment": "Repeat with the same quantities, then stir at the end. Compare the layered and mixed results."
+    },
+    "caipirinha": {
+      "title": "Pressing juice from a lime",
+      "why": "Gently press the lime and sugar at the bottom of the glass to release juice and some zest oils. Grinding the white pith for too long can bring out bitterness. Add ice, pour in the cachaça and stir.",
+      "experiment": "Record how you cut the lime and how many times you pressed it. Inspect the solids in the simulation and record any bitterness separately when making a real drink."
+    },
+    "bamboo": {
+      "title": "Comparing two wine-based ingredients",
+      "why": "Fino sherry and dry vermouth form the base of this version. A small dose of bitters adds aromatic depth. Stir with ice, strain into a chilled glass and express citrus peel over the surface.",
+      "experiment": "Compare the base, ABV and aroma at the rim with a Martini. Which modifier do they share?"
+    },
+    "americano": {
+      "title": "Lengthening a bittersweet aperitif",
+      "why": "Sweet vermouth and Campari form the base. Soda water adds volume and bubbles. The written instructions and the glassware field may differ. Choose a glass with room for all the liquid and ice.",
+      "experiment": "Put it beside a Negroni. Which ingredients stay the same, and which ones change?"
+    },
+    "bloody-mary": {
+      "title": "Adding savory seasonings in stages",
+      "why": "Tomato juice adds body. Lemon, hot sauce and Worcestershire sauce adjust acidity, heat and savoriness. The original calls for a gentle stir in a mixing glass, then a pour into a rocks glass. Check each small unit of measure.",
+      "experiment": "Replace only the tomato juice. Read the new product’s salt content before deciding whether to keep the original salt dose."
+    },
+    "paloma": {
+      "title": "Making room for grapefruit soda",
+      "why": "Blanco tequila and lime juice form the base. The original splits the soda between the beginning and end of the build. Mix gently. Check how the recipe uses its small amount of salt.",
+      "experiment": "Compare the two pours in the instructions with the single 120 ml pour of grapefruit soda in the exercise. The instructions also mention ¼ fl oz of grapefruit juice. The exercise follows the ingredient list, which omits it."
+    },
+    "aviation": {
+      "title": "Measuring violet liqueur",
+      "why": "Alongside gin and lemon juice, maraschino and crème de violette each add sweetness and aroma. Use a clearly marked jigger for small liqueur pours. Shake and strain into a chilled glass.",
+      "experiment": "Reduce the crème de violette. Record whether the color and the estimated floral aroma change together."
+    },
+    "paper-plane": {
+      "title": "Balancing several flavors",
+      "why": "Bourbon, Amaro Nonino, Aperol and lemon juice bring together grain aromas, bittersweet flavors and acidity. Measure each ingredient, shake with ice and strain.",
+      "experiment": "Change only the lemon juice. Can you explain the change in ABV using the amount of pure alcohol and the total liquid volume?"
+    },
+    "boulevardier": {
+      "title": "A different base and method",
+      "why": "Bourbon pairs with sweet vermouth and Campari. Stir this version in a mixing glass and strain to serve. When comparing it with a Negroni, look at the ratios as well as the method.",
+      "experiment": "Hold the amounts of both modifiers constant, change the base spirit, then compare the result with the Negroni saved in your bar."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Measure",
+      "definition": "Use a jigger to pour the same amount every time.",
+      "principle": "A few extra milliliters of syrup can change the balance of a sour. Get your pours consistent before adjusting the recipe.",
+      "scope": "Every time you make a recipe or compare variations.",
+      "steps": [
+        "Hold the jigger by the waist and check the units and fill line.",
+        "Pour quickly at first, then slow down. Read the level at eye height.",
+        "Empty the jigger into the intended vessel before measuring the next ingredient."
+      ],
+      "error": "Reading a tilted jigger or confusing the capacities of the two ends.",
+      "caution": "Practice with water. Measure 15 ml three times into the same glass and check how close you are to 45 ml."
+    },
+    "build": {
+      "name": "Build",
+      "definition": "Add the ingredients in order directly to the serving glass.",
+      "principle": "With no transfer between vessels, the order of the pour directly affects dilution and carbonation.",
+      "scope": "Sparkling long drinks such as the Gin & Tonic and Cuba Libre, and some short drinks served in rocks glasses.",
+      "steps": [
+        "Prepare the glass and ice as directed.",
+        "Measure the base spirit and still mixers.",
+        "Top up with the carbonated mixer. If needed, lift gently from the bottom once with a bar spoon."
+      ],
+      "error": "Pouring soda from too high or leaving dense syrup at the bottom.",
+      "caution": "Check that the glass holds all the ingredients and ice with a little room to spare."
+    },
+    "stir": {
+      "name": "Stir",
+      "definition": "Use a bar spoon to turn the ice and liquid together in one direction.",
+      "principle": "As the drink moves against the ice, it chills and dilutes gradually with very little aeration.",
+      "scope": "Clear drinks built around spirits, fortified wines and bitters.",
+      "steps": [
+        "Measure the ingredients and add plenty of fresh ice.",
+        "Keep the back of the spoon against the glass. Roll the handle between your fingers so the ice turns as one.",
+        "Check the temperature and dilution, then strain into the serving glass."
+      ],
+      "error": "Knocking the spoon against the ice or stirring up a vortex that draws in tiny bubbles.",
+      "caution": "For a fair comparison, keep the ice and starting temperature the same and vary only the number of turns."
+    },
+    "shake": {
+      "name": "Shake",
+      "definition": "Move ice, liquid and air rapidly back and forth inside a sealed shaker.",
+      "principle": "The tumbling ice and shearing motion of the liquid disperse juice and syrup quickly while incorporating fine bubbles.",
+      "scope": "Short drinks with juice, syrup or thicker ingredients.",
+      "steps": [
+        "Add the still ingredients first and the ice last.",
+        "Check the seal. Grip both ends, point the shaker away from others and shake back and forth in a steady rhythm.",
+        "Open the shaker and either strain or pour with the ice, as directed."
+      ],
+      "error": "Overfilling the shaker so the ice has too little room to move.",
+      "caution": "Never shake hot or carbonated liquids in a sealed shaker. Pour promptly after shaking to limit further dilution."
+    },
+    "dryShake": {
+      "name": "Dry Shake",
+      "definition": "Shake the foaming ingredient with the other liquids before adding ice.",
+      "principle": "Without ice or meltwater, foaming ingredients such as egg white can mix thoroughly with air first.",
+      "scope": "Drinks with egg white or whole egg, and recipes that call for a dry shake.",
+      "steps": [
+        "Prepare the foaming ingredient as directed.",
+        "Seal the shaker without ice. Hold the joint securely with both hands and shake.",
+        "Open the shaker, add ice, shake again and strain as directed."
+      ],
+      "error": "Forgetting to chill the drink after the dry shake or overlooking ice left in the shaker.",
+      "caution": "Use pasteurized egg products in uncooked drinks. Neither dry shaking nor alcohol makes raw eggs safe."
+    },
+    "reverseDryShake": {
+      "name": "Reverse Dry Shake",
+      "definition": "Shake with ice, strain out the ice, then return the drink to the empty shaker and shake again without ice.",
+      "principle": "The first shake chills and dilutes the drink. The last shake builds foam.",
+      "scope": "Foamy drinks whose recipe specifies shaking with ice before the dry shake.",
+      "steps": [
+        "Shake the still base with ice.",
+        "Double strain into a second vessel and discard any ice left in the shaker.",
+        "Return the drink to the shaker, dry shake and pour into the glass. Add soda at the end if called for."
+      ],
+      "error": "Leaving ice chips in the shaker or sealing the soda inside it.",
+      "caution": "Recipes for the same drink can differ. Follow the sequence in the version you chose."
+    },
+    "muddle": {
+      "name": "Muddle",
+      "definition": "Press fruit or herbs against the bottom of a vessel with a muddler to release juice or aroma.",
+      "principle": "Fruit needs enough pressure to break open the flesh and release juice. Leaves release their aroma with a light touch.",
+      "scope": "Fresh ingredients such as lime wedges, berries and mint.",
+      "steps": [
+        "Choose a sturdy, flat-bottomed vessel.",
+        "Press down and twist slightly for fruit. Press leaves gently.",
+        "Stop once you can smell the herbs or have enough juice, then add the remaining liquids."
+      ],
+      "error": "Grinding herbs to a pulp or pressing bitter flavors from citrus pith.",
+      "caution": "Steady the lower part of the vessel with your palm. Never muddle in thin stemware."
+    },
+    "blend": {
+      "name": "Blend",
+      "definition": "Use a blender to combine liquids, fruit and ice into an even texture.",
+      "principle": "Smaller ice crystals expose more surface area to the liquid. Adding ice in stages lets you check thickness and dilution as you go.",
+      "scope": "Frozen drinks and thicker recipes with coconut milk or fruit.",
+      "steps": [
+        "Check that the blender can crush ice. Load the liquids and soft ingredients as the manufacturer directs.",
+        "Add some ice, secure the lid and blend briefly.",
+        "Stop the blender and check how easily the mixture flows before adding more ice or blending further."
+      ],
+      "error": "Adding enough ice to leave the blades spinning freely, or blending so long that the drink turns watery.",
+      "caution": "Wait for the blades to stop completely before opening the lid. Keep hands and utensils out of a running blender."
+    },
+    "layer": {
+      "name": "Layer",
+      "definition": "Pour the next ingredient gently over the back of a spoon so it rests on the previous layer.",
+      "principle": "Layers depend on differences in density and minimal disturbance. Sugar, alcohol content and temperature can all affect the order.",
+      "scope": "Short drinks calling for distinct layers or a float, including a layer of cream.",
+      "steps": [
+        "Pour the bottom layer as directed. Position the back of a bar spoon close to the surface.",
+        "Let a thin stream run slowly over the back of the spoon.",
+        "Raise the spoon as the liquid rises. Let the layers settle before adding the next one."
+      ],
+      "error": "Pouring too fast or from too high and breaking through the previous layer.",
+      "caution": "Even brands of the same ingredient can differ in density. The simulator shows the order of addition. Test with small amounts in a real glass."
+    },
+    "strain": {
+      "name": "Strain",
+      "definition": "Hold back the mixing ice with a strainer as you pour into the serving glass.",
+      "principle": "Removing the ice promptly slows further dilution. The size of the openings determines which particles pass through.",
+      "scope": "Stirred or shaken drinks served without ice or over fresh ice.",
+      "steps": [
+        "Set out the serving glass and any fresh ice the recipe calls for.",
+        "Fit a strainer to the vessel and hold it firmly in place.",
+        "Tilt slowly and direct a steady stream into the glass."
+      ],
+      "error": "Tilting before securing the strainer or pouring mixing ice into a drink meant to be served without ice.",
+      "caution": "Focus on a controlled flow and keep the ice in the mixing vessel. A high pour is unnecessary."
+    },
+    "doubleStrain": {
+      "name": "Double Strain",
+      "definition": "Hold a fine mesh strainer between the main strainer and the serving glass.",
+      "principle": "The first strainer holds back ice. The second catches small bits of fruit, herbs and ice crystals.",
+      "scope": "Shaken drinks that call for a smooth texture or a clean surface.",
+      "steps": [
+        "Position the fine mesh strainer over the glass.",
+        "Secure the main strainer on the shaker and pour into the center of the mesh.",
+        "Slow the pour and let the last drops drain naturally."
+      ],
+      "error": "Forcing liquid through clogged mesh with a spoon and pushing fine particles into the glass.",
+      "caution": "If the drink should retain some pulp, use a single strainer as the recipe directs."
+    },
+    "chill": {
+      "name": "Chill",
+      "definition": "Cool the serving glass before mixing the drink.",
+      "principle": "A chilled glass transfers less heat to the drink, so a short drink served without ice stays cold longer.",
+      "scope": "Cocktails strained off the ice, such as the Martini and Manhattan.",
+      "steps": [
+        "Choose an undamaged glass suitable for chilling.",
+        "Fill it with ice water while you mix the drink.",
+        "Empty it just before pouring and check for any water left in the glass."
+      ],
+      "error": "Leaving meltwater in the glass makes the first sip watery.",
+      "caution": "Avoid sudden changes in temperature when chilling a warm glass."
+    },
+    "rim": {
+      "name": "Rim",
+      "definition": "Coat all or half of the outside edge of the glass with salt, sugar or another seasoning.",
+      "principle": "The seasoning touches your tongue at the first sip. Coating half the rim gives you the choice of sipping with or without it.",
+      "scope": "Drinks that call for a salt, sugar or spice rim.",
+      "steps": [
+        "Spread a little seasoning on a clean, shallow plate.",
+        "Rub a citrus wedge lightly around the outside of the rim.",
+        "Tilt the glass and roll half the rim through the seasoning. Tap off any loose grains."
+      ],
+      "error": "Dipping the whole rim in juice can carry salt or sugar into the drink.",
+      "caution": "Prepare the rim before pouring. Discard used seasoning instead of returning it to the jar."
+    },
+    "ice": {
+      "name": "Ice",
+      "definition": "Choose cubes, crushed ice or a sphere to suit the recipe and how the drink will be served.",
+      "principle": "For equal weights of ice, smaller pieces expose more surface area. Starting temperature, surface water and agitation also affect dilution.",
+      "scope": "Cubes for shaking or stirring, crushed ice for frozen drinks and tropical long drinks, and large pieces for short drinks meant to be sipped slowly.",
+      "steps": [
+        "Check that the ice is clean and odorless.",
+        "Make sure the ice fits through the rim and leaves room for the drink.",
+        "Use tongs or a scoop to add ice. Check whether the recipe calls for fresh ice at serving time."
+      ],
+      "error": "Using so little ice that it melts away quickly.",
+      "caution": "Keep drinking ice separate from ice used to chill bottles. Never use a glass to scoop ice."
+    },
+    "top": {
+      "name": "Top up",
+      "definition": "Add soda water, tonic water or sparkling wine as the last liquid ingredient.",
+      "principle": "Cold temperatures and gentle handling help keep carbon dioxide dissolved.",
+      "scope": "Highballs, Collins drinks and sparkling wine cocktails.",
+      "steps": [
+        "Chill the ingredients and finish mixing the base.",
+        "Pour slowly down the inside of the glass and watch the foam rise.",
+        "If needed, lift gently from the bottom once with a bar spoon."
+      ],
+      "error": "Shaking a carbonated mixer in a sealed shaker or stirring repeatedly until the drink goes flat.",
+      "caution": "The amount needed to top up varies with the glass, the ice and the desired strength."
+    },
+    "foam": {
+      "name": "Foam",
+      "definition": "Shake to incorporate air so ingredients that stabilize bubbles can form a layer of foam.",
+      "principle": "Egg white and soluble compounds in coffee affect how bubbles form and how long they last. The ideal depth of foam varies by recipe.",
+      "scope": "Espresso Martinis, egg white sours and fizzes.",
+      "steps": [
+        "Prepare the foaming base as directed and leave enough room in the shaker.",
+        "Dry shake or shake with ice as the recipe specifies.",
+        "Strain into the glass and allow the foam to settle before garnishing."
+      ],
+      "error": "Shaking longer and longer without checking dilution or the temperature of the ingredients.",
+      "caution": "Use pasteurized egg products for drinks containing eggs. Foam height in the simulator illustrates texture only."
+    },
+    "express": {
+      "name": "Express",
+      "definition": "Squeeze a strip of citrus peel over the drink with the colored side facing the surface to release the oils.",
+      "principle": "Squeezing breaks open oil glands in the skin, releasing aromatic oils onto the surface of the drink and the rim.",
+      "scope": "Lemon peel suits refreshing short drinks. Orange peel often complements whiskey and bittersweet cocktails.",
+      "steps": [
+        "Wash and dry the fruit, then cut a wide, thin strip of peel.",
+        "Face the colored side toward the drink and bend the edges inward.",
+        "Rub the rim, add the peel or discard it as directed."
+      ],
+      "error": "Pointing the white pith toward the drink or submerging a thick piece of peel straight away.",
+      "caution": "Keep citrus oils away from your eyes. No open flame is needed."
+    },
+    "prep": {
+      "name": "Preparation",
+      "definition": "Clean, cut, juice, strain or prepare syrups before assembling the drink.",
+      "principle": "Having everything ready limits delays once ice goes in. Keep separate records for each batch of fresh juice or syrup.",
+      "scope": "Recipes with fresh citrus, flavored syrups, infusions or elaborate garnishes.",
+      "steps": [
+        "Read the full recipe and list what needs to be done ahead of time.",
+        "Use clean tools to prepare the ingredients and keep them separate.",
+        "Record the batch, units and preparation time before measuring."
+      ],
+      "error": "Swapping syrups of different concentrations in equal amounts or overlooking the time needed for prep.",
+      "caution": "For lengthy processes such as infusion or clarification, refer to the original instructions. The simulator uses prepared ingredients."
+    },
+    "garnish": {
+      "name": "Garnish",
+      "definition": "Finish the drink with a citrus peel, herbs, fruit or another garnish.",
+      "principle": "The garnish affects what you see and smell as you bring the glass to your lips.",
+      "scope": "Follow the recipe and choose a garnish that complements the ingredients.",
+      "steps": [
+        "Prepare clean, edible garnishes.",
+        "Choose a garnish the glass can support and decide how to secure it.",
+        "Position it near the nose and away from the side used for sipping."
+      ],
+      "error": "Heavy fruit can unbalance a slender stemmed glass. Too many herbs can overpower the main aroma.",
+      "caution": "Point sharp picks away from the lips and leave part of the rim clear for sipping."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Cocktail glass",
+        "description": "A slender stem supports an inverted cone. The wide rim brings aromas close to the nose, and the stem keeps warm fingers away from the bowl.",
+        "usage": "Use for short drinks chilled and strained off the ice. Chill the glass first and leave a little space below the rim.",
+        "caution": "The wide, shallow bowl spills easily. Hold the stem and avoid overfilling."
+      },
+      "Lowball": {
+        "name": "Rocks glass",
+        "description": "Short, straight sides and a heavy base give this glass a low center of gravity. The opening can accommodate a large cube.",
+        "usage": "Use for drinks built over ice and spirit-forward short drinks. A large cube helps control dilution as you sip.",
+        "caution": "Check for a sturdy, uncracked base before muddling. Use tongs to lower a large cube along the inside wall."
+      },
+      "Highball": {
+        "name": "Highball glass",
+        "description": "This tall, straight-sided glass is generally narrower than a rocks glass and has room to stack several cubes.",
+        "usage": "Use for long drinks with a spirit and soda, tonic or juice. The narrow opening limits how much liquid is exposed to air.",
+        "caution": "Leave space for the sparkling mixer and pour it slowly down the inside of the glass at the end."
+      },
+      "Shot": {
+        "name": "Shot glass",
+        "description": "A small, thick-bottomed glass with straight or slightly flared sides.",
+        "usage": "Use for small layered drinks. Check the depth of each layer against the rim and the other layers.",
+        "caution": "Measure with a jigger if the glass has no calibrated markings. Keep the back of the spoon close to the surface when layering."
+      },
+      "Coupe": {
+        "name": "Coupe",
+        "description": "A shallow, rounded bowl curves outward above a slender stem.",
+        "usage": "Use for strained sours or foamy short drinks. The broad surface makes it easy to appreciate the aroma and see the foam.",
+        "caution": "Chill the glass first and allow room for foam. Hold the stem to keep the drink cool."
+      },
+      "Margarita": {
+        "name": "Margarita glass",
+        "description": "The stem supports a bowl with two connected curves, a broad outer rim and a deep center.",
+        "usage": "The wide rim takes a half coating of salt, and the bowl holds the slush of a frozen Margarita.",
+        "caution": "Moisten only the outside edge. Leave part of the rim bare so the drinker can choose where to sip."
+      },
+      "Wine": {
+        "name": "Wine glass",
+        "description": "A rounded bowl narrows at the rim and sits on a long stem above the foot.",
+        "usage": "Use for wine-based long drinks and spritzes. The large bowl leaves space for ice and fruit.",
+        "caution": "Capacity is measured to the brim. Leave room to swirl and smell the drink. Avoid forceful muddling in thin glass."
+      },
+      "Champagne": {
+        "name": "Champagne flute",
+        "description": "A tall, narrow bowl and a long stem give the flute its upright silhouette.",
+        "usage": "Use for drinks finished with sparkling wine. The narrow bowl shows the rising bubbles and limits disturbance at the surface.",
+        "caution": "Add the mixed base first. Pour sparkling wine gently in stages, letting the foam subside in between."
+      },
+      "Hurricane": {
+        "name": "Hurricane glass",
+        "description": "A short stem supports a rounded bowl that narrows at the waist and flares at the rim.",
+        "usage": "Use for fruity long drinks and crushed ice cocktails. The flared rim can support large fruit garnishes.",
+        "caution": "The source lists 150 ml in the capacity field and about 20 US fl oz in the description. The simulator uses the latter estimate. Measure your own glass before pouring."
+      },
+      "Nick and Nora": {
+        "name": "Nick & Nora glass",
+        "description": "A deep, gently rounded bowl curves inward on a slender stem. The rim is narrower than that of a coupe.",
+        "usage": "Use for small, clear drinks served without ice. The narrower rim concentrates aromas and helps prevent spills in transit.",
+        "caution": "Chill first and leave space for a twist over the rim. Bulky garnishes take up space in the bowl."
+      },
+      "Fizzio": {
+        "name": "Fizzio glass",
+        "description": "A slim stem supports a broad, flat, shallow bowl with a wide rim.",
+        "usage": "Use to spread an even layer of fine foam or float a light garnish on a broad surface.",
+        "caution": "Capacity varies by design. Allow for the volume of liquid that will remain after the foam settles."
+      },
+      "Julep": {
+        "name": "Julep cup",
+        "description": "A metal cup with sides that flare slightly toward the rim and a narrow ring at the base. The metal conducts heat quickly.",
+        "usage": "Often used for mint and crushed ice. Condensation forms readily on the cold metal.",
+        "caution": "Hold the cup by the base or rim. Pack crushed ice in stages and position the mint close to the nose."
+      },
+      "Absinthe": {
+        "name": "Absinthe glass",
+        "description": "The bowl widens above a bulb or narrow reservoir just above the stem.",
+        "usage": "The reservoir helps gauge the ratio of spirit to water. Watch the drink turn cloudy as you dilute it.",
+        "caution": "Reservoir sizes vary. Check the capacity with a jigger before use."
+      },
+      "Glass mug": {
+        "name": "Glass mug",
+        "description": "A clear, thick-walled mug with straight sides and a handle. The glass lets you see the ingredients and fill level.",
+        "usage": "Use for long drinks, hot drinks or generous fruit drinks. The handle limits heat transfer from your hand.",
+        "caution": "For hot drinks, check that the glass is heat-resistant. Avoid sudden temperature changes."
+      },
+      "Copper mug": {
+        "name": "Copper mug",
+        "description": "A rounded metal mug with a handle, often with a copper-colored or hammered finish.",
+        "usage": "The classic choice for a Moscow Mule. The rim feels cold quickly, and the mug holds plenty of ginger beer and ice.",
+        "caution": "For acidic drinks, use a mug with a suitable food-safe lining. Replace the mug if the lining is damaged."
+      },
+      "Tiki": {
+        "name": "Tiki mug",
+        "description": "Often made of thick ceramic with a raised design. The shape of the interior varies.",
+        "usage": "Use for tropical long drinks with crushed ice. The sturdy rim can support several fruit garnishes.",
+        "caution": "Opaque sides hide the fill level. Measure the capacity with water before deciding how much ice to add."
+      },
+      "Coconut shell": {
+        "name": "Coconut shell",
+        "description": "A natural, textured shell with an irregular interior and a wide opening.",
+        "usage": "Use for long drinks featuring coconut, rum or tropical fruit.",
+        "caution": "Check the inside and make sure the base is stable. Use a clean, food-safe shell."
+      },
+      "Double Old Fashioned": {
+        "name": "Double Old Fashioned glass",
+        "description": "Wider and deeper than a standard rocks glass, with the same thick base and room for a large ice sphere.",
+        "usage": "Use for drinks on the rocks that need extra crushed ice or several mixers.",
+        "caution": "The larger glass gives you more room. Keep the amount of spirit specified in the recipe."
+      },
+      "Martini": {
+        "name": "Martini glass",
+        "description": "A slim stem meets a wide V-shaped bowl with straight, flaring sides.",
+        "usage": "Use for clear, chilled short drinks strained off the ice. The broad opening highlights citrus oils on the surface.",
+        "caution": "The drink warms quickly once poured. Finish stirring before taking the chilled glass out."
+      },
+      "Collins": {
+        "name": "Collins glass",
+        "description": "A tall, slender glass with straight sides, often taller than a highball glass from the same range.",
+        "usage": "Use for long drinks with citrus and soda. The ice stacks neatly, leaving room around it for a sparkling mixer.",
+        "caution": "Lift gently from the bottom once with a bar spoon. Repeated brisk stirring releases carbonation."
+      },
+      "Punch bowl": {
+        "name": "Punch bowl",
+        "description": "A large, wide-mouthed bowl with a rounded body and low foot. The model is scaled so the rim and surface are both visible.",
+        "usage": "Use for punch or batched drinks. Mix the base first and add ice and sparkling ingredients just before serving in small glasses.",
+        "caution": "Support the base when carrying the bowl. Leave room for ice and a ladle. The model represents a serving bowl unsuitable for direct heat."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Mixing glass",
+        "description": "A heavy-bottomed glass with a pouring spout, usually paired with a long bar spoon.",
+        "usage": "Measure the ingredients before adding ice. Stir along the inside wall, then use a strainer to hold back the ice as you pour.",
+        "caution": "The spout alone cannot strain the drink. Avoid striking thin glass with the spoon handle."
+      },
+      "Shaker": {
+        "name": "Boston shaker",
+        "description": "Two metal tins with different rim diameters fit together to form a seal.",
+        "usage": "Check the seal, hold both ends securely and shake so the ice travels the length of the shaker and back.",
+        "caution": "Never shake carbonated ingredients in a sealed shaker. Use a separate strainer to pour."
+      },
+      "Bar spoon": {
+        "name": "Bar spoon",
+        "description": "A small spoon with a long, slender, twisted handle. Some have a flat disc at the other end.",
+        "usage": "Keep the back of the spoon against the glass and turn the handle smoothly between your fingers. For layering, use the back to spread the stream.",
+        "caution": "Bar spoon capacities vary. Check the volume before using one to measure small amounts."
+      },
+      "Julep Strainer": {
+        "name": "Julep strainer",
+        "description": "A shallow metal bowl with rows of holes and a handle that extends over the rim.",
+        "usage": "Set it at an angle inside the mixing glass. Hold it in place and tilt the glass so the drink passes through the holes.",
+        "caution": "A poor fit lets ice slip around the edge. Check the fit in an empty glass first."
+      },
+      "Hawthorne Strainer": {
+        "name": "Hawthorne strainer",
+        "description": "A flat plate with a coiled spring underneath and tabs that rest on the rim.",
+        "usage": "Face the spring into the shaker and hold the plate with your index finger. Adjust the gap between the plate and the wall to control the flow.",
+        "caution": "An unsecured strainer can slide out with the ice. Remove the spring after use and rinse out any pulp."
+      },
+      "Mesh Strainer": {
+        "name": "Fine mesh strainer",
+        "description": "A handheld strainer of fine metal mesh, usually rounded or conical.",
+        "usage": "Hold it over the serving glass to catch ice crystals, pulp and bits of herbs that pass through the first strainer.",
+        "caution": "Slow the pour if the mesh fills up. Pressing hard can force fine particles into the drink."
+      },
+      "Atomizer": {
+        "name": "Atomizer",
+        "description": "A small bottle with a pump and a fine spray nozzle.",
+        "usage": "Mist a food-safe aromatic ingredient onto the glass or the surface of the drink. Test the spray in an empty glass to gauge the amount.",
+        "caution": "Use a dedicated food-grade atomizer and label the contents. Spray away from faces and flames."
+      },
+      "Muddler": {
+        "name": "Muddler",
+        "description": "A short, solid tool with a flat or toothed end.",
+        "usage": "Grip the lower half of the handle and press gently in a sturdy vessel. Use a flat end for herbs and a slight twist for fruit.",
+        "caution": "Mint needs only a light press. Sharp teeth can damage thin glass or draw bitterness from citrus pith."
+      },
+      "Jigger": {
+        "name": "Double jigger",
+        "description": "Two tapered measures of different sizes joined base to base, often with markings inside.",
+        "usage": "Hold the waist and keep the jigger level. Read at eye height and slow the pour near the mark. Empty it fully before measuring again.",
+        "caution": "Check the units and markings. A full measure can vary from one brand to another."
+      },
+      "Zester": {
+        "name": "Zester",
+        "description": "A narrow metal grating surface with small, sharp-edged holes and a long handle.",
+        "usage": "Draw washed citrus lightly over the grater to remove fine shreds of the colored zest.",
+        "caution": "Move to a fresh spot before reaching the white pith. Clean gently with a brush in the direction of the blades."
+      },
+      "Channel knife": {
+        "name": "Channel knife",
+        "description": "A short-handled tool with a small curved cutting channel.",
+        "usage": "Draw it steadily over the citrus to cut a long, narrow strip. Coil the strip around a rod to shape it for garnish.",
+        "caution": "Dry the peel first and cut away from your fingers. Cutting too deep takes up white pith."
+      },
+      "Y Peeler": {
+        "name": "Y-peeler",
+        "description": "A swiveling horizontal blade sits in a Y-shaped frame.",
+        "usage": "Hold the washed fruit steady and cut a broad, thin strip. Bend the peel with the colored side facing the glass to release its oils.",
+        "caution": "Peel away from your fingers. Too much white pith makes the strip hard to bend."
+      },
+      "Bar knife": {
+        "name": "Bar knife",
+        "description": "A short-bladed knife for slicing fruit and trimming peel.",
+        "usage": "Steady the fruit on a nonslip cutting board. Cut even slices, then make a slit in each to fit the rim.",
+        "caution": "Keep the garnish on the board when cutting. Avoid trimming in your palm or directly on the rim."
+      },
+      "Ice carving knife": {
+        "name": "Ice carving knife",
+        "description": "A thick-spined blade for trimming the edges of large blocks of ice.",
+        "usage": "Use a dedicated nonslip work surface and protective equipment. For home practice, use molded ice.",
+        "caution": "Never hold ice in your hand and cut toward your palm. The simulator shows this tool for identification only."
+      },
+      "Ice chipper": {
+        "name": "Ice chipper",
+        "description": "A row of short metal teeth set in a sturdy handle.",
+        "usage": "Used to split large pieces of ice on a dedicated work surface. Beginners can start with ready-crushed ice.",
+        "caution": "Use protection against flying chips. Never break ice inside a glass."
+      },
+      "Ice pick": {
+        "name": "Ice pick",
+        "description": "A single slim metal spike with a thick handle.",
+        "usage": "Used for professional ice carving. For practice, select the ice shape you need and check that it fits through the rim.",
+        "caution": "Fit the protective cover before storage. Avoid steadying the ice with bare hands."
+      },
+      "Cocktail smoker": {
+        "name": "Cocktail smoker",
+        "description": "A separate smoking device and cover that leave a smoky aroma in the glass.",
+        "usage": "Use only when a recipe calls for smoke. The simulator records this preparation in the written instructions.",
+        "caution": "Follow the manufacturer’s directions in a suitable setting. Keep alcohol away from open flames."
+      },
+      "Juicer": {
+        "name": "Citrus press",
+        "description": "A hinged press with a rounded head and a perforated cup.",
+        "usage": "Position the citrus half as the press requires. Squeeze steadily, then strain out seeds and coarse pulp.",
+        "caution": "Avoid squeezing the white pith too hard. Clear out any pulp after each use."
+      },
+      "Straight tongs": {
+        "name": "Garnish tweezers",
+        "description": "Long, slender arms for precise handling of small garnishes.",
+        "usage": "Use clean tips to grip the base of a twist or edible petal and place it on the rim.",
+        "caution": "Avoid pinching the center of a delicate petal. Keep these separate from ice tongs."
+      },
+      "Ice tongs": {
+        "name": "Ice tongs",
+        "description": "Springy metal tongs with curved or serrated tips.",
+        "usage": "Grip one piece of ice securely and lower it close to the bottom of the glass or the surface of the drink before releasing it to limit splashing.",
+        "caution": "Rest the tongs on a clean tray after use. Keep the handles out of the drinking ice."
+      },
+      "Cobbler shaker": {
+        "name": "Cobbler shaker",
+        "description": "A three-piece shaker with a tin, a lid with straining holes and a small cap.",
+        "usage": "Fit the lid, then the cap. After shaking, remove the cap and hold the lid in place while pouring.",
+        "caution": "Stand the shaker upright before opening. Drinks with plenty of pulp may clog the holes."
+      },
+      "French shaker": {
+        "name": "French shaker",
+        "description": "A metal tin with a domed lid, usually without a built-in strainer.",
+        "usage": "Fit the lid and check the seal. Hold both ends firmly and shake. Open and pour through a Hawthorne strainer.",
+        "caution": "Point the shaker away from others when opening. Never shake carbonated drinks in it."
+      },
+      "Ice scoop": {
+        "name": "Ice scoop",
+        "description": "A deep, wide scoop with a short handle for taking ice from a bin.",
+        "usage": "Use a dedicated scoop to take ice in batches and lower it gently into the vessel.",
+        "caution": "Never scoop ice with a glass. Store the scoop in a clean place outside the ice bin."
+      },
+      "Blender": {
+        "name": "Blender",
+        "description": "A lidded, graduated jar with blades at the base and a motor.",
+        "usage": "Load the liquids, soft ingredients and ice as the manufacturer directs. Secure the lid, blend briefly and check the size of the ice crystals.",
+        "caution": "Check that the blender can crush ice. Unplug it before cleaning and never put tools into a running blender."
+      },
+      "Cocktail pick": {
+        "name": "Cocktail pick",
+        "description": "A slim food-safe skewer, often with a small handle at one end.",
+        "usage": "Thread cherries or olives onto the pick and rest it across the rim for easy removal.",
+        "caution": "Keep the point away from the sipping side. Make sure a short pick cannot disappear into an opaque drink."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Shake",
+        "description": "Shake back and forth briskly in a shaker to mix and aerate the drink."
+      },
+      "Stir": {
+        "name": "Stir",
+        "description": "Guide the ice and liquid in a smooth circle along the inside of the glass."
+      },
+      "Build": {
+        "name": "Build",
+        "description": "Add the ingredients in order directly to the serving glass."
+      },
+      "Blend": {
+        "name": "Blend",
+        "description": "Use a blender to combine ice and ingredients into a smooth texture."
+      },
+      "Muddle": {
+        "name": "Muddle",
+        "description": "Press fruit or herbs to release juice and aroma."
+      },
+      "Layer": {
+        "name": "Layer",
+        "description": "Pour each liquid slowly over the back of a spoon in the order the layers require."
+      }
+    }
+  }
+}

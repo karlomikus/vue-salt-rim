@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Od čega se sastoji koktel",
+      "intro": "Čitajte recept počevši od baze. Otkrijte što daje punoću, što određuje slatkoću, kiselost i aromu te kako led i ukras utječu na prvi gutljaj.",
+      "goal": "Samostalno ćete pročitati recept i odabrati piće za vježbu.",
+      "lessons": [
+        {
+          "title": "Kako čitati recept za džin i tonik",
+          "text": "Koktel nastaje spajanjem dvaju ili više sastojaka određenom metodom. U džinu i toniku džin daje miris borovice i drugih biljaka. Tonik dodaje slatkoću, gorčinu, mjehuriće i obujam. Led hladi piće i postupno se u njemu otapa. Isti su odnosi važni i kod bezalkoholnih pića.",
+          "practice": "Otvorite recept Gin & Tonic i prekrijte upute. Otkrijte odakle dolaze mjehurići. Što se i dalje mijenja dok se led otapa?",
+          "question": "Pri kojoj se radnji gubi najviše mjehurića?",
+          "options": [
+            "Hlađenje čaše za posluživanje",
+            "Brzo prelijevanje tonika iz jedne posude u drugu i natrag",
+            "Priprema mjerice unaprijed"
+          ]
+        },
+        {
+          "title": "Kako razvrstati koktele",
+          "text": "Duga pića često sadrže dosta soka ili gaziranog dodatka i piju se polako. Kratka su pića manja i često se poslužuju u rashlađenoj čaši. Koktel vrste sour spaja bazu, kiseli sastojak i sladilo. Highball spaja bazu i veću količinu gaziranog pića. Koktel može pripadati više skupina.",
+          "practice": "Usporedite Screwdriver i Daiquiri. Najprije ih razvrstajte prema veličini porcije, zatim prema odnosu slatkog i kiselog. Podudaraju li se skupine?",
+          "question": "Koji sastojak daje Daiquiriju najviše kiselosti?",
+          "options": [
+            "Rum",
+            "Sirup",
+            "Sok od limete"
+          ]
+        },
+        {
+          "title": "Baza, dodaci i ukras",
+          "text": "Baza obično daje punoću i prepoznatljiv karakter. Likeri, sokovi i gorke kapi mijenjaju slatkoću, kiselost, gorčinu i aromu. I ukras pridonosi okusu. Ulje citrusa ostaje na površini, a grančica metvice donosi miris blizu nosa. Prije zamjene utvrdite ulogu svakog sastojka.",
+          "practice": "Usporedite Negroni i Old Fashioned. Zabilježite količine Camparija i gorkih kapi. Koji od tih sastojaka znatno pridonosi i punoći pića?",
+          "question": "Što u ukrasu izravno utječe na miris?",
+          "options": [
+            "Ulja citrusa i svježe bilje",
+            "Duljina metalnog štapića",
+            "Oblik slova na etiketi"
+          ]
+        },
+        {
+          "title": "Klasici i varijante",
+          "text": "Recept se može razlikovati ovisno o razdoblju, baru ili barmenu. U pojedinostima su sastojci, upute i izvor spremljeni u ovom baru. Klasik služi kao zajedničko polazište. Svakoj varijanti dajte vlastiti naziv i zabilježite što ste promijenili i zašto.",
+          "practice": "Otvorite Negroni u laboratoriju. Prikvačite izvornik za usporedbu i zamijenite džin viskijem. Otvorite Boulevardier i usporedite omjere i načine pripreme.",
+          "question": "Što će vam pomoći da ponovite varijantu?",
+          "options": [
+            "Bilješka da je piće bilo ukusno",
+            "Izvorni recept, stvarne količine i razlozi izmjena",
+            "Samo boja čaše"
+          ]
+        },
+        {
+          "title": "Priprema za posluživanje",
+          "text": "Najprije pročitajte cijeli recept. Obratite pozornost na dugotrajne pripreme, ukrase i neobavezne sastojke. Očistite radnu površinu, pripremite čaše i pribor te provjerite sastojke. Zatim prema uputama rashladite čašu, odmjerite sastojke i dodajte led. Nakon dodavanja leda radite bez zastoja. Prije posluživanja provjerite razinu pića, oblik leda i ukras.",
+          "practice": "Odaberite početnički recept. Prvi put slijedite korake, a drugi put pokušajte samostalno uz skrivene upute. Usporedite količine sastojak po sastojak.",
+          "question": "Što treba dovršiti prije dodavanja leda?",
+          "options": [
+            "Prekinuti točenje da biste pronašli prešu za citruse",
+            "Ostaviti led u toploj čaši",
+            "Pripremiti sok i ukrase"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Šest baznih žestokih pića",
+      "intro": "I dva pića iste vrste mogu se znatno razlikovati okusom. Usporedite ih u receptu i povežite arome sa sirovinama i načinima proizvodnje.",
+      "goal": "Prepoznat ćete ulogu svakog od šest baznih pića i osmisliti usporedbu sa zamjenskim sastojkom.",
+      "lessons": [
+        {
+          "title": "Džin i borovica",
+          "text": "Borovica daje džinu prepoznatljivu aromu. Ostali biljni sastojci, poput kore citrusa i sjemenki korijandra, daju svakom džinu poseban odnos citrusnih, začinskih i biljnih nota. U suhom Martiniju primjećuju se i male promjene količine vermuta ili mirisa kore.",
+          "practice": "U Martiniju zadržite jednake količine vermuta i vode od otopljenog leda. Usporedite jednake količine dviju vrsta džina. Najprije provjerite udio alkohola pa pročitajte opise sastojaka.",
+          "question": "Koju aromu najprije tražite u džinu?",
+          "options": [
+            "Borovicu",
+            "Karamelu",
+            "Kokos"
+          ]
+        },
+        {
+          "title": "Votka kao blaga baza",
+          "text": "Votka se može destilirati iz fermentiranih žitarica, krumpira ili drugih sirovina. Temeljita destilacija mnogim votkama daje blag miris, iako sirovina i prerada još mogu utjecati na teksturu. U koktelu Screwdriver zato se ističu svježina te ravnoteža slatkoće i kiselosti soka od naranče.",
+          "practice": "Usporedite Screwdriver i Cosmopolitan. Koji sastojci daju Cosmopolitanu voćne arome i kiselost?",
+          "question": "Što treba provjeriti prije prelaska na aromatiziranu votku?",
+          "options": [
+            "Visinu boce",
+            "Dodane arome, šećer i udio alkohola",
+            "Boju etikete"
+          ]
+        },
+        {
+          "title": "Rum i šećerna trska",
+          "text": "Rum nastaje od fermentiranih proizvoda šećerne trske, poput svježeg soka ili melase. Fermentacija, destilacija i odležavanje oblikuju voćne, biljne, začinske i hrastove note. Sama boja malo govori o starosti ili slatkoći. Daiquiri često spaja bijeli rum i limetu. U koktelu Mai-Tai možete isprobati mješavinu rumova.",
+          "practice": "Pročitajte opise obaju rumova u koktelu Mai-Tai. Zadržite jednaku količinu čistog alkohola i soka. Koje biste arome mogli izgubiti uporabom samo jednog ruma?",
+          "question": "Može li se samo po boji utvrditi koliko je dugo rum odležavao?",
+          "options": [
+            "Da, uvijek",
+            "Tamniji rum uvijek je stariji",
+            "Ne, treba provjeriti podatke proizvođača"
+          ]
+        },
+        {
+          "title": "Tekila u Palomi",
+          "text": "Tekila se proizvodi od plave agave u određenim područjima Meksika. Proizvođači obrađuju srca agave, fermentiraju šećere i destiliraju dobivenu tekućinu. Tekila blanco često ima biljne note te arome papra i kuhane agave. Bačva može dodati note vanilije i hrasta. Pri promjeni vrste ponovno procijenite citruse i slatkoću.",
+          "practice": "Usporedite Margaritu i Palomu. Obje sadrže tekilu. Utvrdite što u svakoj dodaje slatkoću, a što povećava obujam.",
+          "question": "Od koje se biljke proizvodi tekila?",
+          "options": [
+            "Plave agave",
+            "Borovice",
+            "Šećerne trske"
+          ]
+        },
+        {
+          "title": "Viski, žitarice i hrast",
+          "text": "Pri proizvodnji viskija škrob iz žitarica pretvara se u šećere. Slijede fermentacija, destilacija i odležavanje u drvu. Raženi viski može biti začinski i suh. Burbon često podsjeća na vaniliju i karamelu. Neki škotski viskiji imaju izraženu aromu dima treseta. Na rezultat utječu i proizvođač i bačva.",
+          "practice": "Odaberite Manhattan ili Old Fashioned za usporedbu. Promijenite samo viski. Zapišite očekivane note žitarica, hrasta i začina pa provjerite što procjena izostavlja.",
+          "question": "Kako izdvojiti razliku između dvaju viskija?",
+          "options": [
+            "Istodobno promijeniti gorke kapi, šećer i led",
+            "Ostaviti iste ostale sastojke i način pripreme",
+            "Zadržati isti podložak i promijeniti sve ostalo"
+          ]
+        },
+        {
+          "title": "Brendi i konjak",
+          "text": "Brendi nastaje destilacijom vina ili druge fermentirane voćne baze. Konjak je brendi od grožđa iz određenog područja s propisanim postupkom proizvodnje. Voće, destilacija i odležavanje mogu dati note suhog voća, cvijeća, orašastih plodova i drva. Sidecar spaja konjak, liker od naranče i sok od limuna.",
+          "practice": "Otvorite opise svih triju sastojaka koktela Sidecar. Smanjite količinu likera od naranče za četvrtinu. Predvidite promjene slatkoće i količine čistog alkohola.",
+          "question": "Što se sve može promijeniti kad smanjite količinu likera od naranče?",
+          "options": [
+            "Samo boja",
+            "Samo kiselost",
+            "Slatkoća, aroma naranče i količina čistog alkohola"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Dodaci i okus",
+      "intro": "Jedan dodatak može promijeniti nekoliko svojstava odjednom. Prije zamjene ili smanjenja količine ustanovite što svaki sastojak pridonosi piću.",
+      "goal": "Objasnit ćete ulogu likera, gorkih kapi, sokova, sirupa, bilja, gaziranih pića i sastojaka koji pomažu stvaranju emulzije.",
+      "lessons": [
+        {
+          "title": "Alkohol u likerima",
+          "text": "Likeri dodaju alkohol, slatkoću i aromu. Likeri od naranče, kave, orašastih plodova ili bilja mogu se znatno razlikovati po udjelu šećera i jačini. Sirup može nadomjestiti dio slatkoće, ali zamjena mijenja udio alkohola, aromu i punoću.",
+          "practice": "Prikvačite Sidecar kao referentni uzorak. Liker od naranče zamijenite jednakim obujmom sirupa. Bez kušanja usporedite vrijednosti i navedite koje okuse i arome očekujete izgubiti.",
+          "question": "Je li količina šećera dovoljna za odabir zamjene za liker?",
+          "options": [
+            "Provjerite i udio alkohola i aromu",
+            "Da, šećer je dovoljan",
+            "Važna je samo boja"
+          ]
+        },
+        {
+          "title": "Gorke kapi i koncentrirani okusi",
+          "text": "Gorke kapi često dobivaju okus od bilja, kore, korijenja ili začina. I mala se doza može istaknuti. Obujam uštrcaja ovisi o otvoru boce i pokretu ruke. Aplikacija ga procjenjuje. Za ponovljivu dozu koristite istu bocu, kut i pokret. Neke kapi sadrže alkohol pa provjerite deklaraciju ako piće mora biti potpuno bez alkohola.",
+          "practice": "Pročitajte opise obiju vrsta gorkih kapi u koktelu Old Fashioned. Prije mjerenja male doze zabilježite jedinicu i vrstu otvora boce.",
+          "question": "Kako ponoviti dozu gorkih kapi?",
+          "options": [
+            "Prijeći na bocu sa širim otvorom",
+            "Zadržati isti otvor i pokret te brojiti uštrcaje",
+            "Prosuditi samo po boji"
+          ]
+        },
+        {
+          "title": "Kiselost, šećer i pulpa u svježem soku",
+          "text": "Sok od limuna, limete i naranče donosi citrusnu aromu. Kiselost i količina otopljenog šećera ovise o sorti, zrelosti i seriji. Cijeđenje pulpe mijenja teksturu. Operite cijelo voće prije rezanja da nečistoće s kore ne dospiju na nož ili u sok.",
+          "practice": "Usporedite Daiquiri i Whiskey Sour. Predvidite učinak zamjene soka od limete sokom od limuna. Odvojeno zapišite pretpostavku i izmjerene vrijednosti.",
+          "question": "Zašto jednaki obujmi dvaju sokova mogu tražiti različite prilagodbe?",
+          "options": [
+            "Čaše su različitih proizvođača",
+            "Tekućine moraju imati jednaku masu",
+            "Kiselost, šećer i arome mogu se razlikovati"
+          ]
+        },
+        {
+          "title": "Koncentracija i doziranje sirupa",
+          "text": "Šećerni sirup ravnomjerno zaslađuje piće. Zabilježite mjerite li šećer i vodu prema masi ili obujmu. Kod jednakih masa šećer čini oko polovice mase sirupa. Kad ima dvostruko više šećera od vode, čini oko dvije trećine. Gustoće se razlikuju pa sam maseni udio ne određuje grame šećera po mililitru.",
+          "practice": "Izračunajte maseni udio šećera za 100 g šećera i 100 g vode, zatim za 100 g šećera i 50 g vode. U laboratoriju usporedite jednake obujme tih sirupa.",
+          "question": "Koliki je maseni udio šećera u smjesi 100 g šećera i 50 g vode bez gubitaka?",
+          "options": [
+            "67 %",
+            "50 %",
+            "33 %"
+          ]
+        },
+        {
+          "title": "Kako usitniti bilje i začine",
+          "text": "Metvica lako otpušta aromu. Lagani pljesak listićima među dlanovima, blagi pritisak i dugo gnječenje daju različite količine travnatih nota i komadića listova. Rezanje, mljevenje i namakanje mijenjaju brzinu kojom đumbir, cimet i zvjezdasti anis otpuštaju okus. Prilagodite postupak sastojku i receptu.",
+          "practice": "Usporedite Mojito i Caipirinhu. Kako se u prvom receptu čuvaju listići, a kako se u drugom obrađuje limeta?",
+          "question": "Kako izbjeći komadiće metvice u piću?",
+          "options": [
+            "Gnječiti listiće dok ne postanu kaša",
+            "Lagano pljesnuti listićima među dlanovima ili s njima nježno postupati prema receptu",
+            "Više puta snažno samljeti listiće"
+          ]
+        },
+        {
+          "title": "Kada dodati mjehuriće",
+          "text": "Soda-voda dodaje mjehuriće i razrjeđuje piće. Tonik često donosi slatkoću i gorčinu, a gazirani napitak od đumbira pikantnost. Hladni sastojci i nježno točenje pomažu zadržati ugljikov dioksid. Ako recept traži protresanje, dovršite ga i otvorite šejker prije dodavanja gaziranog sastojka.",
+          "practice": "Otvorite French 75. Pratite put šampanjca od boce do čaše i provjerite da ne ulazi u zatvoreni šejker.",
+          "question": "Kada se u ovo piće dodaje pjenušavi sastojak?",
+          "options": [
+            "Uliti ga u šejker, zatvoriti i protresti",
+            "Snažno ga protresti sa svim ostalim sastojcima",
+            "Otvoriti šejker, procijediti pa doliti prema receptu"
+          ]
+        },
+        {
+          "title": "Mliječni proizvodi, bjelanjci i biljne pjene",
+          "text": "Vrhnje daje punoću. Velike molekule u bjelanjcima i tekućini od slanutka pomažu stabilizirati pjenu. Proizvodi se razlikuju po udjelu šećera i masti te sposobnosti stvaranja emulzije. Unaprijed pitajte za alergije. U receptima bez toplinske obrade odaberite pasterizirane proizvode od jaja prikladne za tu uporabu.",
+          "practice": "Otvorite Ramos Fizz. Utvrdite kako vrhnje, bjelanjak i soda-voda utječu na teksturu. Usporedite pjenu prije i poslije protresanja bez leda.",
+          "question": "Može li visina pjene u simulatoru potvrditi sigurnost stvarnog pića?",
+          "options": [
+            "Ne, i dalje treba provjeriti sastojke i higijenu",
+            "Da, više pjene znači sigurnije piće",
+            "Dovoljno je dodati alkohol"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Čaše i pribor",
+      "intro": "Odaberite čašu prema načinu posluživanja, a pribor prema teksturi sastojaka. Zakrećite modele u vodiču i pregledajte unutarnje stijenke, rubove, rupice cjedila i drške.",
+      "goal": "Prema receptu ćete odabrati posude i cjedila te odrediti postupak čišćenja.",
+      "lessons": [
+        {
+          "title": "Odabir čaše za posluživanje",
+          "text": "Stalak omogućuje držanje čaše bez dodirivanja njezina tijela. U čašama na stalku često se odmah poslužuju kratka pića nakon cijeđenja leda. U nisku široku čašu stane velika kocka leda. Čaše highball i Collins ostavljaju prostora za led i više tekućine. Čaše istog naziva mogu imati različit kapacitet.",
+          "practice": "Usporedite čaše za Martini i Old Fashioned. Procijenite koliko mjesta trebaju tekućina i led pa provjerite vodič kroz čaše.",
+          "question": "Što prvo treba provjeriti za kratko piće s velikom ledenom kuglom?",
+          "options": [
+            "Duljinu stalka",
+            "Unutarnji promjer otvora i preostali prostor za tekućinu",
+            "Imate li štapić za ukras"
+          ]
+        },
+        {
+          "title": "Prostor za led, mjehuriće i ukras",
+          "text": "Tekućina, led, pulpa i pjena zauzimaju prostor. Ostavite malo mjesta ispod ruba radi lakšeg nošenja i ispijanja. Za kisela pića provjerite ima li bakrena krigla prikladnu unutarnju oblogu za dodir s hranom. Napuknute ili okrhnute čaše prestanite upotrebljavati.",
+          "practice": "U virtualnom baru odaberite bakrenu kriglu. Prije mjerenja tekućine dodajte led. Provjerite preostali prostor, prijeđite na manju čašu i pratite upozorenje o kapacitetu.",
+          "question": "Što treba provjeriti prije posluživanja soka od limete u bakrenoj krigli?",
+          "options": [
+            "Prikladnu oblogu na svim površinama u dodiru s pićem",
+            "Sjaj vanjske površine",
+            "Duljinu drške"
+          ]
+        },
+        {
+          "title": "Šejkeri i čaše za miješanje",
+          "text": "Dva dijela bostonskog šejkera zatvaraju se pod blagim kutom. Potrebno je zasebno cjedilo. Trodijelni šejker ima ugrađeno cjedilo i malu kapicu, a francuski metalnu posudu i zaobljeni poklopac. Čaša za miješanje ostaje otvorena. Širok otvor olakšava okretanje žličice, a izljev usmjerava tekućinu.",
+          "practice": "U vodiču zakrenite sva tri šejkera. Pronađite onaj s ugrađenim cjedilom pa odaberite pribor za miješanje bistrih sastojaka.",
+          "question": "Što je obično potrebno za zadržavanje leda pri točenju iz bostonskog šejkera?",
+          "options": [
+            "Preša za citruse",
+            "Lopatica za led",
+            "Cjedilo"
+          ]
+        },
+        {
+          "title": "Cjedila i ručni pribor",
+          "text": "Opruga cjedila Hawthorne prianja uz otvor šejkera i zadržava velike komade leda. Cjedilo Julep u obliku žlice često se rabi s čašom za miješanje. Fino mrežasto cjedilo hvata sitne komadiće leda i pulpu. Tučak služi za gnječenje, barska žličica za miješanje, a mjerica za mjerenje.",
+          "practice": "Otvorite prikaz dvostrukog cijeđenja za Blackberry Whiskey Smash. Najprije odaberite glavno cjedilo pa provjerite gdje dolazi fino mrežasto cjedilo.",
+          "question": "Kako zadržati sitnu pulpu koja prođe kroz prvo cjedilo?",
+          "options": [
+            "Držati fino mrežasto cjedilo pod mlazom",
+            "Brže protresti i uliti izravno",
+            "Dodati još jednu kocku leda"
+          ]
+        },
+        {
+          "title": "Čišćenje i spremanje pribora",
+          "text": "Prije rada operite ruke i radnu površinu. Za led koji ide u pića rabite posebnu lopaticu. Prije pripreme drugog pića s pribora uklonite sve ostatke jaja, mlijeka i orašastih plodova. Rastavite i operite cjedila, brtve i spojeve prema uputama proizvođača. Temeljito isperite i osušite na zraku prije spremanja. Prije čišćenja isključite mikser iz struje.",
+          "practice": "Odaberite recept s bjelanjkom. Popišite sav pribor koji dodiruje bjelanjak i složite ga prema redoslijedu čišćenja. Uključite oprugu cjedila.",
+          "question": "Gdje se najlakše zadrže ostaci prethodnog pića?",
+          "options": [
+            "U uzorku podloška",
+            "U spojevima cjedila i zavojima opruge",
+            "Na prekidaču svjetla u baru"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Mjerenje i preračunavanje recepta",
+      "intro": "Razlikujte količine, jedinice, neobavezne sastojke i način pripreme. Najprije pročitajte izvorne jedinice i prije promjene provjerite pravilo pretvorbe.",
+      "goal": "Precizno ćete odmjeriti sastojke, usporediti dva omjera i objasniti utjecaj obujma na udio alkohola.",
+      "lessons": [
+        {
+          "title": "Mililitri, centilitri i tekuće unce",
+          "text": "Jedan centilitar (1 cl) jednak je 10 ml. Bar Assistant primjenjuje uobičajeno barmensko pravilo prema kojem 1 oz iznosi 30 ml, pa se 1½ oz računa kao 45 ml. Ako mjerica ima oznake točnog obujma, u stvarnoj pripremi ravnajte se prema njima. Tekuća unca mjeri obujam, a obična unca masu.",
+          "practice": "Na stranici recepta prebacujte jedinice između ml, cl i oz. Pratite jedan sastojak, vratite se na izvornu jedinicu i provjerite je li spremljena količina ostala nepromijenjena.",
+          "question": "Koliko prema tom pravilu iznosi 1,5 oz?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Dijelovi i male mjere",
+          "text": "Dio označava omjer. Prije točenja odredite veličinu jednog dijela. Recept u omjeru 2:1:1 ima četiri dijela pa je za 100 ml pića potrebno 50 ml, 25 ml i 25 ml. Obujam uštrcaja, kapi i barske žličice ovisi o priboru. Listići, kriške i cijeli plodovi nemaju jedinstvenu pretvorbu u ml.",
+          "practice": "Prikvačite recept za usporedbu i promijenite veličinu porcije. U laboratoriju provjerite omjere. Odaberite olovku uz nestandardnu jedinicu i unesite obujam izmjeren za ovu probu.",
+          "question": "Koliko prvog sastojka treba za 80 ml pića u omjeru 2:1:1?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Obje strane barske mjerice",
+          "text": "Dvostruka mjerica ima dva različita kapaciteta, a unutra može imati oznake manjih obujama. Držite je vodoravno. Kad se tekućina približi oznaci, dolijevajte u malim količinama. Potpuno ispraznite mjericu prije mjerenja sljedećeg sastojka. Veće količine odmjerite u više navrata ili odaberite veću mjericu.",
+          "practice": "Pokrenite vježbu Margarita. Povucite bocu iznad mjerice i ulijte oko pola ciljne količine. Pustite je pa kratkim pritiscima postupno dolijte do cilja.",
+          "question": "Kako lakše nadzirati točenje pri kraju?",
+          "options": [
+            "Najprije pustiti pa dolijevati pomalo",
+            "Podići grlo boce više",
+            "Nagnuti mjericu"
+          ]
+        },
+        {
+          "title": "Preračunavanje za više porcija",
+          "text": "Podijelite željeni broj porcija izvornim brojem da dobijete faktor povećanja. Njime pomnožite količine tekućina i provjerite stane li sve u posudu. Planirajte led, ukrase i gazirane sastojke za posluživanje. Ako mješavina već sadrži vodu, protresanjem ili miješanjem s ledom dodat ćete još vode.",
+          "practice": "Preračunajte Negroni za tri porcije. Provjerite prostor u izvornoj čaši i zdjeli za punč. Vratite se na jednu porciju i provjerite jesu li omjeri triju glavnih sastojaka ostali jednaki.",
+          "question": "Što ostaje isto kad sve tekućine povećate razmjerno uz isti stupanj razrjeđenja?",
+          "options": [
+            "Ukupni obujam",
+            "Procijenjeni udio alkohola",
+            "Ukupna količina čistog alkohola"
+          ]
+        },
+        {
+          "title": "Volumni udio alkohola i razrjeđivanje",
+          "text": "Pomnožite obujam svake tekućine s njezinim udjelom alkohola i zbrojite rezultate za procjenu obujma čistog alkohola. Zbroj podijelite s ukupnim obujmom tekućine, uključujući vodu od otopljenog leda, pa rezultat izrazite u postocima. Primjerice, 30 ml pića s 40 % alkohola sadrži oko 12 ml čistog alkohola. Nakon dodavanja 70 ml bezalkoholnog dodatka udio je oko 12 %.",
+          "practice": "Isprobajte kalkulator razrjeđivanja u ovom poglavlju. Zadržite bazno piće i povećajte količinu vode od otopljenog leda. Odvojeno pratite količinu čistog alkohola i udio alkohola.",
+          "question": "Što ostaje isto kad dodate samo vodu?",
+          "options": [
+            "Obujam čistog alkohola u piću",
+            "Konačni udio alkohola",
+            "Ukupni obujam tekućine"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Led, temperatura i razrjeđivanje",
+      "intro": "Promatrajte led kao sastojak koji se otapa. Pratite hlađenje pića, koliko vode i zraka ulazi u njega te što se mijenja nakon posluživanja.",
+      "goal": "Odabrat ćete led prema načinu posluživanja i prepoznati odakle dolazi voda u piću.",
+      "lessons": [
+        {
+          "title": "Kockice, drobljeni led i kugle",
+          "text": "Usitnjavanje iste mase leda obično povećava površinu dodira s tekućinom. Drobljeni led popunjava male praznine i dobro se slaže u visoke čaše. Velika kocka ili kugla privlači pogled. Učinak ovisi i o početnoj temperaturi leda, vlazi na površini i brzini miješanja.",
+          "practice": "U virtualnom baru isprobajte kockice, drobljeni led i kuglu u niskoj čaši. Usporedite razinu tekućine i preostali prostor. Prije promjene poništite prethodnu probu kako bi obujam tekućine ostao isti.",
+          "question": "Pri jednakoj masi koji led obično ima veću dodirnu površinu s tekućinom?",
+          "options": [
+            "Velika kugla",
+            "Sitno drobljeni led",
+            "Površina je uvijek jednaka"
+          ]
+        },
+        {
+          "title": "Kako led razrjeđuje piće",
+          "text": "Toplija tekućina predaje toplinu ledu. Led je prima dok se zagrijava ili otapa. Voda ostaje u piću pa hlađenje može povećati obujam tekućine. Važni su čaša, sobna temperatura, temperatura leda i način miješanja. Samo trajanje ne pokazuje koliko se leda otopilo.",
+          "practice": "U čašu za miješanje odmjerite alkoholni sastojak. Dodajte led i promiješajte. Zapišite obujam tekućine, razrjeđenje i udio alkohola prije i nakon miješanja. Temperatura i količina vode od leda u virtualnom baru procjene su za vježbu.",
+          "question": "Što se povećava otapanjem leda ako se ništa ne prolije?",
+          "options": [
+            "Obujam čistog alkohola",
+            "Masa šećera",
+            "Količina vode u piću"
+          ]
+        },
+        {
+          "title": "Hlađenje čaše za posluživanje bez leda",
+          "text": "Rashlađeno kratko piće prima toplinu tople čaše. Prikladnu čašu unaprijed rashladite ili je napunite vodom s ledom dok pripremate piće. Prije cijeđenja potpuno je ispraznite da voda od hlađenja ne uđe u piće.",
+          "practice": "Otvorite prikaz pripreme Martinija i pregledajte čašu prije i nakon hlađenja. U stvarnoj usporedbi s običnom vodom rashladite jednu od dviju jednakih čaša, a drugu ostavite na sobnoj temperaturi.",
+          "question": "Što učiniti nakon hlađenja vodom s ledom, a prije cijeđenja pića?",
+          "options": [
+            "Ukloniti sav led i vodu",
+            "Najprije dodati soda-vodu",
+            "Preliti vodu s ledom u šejker"
+          ]
+        },
+        {
+          "title": "Bistrina i unošenje zraka",
+          "text": "Miješanjem led i tekućina kruže uz malo zraka. Protresanje prevrće tekućinu, raspoređuje sok i sirup te unosi zrak. Kojom će metodom nastati više vode od otopljenog leda ovisi o količini leda i trajanju miješanja.",
+          "practice": "Usporedite lekcije Manhattan i Daiquiri. Kad se dodaje led? Koje se cjedilo upotrebljava? Trebaju li gotovom piću sitni mjehurići?",
+          "question": "Koju biste metodu najprije isprobali za bistro piće s vrlo malo mjehurića?",
+          "options": [
+            "Miksanje",
+            "Miješanje žličicom",
+            "Protresanje bez leda"
+          ]
+        },
+        {
+          "title": "Svježi led ili led od miješanja?",
+          "text": "Cjedilo propušta tekućinu i zadržava veće komade leda. Recept može tražiti svježi led u čaši ili točenje pića zajedno s drobljenim ledom od miješanja. Izbor utječe na razinu tekućine, teksturu i daljnje razrjeđivanje. Za površinu bez komadića leda upotrijebite i fino mrežasto cjedilo.",
+          "practice": "Usporedite posluživanje džina s tonikom i Cosmopolitana. U praznoj čaši predvidite mjesta za veliku ledenu kuglu pa odlučite treba li prenijeti i led od miješanja.",
+          "question": "Kako zadržati komadiće leda koji prođu kroz glavno cjedilo?",
+          "options": [
+            "Uzeti veću čašu",
+            "Nastaviti protresati",
+            "Držati fino mrežasto cjedilo iznad čaše za posluživanje"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Okus i oblikovanje recepta",
+      "intro": "Počnite s ravnotežom slatkog i kiselog. Zasebno istražite gorčinu, aromu, punoću i teksturu te zabilježite zaključke usporedbe u jednakim uvjetima.",
+      "goal": "Opisat ćete varijantu koju netko drugi može ponoviti i odvojiti procjene modela od stvarnih bilježaka s kušanja.",
+      "lessons": [
+        {
+          "title": "Zajedničko praćenje slatkoće i kiselosti",
+          "text": "Jednaki obujmi dvaju sokova mogu sadržavati različite količine kiseline i šećera. Likeri istodobno dodaju šećer, aromu i alkohol. Popišite izvore slatkoće i kiselosti u receptu. Mijenjajte samo jednu stvar odjednom, uz iste ostale sastojke i led, kako biste razumjeli svaku promjenu.",
+          "practice": "U laboratoriju otvorite Daiquiri. Zadržite izvornik za usporedbu pa promijenite količinu sirupa. Zabilježite razliku ukupnog obujma i provjerite mijenja li se i udio soka od limete.",
+          "question": "Što zadržati jednakim pri provjeri učinka veće količine sirupa?",
+          "options": [
+            "Bazno piće, sok i uvjete miješanja",
+            "Samo naziv recepta",
+            "Istodobno povećati količine svih sastojaka"
+          ]
+        },
+        {
+          "title": "Gorčina, slatkoća i završni okus",
+          "text": "Uštrcaj gorkih kapi, mjera gorkog aperitiva i porcija tonika vrlo su različite količine. Aperitiv može dodati i znatnu slatkoću. Tonik povećava obujam i dodaje mjehuriće. Zbroj tih obujama ne otkriva koliko će piće biti gorko. Ni citrusna aroma nije pouzdan pokazatelj kiselosti.",
+          "practice": "Usporedite Americano i Negroni. Pronađite zajednički izvor gorčine i utvrdite kako se svako piće razrjeđuje. Očekivani završni okus zapišite zasebno.",
+          "question": "Što džinu s tonikom obično dodaje i gorčinu i mjehuriće?",
+          "options": [
+            "Kora citrusa",
+            "Džin",
+            "Tonik"
+          ]
+        },
+        {
+          "title": "Odakle dolazi aroma",
+          "text": "Metvica uz rub, uljne žlijezde u kori citrusa i hlapljive tvari u tekućini oblikuju prvi dojam. Stisnite koru obojenom stranom prema piću kako biste na površini ostavili mirisno ulje. Deblji bijeli sloj može pri duljem namakanju dodati gorčinu.",
+          "practice": "Iznad niske čaše istisnite ulja iz kore pa dodajte ukras. Usporedite učinak svake radnje na obujam s dodavanjem odmjerenog soka od naranče.",
+          "question": "Što prvenstveno dodaje aromu uz rub čaše?",
+          "options": [
+            "Dodavanje znatno više vode od leda",
+            "Stiskanje vanjske kore citrusa iznad pića",
+            "Dodavanje žlice soli"
+          ]
+        },
+        {
+          "title": "Punoća i tekstura",
+          "text": "Sirup, zaslađena kokosova krema, gusti voćni pire i bjelanjak mijenjaju osjećaj punoće u ustima. Mjehurići i fina pjena daju različite osjete. Zamućenost mogu izazvati pulpa, sitni komadići leda, kapljice ulja u emulziji ili mjehurići. Prije odluke o finom cijeđenju utvrdite koji sastojci i radnje stvaraju tu teksturu.",
+          "practice": "Usporedite Espresso Martini i Piña Coladu. Pronađite izvore pjene, gustoće i hlađenja u svakom piću. Usporedite pribor i postupke.",
+          "question": "Koja promjena često povećava punoću pića?",
+          "options": [
+            "Dodavanje zaslađene kokosove kreme",
+            "Samo zamjena štapića za ukras",
+            "Zamjena podloška"
+          ]
+        },
+        {
+          "title": "Varijanta klasika",
+          "text": "Počnite od strukture koktela vrste sour, koji spaja bazu, izvor kiselosti i sladilo. Promijenite vrstu baze uz iste ostale količine. Provjerite koje arome i koliko šećera i alkohola donosi zamjena. Zabilježite marke, serije i stanje leda čak i kad su količine iste.",
+          "practice": "Izradite varijantu koktela Sidecar. Na desnoj strani usporedbe isprobajte različite likere od naranče. Prije spremanja zabilježite izmjenu, zatim provjerite možete li iz varijante pronaći izvornik i obratno.",
+          "question": "Što se još mijenja kad liker zamijenite sirupom?",
+          "options": [
+            "Ta su dva sastojka uvijek jednaka",
+            "Važna je samo boja",
+            "Mijenjaju se udio alkohola i aroma"
+          ]
+        },
+        {
+          "title": "Predviđanja i bilješke s kušanja",
+          "text": "Laboratorij procjenjuje okus prema dostupnim oznakama sastojaka. Oznake koje nedostaju, razlike među markama ili male doze koncentrata mogu dovesti do podcjenjivanja nekog okusa. Pri kušanju zabilježite aromu, prvi gutljaj, teksturu i završni okus. Dodajte temperaturu i vrijeme od pripreme.",
+          "practice": "Usporedite stupčaste grafikone i potpunost podataka za dvije inačice. Prvo označite pretpostavku, a nakon kušanja zabilježite opažanja zasebno. Možete usporediti i dva bezalkoholna pića sa soda-vodom i citrusima.",
+          "question": "Što možete zaključiti ako model ne prikazuje gorčinu?",
+          "options": [
+            "Stvarno piće ne može biti gorko",
+            "Treba provjeriti oznake i podatke o sastojcima",
+            "Receptu sigurno treba više sirupa"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Čuvanje i sigurnost",
+      "intro": "Prije početka pročitajte deklaracije i provjerite alergene. Nakon rada zabilježite vrijeme otvaranja proizvoda, očistite pribor i provjerite uvjete čuvanja.",
+      "goal": "Prepoznat ćete kada sastojak treba staviti u hladnjak ili ga zamijeniti i kako spriječiti prijenos alergena.",
+      "lessons": [
+        {
+          "title": "Nakon otvaranja boce",
+          "text": "Nakon otvaranja mogu se promijeniti uvjeti čuvanja. Oksidacija može promijeniti okus proizvoda na bazi vina, poput vermuta. Slijedite upute proizvođača za čuvanje nakon otvaranja i kvarljive sastojke što prije stavite u hladnjak. Na svakoj posudi označite sadržaj, vrijeme otvaranja ili pripreme, sastojke i način obrade. Sam izgled ne potvrđuje sigurnost.",
+          "practice": "Pripremite oznake za otvorenu bocu vermuta i seriju svježeg soka. Što još treba potvrditi s proizvođačem ili dobavljačem?",
+          "question": "Prema čemu treba odrediti uvjete čuvanja nakon otvaranja?",
+          "options": [
+            "Prema boji boce",
+            "Prema uputama na proizvodu i zahtjevima sigurnosti hrane",
+            "Prema količini preostale tekućine"
+          ]
+        },
+        {
+          "title": "Sokovi i domaći sirupi",
+          "text": "Prije rezanja isperite cijelo voće i povrće pod tekućom vodom. Uklonite oštećene dijelove i koristite čist pribor. Neobrađeni sok može sadržavati uzročnike bolesti. Koncentracija šećera, kiselost i higijena pripreme utječu na trajnost sirupa. Nema jedinstvenog roka čuvanja na sobnoj temperaturi za sve domaće sirupe. Pripremajte male količine i brzo ih spremite u hladnjak.",
+          "practice": "Pronađite lokalno dostupan pasterizirani sok ili sok podvrgnut jednakovrijednoj obradi. Provjerite uvjete čuvanja nakon otvaranja. Planirajte količinu šećernog sirupa za ovu vježbu.",
+          "question": "Može li samo bistrina potvrditi sigurnost neobrađenoga svježeg soka?",
+          "options": [
+            "Da, ako je potpuno bistar",
+            "Da, ako dodate limun",
+            "Ne, treba provjeriti način obrade i uvjete čuvanja"
+          ]
+        },
+        {
+          "title": "Jaja, mliječni proizvodi i alergeni",
+          "text": "Za pića s jajima bez toplinske obrade odaberite pasterizirane proizvode od jaja prikladne za tu uporabu. Provjerite mlijeko, jaja, orašaste plodove i druge sastojke unaprijed. Čitajte i deklaracije biljnih zamjena. Šejkeri, cjedila i mjerice mogu prenijeti alergene u sljedeće piće. Uklanjanjem ukrasa taj se dodir ne može poništiti.",
+          "practice": "Otvorite Reading Nook i Pinch Hitter. U ta dva recepta pronađite bjelanjak, bademov sirup orgeat i tekućinu od slanutka. Ako ne možete potvrditi odgovaraju li sastojci i pribor potrebama gosta, zaustavite posluživanje.",
+          "question": "Što učiniti kad gost navede alergiju?",
+          "options": [
+            "Provjeriti sve sastojke i spriječiti prijenos alergena",
+            "Samo ukloniti ukras",
+            "Dodatno razrijediti piće"
+          ]
+        },
+        {
+          "title": "Pribor i spremnik za led",
+          "text": "Operite ruke sapunom pod tekućom vodom prije i nakon rada s hranom. Trljajte ih najmanje 20 sekundi. Očistite radne površine, noževe, mjerice i odvojive dijelove cjedila. Slijedite upute proizvoda za čišćenje i dezinfekciju. Za led rabite čistu lopaticu. Nikada ga ne grabite čašom. Ako staklo dospije u spremnik, prestanite ga upotrebljavati, odbacite sav zahvaćeni led i temeljito očistite spremnik prije ponovnog punjenja.",
+          "practice": "Rasporedite radno mjesto prema redoslijedu posluživanja. Odvojite čist pribor, upotrijebljen pribor i led za pića. Provjerite kamo odlažete lopaticu.",
+          "question": "Čime uzeti led iz spremnika?",
+          "options": [
+            "Tankom čašom za posluživanje",
+            "Čistom lopaticom za led",
+            "Upotrijebljenom čašom"
+          ]
+        },
+        {
+          "title": "Rizici alkohola i bezalkoholni izbor",
+          "text": "Alkohol nosi zdravstvene rizike i pri malom udjelu. Maloljetnici, trudnice i osobe koje namjeravaju voziti trebaju izbjegavati alkohol. Nikada ne odlučujte o vožnji na temelju procjene simulatora. Ako gost mora potpuno izbjegavati alkohol, provjerite svaku deklaraciju i upotrijebite zaseban čist pribor.",
+          "practice": "Vježbajte uravnoteživanje soka od limete, sirupa i provjereno bezalkoholne soda-vode. U receptu s likerom pronađite izvore alkohola koje je lako previdjeti.",
+          "question": "Pokazuje li nizak udio alkohola da je nakon pića sigurno voziti?",
+          "options": [
+            "Da, ako je porcija mala",
+            "Da, uz više leda",
+            "Ne. Izbjegavajte alkohol prije vožnje"
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Bezalkoholni kokteli",
+      "intro": "Zasebno osmislite ravnotežu okusa, svježinu, miris i teksturu. Primjeri se temelje na podacima iz kataloga. Prije posluživanja provjerite deklaracije proizvoda i mogućnost prijenosa tragova drugih sastojaka.",
+      "goal": "Složite slojevit okus od sokova, začinskog bilja, čaja ili gaziranih napitaka.",
+      "lessons": [
+        {
+          "title": "Provjerite svaku bocu",
+          "text": "U nekim se bezalkoholnim receptima samo izostavlja žestoko piće. U drugim slučajevima napitak uopće ne smije sadržavati alkohol. Sastav piva od đumbira ovisi o proizvodu, a gorke kapi, fermentirana pića i ekstrakti mogu sadržavati alkohol. Nula u katalogu ovisi o unesenim podacima i preciznosti prikaza. Ako su zahtjevi strogi, odaberite proizvode s provjerljivim oznakama i sastavom.",
+          "practice": "Pročitajte recept za Shirley Temple. Pronađite sastojak čiju deklaraciju treba provjeriti, a zatim u slobodnom načinu uvježbajte pripremu izravno u čaši.",
+          "question": "Jamči li sam naziv „pivo od đumbira” da proizvod ne sadrži alkohol?",
+          "options": [
+            "Ne, treba provjeriti deklaraciju konkretnog proizvoda",
+            "Da",
+            "Dovoljna je boja"
+          ]
+        },
+        {
+          "title": "Kako nadomjestiti bazno žestoko piće",
+          "text": "Kad izostavite žestoko piće, gubite dio volumena i okusa. Trpkost čaja, blaga gorčina grejpa ili ljutina đumbira mogu pomoći uravnotežiti slatkoću i kiselost. Najprije pomiješajte negazirane sastojke, dodajte gaziranu vodu i provjerite omjere. Zaslađeni gazirani napitak dodatni je izvor šećera.",
+          "practice": "Usporedite oba soka u koktelu Temperance Grapefruit Collins. Promijenite samo količinu sirupa, provjerite udio soka i zapišite kakav rezultat očekujete.",
+          "question": "Što treba ponovno procijeniti ako soda-vodu zamijenite zaslađenim gaziranim pićem?",
+          "options": [
+            "Duljinu nožice čaše",
+            "Izvore slatkoće i ukupnu količinu sladila",
+            "Duljinu štapića za ukras"
+          ]
+        },
+        {
+          "title": "Svježi mirisi prije prvog gutljaja",
+          "text": "Krastavac, metvicu i ružmarin možete namirisati i prije prvog gutljaja. Lagano pritisnite krastavac da pusti sok. Listove začinskog bilja blago pljesnite među dlanovima i stavite uz rub čaše kako bi u napitku ostalo što manje komadića. Začinski sirup osim arome dodaje i šećer pa usput provjeravajte slatkoću.",
+          "practice": "Na primjeru koktela Mango Mule uvježbajte lagano pritiskanje krastavca i pogledajte procijeđeni napitak. U kombinaciji đumbira, ružmarina i brusnice prepoznajte začinske, biljne i voćne note.",
+          "question": "Kako dodati miris svježeg bilja uz što manje komadića listova u piću?",
+          "options": [
+            "Usitniti listove u pire",
+            "Više puta snažno gnječiti listove",
+            "Lagano pljesnuti listove među dlanovima i staviti ih uz rub čaše"
+          ]
+        },
+        {
+          "title": "Kako sačuvati mjehuriće i teksturu",
+          "text": "Najprije pomiješajte guste piree i sirupe. Gazirane sastojke ohladite i ulijte na kraju u otvorenu čašu. Ako je piće gusto, barskom žličicom nježno podignite smjesu od dna prema površini. Gazirane tekućine ne stavljajte u zatvoren šejker jer može doći do porasta tlaka i prelijevanja.",
+          "practice": "U vježbi za Mango Mule prepoznajte negazirane sastojke. U koju posudu treba uliti pivo od đumbira? Usporedite slobodan prostor u čaši s količinom koju namjeravate uliti.",
+          "question": "Kada treba dodati gazirano piće?",
+          "options": [
+            "Prije zatvaranja i protresanja",
+            "Pri posluživanju u otvorenoj čaši",
+            "Dok mikser radi velikom brzinom"
+          ]
+        },
+        {
+          "title": "Prilagodba klasičnog koktela",
+          "text": "Kao polazište za dugo piće odaberite Collins ili Mule. Uz novu glavnu aromu zadržite ravnotežu kiselosti, slatkoće i gaziranosti. Za puniji okus isprobajte sok od ananasa i zaslađenu kokosovu kremu s blago gorkim tonikom na kraju. Ponovno izračunajte koliko svaka zamjena pridonosi količini kiselina, šećera i ukupnom volumenu.",
+          "practice": "U laboratoriju se poslužite receptom Painkiller (NA) za usporedbu. Odaberite sastojke jasno označene kao bezalkoholne. Zabilježite razlog svake zamjene, stvarne omjere, očekivanu teksturu i odabranu čašu pa spremite varijantu.",
+          "question": "Što je najkorisnije zabilježiti pri prvoj usporedbi s izvornim alkoholnim pićem?",
+          "options": [
+            "Zamjene, omjere, tehniku i očekivane razlike",
+            "Samo novi naziv",
+            "Samo boju čaše"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Kako sačuvati mjehuriće",
+      "why": "U čaši za vino uz led, džin i tonik ostaje dovoljno mjesta za ukras. Ohladite čašu, odlijte vodu od otopljenog leda pa dodajte džin i ukras. Ulijte tonik preko barske žličice i na kraju jednom lagano promiješajte.",
+      "experiment": "Zadržite istu količinu džina i promijenite količinu tonika. Usporedite ukupni volumen i udio alkohola."
+    },
+    "screwdriver": {
+      "title": "Ravnoteža dvaju sastojaka",
+      "why": "Votka daje alkohol, a sok od naranče slatkoću, kiselost i pulpu. Prema receptu najprije dodajte led. Služite se barskom mjericom kako bi omjer pri svakoj pripremi ostao isti. Zasebno zabilježite razlike među sokovima.",
+      "experiment": "Promijenite samo količinu soka od naranče. Pratite kako se s udjelom soka mijenja boja pića."
+    },
+    "cuba-libre": {
+      "title": "Kiselost i miris",
+      "why": "Svijetli rum i kola čine osnovu dugog pića. Kiselost soka od limete uravnotežuje slatkoću. U visokoj čaši za koktele tipa highball ima mjesta za led i gazirani dodatak. Nakon ulijevanja kole lagano promiješajte.",
+      "experiment": "Zadržite istu količinu kole i pripremite varijantu s malo više soka od limete. Usporedite ravnotežu slatkog i kiselog."
+    },
+    "moscow-mule": {
+      "title": "Kada dodati limetu",
+      "why": "Votka, pivo od đumbira i sok od limete imaju različite uloge. U ovom receptu najprije spojite votku i pivo od đumbira, zatim dodajte sok od limete i nježno promiješajte. Poslužite u krigli s neoštećenom unutarnjom oblogom prikladnom za kisela pića ili u staklenoj čaši.",
+      "experiment": "Isprobajte istu količinu drugog piva od đumbira s jačom ili blažom ljutinom. Zabilježite što primijetite."
+    },
+    "old-fashioned": {
+      "title": "Ravnomjerna raspodjela malih doza",
+      "why": "Sirup, aromatične gorke kapi i neobavezne gorke kapi od naranče mogu se skupiti na dnu čaše. Prije dodavanja leda i burbona lagano zavrtite čašu kako bi se sastojci pomiješali. Posebno pripazite na doze gorkih kapi i količinu vode od otopljenog leda.",
+      "experiment": "Zadržite istu količinu viskija. Dodajte led i usporedite stanje pića nakon kraćeg i duljeg miješanja."
+    },
+    "negroni": {
+      "title": "Priprema u čaši za posluživanje",
+      "why": "Džin, Campari i slatki vermut zajedno oblikuju miris i završni okus. Ova se verzija priprema izravno u čaši za posluživanje. Najprije je ohladite, dodajte led i lagano miješajte sastojke dok se ravnomjerno ne sjedine.",
+      "experiment": "Umjesto džina upotrijebite burbon. Usporedite omjere i tehniku s koktelom Boulevardier."
+    },
+    "manhattan": {
+      "title": "Rad s čašom za miješanje",
+      "why": "Raženi viski, slatki vermut i gorke kapi mogu ostati bistri tijekom miješanja. Barsku žličicu vodite glatko uz unutarnju stijenku. Procijedite u ohlađenu čašu, a led ostavite u čaši za miješanje.",
+      "experiment": "Promijenite udio slatkog vermuta i usporedite boju, udio alkohola i očekivanu punoću pića."
+    },
+    "martini": {
+      "title": "Kako mala količina mijenja miris",
+      "why": "Omjer džina i suhog vermuta određuje karakter ove verzije. Gorke kapi od naranče i kora citrusa unose nježne arome. Ohladite čašu za posluživanje, promiješajte koktel, odvojite led cijeđenjem pa pripremite koru.",
+      "experiment": "Promijenite samo količinu suhog vermuta. Usporedite udio džina i procijenjeni udio alkohola."
+    },
+    "daiquiri": {
+      "title": "Protresanje koktela tipa sour od tri sastojka",
+      "why": "Svijetli rum, sok od limete i sirup primjer su triju različitih uloga sastojaka. Prvo umiješajte sladilo. Protresite s ledom i procijedite u ohlađenu čašu coupe. Led ostavite u šejkeru.",
+      "experiment": "Zadržite istu količinu ruma i soka. Mijenjajte količinu sirupa u malim koracima i zabilježite svaku promjenu."
+    },
+    "margarita": {
+      "title": "Sol na polovici ruba",
+      "why": "Liker od naranče daje slatkoću i alkohol. Posolite samo polovicu vanjske strane ruba čaše kako sol ne bi upala u piće i kako biste mogli usporediti okus s obje strane. Zasebno odmjerite svaki sastojak, protresite s ledom i procijedite.",
+      "experiment": "Izostavite neobavezni sirup od agave. Usporedite volumen i izvore slatkoće s izvornom verzijom."
+    },
+    "mojito": {
+      "title": "Kako sačuvati metvicu i mjehuriće",
+      "why": "Najprije nježno pomiješajte sok od limete, šećer i metvicu. Obratite pozornost na faze u kojima se prema receptu dodaje soda-voda. Led i metvica zauzimaju dio čaše. Nakon dolijevanja lagano podignite smjesu barskom žličicom od dna prema površini.",
+      "experiment": "U izvornom se receptu soda-voda dodaje dvaput. U vježbi se ukupna navedena količina ulijeva odjednom na kraju. Provjerite slobodan prostor prije i nakon dodavanja leda pa pronađite korak u kojem je izvorno predviđena prva doza."
+    },
+    "whiskey-sour": {
+      "title": "Od čega nastaje pjena?",
+      "why": "Burbon, sok od limuna i sirup čine osnovu koktela tipa sour. Bjelanjak utječe na teksturu. U konkretnom receptu provjerite treba li ga dodati i u kojoj količini. Za stvarno piće odaberite pasterizirani proizvod od jaja prikladan za uporabu bez toplinske obrade.",
+      "experiment": "Usporedite verzije s bjelanjkom i bez njega. Razlike u teksturi zabilježite odvojeno od mogućih promjena udjela alkohola."
+    },
+    "cosmopolitan": {
+      "title": "Dva soka u jednom piću",
+      "why": "Cointreau i sok od limete donose miris citrusa i kiselost. Sok od brusnice mijenja i boju. Protresite sokove s alkoholnim pićima i procijedite u koktel-čašu.",
+      "experiment": "Zadržite istu količinu baznog žestokog pića i likera. Usporedite različite količine soka od brusnice."
+    },
+    "sidecar": {
+      "title": "Uloge likera od naranče",
+      "why": "Konjak čini osnovu, sok od limuna daje kiselost, a liker od naranče unosi alkohol, slatkoću i miris. Ohladite čašu, protresite sastojke s ledom i procijedite.",
+      "experiment": "Usporedite koktele Sidecar i Margarita. Opišite što im je zajedničko u sastavu pa označite po čemu se razlikuju bazna žestoka pića i izvori kiselosti."
+    },
+    "espresso-martini": {
+      "title": "Ravnomjeran sloj fine pjene",
+      "why": "U ovoj su verziji votka, liker od kave, sirup i espresso. Na pjenu utječu stanje kave i način protresanja. Pripremite ohlađenu čašu. Nikada ne protresajte vruću tekućinu u zatvorenom šejkeru.",
+      "experiment": "Promijenite količinu likera od kave. Pratite kako se istodobno mijenjaju slatkoća, okus kave i udio alkohola."
+    },
+    "mai-tai": {
+      "title": "Dvije vrste ruma i dva sirupa",
+      "why": "Jednake količine tamnog ruma i ruma agricole spajaju se s likerom curaçao od naranče i sokom od limete. Miris badema donosi 15 ml sirupa orgeat, a slatkoću 7,5 ml šećernog sirupa. Piće ulijte izravno iz šejkera zajedno s ledom za koji ostavite dovoljno mjesta u čaši. Unaprijed provjerite moguće alergije na bademe i druge sastojke.",
+      "experiment": "Zbrojite količine obaju rumova. Zadržite taj zbroj dok mijenjate njihov omjer."
+    },
+    "pina-colada": {
+      "title": "Miksanje gustih sastojaka s ledom",
+      "why": "Sok od ananasa i zaslađena kokosova krema daju piću punoću. Vrč miksera napunite do razine ispod oznake maksimuma pa prije uključivanja namjestite poklopac prema uputama. Za prozračnu smjesu pripremite veliku čašu.",
+      "experiment": "Promijenite samo količinu kokosove kreme. Usporedite dojam gustoće prema izgledu sa stvarnom teksturom pića."
+    },
+    "french-75": {
+      "title": "Protresanje prije dodavanja šampanjca",
+      "why": "Protresite džin, sok od limuna i sirup. Procijedite u usku čašu za šampanjac pa tek onda dodajte šampanjac koji donosi i alkohol i mjehuriće. Ostavite mjesta za pjenu i lagano promiješajte.",
+      "experiment": "Zamijenite šampanjac gaziranom vodom za koju ste provjerili da ne sadrži alkohol. Usporedite udio alkohola u piću. Džin i dalje sadrži alkohol."
+    },
+    "singapore-sling": {
+      "title": "Provjera dugog popisa sastojaka",
+      "why": "Ovaj recept spaja džin, nekoliko likera, gorke kapi, sirup i sokove. Pratite popis i najprije odmjerite male količine dodataka za okus. Na kraju ponovno provjerite količine soka od ananasa i soka od limete. Protresanjem u piće ulazi zrak pa u čaši hurricane ostavite mjesta za pjenu.",
+      "experiment": "Odaberite jednu od najmanjih doza. Usporedite njezin udio u ukupnom volumenu s očekivanim doprinosom mirisu pića."
+    },
+    "ramos-fizz": {
+      "title": "Stvaranje pjene u fazama",
+      "why": "Najprije protresite s ledom. Dvostrukim cijeđenjem uklonite komadiće leda pa protresite bez leda kako bi pjena postala finija. Pažljivo odmjerite vrhnje, bjelanjak i vodicu od narančina cvijeta. U zatvoren šejker ne dodajte soda-vodu. Polako je ulijte na samom kraju.",
+      "experiment": "Pratite led i pjenu tijekom prikaza protresanja najprije s ledom, a zatim bez leda. Usporedite trajanje svake faze s izvornim uputama."
+    },
+    "b-52": {
+      "title": "Tri jasno odvojena sloja",
+      "why": "Ohladite sastojke i čašicu za žestoka pića. Pratite redoslijed iz recepta i polako ulijte drugi i treći sloj preko barske žličice. Na stvarnu gustoću proizvoda utječu udjeli šećera i alkohola. Prikaz slaže slojeve redom kojim se ulijevaju.",
+      "experiment": "Ponovite s istim količinama pa na kraju promiješajte. Usporedite piće u slojevima s promiješanim pićem."
+    },
+    "caipirinha": {
+      "title": "Istiskivanje soka iz limete",
+      "why": "Nježno pritisnite limetu sa šećerom na dnu čaše kako bi pustila sok i malo eteričnih ulja iz kore. Predugim trljanjem bijelog dijela kore možete izvući gorčinu. Dodajte led, ulijte cachaçu i promiješajte.",
+      "experiment": "Zabilježite kako ste narezali limetu i koliko ste je puta pritisnuli. U simulaciji pogledajte krute komadiće, a moguću gorčinu pri stvarnoj pripremi zabilježite zasebno."
+    },
+    "bamboo": {
+      "title": "Usporedba dvaju sastojaka na bazi vina",
+      "why": "Osnovu ove verzije čine šeri fino i suhi vermut. Mala doza gorkih kapi daje dubinu mirisu. Promiješajte s ledom, procijedite u ohlađenu čašu i iznad površine istisnite ulja iz kore citrusa.",
+      "experiment": "Usporedite bazu, udio alkohola i miris uz rub čaše s Martinijem. Koji je dodatak zajednički objema recepturama?"
+    },
+    "americano": {
+      "title": "Produljivanje gorko-slatkog aperitiva",
+      "why": "Slatki vermut i Campari čine osnovu. Soda-voda povećava volumen i dodaje mjehuriće. Upute za pripremu mogu navesti drukčiju čašu od one u polju za vrstu čaše. Odaberite čašu u koju stanu sva tekućina i led.",
+      "experiment": "Usporedite piće s Negronijem. Koji sastojci ostaju isti, a koji se mijenjaju?"
+    },
+    "bloody-mary": {
+      "title": "Postupno začinjavanje slanog koktela",
+      "why": "Sok od rajčice daje punoću. Limunom, ljutim umakom i umakom Worcestershire podešavate kiselost, ljutinu i okus umamija. Izvorne upute predviđaju lagano miješanje u čaši za miješanje i prelijevanje u nisku čašu tipa rocks. Provjerite mjernu jedinicu svake male doze.",
+      "experiment": "Zamijenite samo sok od rajčice. Provjerite udio soli u novom proizvodu prije nego što odlučite hoćete li zadržati izvornu količinu soli."
+    },
+    "paloma": {
+      "title": "Mjesto za gazirano piće od grejpa",
+      "why": "Tekila blanco i sok od limete čine osnovu. U izvornim se uputama dio gaziranog pića dodaje na početku pripreme u čaši, a ostatak na kraju. Miješajte nježno. Provjerite kako se u receptu koristi mala količina soli.",
+      "experiment": "Usporedite dva ulijevanja iz uputa s jednim ulijevanjem 120 ml gaziranog pića od grejpa u vježbi. Upute navode i ¼ fl oz soka od grejpa. Vježba slijedi popis sastojaka na kojem tog soka nema."
+    },
+    "aviation": {
+      "title": "Odmjeravanje likera od ljubičice",
+      "why": "Uz džin i sok od limuna maraskino i crème de violette daju slatkoću i miris. Male količine likera odmjerite barskom mjericom s jasnim oznakama. Protresite i procijedite u ohlađenu čašu.",
+      "experiment": "Smanjite količinu likera crème de violette. Zabilježite mijenjaju li se istodobno boja i procijenjena cvjetna aroma."
+    },
+    "paper-plane": {
+      "title": "Ravnoteža više okusa",
+      "why": "Burbon, Amaro Nonino, Aperol i sok od limuna spajaju mirise žitarica s gorko-slatkim okusom i kiselošću. Odmjerite svaki sastojak, protresite s ledom i procijedite.",
+      "experiment": "Promijenite samo količinu soka od limuna. Možete li objasniti promjenu udjela alkohola na temelju volumena čistog alkohola i ukupnog volumena tekućine?"
+    },
+    "boulevardier": {
+      "title": "Drukčija baza i tehnika",
+      "why": "Burbon se spaja sa slatkim vermutom i Camparijem. Ovu verziju promiješajte u čaši za miješanje i procijedite za posluživanje. Pri usporedbi s Negronijem obratite pozornost na omjere i na tehniku.",
+      "experiment": "Zadržite količine obaju dodataka, promijenite bazno žestoko piće i usporedite rezultat s receptom za Negroni spremljenim u svojem baru."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Odmjeravanje",
+      "definition": "Barskom mjericom svaki put ulijte jednaku količinu.",
+      "principle": "Nekoliko dodatnih mililitara sirupa može promijeniti ravnotežu koktela tipa sour. Prije prilagodbe recepta uvježbajte dosljedno odmjeravanje.",
+      "scope": "Pri svakoj pripremi prema receptu i usporedbi varijanti.",
+      "steps": [
+        "Držite mjericu na suženju i provjerite jedinice i oznaku razine.",
+        "U početku ulijevajte brzo, a zatim usporite. Očitajte razinu u visini očiju.",
+        "Prije odmjeravanja sljedećeg sastojka ispraznite mjericu u odgovarajuću posudu."
+      ],
+      "error": "Očitavanje nagnute mjerice ili zamjena zapremnina dvaju krajeva.",
+      "caution": "Vježbajte s vodom. Triput odmjerite po 15 ml u istu čašu i provjerite koliko ste blizu ciljanih 45 ml."
+    },
+    "build": {
+      "name": "Priprema izravno u čaši",
+      "definition": "Dodajte sastojke zadanim redom izravno u čašu za posluživanje.",
+      "principle": "Budući da tekućinu ne prelijevate iz posude u posudu, redoslijed ulijevanja izravno utječe na razrjeđivanje i gaziranost.",
+      "scope": "Duga gazirana pića kao što su Gin & Tonic i Cuba Libre te neka kratka pića u niskim čašama tipa rocks.",
+      "steps": [
+        "Pripremite čašu i led prema uputama.",
+        "Odmjerite bazno žestoko piće i negazirane dodatke.",
+        "Dolijte gazirani napitak. Po potrebi jednim laganim pokretom barske žličice podignite smjesu s dna."
+      ],
+      "error": "Ulijevanje soda-vode s prevelike visine ili ostavljanje gustog sirupa na dnu.",
+      "caution": "Provjerite stanu li u čašu svi sastojci i led uz nešto slobodnog prostora."
+    },
+    "stir": {
+      "name": "Miješanje",
+      "definition": "Barskom žličicom zajedno okrećite led i tekućinu u jednom smjeru.",
+      "principle": "Kretanjem uz led piće se postupno hladi i razrjeđuje uz vrlo malo unošenja zraka.",
+      "scope": "Bistra pića na bazi žestokih pića, pojačanih vina i gorkih kapi.",
+      "steps": [
+        "Odmjerite sastojke i dodajte dosta svježeg leda.",
+        "Neka poleđina žličice dodiruje stijenku čaše. Okrećite dršku među prstima kako bi se sav led okretao zajedno.",
+        "Provjerite temperaturu i razrjeđenje pa procijedite u čašu za posluživanje."
+      ],
+      "error": "Udaranje žličicom o led ili stvaranje vrtloga koji uvlači sitne mjehuriće.",
+      "caution": "Za valjanu usporedbu zadržite isti led i početnu temperaturu, a mijenjajte samo broj okretaja."
+    },
+    "shake": {
+      "name": "Protresanje",
+      "definition": "U zatvorenom šejkeru brzo pomičite led, tekućinu i zrak naprijed-natrag.",
+      "principle": "Prevrtanje leda i klizanje slojeva tekućine brzo raspoređuju sok i sirup te stvaraju sitne mjehuriće zraka.",
+      "scope": "Kratka pića sa sokom, sirupom ili gušćim sastojcima.",
+      "steps": [
+        "Najprije dodajte negazirane sastojke, a led na kraju.",
+        "Provjerite brtvljenje. Uhvatite oba kraja, usmjerite šejker dalje od drugih osoba i protresajte ga naprijed-natrag ujednačenim ritmom.",
+        "Otvorite šejker pa prema receptu procijedite piće ili ga prelijte zajedno s ledom."
+      ],
+      "error": "Prepunjavanje šejkera zbog kojeg se led ne može slobodno kretati.",
+      "caution": "Nikada ne protresajte vruće ili gazirane tekućine u zatvorenom šejkeru. Piće odmah prelijte kako biste ograničili daljnje razrjeđivanje."
+    },
+    "dryShake": {
+      "name": "Protresanje bez leda",
+      "definition": "Sastojak koji stvara pjenu protresite s drugim tekućinama prije dodavanja leda.",
+      "principle": "Bez leda i vode od otapanja sastojci poput bjelanjka mogu se najprije dobro pomiješati sa zrakom.",
+      "scope": "Pića s bjelanjkom ili cijelim jajetom i recepti koji traže protresanje bez leda.",
+      "steps": [
+        "Pripremite sastojak za pjenu prema receptu.",
+        "Zatvorite šejker bez leda. Objema rukama čvrsto pridržite spoj i protresite.",
+        "Otvorite šejker, dodajte led, ponovno protresite i procijedite prema uputama."
+      ],
+      "error": "Izostavljanje hlađenja nakon protresanja bez leda ili previd zaostalog leda u šejkeru.",
+      "caution": "U pićima bez toplinske obrade koristite pasterizirane proizvode od jaja. Ni protresanje bez leda ni alkohol ne čine sirova jaja sigurnima."
+    },
+    "reverseDryShake": {
+      "name": "Protresanje s ledom pa bez njega",
+      "definition": "Protresite s ledom, procijedite da odvojite led, vratite piće u prazan šejker i ponovno protresite bez leda.",
+      "principle": "Prvo protresanje hladi i razrjeđuje piće. Završno protresanje stvara pjenu.",
+      "scope": "Pjenasta pića kod kojih recept traži protresanje s ledom prije završnog protresanja bez leda.",
+      "steps": [
+        "Protresite negaziranu bazu s ledom.",
+        "Dvostruko procijedite u drugu posudu i izbacite sav led iz šejkera.",
+        "Vratite piće u šejker, protresite bez leda i ulijte u čašu. Ako recept predviđa soda-vodu, dodajte je na kraju."
+      ],
+      "error": "Ostavljanje komadića leda u šejkeru ili zatvaranje šejkera sa soda-vodom.",
+      "caution": "Recepti za isto piće mogu se razlikovati. Poštujte redoslijed iz odabrane verzije."
+    },
+    "muddle": {
+      "name": "Gnječenje",
+      "definition": "Tučkom pritisnite voće ili začinsko bilje uz dno posude kako biste oslobodili sok ili miris.",
+      "principle": "Voće treba dovoljno pritisnuti da se meso raspukne i pusti sok. Za miris listova dovoljan je lagan dodir.",
+      "scope": "Svježi sastojci poput kriški limete, bobičastog voća i metvice.",
+      "steps": [
+        "Odaberite čvrstu posudu ravnog dna.",
+        "Voće pritisnite uz lagani zakret tučka. Listove pritišćite nježno.",
+        "Čim osjetite miris bilja ili dobijete dovoljno soka, prestanite i dodajte preostale tekućine."
+      ],
+      "error": "Gnječenje bilja u kašu ili istiskivanje gorčine iz bijelog dijela kore citrusa.",
+      "caution": "Dlanom pridržavajte donji dio posude. Nikad ne gnječite u tankoj čaši na nožici."
+    },
+    "blend": {
+      "name": "Miksanje",
+      "definition": "U mikseru s vrčem spojite tekućine, voće i led u smjesu ujednačene teksture.",
+      "principle": "Manji kristali leda imaju ukupno veću dodirnu površinu s tekućinom. Dodavanjem leda u više navrata možete pratiti gustoću i razrjeđenje.",
+      "scope": "Smrznuta pića i gušći kokteli s kokosovim mlijekom ili voćem.",
+      "steps": [
+        "Provjerite može li mikser drobiti led. Tekućine i mekane sastojke dodajte prema uputama proizvođača.",
+        "Dodajte dio leda, učvrstite poklopac i kratko miksajte.",
+        "Zaustavite mikser i provjerite koliko lako smjesa teče prije dodavanja leda ili nastavka miksanja."
+      ],
+      "error": "Previše leda zbog kojeg se oštrice okreću u prazno ili predugo miksanje zbog kojeg piće postaje vodenasto.",
+      "caution": "Prije otvaranja poklopca pričekajte da se oštrice potpuno zaustave. Ne stavljajte ruke ni pribor u mikser koji radi."
+    },
+    "layer": {
+      "name": "Slaganje slojeva",
+      "definition": "Sljedeći sastojak nježno ulijevajte preko poleđine žličice kako bi ostao na prethodnom sloju.",
+      "principle": "Slojevi ovise o razlikama u gustoći i što manjem uzburkavanju tekućine. Na redoslijed mogu utjecati udio šećera, udio alkohola i temperatura.",
+      "scope": "Kratka pića s jasno odvojenim slojevima ili dodatkom na površini, primjerice slojem vrhnja.",
+      "steps": [
+        "Ulijte donji sloj prema uputama. Poleđinu barske žličice približite površini.",
+        "Pustite da tekućina polako teče u tankom mlazu preko poleđine žličice.",
+        "Podižite žličicu kako raste razina tekućine. Prije dodavanja sljedećeg sloja pričekajte da se prethodni smire."
+      ],
+      "error": "Prebrzo ulijevanje ili ulijevanje s prevelike visine pri kojem mlaz probije prethodni sloj.",
+      "caution": "Gustoća istog sastojka može se razlikovati ovisno o proizvođaču. Simulator prikazuje redoslijed dodavanja. U pravoj čaši najprije iskušajte male količine."
+    },
+    "strain": {
+      "name": "Cijeđenje",
+      "definition": "Pri prelijevanju u čašu za posluživanje cjedilom zadržite led korišten za miješanje.",
+      "principle": "Brzo uklanjanje leda usporava daljnje razrjeđivanje. Veličina otvora određuje koje će čestice proći.",
+      "scope": "Promiješana ili protresena pića koja se poslužuju bez leda ili na svježem ledu.",
+      "steps": [
+        "Pripremite čašu za posluživanje i svježi led ako ga recept traži.",
+        "Postavite cjedilo na posudu i čvrsto ga držite na mjestu.",
+        "Polako nagnite posudu i usmjerite ravnomjeran mlaz u čašu."
+      ],
+      "error": "Naginjanje prije učvršćivanja cjedila ili prelijevanje leda u piće koje se poslužuje bez leda.",
+      "caution": "Kontrolirajte mlaz i zadržite led u izvornoj posudi. Nije potrebno ulijevati s visine."
+    },
+    "doubleStrain": {
+      "name": "Dvostruko cijeđenje",
+      "definition": "Držite fino mrežasto cjedilo između glavnog cjedila i čaše za posluživanje.",
+      "principle": "Prvo cjedilo zadržava led. Drugo hvata sitne komadiće voća i začinskog bilja te kristale leda.",
+      "scope": "Protresena pića kod kojih se traži glatka tekstura ili čista površina.",
+      "steps": [
+        "Postavite fino mrežasto cjedilo iznad čaše.",
+        "Učvrstite glavno cjedilo na šejkeru i ulijevajte u sredinu mrežice.",
+        "Usporite mlaz i pustite da se posljednje kapi same ocijede."
+      ],
+      "error": "Potiskivanje tekućine žličicom kroz začepljenu mrežicu pri čemu sitne čestice završe u čaši.",
+      "caution": "Ako piće treba zadržati malo pulpe, upotrijebite samo jedno cjedilo prema receptu."
+    },
+    "chill": {
+      "name": "Hlađenje čaše",
+      "definition": "Ohladite čašu za posluživanje prije miješanja pića.",
+      "principle": "Ohlađena čaša prenosi manje topline na piće pa kratko piće posluženo bez leda dulje ostaje hladno.",
+      "scope": "Kokteli koji se poslužuju nakon odvajanja leda, poput Martinija i Manhattana.",
+      "steps": [
+        "Odaberite neoštećenu čašu prikladnu za hlađenje.",
+        "Dok miješate piće, neka čaša bude puna vode s ledom.",
+        "Ispraznite je neposredno prije ulijevanja i provjerite je li u njoj ostalo vode."
+      ],
+      "error": "Zbog vode od otopljenog leda koja ostane u čaši prvi će gutljaj biti vodenast.",
+      "caution": "Pri hlađenju tople čaše izbjegavajte nagle promjene temperature."
+    },
+    "rim": {
+      "name": "Ukrašavanje ruba čaše",
+      "definition": "Prekrijte cijeli vanjski rub čaše ili njegovu polovicu solju, šećerom ili drugim začinom.",
+      "principle": "Začin dodiruje jezik pri prvom gutljaju. Ako obložite samo polovicu ruba, možete birati hoćete li piti sa začinom ili bez njega.",
+      "scope": "Pića za koja recept propisuje rub ukrašen solju, šećerom ili začinima.",
+      "steps": [
+        "Rasporedite malo začina po čistom, plitkom tanjuriću.",
+        "Kriškom citrusa lagano prijeđite po vanjskoj strani ruba.",
+        "Nagnite čašu i zakrenite je tako da polovica ruba prijeđe preko začina. Otresite višak zrnaca."
+      ],
+      "error": "Uranjanje cijelog ruba u sok može unijeti sol ili šećer u piće.",
+      "caution": "Pripremite rub prije ulijevanja. Upotrijebljeni začin bacite i ne vraćajte ga u posudu."
+    },
+    "ice": {
+      "name": "Odabir leda",
+      "definition": "Prema receptu i načinu posluživanja odaberite kockice, drobljeni led ili ledenu kuglu.",
+      "principle": "Pri jednakoj masi manji komadi leda imaju veću ukupnu površinu. Na razrjeđenje utječu i početna temperatura, voda na površini leda i intenzitet kretanja.",
+      "scope": "Kockice za protresanje i miješanje, drobljeni led za smrznuta i duga tropska pića te veliki komadi za kratka pića koja se polako ispijaju.",
+      "steps": [
+        "Provjerite je li led čist i bez mirisa.",
+        "Provjerite prolazi li led kroz otvor čaše i ostavlja li dovoljno mjesta za piće.",
+        "Dodajte led hvataljkama ili lopaticom. Provjerite traži li recept svježi led pri posluživanju."
+      ],
+      "error": "Premala količina leda koja se brzo otopi.",
+      "caution": "Led za piće držite odvojeno od leda za hlađenje boca. Nikada ne grabite led čašom."
+    },
+    "top": {
+      "name": "Dolijevanje gaziranog pića",
+      "definition": "Soda-vodu, tonik ili pjenušavo vino dodajte kao posljednji tekući sastojak.",
+      "principle": "Niska temperatura i nježno rukovanje pomažu zadržati ugljikov dioksid otopljen u piću.",
+      "scope": "Kokteli tipa highball i Collins te kokteli s pjenušavim vinom.",
+      "steps": [
+        "Ohladite sastojke i dovršite miješanje baze.",
+        "Polako ulijevajte uz unutarnju stijenku čaše i pratite podizanje pjene.",
+        "Po potrebi jednim nježnim pokretom barske žličice podignite smjesu s dna."
+      ],
+      "error": "Protresanje gaziranog dodatka u zatvorenom šejkeru ili učestalo miješanje dok ne nestanu mjehurići.",
+      "caution": "Količina koju treba doliti ovisi o čaši, ledu i željenoj jačini pića."
+    },
+    "foam": {
+      "name": "Stvaranje pjene",
+      "definition": "Protresanjem unesite zrak kako bi sastojci koji stabiliziraju mjehuriće mogli stvoriti sloj pjene.",
+      "principle": "Bjelanjak i topljivi spojevi iz kave utječu na nastanak i trajnost mjehurića. Poželjna debljina pjene ovisi o receptu.",
+      "scope": "Espresso Martini, kokteli tipa sour s bjelanjkom i kokteli tipa fizz.",
+      "steps": [
+        "Pripremite bazu za pjenu prema uputama i ostavite dovoljno mjesta u šejkeru.",
+        "Protresite bez leda ili s ledom kako je navedeno u receptu.",
+        "Procijedite u čašu i pustite da se pjena stabilizira prije ukrašavanja."
+      ],
+      "error": "Sve dulje protresanje bez provjere razrjeđenja ili temperature sastojaka.",
+      "caution": "Za pića s jajima koristite pasterizirane proizvode od jaja. Visina pjene u simulatoru samo dočarava teksturu."
+    },
+    "express": {
+      "name": "Istiskivanje ulja iz kore",
+      "definition": "Stisnite traku kore citrusa iznad pića tako da obojena strana bude okrenuta prema površini i otpusti ulja.",
+      "principle": "Pritiskom pucaju žlijezde u kori pa mirisna ulja dospijevaju na površinu pića i rub čaše.",
+      "scope": "Limunova kora odgovara osvježavajućim kratkim pićima. Narančina kora često nadopunjuje viski i gorko-slatke koktele.",
+      "steps": [
+        "Operite i osušite voće pa odrežite široku, tanku traku kore.",
+        "Okrenite obojenu stranu prema piću i savijte rubove prema unutra.",
+        "Prema receptu korom prijeđite po rubu, stavite je u piće ili je bacite."
+      ],
+      "error": "Okretanje bijelog dijela kore prema piću ili izravno uranjanje debelog komada kore.",
+      "caution": "Pazite da ulja citrusa ne dospiju u oči. Otvoren plamen nije potreban."
+    },
+    "prep": {
+      "name": "Priprema sastojaka",
+      "definition": "Prije sastavljanja pića očistite i narežite sastojke, iscijedite sok, procijedite tekućinu ili pripremite sirupe.",
+      "principle": "Pripremite sve unaprijed kako biste izbjegli zastoje nakon dodavanja leda. Zasebno bilježite svaku seriju svježeg soka ili sirupa.",
+      "scope": "Recepti sa svježim citrusima, aromatiziranim sirupima, infuzijama ili složenim ukrasima.",
+      "steps": [
+        "Pročitajte cijeli recept i popišite što treba napraviti unaprijed.",
+        "Čistim priborom pripremite sastojke i držite ih odvojeno.",
+        "Prije odmjeravanja zabilježite seriju, jedinice i vrijeme pripreme."
+      ],
+      "error": "Zamjena jednakih količina sirupa različitih koncentracija ili zanemarivanje vremena potrebnog za pripremu.",
+      "caution": "Za duge postupke poput namakanja ili bistrenja pogledajte izvorne upute. Simulator koristi unaprijed pripremljene sastojke."
+    },
+    "garnish": {
+      "name": "Ukrašavanje",
+      "definition": "Dovršite piće korom citrusa, začinskim biljem, voćem ili drugim ukrasom.",
+      "principle": "Ukras utječe na ono što vidite i mirišete dok čašu prinosite usnama.",
+      "scope": "Slijedite recept i odaberite ukras koji se slaže sa sastojcima.",
+      "steps": [
+        "Pripremite čiste, jestive ukrase.",
+        "Odaberite ukras koji čaša može nositi i odlučite kako ćete ga učvrstiti.",
+        "Smjestite ga blizu nosa, dalje od dijela ruba s kojeg se pije."
+      ],
+      "error": "Teško voće može narušiti ravnotežu čaše na tankoj nožici. Previše bilja može nadjačati glavni miris.",
+      "caution": "Vrhove oštrih štapića usmjerite dalje od usana i ostavite dio ruba slobodan za piće."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Koktel-čaša",
+        "description": "Tanka nožica nosi kupu u obliku obrnutog stošca. Širok rub približava mirise nosu, a nožica drži tople prste podalje od kupe.",
+        "usage": "Za ohlađena kratka pića iz kojih je odvojen led. Čašu najprije ohladite i ostavite malo prostora ispod ruba.",
+        "caution": "Iz široke i plitke kupe piće se lako prolije. Držite čašu za nožicu i nemojte je prepuniti."
+      },
+      "Lowball": {
+        "name": "Niska čaša tipa rocks",
+        "description": "Niske ravne stijenke i teško dno spuštaju težište čaše. Kroz otvor može proći velika kocka leda.",
+        "usage": "Za pića koja se pripremaju na ledu i kratka pića u kojima prevladava okus žestokog pića. Velika kocka olakšava nadzor razrjeđivanja pri polaganom ispijanju.",
+        "caution": "Prije gnječenja provjerite je li dno čvrsto i bez pukotina. Veliku kocku spustite hvataljkama uz unutarnju stijenku."
+      },
+      "Highball": {
+        "name": "Visoka čaša tipa highball",
+        "description": "Visoka čaša ravnih stijenki obično je uža od čaše tipa rocks i prima nekoliko kockica leda jednu na drugoj.",
+        "usage": "Za duga pića sa žestokim pićem i soda-vodom, tonikom ili sokom. Uzak otvor ograničava površinu tekućine izloženu zraku.",
+        "caution": "Ostavite prostora za gazirani dodatak i na kraju ga polako ulijte uz unutarnju stijenku."
+      },
+      "Shot": {
+        "name": "Čašica za žestoka pića",
+        "description": "Mala čaša debelog dna s ravnim stijenkama ili stijenkama koje se blago šire prema vrhu.",
+        "usage": "Za mala pića u slojevima. Usporedite visinu svakog sloja s rubom i drugim slojevima.",
+        "caution": "Ako čašica nema provjerene oznake volumena, koristite barsku mjericu. Pri slaganju slojeva držite poleđinu žličice blizu površine."
+      },
+      "Coupe": {
+        "name": "Čaša coupe",
+        "description": "Plitka, zaobljena kupa širi se prema van iznad tanke nožice.",
+        "usage": "Za procijeđene koktele tipa sour i pjenasta kratka pića. Široka površina olakšava uživanje u mirisu i ističe pjenu.",
+        "caution": "Čašu unaprijed ohladite i ostavite mjesta za pjenu. Držite je za nožicu kako bi piće ostalo hladno."
+      },
+      "Margarita": {
+        "name": "Čaša za Margaritu",
+        "description": "Na nožici je kupa s dvjema povezanim krivuljama, širokim vanjskim rubom i dubokim središtem.",
+        "usage": "Polovicu širokog ruba možete obložiti solju. U kupu stane ledena smjesa smrznute Margarite.",
+        "caution": "Navlažite samo vanjsku stranu ruba. Ostavite dio neobložen kako bi osoba mogla odabrati s koje će strane piti."
+      },
+      "Wine": {
+        "name": "Čaša za vino",
+        "description": "Zaobljena kupa sužava se prema rubu, a duga nožica spaja je sa stopicom.",
+        "usage": "Za duga pića na bazi vina i koktele tipa spritz. Prostrana kupa ostavlja mjesta za led i voće.",
+        "caution": "Zapremnina se mjeri do ruba. Ostavite mjesta za kruženje pića i uživanje u mirisu. Izbjegavajte snažno gnječenje u tankom staklu."
+      },
+      "Champagne": {
+        "name": "Uska čaša za šampanjac",
+        "description": "Visoka, uska kupa i duga nožica daju čaši vitak oblik.",
+        "usage": "Za pića koja se na kraju dolijevaju pjenušavim vinom. Uska kupa ističe mjehuriće koji se uzdižu i smanjuje gibanje površine.",
+        "caution": "Najprije ulijte pomiješanu bazu. Pjenušavo vino lagano dolijevajte u nekoliko navrata i svaki put pričekajte da pjena splasne."
+      },
+      "Hurricane": {
+        "name": "Čaša hurricane",
+        "description": "Na kratkoj nožici stoji zaobljena kupa koja se sužava u sredini i širi prema rubu.",
+        "usage": "Za duga voćna pića i koktele s drobljenim ledom. Prošireni rub može nositi velike voćne ukrase.",
+        "caution": "Izvor u polju za zapremninu navodi 150 ml, a u opisu približno 20 US fl oz. Simulator koristi drugu procjenu. Prije ulijevanja izmjerite zapremninu svoje čaše."
+      },
+      "Nick and Nora": {
+        "name": "Čaša Nick & Nora",
+        "description": "Duboka, blago zaobljena kupa na tankoj nožici savija se prema unutra. Rub je uži nego na čaši coupe.",
+        "usage": "Za mala bistra pića koja se poslužuju bez leda. Uži rub zadržava mirise i smanjuje prolijevanje pri prenošenju.",
+        "caution": "Unaprijed ohladite čašu i uz rub ostavite mjesta za spiralu od kore. Veliki ukrasi zauzimaju prostor u čaši."
+      },
+      "Fizzio": {
+        "name": "Čaša Fizzio",
+        "description": "Tanka nožica nosi široku, ravnu i plitku kupu sa širokim rubom.",
+        "usage": "Na širokoj površini možete ravnomjerno rasporediti sloj fine pjene ili položiti lagan plutajući ukras.",
+        "caution": "Zapremnina ovisi o izvedbi. Računajte s količinom tekućine koja ostaje kad se pjena slegne."
+      },
+      "Julep": {
+        "name": "Metalna čaša za julep",
+        "description": "Metalna čaša čije se stijenke blago šire prema rubu, s uskim prstenom pri dnu. Metal brzo provodi toplinu.",
+        "usage": "Često se koristi za pića s metvicom i drobljenim ledom. Na hladnom metalu brzo se kondenzira vlaga.",
+        "caution": "Držite čašu za podnožje ili rub. Dodajte drobljeni led u nekoliko navrata i smjestite metvicu blizu nosa."
+      },
+      "Absinthe": {
+        "name": "Čaša za apsint",
+        "description": "Kupa se širi iznad zaobljenog ili uskog spremnika neposredno iznad nožice.",
+        "usage": "Spremnik olakšava procjenu omjera žestokog pića i vode. Pratite kako se piće zamućuje tijekom razrjeđivanja.",
+        "caution": "Veličine spremnika razlikuju se. Prije uporabe provjerite zapremninu barskom mjericom."
+      },
+      "Glass mug": {
+        "name": "Staklena krigla",
+        "description": "Prozirna krigla s debelim ravnim stijenkama i ručkom. Kroz staklo vidite sastojke i razinu tekućine.",
+        "usage": "Za duga pića, tople napitke i izdašne porcije voćnih pića. Ručka smanjuje prijenos topline s ruke.",
+        "caution": "Za vruća pića provjerite podnosi li staklo visoke temperature. Izbjegavajte nagle promjene temperature."
+      },
+      "Copper mug": {
+        "name": "Bakrena krigla",
+        "description": "Zaobljena metalna krigla s ručkom, često bakrene boje ili s površinom obrađenom iskucavanjem.",
+        "usage": "Klasičan izbor za Moscow Mule. Rub brzo postaje hladan na dodir, a u kriglu stane obilje piva od đumbira i leda.",
+        "caution": "Za kisela pića koristite kriglu s odgovarajućom unutarnjom oblogom sigurnom za dodir s hranom. Zamijenite kriglu ako je obloga oštećena."
+      },
+      "Tiki": {
+        "name": "Tiki šalica",
+        "description": "Često je od debele keramike s reljefnim uzorkom. Unutarnji oblik ovisi o izvedbi.",
+        "usage": "Za duga tropska pića s drobljenim ledom. Čvrst rub može nositi više voćnih ukrasa.",
+        "caution": "Neprozirne stijenke skrivaju razinu pića. Prije odabira količine leda izmjerite zapremninu vodom."
+      },
+      "Coconut shell": {
+        "name": "Ljuska kokosa",
+        "description": "Prirodna ljuska izražene teksture s nepravilnom unutrašnjosti i širokim otvorom.",
+        "usage": "Za duga pića s kokosom, rumom ili tropskim voćem.",
+        "caution": "Pregledajte unutrašnjost i provjerite stabilnost dna. Koristite čistu ljusku prikladnu za dodir s hranom."
+      },
+      "Double Old Fashioned": {
+        "name": "Čaša Double Old Fashioned",
+        "description": "Šira je i dublja od uobičajene niske čaše tipa rocks. Ima jednako debelo dno i mjesta za veliku ledenu kuglu.",
+        "usage": "Za pića na ledu kojima treba dodatni drobljeni led ili više tekućih dodataka.",
+        "caution": "Veća čaša daje vam više mjesta. Zadržite količinu žestokog pića iz recepta."
+      },
+      "Martini": {
+        "name": "Čaša za Martini",
+        "description": "Tanka nožica prelazi u široku kupu u obliku slova V s ravnim stijenkama koje se šire prema vrhu.",
+        "usage": "Za bistra, ohlađena kratka pića iz kojih je odvojen led. Širok otvor ističe miris ulja citrusa na površini.",
+        "caution": "Nakon ulijevanja piće se brzo zagrijava. Dovršite miješanje prije nego što izvadite ohlađenu čašu."
+      },
+      "Collins": {
+        "name": "Čaša Collins",
+        "description": "Visoka, uska čaša ravnih stijenki, često viša od čaše tipa highball iz iste serije.",
+        "usage": "Za duga pića s citrusima i soda-vodom. Kockice leda uredno se slažu jedna na drugu, a oko njih ostaje mjesta za gazirani dodatak.",
+        "caution": "Jednim laganim pokretom barske žličice podignite smjesu s dna. Ponavljanim brzim miješanjem gube se mjehurići."
+      },
+      "Punch bowl": {
+        "name": "Zdjela za punč",
+        "description": "Velika zaobljena zdjela širokog otvora s niskim postoljem. Veličina modela prilagođena je tako da se vide rub i površina pića.",
+        "usage": "Za punč i pripremu više porcija odjednom. Najprije pomiješajte bazu, a led i gazirane sastojke dodajte neposredno prije posluživanja u malim čašama.",
+        "caution": "Pri nošenju pridržavajte dno. Ostavite mjesta za led i zaimaču. Model prikazuje zdjelu za posluživanje koja nije prikladna za izravno zagrijavanje."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Čaša za miješanje",
+        "description": "Čaša teškog dna s izljevom, obično se koristi uz dugu barsku žličicu.",
+        "usage": "Odmjerite sastojke prije dodavanja leda. Miješajte uz unutarnju stijenku pa pri prelijevanju zadržite led cjedilom.",
+        "caution": "Sam izljev ne cijedi piće. Izbjegavajte udaranje drškom žličice po tankom staklu."
+      },
+      "Shaker": {
+        "name": "Bostonski šejker",
+        "description": "Dvije metalne posude s otvorima različitih promjera čvrsto naliježu jedna na drugu.",
+        "usage": "Provjerite brtvljenje, čvrsto uhvatite oba kraja i protresajte tako da led prijeđe cijelu duljinu šejkera u oba smjera.",
+        "caution": "Nikada ne protresajte gazirane sastojke u zatvorenom šejkeru. Za cijeđenje upotrijebite zasebno cjedilo."
+      },
+      "Bar spoon": {
+        "name": "Barska žličica",
+        "description": "Mala žlica s dugom, tankom, spiralno uvijenom drškom. Neki modeli na drugom kraju imaju plosnat disk.",
+        "usage": "Držite poleđinu uz stijenku čaše i glatko okrećite dršku među prstima. Pri slaganju slojeva poleđinom raspršite mlaz.",
+        "caution": "Zapremnina barskih žličica varira. Provjerite je prije odmjeravanja malih količina."
+      },
+      "Julep Strainer": {
+        "name": "Cjedilo Julep",
+        "description": "Plitka metalna zdjelica s nizovima otvora i drškom koja prelazi preko ruba čaše.",
+        "usage": "Postavite ga ukoso u čašu za miješanje. Pridržite ga i nagnite čašu kako bi piće prošlo kroz otvore.",
+        "caution": "Ako cjedilo ne pristaje, led može skliznuti uz rub. Najprije isprobajte cjedilo u praznoj čaši."
+      },
+      "Hawthorne Strainer": {
+        "name": "Cjedilo Hawthorne",
+        "description": "Ravna pločica sa spiralnom oprugom s donje strane i jezičcima koji leže na rubu posude.",
+        "usage": "Okrenite oprugu prema unutrašnjosti šejkera i pridržite pločicu kažiprstom. Protok regulirajte razmakom između pločice i stijenke.",
+        "caution": "Neučvršćeno cjedilo može skliznuti zajedno s ledom. Nakon uporabe skinite oprugu i isperite ostatke pulpe."
+      },
+      "Mesh Strainer": {
+        "name": "Fino mrežasto cjedilo",
+        "description": "Ručno cjedilo od fine metalne mrežice, obično zaobljeno ili stožasto.",
+        "usage": "Držite ga iznad čaše za posluživanje kako bi zadržalo kristale leda, pulpu i komadiće bilja koji prođu kroz prvo cjedilo.",
+        "caution": "Usporite ulijevanje ako se mrežica napuni. Jakim pritiskanjem možete protisnuti sitne čestice u piće."
+      },
+      "Atomizer": {
+        "name": "Raspršivač",
+        "description": "Mala bočica s pumpicom i mlaznicom za finu maglicu.",
+        "usage": "Po čaši ili površini pića raspršite aromatičan sastojak prikladan za prehranu. Isprobajte raspršivanje u praznoj čaši kako biste procijenili količinu.",
+        "caution": "Koristite zaseban raspršivač namijenjen prehrambenim proizvodima i označite sadržaj. Raspršujte dalje od lica i plamena."
+      },
+      "Muddler": {
+        "name": "Barski tučak",
+        "description": "Kratak, čvrst pribor s ravnim ili nazubljenim krajem.",
+        "usage": "Uhvatite donju polovicu drške i nježno pritišćite u čvrstoj posudi. Za bilje koristite ravni kraj, a kod voća blago zakrenite tučak.",
+        "caution": "Metvici je dovoljan lagan pritisak. Oštri zupci mogu oštetiti tanko staklo ili izvući gorčinu iz bijelog dijela kore citrusa."
+      },
+      "Jigger": {
+        "name": "Dvostruka barska mjerica",
+        "description": "Dvije stožaste mjerice različitih veličina spojene dnom, često s unutarnjim oznakama.",
+        "usage": "Pridržavajte mjericu na suženju i držite je ravno. Razinu očitajte u visini očiju i usporite ulijevanje blizu oznake. Prije ponovnog mjerenja potpuno ispraznite mjericu.",
+        "caution": "Provjerite jedinice i oznake. Zapremnina pune mjerice ovisi o proizvođaču."
+      },
+      "Zester": {
+        "name": "Ribež za koru citrusa",
+        "description": "Uska metalna površina za ribanje s malim otvorima oštrih rubova i dugom drškom.",
+        "usage": "Oprani citrus lagano povucite preko ribeža kako biste skinuli tanke niti obojene kore.",
+        "caution": "Prije nego što dođete do bijelog dijela, prijeđite na drugo mjesto. Nježno očistite četkicom u smjeru oštrica."
+      },
+      "Channel knife": {
+        "name": "Nožić za izradu žljebova",
+        "description": "Pribor s kratkom drškom i malom zakrivljenom oštricom u obliku žlijeba.",
+        "usage": "Povlačite ga ravnomjerno po citrusu da dobijete dugu usku traku. Omotajte je oko štapića kako biste oblikovali spiralni ukras.",
+        "caution": "Najprije osušite koru i režite u smjeru od prstiju. Predubok rez zahvaća bijeli dio kore."
+      },
+      "Y Peeler": {
+        "name": "Gulilica u obliku slova Y",
+        "description": "Vodoravna pomična oštrica u okviru u obliku slova Y.",
+        "usage": "Čvrsto pridržite oprano voće i odrežite široku, tanku traku. Savijte je obojenom stranom prema čaši da otpusti ulja.",
+        "caution": "Gulite u smjeru od prstiju. Previše bijelog dijela otežava savijanje trake."
+      },
+      "Bar knife": {
+        "name": "Barski nož",
+        "description": "Nož kratke oštrice za rezanje voća i oblikovanje kore.",
+        "usage": "Pridržite voće na protukliznoj dasci. Narežite jednake ploške i svaku zarežite kako bi sjela na rub čaše.",
+        "caution": "Dok režete, neka ukras bude na dasci. Ne režite na dlanu ni izravno na rubu čaše."
+      },
+      "Ice carving knife": {
+        "name": "Nož za oblikovanje leda",
+        "description": "Oštrica debelih leđa za poravnavanje rubova velikih blokova leda.",
+        "usage": "Radite na namjenskoj protukliznoj površini i koristite zaštitnu opremu. Za vježbu kod kuće odaberite led iz kalupa.",
+        "caution": "Nikada ne držite led u ruci dok režete prema dlanu. Simulator prikazuje ovaj pribor samo radi prepoznavanja."
+      },
+      "Ice chipper": {
+        "name": "Dlijeto sa zupcima za led",
+        "description": "Niz kratkih metalnih zubaca u čvrstoj dršci.",
+        "usage": "Za cijepanje velikih komada leda na namjenskoj radnoj površini. Početnici mogu upotrijebiti već drobljeni led.",
+        "caution": "Zaštitite se od letećih komadića. Nikada ne razbijajte led u čaši."
+      },
+      "Ice pick": {
+        "name": "Šiljak za led",
+        "description": "Jedan tanak metalni šiljak s debelom drškom.",
+        "usage": "Za profesionalno oblikovanje leda. Za vježbu odaberite potreban oblik leda i provjerite prolazi li kroz otvor čaše.",
+        "caution": "Prije spremanja stavite zaštitnu navlaku. Ne pridržavajte led golim rukama."
+      },
+      "Cocktail smoker": {
+        "name": "Uređaj za dimljenje koktela",
+        "description": "Zaseban uređaj za stvaranje dima s poklopcem koji ostavlja dimnu aromu u čaši.",
+        "usage": "Koristite ga samo kad recept zahtijeva dim. Simulator ovaj postupak bilježi u pisanim uputama.",
+        "caution": "Radite u prikladnom okruženju prema uputama proizvođača. Držite alkohol dalje od otvorenog plamena."
+      },
+      "Juicer": {
+        "name": "Preša za citruse",
+        "description": "Preša sa zglobom, zaobljenom glavom i perforiranom zdjelicom.",
+        "usage": "Položite polovicu citrusa prema uputama za prešu. Pritišćite ravnomjerno pa procijedite sjemenke i veće komade pulpe.",
+        "caution": "Izbjegavajte pretjeran pritisak na bijeli dio kore. Nakon svake uporabe uklonite ostatke pulpe."
+      },
+      "Straight tongs": {
+        "name": "Pinceta za ukrase",
+        "description": "Dugi, tanki krakovi za precizno rukovanje sitnim ukrasima.",
+        "usage": "Čistim vrhovima uhvatite spiralu od kore ili jestivu laticu pri dnu i položite na rub čaše.",
+        "caution": "Izbjegavajte stiskanje sredine osjetljive latice. Držite odvojeno od hvataljki za led."
+      },
+      "Ice tongs": {
+        "name": "Hvataljke za led",
+        "description": "Elastične metalne hvataljke sa zakrivljenim ili nazubljenim vrhovima.",
+        "usage": "Čvrsto uhvatite jedan komad leda i spustite ga blizu dna čaše ili površine pića prije nego što ga pustite kako biste smanjili prskanje.",
+        "caution": "Nakon uporabe odložite hvataljke na čist pladanj. Drške držite izvan leda namijenjenog piću."
+      },
+      "Cobbler shaker": {
+        "name": "Trodijelni šejker",
+        "description": "Sastoji se od metalne posude, poklopca s otvorima za cijeđenje i male kapice.",
+        "usage": "Postavite poklopac pa kapicu. Nakon protresanja skinite kapicu i pridržavajte poklopac dok ulijevate.",
+        "caution": "Prije otvaranja uspravite šejker. Pića s mnogo pulpe mogu začepiti otvore."
+      },
+      "French shaker": {
+        "name": "Francuski šejker",
+        "description": "Metalna posuda s kupolastim poklopcem, obično bez ugrađenog cjedila.",
+        "usage": "Postavite poklopac i provjerite brtvljenje. Čvrsto uhvatite oba kraja i protresite. Otvorite i procijedite kroz cjedilo Hawthorne.",
+        "caution": "Pri otvaranju usmjerite šejker dalje od drugih osoba. U njemu nikada ne protresajte gazirana pića."
+      },
+      "Ice scoop": {
+        "name": "Lopatica za led",
+        "description": "Duboka, široka lopatica s kratkom drškom za uzimanje leda iz spremnika.",
+        "usage": "Namjenskom lopaticom zahvaćajte led u nekoliko navrata i nježno ga spuštajte u posudu.",
+        "caution": "Nikada ne grabite led čašom. Lopaticu čuvajte na čistom mjestu izvan spremnika za led."
+      },
+      "Blender": {
+        "name": "Mikser s vrčem",
+        "description": "Vrč s oznakama volumena i poklopcem, s oštricama na dnu koje pokreće motor.",
+        "usage": "Dodajte tekućine, mekane sastojke i led prema uputama proizvođača. Učvrstite poklopac, kratko miksajte i provjerite veličinu kristala leda.",
+        "caution": "Provjerite može li mikser drobiti led. Prije čišćenja izvucite utikač iz utičnice. Nikada ne stavljajte pribor u mikser koji radi."
+      },
+      "Cocktail pick": {
+        "name": "Štapić za ukras",
+        "description": "Tanak štapić prikladan za dodir s hranom, često s malom drškom na jednom kraju.",
+        "usage": "Nanižite trešnje ili masline pa štapić položite preko ruba čaše kako biste ga lako uklonili.",
+        "caution": "Vrh okrenite dalje od strane s koje se pije. Pazite da kratak štapić ne potone i ne nestane u neprozirnom piću."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Protresanje",
+        "description": "Brzo pomičite šejker naprijed-natrag kako biste izmiješali piće i unijeli zrak."
+      },
+      "Stir": {
+        "name": "Miješanje",
+        "description": "Glatkim kružnim pokretom vodite led i tekućinu uz unutarnju stijenku čaše."
+      },
+      "Build": {
+        "name": "Priprema izravno u čaši",
+        "description": "Dodajte sastojke zadanim redom izravno u čašu za posluživanje."
+      },
+      "Blend": {
+        "name": "Miksanje",
+        "description": "U mikseru spojite led i sastojke u glatku smjesu."
+      },
+      "Muddle": {
+        "name": "Gnječenje",
+        "description": "Pritisnite voće ili bilje kako biste oslobodili sok i miris."
+      },
+      "Layer": {
+        "name": "Slaganje slojeva",
+        "description": "Tekućine polako ulijevajte preko poleđine žličice redoslijedom predviđenim za slojeve."
+      }
+    }
+  }
+}

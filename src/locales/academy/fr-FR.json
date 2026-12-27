@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Anatomie d’un cocktail",
+      "intro": "Lisez la recette en partant de la base. Repérez ce qui donne du corps au cocktail, ce qui façonne sa douceur, son acidité et ses arômes, et comment la glace et la garniture changent la première gorgée.",
+      "goal": "Lire une recette en autonomie et choisir un cocktail pour s’exercer.",
+      "lessons": [
+        {
+          "title": "Lire la recette du Gin Tonic",
+          "text": "Un cocktail associe au moins deux ingrédients selon une méthode précise. Dans le Gin Tonic, le gin apporte les arômes du genièvre et d’autres plantes. L’eau tonique ajoute de la douceur, de l’amertume, des bulles et du volume. La glace rafraîchit le mélange et fond progressivement. Ces mêmes interactions comptent dans un cocktail sans alcool.",
+          "practice": "Ouvrez la fiche du Gin Tonic et masquez les instructions. D’où viennent les bulles ? Qu’est-ce qui continue à changer à mesure que la glace fond ?",
+          "question": "Quel geste fait perdre le plus de gaz ?",
+          "options": [
+            "Rafraîchir le verre de service",
+            "Transvaser rapidement l’eau tonique d’un récipient à l’autre à plusieurs reprises",
+            "Préparer le doseur à l’avance"
+          ]
+        },
+        {
+          "title": "Les familles de cocktails",
+          "text": "Les long drinks contiennent souvent beaucoup de jus ou une boisson gazeuse et se dégustent lentement. Les short drinks, plus petits, sont souvent servis dans un verre rafraîchi. Un sour associe une base, un ingrédient acide et un édulcorant. Un highball allonge une base avec un volume plus important de boisson gazeuse. Un cocktail peut appartenir à plusieurs familles.",
+          "practice": "Comparez le Screwdriver et le Daiquiri. Classez-les d’abord par volume servi, puis selon l’équilibre entre douceur et acidité. Les classements coïncident-ils ?",
+          "question": "Quel ingrédient apporte l’essentiel de l’acidité du Daiquiri ?",
+          "options": [
+            "Rhum",
+            "Sirop",
+            "Jus de citron vert"
+          ]
+        },
+        {
+          "title": "La base, les ingrédients complémentaires et la garniture",
+          "text": "La base donne généralement au cocktail son corps et son identité. Liqueurs, jus et amers modulent la douceur, l’acidité, l’amertume et les arômes. La garniture a aussi son rôle. Les huiles d’agrumes restent en surface et un brin de menthe rapproche son parfum du nez. Identifiez le rôle de chaque ingrédient avant de le remplacer.",
+          "practice": "Comparez le Negroni et l’Old Fashioned. Relevez les quantités de Campari et d’amer à cocktail. Lequel contribue aussi de manière importante au corps de la boisson ?",
+          "question": "Quel élément de la garniture agit directement sur ce que vous sentez ?",
+          "options": [
+            "Les huiles d’agrumes et les herbes fraîches",
+            "La longueur de la pique métallique",
+            "La police de caractères de l’étiquette"
+          ]
+        },
+        {
+          "title": "Classiques et variantes",
+          "text": "Une recette varie selon l’époque, le bar ou la personne qui la prépare. Sa fiche indique les ingrédients, les instructions et la source enregistrés dans ce bar. Un classique offre un point de départ commun. Donnez un nom distinct à chaque variante et notez ce que vous avez changé et pourquoi.",
+          "practice": "Ouvrez le Negroni dans le laboratoire. Gardez l’original pour la comparaison et remplacez le gin par du whisky. Ouvrez le Boulevardier et comparez les proportions et les méthodes.",
+          "question": "Quelles notes vous aideront à reproduire une variante ?",
+          "options": [
+            "Une remarque indiquant que la boisson était bonne",
+            "La recette d’origine, les quantités utilisées et la raison des modifications",
+            "La couleur du verre uniquement"
+          ]
+        },
+        {
+          "title": "Se préparer au service",
+          "text": "Lisez toute la recette avant de commencer. Repérez les préparations longues, les garnitures et les ingrédients facultatifs. Nettoyez le plan de travail, rassemblez les verres et les ustensiles et vérifiez les ingrédients. Rafraîchissez ensuite le verre, dosez et ajoutez la glace selon les instructions. Une fois la glace ajoutée, travaillez sans interruption. Vérifiez le niveau, la forme de la glace et la garniture avant de servir.",
+          "practice": "Choisissez une recette pour débutants. Suivez les étapes une fois, puis réessayez en mode Défi en masquant les instructions. Comparez les quantités utilisées ligne par ligne.",
+          "question": "Que faut-il avoir terminé avant d’ajouter la glace ?",
+          "options": [
+            "S’interrompre au milieu du service pour chercher un presse-agrumes",
+            "Laisser la glace attendre dans un verre chaud",
+            "Préparer le jus et les garnitures"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Six spiritueux de base",
+      "intro": "Deux spiritueux de la même famille peuvent avoir des goûts très différents. Comparez-les dans une recette et reliez leurs arômes aux matières premières et aux méthodes de fabrication.",
+      "goal": "Identifier le rôle de chacun des six spiritueux de base et préparer un essai comparatif de substitution.",
+      "lessons": [
+        {
+          "title": "Gin et genièvre",
+          "text": "Le genièvre définit l’arôme du gin. Les autres plantes, comme les écorces d’agrumes et les graines de coriandre, donnent à chaque gin son équilibre de notes d’agrumes, d’épices et d’herbes. Dans un Martini sec, même une légère variation du vermouth ou du zeste se remarque.",
+          "practice": "Dans un Martini, gardez les mêmes quantités de vermouth et d’eau de fonte. Comparez deux styles de gin à volume égal. Vérifiez d’abord leur degré d’alcool, puis lisez leurs fiches.",
+          "question": "Quel arôme faut-il chercher en premier dans un gin ?",
+          "options": [
+            "Genièvre",
+            "Caramel",
+            "Noix de coco"
+          ]
+        },
+        {
+          "title": "La vodka, une base discrète",
+          "text": "La vodka peut être distillée à partir de céréales, de pommes de terre ou d’autres matières premières fermentées. Une distillation poussée donne à de nombreuses vodkas un arôme discret. Les ingrédients et le procédé influent tout de même sur la texture. Dans le Screwdriver, la fraîcheur et l’équilibre sucré-acide du jus d’orange ressortent.",
+          "practice": "Comparez le Screwdriver et le Cosmopolitan. Quels ingrédients apportent au Cosmopolitan ses arômes fruités et son acidité ?",
+          "question": "Que faut-il vérifier avant de passer à une vodka aromatisée ?",
+          "options": [
+            "La hauteur de la bouteille",
+            "Les arômes ajoutés, le sucre et le degré d’alcool",
+            "La couleur de l’étiquette"
+          ]
+        },
+        {
+          "title": "Rhum et canne à sucre",
+          "text": "Le rhum provient de produits de la canne à sucre fermentés, comme le jus de canne frais ou la mélasse. La fermentation, la distillation et le vieillissement façonnent ses notes de fruits, d’herbes, d’épices et de chêne. La couleur seule renseigne peu sur l’âge ou la douceur. Le Daiquiri marie souvent rhum blanc et citron vert. Le Mai Tai permet de travailler un assemblage de rhums.",
+          "practice": "Lisez les fiches des deux rhums du Mai Tai. Gardez les mêmes quantités d’alcool pur et de jus. Quels arômes risquent de disparaître si vous n’utilisez qu’un seul rhum ?",
+          "question": "La couleur suffit-elle à connaître la durée de vieillissement d’un rhum ?",
+          "options": [
+            "Oui, toujours",
+            "Un rhum plus foncé est toujours plus vieux",
+            "Non, consultez les informations du producteur"
+          ]
+        },
+        {
+          "title": "La tequila dans la Paloma",
+          "text": "La tequila est produite à partir d’agave bleu dans des régions délimitées du Mexique. Les producteurs transforment les cœurs d’agave, font fermenter les sucres et distillent le liquide obtenu. La tequila blanco présente souvent des notes végétales, poivrées et d’agave cuit. Le fût peut apporter des notes de vanille et de chêne. Si vous changez de style, réévaluez les agrumes et la douceur.",
+          "practice": "Comparez la Margarita et la Paloma. Les deux contiennent de la tequila. Dans chaque cocktail, qu’est-ce qui apporte la douceur et qu’est-ce qui donne du volume ?",
+          "question": "Quelle plante sert à produire la tequila ?",
+          "options": [
+            "Agave bleu",
+            "Genièvre",
+            "Canne à sucre"
+          ]
+        },
+        {
+          "title": "Whisky, céréales et chêne",
+          "text": "Pour produire du whisky, on transforme l’amidon des céréales en sucres, puis on fait fermenter, on distille et on laisse vieillir en fût de bois. Le whiskey de seigle peut être épicé et sec. Le bourbon évoque souvent la vanille et le caramel. Certains whiskies écossais ont des notes prononcées de fumée de tourbe. Le producteur et le fût influencent aussi le résultat.",
+          "practice": "Prenez un Manhattan ou un Old Fashioned comme référence. Changez seulement le whisky. Notez les arômes de céréales, de chêne et d’épices que vous attendez, puis vérifiez ce que l’estimation ne prend pas en compte.",
+          "question": "Comment isoler la différence entre deux whiskies ?",
+          "options": [
+            "Changer à la fois l’amer, le sucre et la glace",
+            "Garder les autres ingrédients et la même méthode",
+            "Garder le même dessous de verre et tout changer par ailleurs"
+          ]
+        },
+        {
+          "title": "Brandy et cognac",
+          "text": "Le brandy est distillé à partir de vin ou d’une autre base de fruits fermentés. Le cognac est une eau-de-vie de vin produite dans une région délimitée selon un cahier des charges précis. Le fruit, la distillation et le vieillissement peuvent apporter des notes de fruits séchés, de fleurs, de fruits à coque et de bois. Le Sidecar associe cognac, liqueur d’orange et jus de citron jaune.",
+          "practice": "Ouvrez les fiches des trois ingrédients du Sidecar. Réduisez la liqueur d’orange d’un quart. Prévoyez l’effet sur la douceur et sur la quantité d’alcool pur.",
+          "question": "Qu’est-ce qui peut changer en même temps si vous réduisez la liqueur d’orange ?",
+          "options": [
+            "La couleur uniquement",
+            "L’acidité uniquement",
+            "La douceur, l’arôme d’orange et la quantité d’alcool pur"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Ingrédients complémentaires et saveurs",
+      "intro": "Un seul ingrédient complémentaire peut modifier plusieurs caractéristiques à la fois. Identifiez le rôle de chacun avant de le remplacer ou d’en réduire la dose.",
+      "goal": "Expliquer le rôle des liqueurs, des amers, des jus, des sirops, des herbes, des boissons gazeuses et des ingrédients qui favorisent l’émulsion.",
+      "lessons": [
+        {
+          "title": "L’alcool des liqueurs",
+          "text": "Les liqueurs apportent de l’alcool, de la douceur et des arômes. Celles à l’orange, au café, aux fruits à coque ou aux herbes varient beaucoup en sucre et en degré d’alcool. Un sirop peut remplacer une partie de la douceur, mais la substitution modifie aussi l’alcool, les arômes et le corps.",
+          "practice": "Gardez un Sidecar comme référence. Remplacez la liqueur d’orange par le même volume de sirop. Sans déguster, comparez les chiffres et notez les saveurs qui risquent de disparaître.",
+          "question": "La teneur en sucre suffit-elle pour juger d’un substitut à une liqueur ?",
+          "options": [
+            "Vérifier aussi le degré d’alcool et les arômes",
+            "Oui, le sucre suffit",
+            "Seule la couleur compte"
+          ]
+        },
+        {
+          "title": "Amers et arômes concentrés",
+          "text": "Les amers tirent souvent leurs arômes d’herbes, d’écorces, de racines ou d’épices. Une petite dose peut déjà se faire remarquer. Le volume d’un trait dépend de l’ouverture du flacon et du geste. L’application en donne une estimation. Pour reproduire la dose, gardez le même flacon, le même angle et le même mouvement. Certains amers contiennent de l’alcool. Pour une boisson strictement sans alcool, vérifiez l’étiquette.",
+          "practice": "Lisez les fiches des deux amers de l’Old Fashioned. Pour une petite dose, notez l’unité et le type d’ouverture du flacon avant de mesurer.",
+          "question": "Comment reproduire une dose d’amer ?",
+          "options": [
+            "Prendre une bouteille à ouverture plus large",
+            "Garder la même ouverture et le même geste, puis compter les traits",
+            "Se fier uniquement à la couleur"
+          ]
+        },
+        {
+          "title": "Acidité, sucre et pulpe des jus frais",
+          "text": "Les jus de citron jaune, de citron vert et d’orange apportent des arômes d’agrumes. Leur acidité et leurs sucres dissous varient selon la variété, la maturité et le lot. Retirer la pulpe par filtration change la texture. Lavez les fruits entiers avant de les couper pour éviter que les salissures de l’écorce n’atteignent le couteau ou le jus.",
+          "practice": "Comparez le Daiquiri et le Whiskey Sour. Prévoyez l’effet du remplacement du jus de citron vert par du jus de citron jaune. Notez séparément votre prévision et les éventuelles mesures.",
+          "question": "Pourquoi deux jus de même volume peuvent-ils demander des ajustements différents ?",
+          "options": [
+            "Les verres sont de marques différentes",
+            "Les liquides doivent avoir la même masse",
+            "Leur acidité, leurs sucres et leurs arômes peuvent différer"
+          ]
+        },
+        {
+          "title": "Concentration et dosage du sirop",
+          "text": "Le sirop de sucre répartit la douceur de façon homogène. Notez si le sucre et l’eau sont dosés en poids ou en volume. À poids égaux, le sucre représente environ la moitié du poids du sirop. Avec deux fois plus de sucre que d’eau, il en représente environ les deux tiers. Les densités diffèrent. Le pourcentage en poids ne suffit donc pas à connaître les grammes de sucre par millilitre.",
+          "practice": "Calculez le pourcentage de sucre en poids pour 100 g de sucre et 100 g d’eau, puis pour 100 g de sucre et 50 g d’eau. Comparez des volumes égaux de ces deux sirops au laboratoire.",
+          "question": "Sans aucune perte, quel est le pourcentage de sucre en poids d’un mélange de 100 g de sucre et 50 g d’eau ?",
+          "options": [
+            "67 %",
+            "50 %",
+            "33 %"
+          ]
+        },
+        {
+          "title": "Quelle surface exposer ?",
+          "text": "La menthe libère facilement son parfum. Une petite claque, une pression délicate ou un pilage prolongé ne donnent ni les mêmes notes végétales ni la même quantité de fragments de feuilles. La découpe, la mouture et l’infusion modifient la vitesse à laquelle le gingembre, la cannelle et la badiane libèrent leurs arômes. Adaptez le geste à l’ingrédient et à la recette.",
+          "practice": "Comparez le Mojito et la Caipirinha. Comment l’un préserve-t-il les feuilles et comment l’autre traite-t-il le citron vert ?",
+          "question": "Comment éviter les fragments de menthe dans la boisson ?",
+          "options": [
+            "Piler les feuilles jusqu’à obtenir une pâte",
+            "Tapoter légèrement les feuilles ou les manipuler avec douceur selon la recette",
+            "Broyer les feuilles à plusieurs reprises"
+          ]
+        },
+        {
+          "title": "Quand ajouter les bulles ?",
+          "text": "L’eau de Seltz apporte des bulles et dilue. L’eau tonique ajoute souvent de la douceur et de l’amertume, le ginger ale une touche épicée. Des boissons bien froides et un versement délicat aident à retenir le dioxyde de carbone. Si la recette demande un passage au shaker, terminez d’agiter et ouvrez le shaker avant d’ajouter toute boisson gazeuse.",
+          "practice": "Ouvrez le French 75. Suivez le champagne de la bouteille au verre et vérifiez qu’il reste hors du shaker fermé.",
+          "question": "Quand ajoute-t-on l’ingrédient pétillant de ce cocktail ?",
+          "options": [
+            "Le mettre dans le shaker, fermer et agiter",
+            "L’agiter vigoureusement avec tous les autres ingrédients",
+            "Ouvrir le shaker, filtrer et compléter selon la recette"
+          ]
+        },
+        {
+          "title": "Produits laitiers, blancs d’œufs et mousses végétales",
+          "text": "La crème donne du corps. Les grosses molécules du blanc d’œuf et de l’aquafaba aident à stabiliser la mousse. La teneur en sucre et en matières grasses ainsi que le pouvoir émulsifiant varient selon les produits. Renseignez-vous sur les allergies au préalable. Pour les recettes à base d’œuf cru, utilisez des ovoproduits pasteurisés adaptés à cet usage.",
+          "practice": "Ouvrez le Ramos Fizz. Identifiez le rôle de la crème, du blanc d’œuf et de l’eau de Seltz dans la texture. Comparez la mousse avant et après l’agitation sans glace.",
+          "question": "La hauteur de la mousse simulée permet-elle de savoir si une vraie boisson est sûre ?",
+          "options": [
+            "Non, il faut toujours vérifier les ingrédients et l’hygiène",
+            "Oui, plus il y a de mousse, plus la boisson est sûre",
+            "Il suffit d’ajouter de l’alcool"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Verres et ustensiles",
+      "intro": "Choisissez le verre selon le service prévu et les ustensiles selon la texture des ingrédients. Faites pivoter les modèles du guide pour examiner les parois intérieures, les bords, les trous des passoires et les poignées.",
+      "goal": "Déterminer les récipients, les passoires et les étapes de nettoyage nécessaires pour une recette.",
+      "lessons": [
+        {
+          "title": "Choisir le bon verre de service",
+          "text": "Un pied permet de tenir le verre sans toucher le calice. Les verres à pied accueillent souvent des cocktails courts filtrés pour retirer la glace et servis aussitôt. Un verre à whisky bas et large peut recevoir un gros glaçon. Les verres highball et Collins laissent de la place pour la glace et les boissons allongées. La contenance varie même entre verres de même nom.",
+          "practice": "Comparez les verres à Martini et à Old Fashioned. Estimez la place nécessaire au liquide et à la glace avant de consulter le guide des verres.",
+          "question": "Que vérifier en premier pour un cocktail court servi sur une grosse sphère de glace ?",
+          "options": [
+            "La longueur du pied",
+            "Le diamètre intérieur du bord et la place restante pour le liquide",
+            "La disponibilité d’une pique à cocktail"
+          ]
+        },
+        {
+          "title": "De la place pour la glace, les bulles et la garniture",
+          "text": "Le liquide, la glace, la pulpe et la mousse occupent de la place. Laissez une marge sous le bord pour faciliter le transport et la dégustation. Pour une boisson acide, vérifiez que la tasse en cuivre possède un revêtement intérieur alimentaire adapté. Écartez tout verre fêlé ou ébréché.",
+          "practice": "Au bar virtuel, choisissez une tasse en cuivre. Ajoutez la glace avant de doser le liquide. Vérifiez la place restante, puis passez à un verre plus petit pour comparer et surveillez l’avertissement de capacité.",
+          "question": "Que vérifier avant de servir du jus de citron vert dans une tasse en cuivre ?",
+          "options": [
+            "La présence d’un revêtement adapté sur toute la surface en contact avec la boisson",
+            "La brillance de l’extérieur",
+            "La longueur de l’anse"
+          ]
+        },
+        {
+          "title": "Shakers et verres à mélange",
+          "text": "Les deux parties du shaker Boston se ferment avec une légère inclinaison et nécessitent une passoire séparée. Le shaker cobbler en trois pièces possède une passoire intégrée et un petit bouchon. Le shaker français associe une timbale et un couvercle bombé. Le verre à mélange reste ouvert. Son large bord laisse tourner la cuillère et son bec guide le liquide.",
+          "practice": "Faites pivoter les trois shakers dans le guide. Trouvez celui qui possède une passoire intégrée, puis choisissez les ustensiles pour remuer des ingrédients limpides.",
+          "question": "Que faut-il généralement pour retenir la glace en versant depuis un shaker Boston ?",
+          "options": [
+            "Un presse-agrumes",
+            "Une pelle à glace",
+            "Une passoire"
+          ]
+        },
+        {
+          "title": "Passoires et ustensiles manuels",
+          "text": "Le ressort de la passoire Hawthorne épouse l’ouverture du shaker et retient les gros morceaux de glace. La passoire Julep, en forme de cuillère, accompagne souvent le verre à mélange. Une passoire fine retient les petits éclats de glace et la pulpe. Utilisez le pilon pour presser, la cuillère de bar pour remuer et le doseur pour mesurer.",
+          "practice": "Ouvrez la démonstration de double filtration du Blackberry Whiskey Smash. Choisissez d’abord la passoire principale et repérez ensuite où placer la passoire fine.",
+          "question": "Comment retenir la pulpe fine qui traverse la première passoire ?",
+          "options": [
+            "Placer une passoire fine sous le filet de liquide",
+            "Agiter plus vite et verser directement",
+            "Ajouter un glaçon"
+          ]
+        },
+        {
+          "title": "Nettoyer et ranger les ustensiles",
+          "text": "Lavez-vous les mains et nettoyez le plan de travail avant de commencer. Réservez une pelle à la glace destinée aux boissons. Éliminez toute trace d’œuf, de lait et de fruits à coque sur les ustensiles avant de préparer une autre boisson. Suivez les instructions du fabricant pour démonter et laver passoires, joints et raccords. Rincez soigneusement et laissez sécher à l’air libre avant de ranger. Débranchez le mixeur avant de le nettoyer.",
+          "practice": "Choisissez une recette avec du blanc d’œuf. Listez les ustensiles en contact avec l’œuf, puis classez-les dans l’ordre de nettoyage. Incluez le ressort de la passoire.",
+          "question": "Où les résidus risquent-ils le plus de se cacher entre deux préparations ?",
+          "options": [
+            "Dans le motif d’un dessous de verre",
+            "Dans les jointures de la passoire et les spires du ressort",
+            "Sur l’interrupteur de l’éclairage du bar"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Mesurer et ajuster les quantités",
+      "intro": "Distinguez les quantités, les unités, les ingrédients facultatifs et la méthode. Lisez d’abord les unités d’origine et vérifiez la convention de conversion avant de les modifier.",
+      "goal": "Doser avec précision, comparer deux proportions et expliquer l’effet du volume sur la concentration en alcool.",
+      "lessons": [
+        {
+          "title": "Millilitres, centilitres et onces liquides",
+          "text": "Un centilitre (1 cl) vaut 10 ml. Bar Assistant suit une convention courante au bar selon laquelle 1 oz vaut 30 ml. Ainsi, 1½ oz vaut ici 45 ml. Pour un service réel, utilisez les graduations exactes de votre doseur. L’once liquide mesure un volume, l’once de poids mesure une masse.",
+          "practice": "Sur une fiche de recette, passez des ml aux cl puis aux oz. Suivez un ingrédient, revenez à l’unité d’origine et vérifiez que la quantité enregistrée n’a pas changé.",
+          "question": "Selon cette convention, à quoi correspond 1,5 oz ?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Parts et petites mesures",
+          "text": "Une part exprime une proportion. Fixez son volume avant de verser. Un rapport 2:1:1 représente quatre parts. Pour 100 ml, cela donne 50 ml, 25 ml et 25 ml. Les traits, les gouttes et les cuillères de bar dépendent de l’ustensile. Les feuilles, les tranches et les pièces entières n’ont pas d’équivalent universel en ml.",
+          "practice": "Gardez une recette comme référence et modifiez la taille de la portion. Vérifiez les proportions au laboratoire. Sélectionnez le crayon à côté d’une unité inhabituelle pour saisir le volume mesuré pour cet essai.",
+          "question": "Pour 80 ml au rapport 2:1:1, quelle quantité du premier ingrédient faut-il ?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Les deux côtés du doseur",
+          "text": "Les deux côtés d’un doseur double ont des contenances différentes, parfois avec des graduations intérieures pour de plus petites doses. Tenez-le à l’horizontale. À l’approche du trait, complétez par petites quantités successives. Videz complètement le doseur avant l’ingrédient suivant. Pour les grandes quantités, procédez en plusieurs fois ou prenez un doseur plus grand.",
+          "practice": "Lancez l’exercice de la Margarita. Faites glisser la bouteille au-dessus du doseur. Versez environ la moitié de la dose prévue et relâchez. Complétez par de brèves pressions jusqu’à la quantité voulue.",
+          "question": "Quel geste donne plus de contrôle à l’approche de la dose prévue ?",
+          "options": [
+            "Relâcher, puis compléter par petites quantités",
+            "Lever davantage le goulot de la bouteille",
+            "Incliner le doseur"
+          ]
+        },
+        {
+          "title": "Ajuster les quantités et préparer plusieurs portions",
+          "text": "Divisez le nombre de portions souhaité par le nombre initial pour obtenir le coefficient. Appliquez-le à tous les liquides et vérifiez la contenance du récipient. Réservez la glace, les garnitures et les boissons gazeuses pour le service. Si le mélange contient déjà de l’eau, le secouer ou le remuer avec de la glace en ajoutera encore.",
+          "practice": "Ajustez le Negroni à trois portions. Vérifiez la place dans le verre d’origine et dans un bol à punch. Revenez à une portion et vérifiez que les proportions des trois ingrédients principaux restent identiques.",
+          "question": "Si tous les liquides varient dans la même proportion et que le taux de dilution reste identique, qu’est-ce qui ne change pas ?",
+          "options": [
+            "Le volume total",
+            "Le degré d’alcool estimé",
+            "La quantité totale d’alcool pur"
+          ]
+        },
+        {
+          "title": "Degré d’alcool et dilution",
+          "text": "Multipliez le volume de chaque liquide par sa fraction d’alcool, puis additionnez les résultats pour estimer le volume d’alcool pur. Divisez cette somme par le volume total de liquide, eau de fonte comprise, et exprimez le résultat en pourcentage pour obtenir le degré final. Par exemple, 30 ml d’un spiritueux à 40 % vol. contiennent environ 12 ml d’alcool pur. Avec 70 ml de boisson sans alcool, le mélange titre environ 12 % vol.",
+          "practice": "Essayez le calculateur de dilution de ce chapitre. Ne changez rien au spiritueux et augmentez l’eau de fonte. Suivez séparément la quantité d’alcool pur et le degré d’alcool.",
+          "question": "Qu’est-ce qui reste constant si vous n’ajoutez que de l’eau ?",
+          "options": [
+            "Le volume d’alcool pur déjà présent",
+            "Le degré d’alcool final",
+            "Le volume total de liquide"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Glace, température et dilution",
+      "intro": "Considérez la glace comme un ingrédient qui fond. Observez le refroidissement de la boisson, la quantité d’eau et d’air qu’elle incorpore et son évolution après le service.",
+      "goal": "Choisir la glace selon le service et identifier les sources d’eau dans la boisson.",
+      "lessons": [
+        {
+          "title": "Glaçons, glace pilée et sphères",
+          "text": "À masse égale, briser la glace en petits morceaux augmente généralement la surface en contact avec le liquide. La glace pilée comble les interstices et se tasse bien dans les verres hauts. Un gros glaçon ou une sphère attire le regard. La température initiale de la glace, l’humidité de surface et la vitesse du mélange influent également sur le résultat.",
+          "practice": "Au bar virtuel, testez les glaçons, la glace pilée et une sphère dans un verre bas. Comparez le niveau de liquide et l’espace libre. Annulez chaque essai avant le suivant pour conserver le même volume de liquide.",
+          "question": "À masse égale, quelle glace offre généralement le plus de surface au liquide ?",
+          "options": [
+            "Une grande sphère",
+            "De la glace finement pilée",
+            "Les deux présentent toujours la même surface"
+          ]
+        },
+        {
+          "title": "Comment la glace dilue la boisson",
+          "text": "Un liquide plus chaud transmet de la chaleur à la glace. Celle-ci l’absorbe en se réchauffant ou en fondant. L’eau de fonte reste dans la boisson, ce qui peut augmenter le volume de liquide pendant le refroidissement. Le verre, la température ambiante, celle de la glace et la technique de mélange interviennent. Un chronomètre seul ne permet pas de connaître la quantité de glace fondue.",
+          "practice": "Dosez un ingrédient alcoolisé dans le verre à mélange. Ajoutez de la glace et remuez. Notez avant et après le volume de liquide, la dilution et le degré d’alcool. La température et l’eau de fonte du bar virtuel sont des estimations pour l’exercice.",
+          "question": "Si rien ne se renverse, qu’est-ce qui augmente lorsque la glace fond ?",
+          "options": [
+            "Le volume d’alcool pur",
+            "La masse de sucre",
+            "La quantité d’eau dans la boisson"
+          ]
+        },
+        {
+          "title": "Rafraîchir le verre pour un cocktail servi frais sans glace",
+          "text": "Un cocktail court bien froid absorbe la chaleur d’un verre chaud. Rafraîchissez à l’avance les verres adaptés ou remplissez le verre de service d’eau glacée pendant la préparation. Videz-le complètement avant de filtrer pour ne pas ajouter cette eau à la recette.",
+          "practice": "Ouvrez le tutoriel du Martini et observez le verre avant et après refroidissement. Pour comparer en pratique avec de l’eau nature, rafraîchissez l’un de deux verres identiques et laissez l’autre à température ambiante.",
+          "question": "Après avoir rafraîchi le verre à l’eau glacée, que faire avant de filtrer le cocktail ?",
+          "options": [
+            "Vider toute la glace et toute l’eau",
+            "Ajouter d’abord de l’eau de Seltz",
+            "Verser l’eau glacée dans le shaker"
+          ]
+        },
+        {
+          "title": "Limpidité et aération",
+          "text": "Remuer fait circuler la glace et le liquide en incorporant peu d’air. Le shaker brasse le liquide, disperse les jus et le sirop et incorpore de l’air. Selon la quantité de glace et la durée du mélange, l’une ou l’autre méthode peut apporter davantage d’eau de fonte.",
+          "practice": "Comparez les leçons du Manhattan et du Daiquiri. Quand ajoute-t-on la glace ? Quelle passoire utilise-t-on ? Le cocktail terminé doit-il contenir de fines bulles ?",
+          "question": "Quelle méthode essaieriez-vous d’abord pour une boisson limpide avec très peu de bulles ?",
+          "options": [
+            "Mixer",
+            "Remuer",
+            "Agiter sans glace"
+          ]
+        },
+        {
+          "title": "Glace neuve ou glace du mélange ?",
+          "text": "Une passoire laisse passer le liquide et retient les gros morceaux de glace. Une recette peut demander de la glace neuve dans le verre ou prévoir de verser le cocktail avec la glace pilée du mélange. Ce choix modifie le niveau, la texture et la dilution ultérieure. Pour une surface sans éclats de glace, utilisez une passoire fine.",
+          "practice": "Comparez le service du Gin Tonic et du Cosmopolitan. Dans un verre vide, prévoyez la place d’une grande sphère de glace, puis décidez s’il faut y verser aussi la glace du mélange.",
+          "question": "Comment retenir les éclats de glace qui passent à travers la première passoire ?",
+          "options": [
+            "Prendre un verre plus grand",
+            "Continuer à agiter",
+            "Tenir une passoire fine au-dessus du verre de service"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Saveurs et création de recettes",
+      "intro": "Partez de l’équilibre entre douceur et acidité. Explorez séparément l’amertume, les arômes, le corps et la texture, puis notez ce que vous apprend une comparaison contrôlée.",
+      "goal": "Rédiger une variante que quelqu’un d’autre pourra reproduire, en distinguant les estimations du modèle des notes de dégustation réelles.",
+      "lessons": [
+        {
+          "title": "Suivre ensemble douceur et acidité",
+          "text": "À volume égal, deux jus peuvent contenir des quantités différentes d’acides et de sucres. Les liqueurs apportent à la fois du sucre, des arômes et de l’alcool. Listez les sources de douceur et d’acidité de la recette. Pour comprendre chaque effet, changez une seule chose à la fois en gardant les autres ingrédients et la glace identiques.",
+          "practice": "Ouvrez le Daiquiri au laboratoire. Gardez l’original comme référence et changez le volume de sirop. Notez la variation du volume total et vérifiez si la proportion de jus de citron vert change aussi.",
+          "question": "Que garder constant pour tester l’effet d’un ajout de sirop ?",
+          "options": [
+            "Le spiritueux de base, le jus et les conditions de mélange",
+            "Le nom de la recette uniquement",
+            "Augmenter tous les ingrédients ensemble"
+          ]
+        },
+        {
+          "title": "Amertume, douceur et finale",
+          "text": "Un trait d’amer, une dose d’apéritif amer et une portion d’eau tonique sont des quantités très différentes. Un apéritif peut également apporter beaucoup de douceur. L’eau tonique ajoute du volume et des bulles. Additionner ces volumes ne permet pas de prévoir l’amertume perçue. De même, le parfum d’agrume renseigne peu sur l’acidité.",
+          "practice": "Comparez l’Americano et le Negroni. Trouvez leur source commune d’amertume et suivez la dilution de chacun. Notez une prévision distincte pour la finale.",
+          "question": "Qu’est-ce qui apporte généralement à la fois amertume et bulles au Gin Tonic ?",
+          "options": [
+            "Le zeste d’agrume",
+            "Le gin",
+            "L’eau tonique"
+          ]
+        },
+        {
+          "title": "D’où viennent les arômes ?",
+          "text": "La menthe au bord du verre, les glandes à huile du zeste et les composés volatils du liquide façonnent la première impression. Pressez le zeste, face colorée vers la boisson, pour déposer les huiles parfumées en surface. Une épaisse couche de peau blanche peut apporter de l’amertume si elle infuse.",
+          "practice": "Exprimez un zeste d’agrume au-dessus d’un verre bas, puis ajoutez une garniture. Comparez l’effet de chaque geste sur le volume à celui d’une dose de jus d’orange.",
+          "question": "Quel geste parfume surtout le bord du verre ?",
+          "options": [
+            "Ajouter beaucoup plus d’eau de fonte",
+            "Exprimer le zeste d’agrume au-dessus de la boisson",
+            "Ajouter une cuillerée de sel"
+          ]
+        },
+        {
+          "title": "Corps et texture",
+          "text": "Le sirop, la crème de coco, les purées de fruits épaisses et le blanc d’œuf modifient l’ampleur en bouche. Les bulles de gaz et une mousse fine donnent des sensations différentes. Une boisson trouble peut contenir de la pulpe, de minuscules éclats de glace, des gouttelettes d’huile en émulsion ou des bulles. Identifiez les ingrédients et les gestes à l’origine de cette texture avant de décider de filtrer finement.",
+          "practice": "Comparez l’Espresso Martini et la Piña Colada. Repérez l’origine de la mousse, de l’épaisseur et du refroidissement dans chaque verre. Comparez les ustensiles et les gestes.",
+          "question": "Quel changement donne souvent plus de corps à une boisson ?",
+          "options": [
+            "Ajouter de la crème de coco",
+            "Changer uniquement la pique à cocktail",
+            "Changer de dessous de verre"
+          ]
+        },
+        {
+          "title": "Créer une variante d’un classique",
+          "text": "Partez de la structure d’un sour avec une base, un ingrédient acide et un édulcorant. Essayez un autre style de base sans changer les autres quantités. Vérifiez les apports en sucre, en arômes et en alcool du substitut. Notez les marques, les lots et l’état de la glace, même si les quantités restent les mêmes.",
+          "practice": "Créez une variante du Sidecar. Essayez chaque liqueur d’orange dans la colonne de droite du comparatif. Notez les modifications avant d’enregistrer, puis vérifiez que vous retrouvez l’original depuis la variante et inversement.",
+          "question": "Que modifie aussi le remplacement d’une liqueur par un sirop ?",
+          "options": [
+            "Les deux sont toujours équivalents",
+            "Seule la couleur compte",
+            "Le degré d’alcool et les arômes changent"
+          ]
+        },
+        {
+          "title": "Prévisions et notes de dégustation",
+          "text": "Le laboratoire estime les saveurs à partir des descripteurs disponibles pour les ingrédients. Des descripteurs manquants, des différences entre marques ou de petites doses d’ingrédients concentrés peuvent conduire à sous-estimer une saveur. À la dégustation, notez les arômes, la première gorgée, la texture et la finale. Ajoutez la température et le temps de repos.",
+          "practice": "Comparez les graphiques en barres et la couverture des données de deux versions. Indiquez d’abord votre prévision, puis consignez vos observations à part après dégustation. Vous pouvez aussi comparer deux boissons sans alcool à base d’eau de Seltz et d’agrumes.",
+          "question": "Si le modèle n’indique aucune amertume, que pouvez-vous en conclure ?",
+          "options": [
+            "La boisson réelle ne peut pas être amère",
+            "Il faut vérifier les descripteurs et les fiches des ingrédients",
+            "La recette exige forcément plus de sirop"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Conservation et sécurité",
+      "intro": "Avant de commencer, lisez les étiquettes et vérifiez les allergènes. À la fin, notez les dates d’ouverture, nettoyez les ustensiles et vérifiez les conditions de conservation.",
+      "goal": "Savoir quand réfrigérer ou remplacer un produit et comment prévenir les contacts croisés avec des allergènes.",
+      "lessons": [
+        {
+          "title": "Après ouverture d’une bouteille",
+          "text": "Après ouverture, les conditions de conservation peuvent changer. L’oxydation peut modifier le goût des ingrédients à base de vin comme le vermouth. Suivez les consignes du producteur et réfrigérez sans attendre les denrées périssables. Indiquez sur chaque contenant son contenu, le moment de l’ouverture ou de la préparation, les ingrédients et le procédé utilisé. L’aspect seul ne garantit pas la sécurité.",
+          "practice": "Préparez des étiquettes pour une bouteille de vermouth ouverte et un lot de jus frais. Que reste-t-il à vérifier auprès du producteur ou du fournisseur ?",
+          "question": "Sur quoi fonder les conditions de conservation après ouverture ?",
+          "options": [
+            "La couleur de la bouteille",
+            "Les consignes du produit et les exigences de sécurité alimentaire",
+            "Le volume de liquide restant"
+          ]
+        },
+        {
+          "title": "Jus et sirops maison",
+          "text": "Rincez les fruits et légumes entiers à l’eau courante avant de les couper. Retirez les parties abîmées et utilisez des ustensiles propres. Un jus non traité peut contenir des agents pathogènes. La concentration en sucre, l’acidité et l’hygiène de préparation influent sur la conservation du sirop. Aucune durée à température ambiante ne convient à tous les sirops maison. Préparez de petites quantités et réfrigérez-les sans attendre.",
+          "practice": "Trouvez un jus disponible près de chez vous, pasteurisé ou ayant subi un traitement équivalent. Vérifiez les consignes de conservation après ouverture. Prévoyez juste assez de sirop de sucre pour cette séance.",
+          "question": "La limpidité suffit-elle pour établir qu’un jus frais non traité est sûr ?",
+          "options": [
+            "Oui, s’il est parfaitement limpide",
+            "Oui, si vous ajoutez du citron",
+            "Non, vérifiez le traitement et les conditions de conservation"
+          ]
+        },
+        {
+          "title": "Œufs, produits laitiers et allergènes",
+          "text": "Pour les boissons à base d’œuf cru, choisissez des ovoproduits pasteurisés adaptés à cet usage. Vérifiez à l’avance la présence de lait, d’œuf, de fruits à coque et des autres ingrédients. Lisez aussi les étiquettes des alternatives végétales. Les shakers, passoires et doseurs peuvent transférer des allergènes à la boisson suivante. Retirer une garniture n’annule pas ce contact.",
+          "practice": "Ouvrez Reading Nook et Pinch Hitter. Repérez le blanc d’œuf, le sirop d’orgeat et l’aquafaba dans ces deux recettes. Si vous ne pouvez pas vérifier que les ingrédients et le matériel répondent aux besoins de la personne, interrompez le service.",
+          "question": "Que faire quand une personne signale une allergie ?",
+          "options": [
+            "Vérifier chaque ingrédient et prévenir les contacts croisés",
+            "Retirer uniquement la garniture",
+            "Diluer davantage la boisson"
+          ]
+        },
+        {
+          "title": "Ustensiles et bac à glace",
+          "text": "Avant et après avoir manipulé des aliments, lavez-vous les mains à l’eau courante et au savon en frottant au moins 20 secondes. Nettoyez les surfaces, les couteaux, les doseurs et les parties amovibles des passoires. Suivez les consignes des produits de nettoyage et de désinfection. Servez la glace avec une pelle propre, jamais avec un verre. Si du verre se brise dans le bac, cessez de l’utiliser, jetez toute la glace concernée et nettoyez soigneusement le bac avant de le remplir.",
+          "practice": "Organisez le poste dans l’ordre du service. Séparez les ustensiles propres, les ustensiles utilisés et la glace à servir. Vérifiez où repose la pelle à glace.",
+          "question": "Avec quoi prendre de la glace dans le bac ?",
+          "options": [
+            "Un verre de service fin",
+            "Une pelle à glace propre",
+            "Un verre déjà utilisé"
+          ]
+        },
+        {
+          "title": "Risques liés à l’alcool et choix sans alcool",
+          "text": "Même à faible degré, l’alcool présente des risques pour la santé. Les personnes mineures, enceintes ou qui prévoient de conduire doivent éviter l’alcool. Ne vous fiez jamais aux estimations du simulateur pour décider de prendre le volant. Si une personne doit éviter tout alcool, vérifiez chaque étiquette et utilisez des ustensiles propres et distincts.",
+          "practice": "Exercez-vous à équilibrer jus de citron vert, sirop et eau de Seltz après avoir vérifié l’absence d’alcool. Cherchez les sources d’alcool faciles à oublier dans une recette contenant une liqueur.",
+          "question": "Un faible degré d’alcool garantit-il que vous pouvez conduire après avoir bu ?",
+          "options": [
+            "Oui, pour une petite portion",
+            "Oui, en ajoutant de la glace",
+            "Non. Évitez l’alcool avant de conduire."
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Cocktails sans alcool",
+      "intro": "Travaillez séparément l’équilibre, la fraîcheur, les arômes et la texture. Les exemples utilisent les données du catalogue. Avant de servir, vérifiez les étiquettes des produits utilisés et les risques de contact croisé.",
+      "goal": "Composer un profil gustatif nuancé avec des jus, des herbes, du thé ou des boissons gazeuses.",
+      "lessons": [
+        {
+          "title": "Vérifier chaque bouteille",
+          "text": "Certaines recettes dites sans alcool se contentent d’omettre les spiritueux. D’autres boissons doivent être totalement exemptes d’alcool. La bière de gingembre varie selon le produit. Les amers, les boissons fermentées et les extraits peuvent contenir de l’alcool. Un zéro dans le catalogue dépend des données saisies et de la précision de l’affichage. Si l’exigence est stricte, utilisez des produits dont les étiquettes et les ingrédients sont vérifiables.",
+          "practice": "Lisez la fiche du Shirley Temple. Repérez un ingrédient dont vous devez vérifier l’étiquette, puis exercez-vous à préparer le cocktail en mode Création libre.",
+          "question": "Le nom « bière de gingembre » suffit-il à garantir l’absence d’alcool ?",
+          "options": [
+            "Non, vérifiez l’étiquette du produit concerné",
+            "Oui",
+            "La couleur suffit"
+          ]
+        },
+        {
+          "title": "Remplacer la structure apportée par le spiritueux",
+          "text": "Retirer le spiritueux réduit le volume et les arômes. Essayez l’astringence du thé, la légère amertume du pamplemousse ou le piquant du gingembre pour soutenir l’équilibre sucré-acide. Mélangez d’abord les ingrédients non gazeux, ajoutez de l’eau pétillante et vérifiez les proportions. Un soda sucré apporte aussi une nouvelle source de sucre.",
+          "practice": "Comparez les deux jus du Temperance Grapefruit Collins. Modifiez uniquement le sirop, vérifiez la proportion de jus et notez votre prévision.",
+          "question": "Que faut-il réévaluer en remplaçant l’eau de Seltz par un soda sucré ?",
+          "options": [
+            "La longueur du pied du verre",
+            "Les sources de douceur et la quantité totale d’édulcorant",
+            "La longueur de la pique à cocktail"
+          ]
+        },
+        {
+          "title": "Des arômes frais avant la première gorgée",
+          "text": "Le concombre, la menthe et le romarin se sentent avant même la première gorgée. Pressez délicatement le concombre pour libérer son jus. Tapez légèrement les feuilles d’herbes entre vos mains et placez-les près du bord pour éviter les fragments dans le liquide. Un sirop épicé apporte du sucre avec les arômes. Contrôlez la douceur au fur et à mesure.",
+          "practice": "Avec le Mango Mule, exercez-vous à presser délicatement le concombre et observez la boisson filtrée. Dans un mélange de gingembre, de romarin et de canneberge, identifiez les notes épicées, herbacées et fruitées.",
+          "question": "Comment apporter un parfum d’herbes fraîches avec très peu de fragments de feuilles ?",
+          "options": [
+            "Réduire les feuilles en purée",
+            "Piler les feuilles à plusieurs reprises",
+            "Tapoter les feuilles et les disposer près du bord"
+          ]
+        },
+        {
+          "title": "Préserver les bulles et la texture",
+          "text": "Mélangez d’abord les purées épaisses et les sirops. Refroidissez les ingrédients gazeux et ajoutez-les en dernier dans un verre ouvert. Pour une boisson épaisse, soulevez délicatement le mélange à la cuillère de bar pour le répartir de bas en haut. Ne mettez pas de liquide gazeux dans un shaker fermé afin d’éviter toute surpression et tout débordement.",
+          "practice": "Repérez les ingrédients non gazeux du Mango Mule. Dans quel récipient verser la bière de gingembre ? Comparez l’espace libre dans le verre au volume prévu.",
+          "question": "Quand ajouter une boisson gazeuse ?",
+          "options": [
+            "Avant de fermer et d’agiter",
+            "Au service, dans un verre ouvert",
+            "Pendant que le mixeur tourne à grande vitesse"
+          ]
+        },
+        {
+          "title": "Adapter un classique",
+          "text": "Partez d’un Collins ou d’un Mule pour créer un long drink. Choisissez un nouvel arôme dominant tout en gardant l’équilibre entre acidité, douceur et bulles. Pour plus de corps, essayez le jus d’ananas et la crème de coco avec une finale légèrement amère d’eau tonique. Recalculez les apports de chaque substitut en acide, en sucre et en volume.",
+          "practice": "Au laboratoire, prenez le Painkiller (NA) comme référence. Choisissez des ingrédients clairement étiquetés sans alcool. Notez les raisons de chaque substitution, les proportions réelles, la texture attendue et le verre utilisé, puis enregistrez une variante.",
+          "question": "Qu’est-il le plus utile de noter lors de la première comparaison avec un original alcoolisé ?",
+          "options": [
+            "Les substitutions, les proportions, la méthode et les différences attendues",
+            "Le nouveau nom uniquement",
+            "La couleur du verre uniquement"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Préserver les bulles",
+      "why": "Un verre à vin accueille la glace, le gin et l’eau tonique tout en laissant de la place pour la garniture. Rafraîchissez le verre, évacuez l’eau de fonte, puis ajoutez le gin et la garniture. Faites couler l’eau tonique le long d’une cuillère de bar et terminez par un seul tour délicat.",
+      "experiment": "Gardez le gin inchangé et changez d’eau tonique. Comparez le volume total et le degré d’alcool."
+    },
+    "screwdriver": {
+      "title": "Équilibrer deux ingrédients",
+      "why": "La vodka apporte l’alcool. Le jus d’orange fournit douceur, acidité et pulpe. La recette commence par la glace. Utilisez un doseur pour retrouver les mêmes proportions à chaque préparation et notez à part les différences entre les jus.",
+      "experiment": "Modifiez seulement la quantité de jus d’orange. Comparez la couleur à la proportion de jus dans le verre."
+    },
+    "cuba-libre": {
+      "title": "Distinguer l’acidité de l’arôme",
+      "why": "Le rhum blanc et le cola forment un long drink. L’acidité du citron vert équilibre la douceur. Le verre highball laisse de la place à la glace et à la boisson gazeuse. Remuez délicatement à l’ajout du cola.",
+      "experiment": "Gardez la même quantité de cola et préparez une variante avec un peu plus de jus de citron vert. Comparez l’équilibre sucré-acide."
+    },
+    "moscow-mule": {
+      "title": "Quand ajouter le citron vert",
+      "why": "La vodka, la bière de gingembre et le jus de citron vert ont des rôles distincts. Cette recette réunit d’abord la vodka et la bière de gingembre. Ajoutez ensuite le jus de citron vert et remuez doucement. Utilisez une tasse au revêtement intact adapté aux boissons acides ou servez dans un verre.",
+      "experiment": "Essayez le même volume d’une autre bière de gingembre plus ou moins piquante. Notez ce que vous remarquez."
+    },
+    "old-fashioned": {
+      "title": "Répartir les petites doses",
+      "why": "Le sirop, l’amer aromatique et l’amer à l’orange facultatif peuvent se concentrer au fond du verre. Faites doucement tourner le verre pour les mélanger avant d’ajouter la glace et le bourbon. Surveillez le nombre de traits d’amer et l’eau de fonte.",
+      "experiment": "Gardez la même dose de whiskey. Ajoutez de la glace et comparez le résultat pour deux durées de mélange à la cuillère."
+    },
+    "negroni": {
+      "title": "Préparer directement dans le verre",
+      "why": "Le gin, le Campari et le vermouth doux façonnent ensemble les arômes et la finale. Cette version se prépare directement au verre. Rafraîchissez-le, ajoutez de la glace et remuez délicatement les ingrédients jusqu’à obtenir un mélange homogène.",
+      "experiment": "Remplacez le gin par du bourbon. Comparez les proportions et la méthode à celles du Boulevardier."
+    },
+    "manhattan": {
+      "title": "Remuer au verre à mélange",
+      "why": "Le whiskey de seigle, le vermouth doux et l’amer peuvent rester limpides pendant le mélange. Faites glisser la cuillère de bar régulièrement le long de la paroi intérieure. Filtrez dans un verre rafraîchi en retenant la glace dans le verre à mélange.",
+      "experiment": "Modifiez la proportion de vermouth doux et comparez la couleur, le degré d’alcool et le corps attendu."
+    },
+    "martini": {
+      "title": "L’effet d’une petite dose sur les arômes",
+      "why": "L’équilibre du gin et du vermouth sec définit cette version. L’amer à l’orange et le zeste d’agrume apportent des arômes subtils. Rafraîchissez le verre de service, remuez le cocktail, filtrez pour retenir la glace, puis préparez le zeste.",
+      "experiment": "Modifiez seulement la quantité de vermouth sec. Comparez la proportion de gin et le degré d’alcool estimé."
+    },
+    "daiquiri": {
+      "title": "Agiter un sour à trois ingrédients",
+      "why": "Le rhum blanc, le jus de citron vert et le sirop illustrent trois rôles distincts. Incorporez d’abord l’édulcorant. Agitez avec de la glace et filtrez dans une coupe rafraîchie en retenant la glace.",
+      "experiment": "Gardez les mêmes doses de rhum et de jus. Modifiez le sirop par petites touches et notez chaque changement."
+    },
+    "margarita": {
+      "title": "Un demi-bord de sel",
+      "why": "La liqueur d’orange apporte douceur et alcool. Salez seulement la moitié du bord extérieur pour éviter de faire tomber du sel dans la boisson et pouvoir comparer les deux côtés. Dosez séparément chaque ingrédient, agitez avec de la glace et filtrez.",
+      "experiment": "Omettez le sirop d’agave facultatif. Comparez le volume et les sources de douceur à la version d’origine."
+    },
+    "mojito": {
+      "title": "Préserver la menthe et les bulles",
+      "why": "Mélangez doucement le jus de citron vert, le sucre et la menthe en premier. Repérez les ajouts successifs d’eau de Seltz dans la recette. La glace et la menthe occupent de la place. Après avoir complété, soulevez délicatement le mélange à la cuillère de bar.",
+      "experiment": "L’original ajoute l’eau de Seltz en deux fois. L’exercice verse en une fois à la fin la quantité totale indiquée. Vérifiez l’espace libre avant et après l’ajout de glace et repérez le moment du premier ajout."
+    },
+    "whiskey-sour": {
+      "title": "D’où vient la mousse ?",
+      "why": "Le bourbon, le jus de citron jaune et le sirop forment le sour. Le blanc d’œuf modifie la texture. Suivez la recette choisie pour savoir s’il faut en ajouter et en quelle quantité. Pour une boisson réelle, choisissez un ovoproduit pasteurisé adapté à la consommation sans cuisson.",
+      "experiment": "Comparez les versions avec et sans blanc d’œuf. Notez séparément les différences de texture et les éventuelles variations du degré d’alcool."
+    },
+    "cosmopolitan": {
+      "title": "Deux jus dans un cocktail",
+      "why": "Le Cointreau et le jus de citron vert apportent des notes d’agrumes et de l’acidité. Le jus de canneberge modifie aussi la couleur. Agitez les jus avec les spiritueux et filtrez dans un verre à cocktail.",
+      "experiment": "Gardez les mêmes doses de spiritueux de base et de liqueur. Comparez plusieurs quantités de jus de canneberge."
+    },
+    "sidecar": {
+      "title": "Les rôles de la liqueur d’orange",
+      "why": "Le cognac forme la base, le jus de citron jaune apporte l’acidité et la liqueur d’orange fournit alcool, douceur et arômes. Rafraîchissez le verre, agitez avec de la glace et filtrez.",
+      "experiment": "Comparez le Sidecar et la Margarita. Repérez leur structure commune, puis identifiez les différents spiritueux de base et les sources d’acidité."
+    },
+    "espresso-martini": {
+      "title": "Une couche régulière de mousse fine",
+      "why": "Cette version utilise de la vodka, de la liqueur de café, du sirop et un expresso. L’état du café et le geste au shaker influent sur la mousse. Préparez un verre rafraîchi. N’agitez jamais un liquide chaud dans un shaker fermé.",
+      "experiment": "Ajustez la liqueur de café. Suivez ensemble la douceur, le goût de café et le degré d’alcool."
+    },
+    "mai-tai": {
+      "title": "Deux rhums et deux sirops",
+      "why": "Le rhum brun et le rhum agricole à parts égales s’associent au curaçao orange et au jus de citron vert. Les 15 ml de sirop d’orgeat apportent l’arôme d’amande et les 7,5 ml de sirop de sucre la douceur. Versez directement du shaker avec la glace en prévoyant assez de place dans le verre. Renseignez-vous d’abord sur les allergies aux amandes et les autres allergies.",
+      "experiment": "Additionnez les deux doses de rhum. Gardez le même total tout en modifiant leurs proportions."
+    },
+    "pina-colada": {
+      "title": "Mixer des ingrédients épais avec de la glace",
+      "why": "Le jus d’ananas et la crème de coco sucrée donnent du corps au cocktail. Restez sous le repère de remplissage maximal du bol et mettez le couvercle selon les instructions avant de mixer. Prévoyez un grand verre pour ce mélange aéré.",
+      "experiment": "Modifiez seulement la quantité de crème de coco. Comparez l’épaisseur apparente de la boisson à la texture réellement observée."
+    },
+    "french-75": {
+      "title": "Agiter avant d’ajouter le champagne",
+      "why": "Agitez le gin, le jus de citron jaune et le sirop. Filtrez dans une flûte avant d’ajouter le champagne, qui apporte à la fois alcool et bulles. Laissez de la place pour la mousse et remuez doucement.",
+      "experiment": "Remplacez le champagne par une eau pétillante dont vous avez vérifié l’absence d’alcool. Comparez le degré d’alcool. Le gin reste alcoolisé."
+    },
+    "singapore-sling": {
+      "title": "Vérifier une longue liste d’ingrédients",
+      "why": "Cette recette associe gin, plusieurs liqueurs, amer, sirop et jus. Cochez les ingrédients en commençant par les petites doses aromatiques. Vérifiez de nouveau les jus d’ananas et de citron vert à la fin. Le shaker incorpore de l’air. Laissez de la place pour la mousse dans le verre hurricane.",
+      "experiment": "Choisissez l’une des plus petites doses. Comparez sa part du volume total à sa contribution probable aux arômes."
+    },
+    "ramos-fizz": {
+      "title": "Former la mousse en plusieurs étapes",
+      "why": "Agitez d’abord avec de la glace. Filtrez deux fois pour retirer les éclats, puis agitez sans glace pour affiner la mousse. Dosez précisément la crème, le blanc d’œuf et l’eau de fleur d’oranger. Gardez l’eau de Seltz hors du shaker fermé et versez-la lentement à la fin.",
+      "experiment": "Observez la glace et la mousse dans la démonstration de la méthode inversée, avec puis sans glace. Vérifiez la durée de chaque étape dans les instructions d’origine."
+    },
+    "b-52": {
+      "title": "Garder trois couches distinctes",
+      "why": "Refroidissez les ingrédients et le verre à shooter. Respectez l’ordre de la recette en versant lentement les deuxième et troisième couches sur une cuillère de bar. Le sucre et le degré d’alcool influent sur la densité réelle de chaque produit. La démonstration présente les couches dans l’ordre du versement.",
+      "experiment": "Recommencez avec les mêmes quantités, puis remuez à la fin. Comparez la version à étages et la version mélangée."
+    },
+    "caipirinha": {
+      "title": "Presser le citron vert",
+      "why": "Pressez doucement le citron vert et le sucre au fond du verre pour libérer le jus et un peu d’huile du zeste. Broyer trop longtemps la peau blanche peut donner de l’amertume. Ajoutez de la glace, versez la cachaça et remuez.",
+      "experiment": "Notez la découpe du citron vert et le nombre de pressions. Observez les morceaux dans la simulation. Lors d’une préparation réelle, consignez l’amertume à part."
+    },
+    "bamboo": {
+      "title": "Comparer deux ingrédients à base de vin",
+      "why": "Le xérès fino et le vermouth sec forment la base de cette version. Une petite dose d’amer donne de la profondeur aux arômes. Remuez avec de la glace, filtrez dans un verre rafraîchi et exprimez un zeste d’agrume en surface.",
+      "experiment": "Comparez la base, le degré d’alcool et les arômes au bord du verre à ceux d’un Martini. Quel ingrédient complémentaire ont-ils en commun ?"
+    },
+    "americano": {
+      "title": "Allonger un apéritif doux-amer",
+      "why": "Le vermouth doux et le Campari forment la base. L’eau de Seltz apporte du volume et des bulles. Le verre indiqué dans les instructions peut différer de celui de la fiche. Choisissez un verre assez grand pour tout le liquide et la glace.",
+      "experiment": "Comparez-le à un Negroni. Quels ingrédients restent identiques et lesquels changent ?"
+    },
+    "bloody-mary": {
+      "title": "Assaisonner par étapes",
+      "why": "Le jus de tomate donne du corps. Le citron, la sauce piquante et la sauce Worcestershire règlent l’acidité, le piquant et la sapidité. L’original demande de remuer doucement au verre à mélange, puis de verser dans un verre bas. Vérifiez chaque petite unité de mesure.",
+      "experiment": "Changez uniquement le jus de tomate. Vérifiez la teneur en sel du nouveau produit avant de garder ou d’ajuster la dose de sel initiale."
+    },
+    "paloma": {
+      "title": "Garder de la place pour le soda au pamplemousse",
+      "why": "La tequila blanco et le jus de citron vert forment la base. L’original répartit le soda entre le début et la fin de la préparation au verre. Mélangez délicatement et repérez comment la petite quantité de sel est utilisée.",
+      "experiment": "Comparez les deux ajouts des instructions au versement unique de 120 ml de soda au pamplemousse dans l’exercice. Les instructions mentionnent aussi ¼ fl oz de jus de pamplemousse. L’exercice suit la liste des ingrédients, où ce jus ne figure pas."
+    },
+    "aviation": {
+      "title": "Doser la crème de violette",
+      "why": "Avec le gin et le jus de citron jaune, le marasquin et la crème de violette apportent chacun douceur et arômes. Pour les petites doses de liqueur, utilisez un doseur bien gradué. Agitez et filtrez dans un verre rafraîchi.",
+      "experiment": "Réduisez la crème de violette. Notez si la couleur et l’arôme floral estimé évoluent ensemble."
+    },
+    "paper-plane": {
+      "title": "Équilibrer plusieurs saveurs",
+      "why": "Bourbon, Amaro Nonino, Aperol et jus de citron jaune réunissent arômes de céréales, saveurs douces-amères et acidité. Dosez chaque ingrédient, agitez avec de la glace et filtrez.",
+      "experiment": "Modifiez seulement le jus de citron jaune. Pouvez-vous expliquer la variation du degré d’alcool par la quantité d’alcool pur et le volume total de liquide ?"
+    },
+    "boulevardier": {
+      "title": "Une autre base et une autre méthode",
+      "why": "Le bourbon s’associe au vermouth doux et au Campari. Remuez cette version au verre à mélange et filtrez pour servir. En la comparant au Negroni, examinez les proportions et la méthode.",
+      "experiment": "Gardez les mêmes quantités des deux ingrédients complémentaires et changez le spiritueux de base. Comparez le résultat au Negroni enregistré dans votre bar."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Doser",
+      "definition": "Utilisez un doseur pour verser la même quantité à chaque fois.",
+      "principle": "Quelques millilitres de sirop en plus peuvent modifier l’équilibre d’un sour. Apprenez à doser régulièrement avant d’ajuster la recette.",
+      "scope": "À chaque préparation et pour comparer des variantes.",
+      "steps": [
+        "Tenez le doseur par sa partie étroite et vérifiez les unités et le trait de remplissage.",
+        "Versez d’abord rapidement, puis ralentissez. Lisez le niveau à hauteur des yeux.",
+        "Videz le doseur dans le récipient prévu avant de doser l’ingrédient suivant."
+      ],
+      "error": "Lire le niveau avec le doseur incliné ou confondre la contenance des deux côtés.",
+      "caution": "Exercez-vous avec de l’eau. Dosez trois fois 15 ml dans le même verre et vérifiez l’écart par rapport à 45 ml."
+    },
+    "build": {
+      "name": "Préparer directement au verre",
+      "definition": "Ajoutez les ingrédients dans l’ordre directement dans le verre de service.",
+      "principle": "Sans transvasement, l’ordre d’ajout des ingrédients agit directement sur la dilution et l’effervescence.",
+      "scope": "Long drinks pétillants comme le Gin Tonic et le Cuba Libre, et certains cocktails courts servis dans un verre bas.",
+      "steps": [
+        "Préparez le verre et la glace selon les instructions.",
+        "Dosez le spiritueux de base et les ingrédients non gazeux.",
+        "Complétez avec la boisson gazeuse. Si nécessaire, soulevez doucement le mélange depuis le fond en un seul geste de cuillère de bar."
+      ],
+      "error": "Verser l’eau gazeuse de trop haut ou laisser du sirop épais au fond.",
+      "caution": "Vérifiez que le verre peut contenir tous les ingrédients et la glace avec un peu de marge."
+    },
+    "stir": {
+      "name": "Remuer",
+      "definition": "Faites tourner ensemble la glace et le liquide dans un seul sens à la cuillère de bar.",
+      "principle": "En circulant contre la glace, le mélange refroidit et se dilue progressivement en incorporant très peu d’air.",
+      "scope": "Cocktails limpides à base de spiritueux, de vins fortifiés et d’amers.",
+      "steps": [
+        "Dosez les ingrédients et ajoutez une quantité généreuse de glace neuve.",
+        "Gardez le dos de la cuillère contre la paroi. Faites rouler le manche entre les doigts pour que la glace tourne d’un seul bloc.",
+        "Vérifiez la température et la dilution, puis filtrez dans le verre de service."
+      ],
+      "error": "Heurter la glace avec la cuillère ou créer un tourbillon qui aspire de petites bulles.",
+      "caution": "Pour une comparaison fiable, gardez la même glace et la même température initiale. Ne faites varier que le nombre de tours."
+    },
+    "shake": {
+      "name": "Agiter au shaker",
+      "definition": "Faites aller et venir rapidement la glace, le liquide et l’air dans un shaker fermé.",
+      "principle": "Les mouvements de la glace et le cisaillement du liquide dispersent rapidement le jus et le sirop en incorporant de fines bulles d’air.",
+      "scope": "Cocktails courts à base de jus, de sirop ou d’ingrédients plus épais.",
+      "steps": [
+        "Versez d’abord les ingrédients non gazeux et ajoutez la glace en dernier.",
+        "Vérifiez la fermeture. Saisissez les deux extrémités, orientez le shaker à l’écart des autres personnes et agitez d’avant en arrière à un rythme régulier.",
+        "Ouvrez le shaker, puis filtrez ou versez avec la glace selon la recette."
+      ],
+      "error": "Trop remplir le shaker et laisser trop peu de place à la glace pour bouger.",
+      "caution": "N’agitez jamais de liquide chaud ou gazeux dans un shaker fermé. Versez rapidement après avoir agité pour limiter la dilution supplémentaire."
+    },
+    "dryShake": {
+      "name": "Agiter sans glace",
+      "definition": "Agitez l’ingrédient moussant avec les autres liquides avant d’ajouter la glace.",
+      "principle": "Sans glace ni eau de fonte, les ingrédients moussants comme le blanc d’œuf peuvent d’abord bien se mélanger à l’air.",
+      "scope": "Cocktails avec du blanc d’œuf ou un œuf entier et recettes prévoyant une agitation sans glace.",
+      "steps": [
+        "Préparez l’ingrédient moussant selon la recette.",
+        "Fermez le shaker sans glace. Maintenez fermement les deux parties jointes à deux mains et agitez.",
+        "Ouvrez le shaker, ajoutez la glace, agitez à nouveau et filtrez selon les instructions."
+      ],
+      "error": "Oublier de refroidir le cocktail après l’agitation sans glace ou ne pas voir la glace restée dans le shaker.",
+      "caution": "Utilisez des ovoproduits pasteurisés pour les boissons sans cuisson. Ni l’agitation sans glace ni l’alcool ne rendent les œufs crus sûrs."
+    },
+    "reverseDryShake": {
+      "name": "Agitation inversée, avec puis sans glace",
+      "definition": "Agitez avec de la glace, filtrez pour la retirer, puis reversez le mélange dans le shaker vide et agitez à nouveau sans glace.",
+      "principle": "La première agitation refroidit et dilue le cocktail. La dernière forme la mousse.",
+      "scope": "Cocktails mousseux dont la recette précise de commencer avec de la glace avant d’agiter sans glace.",
+      "steps": [
+        "Agitez la base non gazeuse avec de la glace.",
+        "Filtrez deux fois dans un autre récipient et jetez toute la glace restée dans le shaker.",
+        "Reversez le cocktail dans le shaker, agitez sans glace et versez dans le verre. Ajoutez l’eau de Seltz à la fin si la recette le prévoit."
+      ],
+      "error": "Laisser des éclats de glace dans le shaker ou le fermer avec de l’eau gazeuse à l’intérieur.",
+      "caution": "Les recettes d’un même cocktail peuvent varier. Respectez l’ordre de la version choisie."
+    },
+    "muddle": {
+      "name": "Piler",
+      "definition": "Pressez les fruits ou les herbes contre le fond du récipient avec un pilon pour libérer le jus ou les arômes.",
+      "principle": "Il faut assez de pression pour rompre la chair du fruit et en libérer le jus. Un geste léger suffit pour faire ressortir le parfum des feuilles.",
+      "scope": "Ingrédients frais comme les quartiers de citron vert, les baies et la menthe.",
+      "steps": [
+        "Choisissez un récipient solide à fond plat.",
+        "Pour les fruits, appuyez en tournant légèrement. Pressez les feuilles délicatement.",
+        "Arrêtez dès que vous sentez les herbes ou que vous avez assez de jus, puis ajoutez les autres liquides."
+      ],
+      "error": "Réduire les herbes en pâte ou extraire l’amertume de la peau blanche des agrumes.",
+      "caution": "Stabilisez le bas du récipient avec la paume. Ne pilez jamais dans un verre à pied fin."
+    },
+    "blend": {
+      "name": "Mixer",
+      "definition": "Réunissez liquides, fruits et glace au mixeur pour obtenir une texture homogène.",
+      "principle": "Les petits cristaux de glace offrent davantage de surface au liquide. En ajoutant la glace par étapes, vous pouvez suivre l’épaisseur et la dilution.",
+      "scope": "Cocktails glacés et recettes épaisses au lait de coco ou aux fruits.",
+      "steps": [
+        "Vérifiez que le mixeur peut piler la glace. Versez les liquides et ajoutez les ingrédients tendres selon les instructions du fabricant.",
+        "Ajoutez un peu de glace, fixez le couvercle et mixez brièvement.",
+        "Arrêtez le mixeur et vérifiez la fluidité avant d’ajouter de la glace ou de mixer davantage."
+      ],
+      "error": "Mettre tellement de glace que les lames tournent à vide, ou mixer si longtemps que la boisson devient aqueuse.",
+      "caution": "Attendez l’arrêt complet des lames avant d’ouvrir le couvercle. Ne mettez ni les mains ni des ustensiles dans un mixeur en marche."
+    },
+    "layer": {
+      "name": "Superposer",
+      "definition": "Versez délicatement l’ingrédient suivant sur le dos d’une cuillère pour le déposer sur la couche précédente.",
+      "principle": "La superposition repose sur les différences de densité et un minimum de mouvement. Le sucre, le degré d’alcool et la température peuvent influer sur l’ordre.",
+      "scope": "Cocktails courts à étages ou avec un ingrédient en surface, par exemple une couche de crème.",
+      "steps": [
+        "Versez la première couche selon la recette. Placez le dos d’une cuillère de bar tout près de la surface.",
+        "Faites couler lentement un mince filet sur le dos de la cuillère.",
+        "Relevez la cuillère à mesure que le niveau monte. Laissez les couches se stabiliser avant d’ajouter la suivante."
+      ],
+      "error": "Verser trop vite ou de trop haut et traverser la couche précédente.",
+      "caution": "La densité d’un même ingrédient peut varier selon la marque. Le simulateur montre l’ordre d’ajout. Faites un essai avec de petites quantités dans un vrai verre."
+    },
+    "strain": {
+      "name": "Filtrer",
+      "definition": "Retenez la glace du mélange avec une passoire en versant dans le verre de service.",
+      "principle": "Retirer rapidement la glace ralentit la dilution. La taille des ouvertures détermine les particules qui passent.",
+      "scope": "Cocktails remués ou agités au shaker, servis sans glace ou sur de la glace neuve.",
+      "steps": [
+        "Préparez le verre de service et la glace neuve prévue par la recette.",
+        "Ajustez la passoire au récipient et maintenez-la fermement.",
+        "Inclinez lentement le récipient et dirigez un filet régulier vers le verre."
+      ],
+      "error": "Incliner le récipient avant de fixer la passoire ou verser la glace du mélange dans un cocktail à servir sans glace.",
+      "caution": "Maîtrisez le débit et gardez la glace dans le récipient de préparation. Inutile de verser de haut."
+    },
+    "doubleStrain": {
+      "name": "Double filtration",
+      "definition": "Placez une passoire fine entre la passoire principale et le verre de service.",
+      "principle": "La première passoire retient la glace. La seconde recueille les petits morceaux de fruits et d’herbes ainsi que les cristaux de glace.",
+      "scope": "Cocktails agités au shaker qui demandent une texture lisse ou une surface nette.",
+      "steps": [
+        "Placez la passoire fine au-dessus du verre.",
+        "Maintenez la passoire principale sur le shaker et versez au centre de la passoire fine.",
+        "Ralentissez et laissez les dernières gouttes s’écouler naturellement."
+      ],
+      "error": "Forcer le liquide à travers une maille obstruée à l’aide d’une cuillère, en poussant des particules fines dans le verre.",
+      "caution": "Si le cocktail doit garder un peu de pulpe, utilisez une seule passoire comme indiqué dans la recette."
+    },
+    "chill": {
+      "name": "Rafraîchir",
+      "definition": "Rafraîchissez le verre de service avant de préparer le cocktail.",
+      "principle": "Un verre rafraîchi transmet moins de chaleur à la boisson. Un cocktail court servi sans glace reste ainsi froid plus longtemps.",
+      "scope": "Cocktails filtrés pour retirer la glace, comme le Martini et le Manhattan.",
+      "steps": [
+        "Choisissez un verre intact qui supporte le refroidissement.",
+        "Remplissez-le d’eau glacée pendant la préparation.",
+        "Videz-le juste avant de verser et vérifiez qu’il ne reste plus d’eau."
+      ],
+      "error": "L’eau de fonte laissée dans le verre affadit la première gorgée.",
+      "caution": "Évitez les chocs thermiques en refroidissant un verre chaud."
+    },
+    "rim": {
+      "name": "Givrer le bord du verre",
+      "definition": "Couvrez de sel, de sucre ou d’un autre assaisonnement tout le bord extérieur du verre ou seulement la moitié.",
+      "principle": "L’assaisonnement touche la langue dès la première gorgée. Avec un demi-bord, vous pouvez goûter avec ou sans assaisonnement.",
+      "scope": "Cocktails à bord salé, sucré ou épicé.",
+      "steps": [
+        "Étalez un peu d’assaisonnement sur une assiette plate et propre.",
+        "Passez légèrement un quartier d’agrume sur l’extérieur du bord.",
+        "Inclinez le verre et roulez la moitié du bord dans l’assaisonnement. Tapotez pour retirer les grains en excès."
+      ],
+      "error": "Tremper tout le bord dans le jus risque de faire tomber du sel ou du sucre dans la boisson.",
+      "caution": "Préparez le bord avant de verser. Jetez l’assaisonnement utilisé sans le remettre dans son pot."
+    },
+    "ice": {
+      "name": "Choisir la glace",
+      "definition": "Choisissez des glaçons, de la glace pilée ou une sphère selon la recette et le service.",
+      "principle": "À poids égal, les petits morceaux offrent plus de surface. La température initiale, l’eau en surface et l’agitation jouent aussi sur la dilution.",
+      "scope": "Glaçons pour agiter ou remuer, glace pilée pour les cocktails glacés et les long drinks tropicaux, gros morceaux pour les cocktails courts à déguster lentement.",
+      "steps": [
+        "Vérifiez que la glace est propre et sans odeur.",
+        "Vérifiez que la glace passe par l’ouverture du verre et laisse de la place à la boisson.",
+        "Ajoutez la glace avec une pince ou une pelle. Vérifiez si la recette prévoit de la glace neuve au service."
+      ],
+      "error": "Mettre si peu de glace qu’elle fond rapidement.",
+      "caution": "Séparez la glace des boissons de celle servant à refroidir les bouteilles. Ne vous servez jamais d’un verre comme pelle."
+    },
+    "top": {
+      "name": "Compléter",
+      "definition": "Ajoutez en dernier l’eau de Seltz, l’eau tonique ou le vin effervescent.",
+      "principle": "Le froid et les gestes délicats aident à conserver le dioxyde de carbone dissous.",
+      "scope": "Highballs, Collins et cocktails au vin effervescent.",
+      "steps": [
+        "Refroidissez les ingrédients et terminez le mélange de la base.",
+        "Versez lentement le long de la paroi intérieure et surveillez la montée de la mousse.",
+        "Si nécessaire, soulevez délicatement le mélange depuis le fond en un seul geste de cuillère de bar."
+      ],
+      "error": "Agiter une boisson gazeuse dans un shaker fermé ou remuer jusqu’à faire disparaître les bulles.",
+      "caution": "Le volume à ajouter dépend du verre, de la glace et du degré d’alcool souhaité."
+    },
+    "foam": {
+      "name": "Former une mousse",
+      "definition": "Agitez pour incorporer de l’air et permettre aux ingrédients qui stabilisent les bulles de former une couche de mousse.",
+      "principle": "Le blanc d’œuf et les composés solubles du café influent sur la formation et la tenue des bulles. L’épaisseur de mousse souhaitée dépend de la recette.",
+      "scope": "Espresso Martini, sours au blanc d’œuf et fizz.",
+      "steps": [
+        "Préparez la base moussante selon la recette et gardez suffisamment de place dans le shaker.",
+        "Agitez sans glace ou avec de la glace selon la recette.",
+        "Filtrez dans le verre et laissez la mousse se stabiliser avant de garnir."
+      ],
+      "error": "Prolonger l’agitation sans vérifier la dilution ni la température des ingrédients.",
+      "caution": "Pour les boissons contenant de l’œuf, utilisez des ovoproduits pasteurisés. La hauteur de mousse simulée illustre seulement la texture."
+    },
+    "express": {
+      "name": "Exprimer un zeste",
+      "definition": "Pressez une bande de zeste d’agrume au-dessus du cocktail, face colorée vers la surface, pour libérer les huiles.",
+      "principle": "La pression ouvre les glandes de l’écorce et dépose les huiles parfumées sur la boisson et le bord du verre.",
+      "scope": "Le zeste de citron jaune convient aux cocktails courts rafraîchissants. Celui d’orange accompagne souvent le whisky et les cocktails doux-amers.",
+      "steps": [
+        "Lavez et séchez le fruit, puis prélevez une bande de zeste large et fine.",
+        "Orientez la face colorée vers la boisson et repliez les bords vers l’intérieur.",
+        "Selon la recette, frottez le bord du verre, ajoutez le zeste ou jetez-le."
+      ],
+      "error": "Orienter la peau blanche vers la boisson ou y plonger immédiatement une écorce épaisse.",
+      "caution": "Évitez tout contact des huiles d’agrumes avec les yeux. Aucune flamme n’est nécessaire."
+    },
+    "prep": {
+      "name": "Préparer les ingrédients",
+      "definition": "Avant d’assembler le cocktail, nettoyez, découpez, pressez, filtrez ou préparez les sirops.",
+      "principle": "Tout préparer à l’avance limite les temps d’attente après l’ajout de glace. Consignez séparément chaque lot de jus frais ou de sirop.",
+      "scope": "Recettes avec des agrumes frais, des sirops aromatisés, des infusions ou des garnitures élaborées.",
+      "steps": [
+        "Lisez toute la recette et listez les tâches à effectuer à l’avance.",
+        "Utilisez des ustensiles propres et gardez les ingrédients préparés séparément.",
+        "Avant de doser, notez le lot, les unités et l’heure de préparation."
+      ],
+      "error": "Remplacer un sirop par un volume égal d’un sirop de concentration différente ou oublier le temps de préparation.",
+      "caution": "Pour les procédés longs comme l’infusion ou la clarification, consultez les instructions d’origine. Le simulateur utilise des ingrédients déjà préparés."
+    },
+    "garnish": {
+      "name": "Garnir",
+      "definition": "Terminez le cocktail avec un zeste d’agrume, des herbes, des fruits ou une autre garniture.",
+      "principle": "La garniture influence ce que vous voyez et sentez en portant le verre à vos lèvres.",
+      "scope": "Suivez la recette et choisissez une garniture qui complète les ingrédients.",
+      "steps": [
+        "Préparez des garnitures propres et comestibles.",
+        "Choisissez une garniture que le verre peut supporter et décidez comment la fixer.",
+        "Placez-la près du nez, à l’écart du côté où l’on boit."
+      ],
+      "error": "Un fruit lourd peut déséquilibrer un verre à pied élancé. Trop d’herbes peuvent masquer l’arôme principal.",
+      "caution": "Orientez les pointes des piques à l’opposé des lèvres et laissez une partie du bord libre pour boire."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Verre à cocktail",
+        "description": "Une tige fine porte un cône inversé. Le bord large rapproche les arômes du nez et la tige évite le contact des doigts chauds avec le calice.",
+        "usage": "Pour les cocktails courts rafraîchis et filtrés sans glace. Refroidissez le verre et laissez un peu de place sous le bord.",
+        "caution": "Le contenu de ce calice large et peu profond se renverse facilement. Tenez le verre par la tige et évitez de trop le remplir."
+      },
+      "Lowball": {
+        "name": "Verre bas à whisky",
+        "description": "Les parois droites et basses et le fond épais abaissent le centre de gravité. L’ouverture peut accueillir un gros glaçon.",
+        "usage": "Pour les cocktails préparés directement sur glace et les cocktails courts où domine le spiritueux. Un gros glaçon aide à maîtriser la dilution au fil des gorgées.",
+        "caution": "Avant de piler, vérifiez que le fond est solide et sans fissure. Avec une pince, faites descendre un gros glaçon le long de la paroi intérieure."
+      },
+      "Highball": {
+        "name": "Verre highball",
+        "description": "Ce verre haut à parois droites est généralement plus étroit qu’un verre bas. On peut y empiler plusieurs glaçons.",
+        "usage": "Pour les long drinks associant un spiritueux à de l’eau de Seltz, de l’eau tonique ou du jus. L’ouverture étroite limite la surface exposée à l’air.",
+        "caution": "Gardez de la place pour la boisson gazeuse. Versez-la lentement le long de la paroi intérieure à la fin."
+      },
+      "Shot": {
+        "name": "Verre à shooter",
+        "description": "Petit verre à fond épais et à parois droites ou légèrement évasées.",
+        "usage": "Pour les petits cocktails à étages. Vérifiez la hauteur de chaque couche par rapport au bord et aux autres couches.",
+        "caution": "Si le verre n’a pas de graduations étalonnées, utilisez un doseur. Pour superposer les couches, gardez le dos de la cuillère près de la surface."
+      },
+      "Coupe": {
+        "name": "Coupe",
+        "description": "Une coupe arrondie et peu profonde s’évase au-dessus d’une tige fine.",
+        "usage": "Pour les sours filtrés et les cocktails courts mousseux. La large surface met en valeur le parfum et la mousse.",
+        "caution": "Rafraîchissez la coupe et gardez de la place pour la mousse. Tenez-la par la tige pour préserver la fraîcheur du cocktail."
+      },
+      "Margarita": {
+        "name": "Verre à Margarita",
+        "description": "La tige porte une coupe à double courbure, au bord large et au centre profond.",
+        "usage": "Le bord large se prête à un demi-givrage au sel. La coupe accueille la texture granitée d’une Margarita glacée.",
+        "caution": "Humectez seulement l’extérieur du bord. Laissez-en une partie nue pour donner le choix du côté où boire."
+      },
+      "Wine": {
+        "name": "Verre à vin",
+        "description": "Un calice arrondi se resserre au bord et repose sur une longue tige au-dessus du pied.",
+        "usage": "Pour les long drinks à base de vin et les spritz. Le grand calice laisse de la place pour la glace et les fruits.",
+        "caution": "La contenance se mesure à ras bord. Gardez de la place pour faire tourner la boisson et la sentir. Évitez de piler avec force dans un verre fin."
+      },
+      "Champagne": {
+        "name": "Flûte à champagne",
+        "description": "La flûte doit sa silhouette élancée à son calice haut et étroit et à sa longue tige.",
+        "usage": "Pour les cocktails complétés au vin effervescent. Le calice étroit met en valeur la montée des bulles et limite l’agitation en surface.",
+        "caution": "Versez d’abord la base mélangée. Ajoutez doucement le vin effervescent en plusieurs fois en laissant retomber la mousse entre les ajouts."
+      },
+      "Hurricane": {
+        "name": "Verre hurricane",
+        "description": "Une tige courte porte un calice arrondi qui se resserre à mi-hauteur et s’évase au bord.",
+        "usage": "Pour les long drinks fruités et les cocktails sur glace pilée. Le bord évasé permet d’accrocher de grosses garnitures de fruits.",
+        "caution": "La source indique 150 ml dans le champ de contenance et environ 20 onces liquides américaines dans la description. Le simulateur utilise cette deuxième estimation. Mesurez votre verre avant de verser."
+      },
+      "Nick and Nora": {
+        "name": "Verre Nick & Nora",
+        "description": "Un calice profond, légèrement arrondi et resserré vers l’intérieur repose sur une tige fine. Le bord est plus étroit que celui d’une coupe.",
+        "usage": "Pour les petits cocktails limpides servis sans glace. Le bord plus étroit concentre les arômes et limite les débordements pendant le transport.",
+        "caution": "Rafraîchissez le verre et prévoyez la place d’un zeste torsadé au bord. Les garnitures volumineuses occupent de la place dans le calice."
+      },
+      "Fizzio": {
+        "name": "Verre Fizzio",
+        "description": "Une tige fine porte une coupe large, plate et peu profonde au bord très ouvert.",
+        "usage": "La large surface permet d’étaler une couche uniforme de mousse fine ou d’y faire flotter une garniture légère.",
+        "caution": "La contenance varie selon le modèle. Tenez compte du volume de liquide qui restera une fois la mousse retombée."
+      },
+      "Julep": {
+        "name": "Gobelet à Julep",
+        "description": "Gobelet métallique légèrement évasé vers le bord, avec un anneau étroit à la base. Le métal conduit vite la chaleur.",
+        "usage": "Souvent utilisé avec de la menthe et de la glace pilée. L’humidité se condense facilement sur le métal froid.",
+        "caution": "Tenez le gobelet par la base ou le bord. Tassez la glace pilée en plusieurs fois et placez la menthe près du nez."
+      },
+      "Absinthe": {
+        "name": "Verre à absinthe",
+        "description": "Le calice s’élargit au-dessus d’une boule ou d’un petit réservoir situé juste au-dessus de la tige.",
+        "usage": "Le réservoir aide à doser le rapport entre le spiritueux et l’eau. Observez le trouble qui apparaît pendant la dilution.",
+        "caution": "La taille du réservoir varie. Vérifiez sa contenance au doseur avant utilisation."
+      },
+      "Glass mug": {
+        "name": "Chope en verre",
+        "description": "Chope transparente à parois droites et épaisses, munie d’une anse. On distingue les ingrédients et le niveau de remplissage.",
+        "usage": "Pour les long drinks, les boissons chaudes ou les grandes boissons fruitées. L’anse limite le transfert de chaleur de la main.",
+        "caution": "Pour les boissons chaudes, vérifiez que le verre résiste à la chaleur. Évitez les chocs thermiques."
+      },
+      "Copper mug": {
+        "name": "Tasse en cuivre",
+        "description": "Tasse métallique arrondie avec anse, souvent cuivrée ou martelée.",
+        "usage": "Le choix classique du Moscow Mule. Le bord devient vite froid au toucher et la tasse accueille une bonne quantité de bière de gingembre et de glace.",
+        "caution": "Pour les boissons acides, utilisez une tasse avec un revêtement alimentaire adapté. Remplacez-la si ce revêtement est endommagé."
+      },
+      "Tiki": {
+        "name": "Tasse tiki",
+        "description": "Souvent en céramique épaisse avec un décor en relief. La forme intérieure varie.",
+        "usage": "Pour les long drinks tropicaux sur glace pilée. Le bord robuste peut porter plusieurs garnitures de fruits.",
+        "caution": "Les parois opaques cachent le niveau de remplissage. Mesurez la contenance avec de l’eau avant de choisir la quantité de glace."
+      },
+      "Coconut shell": {
+        "name": "Coque de noix de coco",
+        "description": "Coque naturelle texturée, à l’intérieur irrégulier et à large ouverture.",
+        "usage": "Pour les long drinks à la noix de coco, au rhum ou aux fruits tropicaux.",
+        "caution": "Vérifiez l’intérieur et la stabilité de la base. Utilisez une coque propre et adaptée au contact alimentaire."
+      },
+      "Double Old Fashioned": {
+        "name": "Verre double Old Fashioned",
+        "description": "Plus large et plus profond qu’un verre bas standard, avec le même fond épais et la place pour une grosse sphère de glace.",
+        "usage": "Pour les cocktails sur glace nécessitant beaucoup de glace pilée ou plusieurs ingrédients complémentaires.",
+        "caution": "Le grand verre offre plus de place. Respectez la dose de spiritueux de la recette."
+      },
+      "Martini": {
+        "name": "Verre à Martini",
+        "description": "Une tige fine rejoint un large calice en V aux parois droites et évasées.",
+        "usage": "Pour les cocktails courts, limpides et froids, filtrés sans glace. La large ouverture met en valeur les huiles d’agrumes en surface.",
+        "caution": "Le cocktail se réchauffe vite une fois versé. Finissez de remuer avant de sortir le verre froid."
+      },
+      "Collins": {
+        "name": "Verre Collins",
+        "description": "Verre haut et mince à parois droites, souvent plus haut qu’un highball de la même gamme.",
+        "usage": "Pour les long drinks aux agrumes et à l’eau de Seltz. Les glaçons s’empilent en laissant de la place autour pour la boisson gazeuse.",
+        "caution": "Soulevez doucement le mélange depuis le fond en un seul geste de cuillère. Remuer vivement et à répétition fait perdre les bulles."
+      },
+      "Punch bowl": {
+        "name": "Bol à punch",
+        "description": "Grand bol à large ouverture, au corps arrondi et au pied bas. L’échelle du modèle permet de voir à la fois le bord et la surface.",
+        "usage": "Pour le punch ou les cocktails préparés en plusieurs portions. Mélangez d’abord la base. Ajoutez la glace et les ingrédients gazeux juste avant le service dans de petits verres.",
+        "caution": "Soutenez le fond du bol pour le porter. Gardez de la place pour la glace et la louche. Ce modèle représente un bol de service qui ne supporte pas la chaleur directe."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Verre à mélange",
+        "description": "Verre à fond épais et bec verseur, généralement associé à une longue cuillère de bar.",
+        "usage": "Dosez les ingrédients avant d’ajouter la glace. Remuez le long de la paroi intérieure puis retenez la glace avec une passoire en versant.",
+        "caution": "Le bec seul ne filtre pas la boisson. Évitez de heurter le verre fin avec le manche de la cuillère."
+      },
+      "Shaker": {
+        "name": "Shaker Boston",
+        "description": "Deux timbales métalliques d’ouvertures différentes s’emboîtent de façon étanche.",
+        "usage": "Vérifiez l’étanchéité, tenez fermement les deux extrémités et agitez pour que la glace parcoure toute la longueur du shaker dans les deux sens.",
+        "caution": "N’agitez jamais d’ingrédients gazeux dans un shaker fermé. Utilisez une passoire séparée pour verser."
+      },
+      "Bar spoon": {
+        "name": "Cuillère de bar",
+        "description": "Petite cuillère à manche long, fin et torsadé. Certains modèles portent un disque plat à l’autre extrémité.",
+        "usage": "Gardez le dos de la cuillère contre le verre et faites tourner le manche régulièrement entre les doigts. Pour former des couches, répartissez le filet sur le dos de la cuillère.",
+        "caution": "La contenance varie d’une cuillère à l’autre. Vérifiez-la avant de mesurer de petites quantités."
+      },
+      "Julep Strainer": {
+        "name": "Passoire Julep",
+        "description": "Un cuilleron métallique peu profond percé de rangées de trous, avec un manche qui dépasse du verre.",
+        "usage": "Placez-la en biais dans le verre à mélange. Maintenez-la et inclinez le verre pour faire passer le cocktail par les trous.",
+        "caution": "Si la passoire est mal ajustée, la glace peut glisser sur le côté. Vérifiez d’abord l’ajustement dans le verre vide."
+      },
+      "Hawthorne Strainer": {
+        "name": "Passoire Hawthorne",
+        "description": "Un disque plat avec un ressort en spirale en dessous et des pattes qui reposent sur le bord.",
+        "usage": "Orientez le ressort vers l’intérieur du shaker et maintenez le disque avec l’index. Ajustez l’écart entre le disque et la paroi pour régler le débit.",
+        "caution": "Une passoire mal maintenue peut glisser avec la glace. Retirez le ressort après usage et rincez les restes de pulpe."
+      },
+      "Mesh Strainer": {
+        "name": "Passoire fine",
+        "description": "Passoire à main en fine maille métallique, généralement ronde ou conique.",
+        "usage": "Tenez-la au-dessus du verre de service pour retenir cristaux de glace, pulpe et fragments d’herbes qui traversent la première passoire.",
+        "caution": "Ralentissez le versement si la maille se remplit. Une pression forte peut faire passer des particules fines dans la boisson."
+      },
+      "Atomizer": {
+        "name": "Vaporisateur",
+        "description": "Petit flacon avec une pompe et une buse de pulvérisation fine.",
+        "usage": "Vaporisez un ingrédient aromatique alimentaire dans le verre ou en surface. Testez la pulvérisation dans un verre vide pour évaluer la dose.",
+        "caution": "Utilisez un vaporisateur réservé à l’usage alimentaire et indiquez son contenu sur l’étiquette. Pulvérisez loin des visages et des flammes."
+      },
+      "Muddler": {
+        "name": "Pilon",
+        "description": "Outil court et massif à extrémité plate ou dentée.",
+        "usage": "Saisissez la moitié basse du manche et pressez doucement dans un récipient solide. Utilisez un bout plat pour les herbes et tournez légèrement pour les fruits.",
+        "caution": "Une pression légère suffit pour la menthe. Les dents coupantes peuvent endommager le verre fin ou extraire l’amertume de la peau blanche des agrumes."
+      },
+      "Jigger": {
+        "name": "Doseur double",
+        "description": "Deux mesures coniques de contenances différentes reliées par la base, souvent graduées à l’intérieur.",
+        "usage": "Tenez le doseur à l’horizontale par sa partie étroite. Lisez à hauteur des yeux et ralentissez près du trait. Videz-le entièrement avant de mesurer à nouveau.",
+        "caution": "Vérifiez les unités et les graduations. La contenance à ras bord varie selon la marque."
+      },
+      "Zester": {
+        "name": "Râpe à zeste",
+        "description": "Surface métallique étroite percée de petits trous tranchants, avec un long manche.",
+        "usage": "Passez doucement l’agrume lavé sur la râpe pour prélever de fins copeaux de zeste coloré.",
+        "caution": "Changez de zone avant d’atteindre la partie blanche. Nettoyez doucement avec une brosse dans le sens des lames."
+      },
+      "Channel knife": {
+        "name": "Couteau canneleur",
+        "description": "Outil à manche court muni d’une petite lame en gouttière incurvée.",
+        "usage": "Faites-le glisser régulièrement sur l’agrume pour couper une longue bande étroite. Enroulez-la autour d’une tige pour former une spirale décorative.",
+        "caution": "Séchez d’abord l’écorce et coupez en vous éloignant des doigts. Une coupe trop profonde emporte la peau blanche."
+      },
+      "Y Peeler": {
+        "name": "Économe en Y",
+        "description": "Une lame horizontale pivotante est montée sur un cadre en Y.",
+        "usage": "Maintenez le fruit lavé et prélevez une bande large et fine. Pliez le zeste, face colorée vers le verre, pour en libérer les huiles.",
+        "caution": "Pelez en vous éloignant des doigts. Trop de peau blanche rend le zeste difficile à plier."
+      },
+      "Bar knife": {
+        "name": "Couteau de bar",
+        "description": "Couteau à lame courte pour trancher les fruits et retailler les zestes.",
+        "usage": "Maintenez le fruit sur une planche antidérapante. Coupez des tranches régulières et fendez chacune pour la poser au bord du verre.",
+        "caution": "Coupez la garniture sur la planche, jamais dans la paume ni directement sur le bord du verre."
+      },
+      "Ice carving knife": {
+        "name": "Couteau à sculpter la glace",
+        "description": "Lame à dos épais servant à tailler les arêtes de grands blocs de glace.",
+        "usage": "Utilisez une surface antidérapante dédiée et un équipement de protection. Pour vous exercer à la maison, utilisez de la glace moulée.",
+        "caution": "Ne tenez jamais la glace dans la main en coupant vers la paume. Le simulateur présente cet outil uniquement pour le reconnaître."
+      },
+      "Ice chipper": {
+        "name": "Brise-glace à dents",
+        "description": "Une rangée de dents courtes en métal sur un manche robuste.",
+        "usage": "Pour fractionner de gros morceaux de glace sur une surface dédiée. Pour débuter, utilisez de la glace déjà pilée.",
+        "caution": "Protégez-vous contre les projections d’éclats. Ne brisez jamais la glace dans un verre."
+      },
+      "Ice pick": {
+        "name": "Pic à glace",
+        "description": "Une pointe métallique fine montée sur un manche épais.",
+        "usage": "Destiné à la sculpture professionnelle de glace. Pour l’exercice, choisissez la forme voulue et vérifiez qu’elle passe par l’ouverture du verre.",
+        "caution": "Remettez le capuchon de protection avant de ranger le pic. Évitez de maintenir la glace à mains nues."
+      },
+      "Cocktail smoker": {
+        "name": "Fumoir à cocktail",
+        "description": "Un dispositif de fumage séparé avec un couvercle laisse un arôme fumé dans le verre.",
+        "usage": "Utilisez-le uniquement si la recette prévoit un fumage. Le simulateur consigne cette préparation dans les instructions écrites.",
+        "caution": "Suivez les instructions du fabricant dans un environnement adapté. Éloignez l’alcool des flammes nues."
+      },
+      "Juicer": {
+        "name": "Presse-agrumes",
+        "description": "Presse articulée avec une tête arrondie et une coupelle perforée.",
+        "usage": "Placez le demi-agrume selon le modèle de presse. Pressez régulièrement, puis filtrez les pépins et la pulpe grossière.",
+        "caution": "Évitez de trop presser la peau blanche. Enlevez toute la pulpe après chaque utilisation."
+      },
+      "Straight tongs": {
+        "name": "Pince à garniture",
+        "description": "Deux branches longues et fines pour manipuler avec précision les petites garnitures.",
+        "usage": "Avec les pointes propres, saisissez la base d’un zeste torsadé ou d’un pétale comestible et déposez-le sur le bord.",
+        "caution": "Évitez de pincer le milieu d’un pétale fragile. Gardez cette pince séparée de la pince à glace."
+      },
+      "Ice tongs": {
+        "name": "Pince à glace",
+        "description": "Pince métallique souple à extrémités courbes ou dentées.",
+        "usage": "Saisissez fermement un morceau de glace et descendez-le près du fond du verre ou de la surface de la boisson avant de le relâcher pour limiter les éclaboussures.",
+        "caution": "Posez la pince sur un plateau propre après usage. Gardez les poignées hors de la glace destinée aux boissons."
+      },
+      "Cobbler shaker": {
+        "name": "Shaker cobbler",
+        "description": "Shaker en trois pièces avec une timbale, un couvercle à passoire intégrée et un petit bouchon.",
+        "usage": "Mettez le couvercle puis le bouchon. Après avoir agité, retirez le bouchon et maintenez le couvercle pour verser.",
+        "caution": "Redressez le shaker avant de l’ouvrir. Une boisson riche en pulpe peut obstruer les trous."
+      },
+      "French shaker": {
+        "name": "Shaker français",
+        "description": "Timbale métallique avec un couvercle bombé, généralement sans passoire intégrée.",
+        "usage": "Ajustez le couvercle et vérifiez l’étanchéité. Tenez fermement les deux extrémités et agitez. Ouvrez et versez à travers une passoire Hawthorne.",
+        "caution": "À l’ouverture, orientez le shaker à l’écart des autres personnes. N’y agitez jamais de boissons gazeuses."
+      },
+      "Ice scoop": {
+        "name": "Pelle à glace",
+        "description": "Pelle profonde et large à manche court pour prélever de la glace dans le bac.",
+        "usage": "Prélevez la glace par portions avec une pelle réservée à cet usage et déposez-la doucement dans le récipient.",
+        "caution": "Ne prélevez jamais de glace avec un verre. Rangez la pelle au propre hors du bac à glace."
+      },
+      "Blender": {
+        "name": "Mixeur",
+        "description": "Bol gradué avec couvercle, lames au fond et bloc moteur.",
+        "usage": "Ajoutez les liquides, les ingrédients tendres et la glace selon les consignes du fabricant. Fixez le couvercle, mixez brièvement et vérifiez la taille des cristaux de glace.",
+        "caution": "Vérifiez que le mixeur peut piler la glace. Débranchez-le avant le nettoyage et n’introduisez jamais d’ustensile dans l’appareil en marche."
+      },
+      "Cocktail pick": {
+        "name": "Pique à cocktail",
+        "description": "Fine brochette adaptée au contact alimentaire, souvent munie d’une petite poignée à une extrémité.",
+        "usage": "Enfilez des cerises ou des olives puis posez la pique en travers du verre pour pouvoir la retirer facilement.",
+        "caution": "Orientez la pointe à l’opposé du côté où l’on boit. Vérifiez qu’une pique courte ne peut pas disparaître dans une boisson opaque."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Agiter au shaker",
+        "description": "Agitez vivement le shaker d’avant en arrière pour mélanger et aérer le cocktail."
+      },
+      "Stir": {
+        "name": "Remuer",
+        "description": "Faites tourner régulièrement la glace et le liquide le long de la paroi intérieure du verre."
+      },
+      "Build": {
+        "name": "Préparer directement au verre",
+        "description": "Ajoutez les ingrédients dans l’ordre directement dans le verre de service."
+      },
+      "Blend": {
+        "name": "Mixer",
+        "description": "Passez la glace et les ingrédients au mixeur pour obtenir une texture lisse."
+      },
+      "Muddle": {
+        "name": "Piler",
+        "description": "Pressez les fruits ou les herbes pour libérer le jus et les arômes."
+      },
+      "Layer": {
+        "name": "Superposer",
+        "description": "Versez chaque liquide lentement sur le dos d’une cuillère dans l’ordre prévu pour les couches."
+      }
+    }
+  }
+}

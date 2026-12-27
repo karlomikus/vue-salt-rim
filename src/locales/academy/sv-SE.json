@@ -1,0 +1,1310 @@
+{
+    "chapters": {
+        "start": {
+            "title": "Så byggs en drink upp",
+            "intro": "Läs receptet med utgångspunkt i basen. Ta reda på vad som ger drinken fyllighet, sötma, syra och doft och hur is och garnering påverkar den första klunken.",
+            "goal": "Läs ett recept på egen hand och välj en drink att öva på.",
+            "lessons": [
+                {
+                    "title": "Så läser du receptet på Gin & Tonic",
+                    "text": "En drink består av två eller flera ingredienser som blandas på ett visst sätt. I en Gin & Tonic ger ginen doft av enbär och andra växter. Tonic bidrar med sötma, beska, bubblor och volym. Isen kyler drinken och smälter gradvis. Samma samspel är viktigt i en alkoholfri drink.",
+                    "practice": "Öppna Gin & Tonic och täck över instruktionerna. Varifrån kommer bubblorna? Vad fortsätter att förändras när isen smälter?",
+                    "question": "Vad får mest kolsyra att försvinna?",
+                    "options": [
+                        "Att kyla serveringsglaset i förväg",
+                        "Att hälla tonic snabbt fram och tillbaka",
+                        "Att ta fram mätglaset i förväg"
+                    ]
+                },
+                {
+                    "title": "Olika sätt att dela in drinkar",
+                    "text": "En longdrink innehåller ofta gott om juice eller en kolsyrad dryck och passar att smutta på en längre stund. Korta drinkar är mindre och serveras ofta i kylda glas. En sour kombinerar en bas, något syrligt och en sötning. I en highball blandas basen med en större mängd kolsyrad dryck. En drink kan höra till flera grupper.",
+                    "practice": "Jämför en Screwdriver med en Daiquiri. Dela in dem först efter portionsstorlek och sedan efter balansen mellan sött och syrligt. Blir indelningen densamma?",
+                    "question": "Vad ger en Daiquiri det mesta av syran?",
+                    "options": [
+                        "Rom",
+                        "Sockerlag",
+                        "Limejuice"
+                    ]
+                },
+                {
+                    "title": "Bas, smaksättare och garnering",
+                    "text": "Basen ger oftast drinken dess fyllighet och karaktär. Likörer, juicer och bitters påverkar sötma, syra, beska och doft. Även garneringen bidrar till smaken. Citrusolja ligger kvar på ytan och en kvist mynta för doften nära näsan. Ta reda på vad varje ingrediens gör innan du byter ut den.",
+                    "practice": "Jämför en Negroni med en Old Fashioned. Lägg märke till mängden Campari respektive bitters. Vilken av de två bidrar också i hög grad till drinkens fyllighet?",
+                    "question": "Vilken del av garneringen påverkar doften direkt?",
+                    "options": [
+                        "Citrusoljor och färska örter",
+                        "Metallpinnens längd",
+                        "Typsnittet på etiketten"
+                    ]
+                },
+                {
+                    "title": "Klassiker och varianter",
+                    "text": "Ett recept kan variera med tiden, baren och personen som blandar drinken. På receptsidan visas ingredienserna, anvisningarna och källan som sparats i den här baren. En klassiker ger en gemensam utgångspunkt. Ge varje variant ett eget namn och anteckna vad du ändrade och varför.",
+                    "practice": "Öppna Negroni i receptlabbet. Spara originalet som jämförelse och byt ut ginen mot whisky. Öppna Boulevardier och jämför proportioner och tillagningssätt.",
+                    "question": "Vilka anteckningar hjälper dig att återskapa en variant?",
+                    "options": [
+                        "En anteckning om att drinken var god",
+                        "Originalreceptet, de faktiska mängderna och skälen till ändringarna",
+                        "Bara färgen på glaset"
+                    ]
+                },
+                {
+                    "title": "Förbered serveringen",
+                    "text": "Läs hela receptet innan du börjar. Leta efter tidskrävande förberedelser, garnering och valfria ingredienser. Rengör arbetsytan, ta fram glas och redskap och kontrollera ingredienserna. Kyl sedan glaset, mät upp och tillsätt is enligt anvisningarna. Arbeta i jämn takt när isen väl är i. Kontrollera fyllnadsnivå, isens form och garnering innan du serverar.",
+                    "practice": "Välj ett nybörjarrecept. Följ stegen en gång och försök sedan i självständigt läge med instruktionerna dolda. Jämför mängderna du använde rad för rad.",
+                    "question": "Vad ska du ha gjort klart innan du tillsätter is?",
+                    "options": [
+                        "Avbryta hällningen för att leta efter en citruspress",
+                        "Låta isen stå i ett varmt glas",
+                        "Förbereda juice och garnering"
+                    ]
+                }
+            ]
+        },
+        "spirits": {
+            "title": "Sex sorters bassprit",
+            "intro": "Två spritsorter i samma familj kan smaka helt olika. Jämför dem i ett recept och undersök hur råvarorna och tillverkningen påverkar doften.",
+            "goal": "Lär dig vilken roll var och en av de sex spritsorterna spelar och planera ett jämförande prov med en ersättare.",
+            "lessons": [
+                {
+                    "title": "Gin och enbär",
+                    "text": "Enbär ger gin dess typiska doft. Andra växtdelar som citrusskal och korianderfrön ger varje gin en egen balans mellan citrus, kryddor och örter. I en torr Martini märks även små ändringar i vermouthen eller citrusskalet.",
+                    "practice": "Använd lika mycket vermouth och smältvatten i båda varianterna av en Martini. Jämför samma mängd av två olika sorters gin. Kontrollera först alkoholhalten i volymprocent och läs sedan om de båda sorterna.",
+                    "question": "Vilken doft ska du leta efter först i gin?",
+                    "options": [
+                        "Enbär",
+                        "Karamell",
+                        "Kokos"
+                    ]
+                },
+                {
+                    "title": "Vodka som diskret bas",
+                    "text": "Vodka kan destilleras av jäst spannmål, potatis eller andra råvaror. Långtgående destillation ger många vodkasorter en mild doft, men råvaror och bearbetning kan fortfarande påverka munkänslan. I en Screwdriver märks särskilt apelsinjuicens friskhet och balans mellan sött och syrligt.",
+                    "practice": "Jämför Screwdriver och Cosmopolitan sida vid sida. Vilka ingredienser ger Cosmopolitan fruktaromer och syra?",
+                    "question": "Vad ska du kontrollera innan du byter till smaksatt vodka?",
+                    "options": [
+                        "Flaskans höjd",
+                        "Tillsatta smaker, socker och alkoholhalt",
+                        "Etikettens färg"
+                    ]
+                },
+                {
+                    "title": "Rom och sockerrör",
+                    "text": "Rom görs av jästa sockerrörsprodukter som färsk sockerrörssaft eller melass. Jäsning, destillation och lagring formar tonerna av frukt, örter, kryddor och ek. Färgen i sig säger lite om ålder eller sötma. I en Daiquiri kombineras ofta ljus rom med lime. I en Mai-Tai kan du arbeta med en blandning av olika romsorter.",
+                    "practice": "Läs om båda romsorterna i Mai-Tai. Håll mängderna ren alkohol och juice konstanta. Vilka aromer kan försvinna om du bara använder en av romsorterna?",
+                    "question": "Kan färgen ensam visa hur länge en rom har lagrats?",
+                    "options": [
+                        "Ja, alltid",
+                        "Mörkare rom är alltid äldre",
+                        "Nej, läs producentens uppgifter"
+                    ]
+                },
+                {
+                    "title": "Tequila i en Paloma",
+                    "text": "Tequila görs av blå agave i särskilt angivna områden i Mexiko. Producenterna bearbetar agavens hjärta, jäser sockret och destillerar vätskan. Tequila blanco har ofta gröna och peppriga toner och smak av kokt agave. Fatlagring kan ge vanilj och ek. Se över balansen mellan citrus och sötma när du byter stil.",
+                    "practice": "Jämför Margarita och Paloma. Båda innehåller tequila. Vad bidrar med sötma och vad ger volym i respektive drink?",
+                    "question": "Vilken växt används för att göra tequila?",
+                    "options": [
+                        "Blå agave",
+                        "Enbuske",
+                        "Sockerrör"
+                    ]
+                },
+                {
+                    "title": "Whisky, spannmål och ek",
+                    "text": "När whisky tillverkas omvandlas stärkelse i spannmål till socker. Efter jäsning och destillation lagras spriten på träfat. Rågwhiskey kan smaka kryddigt och torrt. Bourbon för ofta tankarna till vanilj och karamell. Vissa skotska whiskysorter har tydlig torvrök. Både producenten och fatet påverkar resultatet.",
+                    "practice": "Utgå från en Manhattan eller en Old Fashioned. Byt bara whisky. Skriv ned vilka toner av spannmål, ek och kryddor du väntar dig och se sedan vad som saknas i uppskattningen.",
+                    "question": "Hur kan du urskilja skillnaden mellan två whiskysorter?",
+                    "options": [
+                        "Ändra bitters, socker och is samtidigt",
+                        "Behåll övriga ingredienser och metoden oförändrade",
+                        "Använd samma glasunderlägg och ändra allt annat"
+                    ]
+                },
+                {
+                    "title": "Brandy och konjak",
+                    "text": "Brandy destilleras av vin eller annan jäst fruktbas. Konjak är en druvbrandy som görs i ett avgränsat område enligt särskilda regler. Frukten, destillationen och lagringen kan ge toner av torkad frukt, blommor, nötter och trä. I en Sidecar kombineras konjak, apelsinlikör och citronjuice.",
+                    "practice": "Öppna uppgifterna för alla tre ingredienserna i en Sidecar. Minska mängden apelsinlikör med en fjärdedel. Förutse hur både sötman och mängden ren alkohol ändras.",
+                    "question": "Vad kan ändras samtidigt när du minskar mängden apelsinlikör?",
+                    "options": [
+                        "Bara färgen",
+                        "Bara syran",
+                        "Sötman, apelsindoften och mängden ren alkohol"
+                    ]
+                }
+            ]
+        },
+        "mixers": {
+            "title": "Drinkmixrar och smak",
+            "intro": "En drinkmixer kan påverka flera saker samtidigt. Ta reda på vad varje ingrediens bidrar med innan du byter ut den eller minskar mängden.",
+            "goal": "Förklara vad likörer, bitters, juice, sockerlag, örter, kolsyrade drycker och ingredienser som hjälper till att bilda en emulsion gör för drinken.",
+            "lessons": [
+                {
+                    "title": "Alkoholen i likörer",
+                    "text": "Likörer ger alkohol, sötma och arom. Apelsin-, kaffe-, nöt- och örtlikörer varierar stort i sockerhalt och styrka. Sockerlag kan ersätta en del av sötman. Bytet påverkar också alkoholhalt, doft och fyllighet.",
+                    "practice": "Utgå från en Sidecar. Ersätt apelsinlikören med lika stor volym sockerlag. Jämför siffrorna utan att smaka och lista de smaker du tror försvinner.",
+                    "question": "Räcker sockerhalten för att bedöma en ersättning för likör?",
+                    "options": [
+                        "Kontrollera även alkoholhalten och doften",
+                        "Ja, sockerhalten räcker",
+                        "Bara färgen spelar roll"
+                    ]
+                },
+                {
+                    "title": "Bitters och koncentrerade smaker",
+                    "text": "Bitters får ofta smak av örter, bark, rötter eller kryddor. Även en liten dos kan märkas tydligt. Hur stort ett stänk är beror på flaskans öppning och hur du rör den. Appen uppskattar mängden. Använd samma flaska, vinkel och rörelse för jämna doser. En del bitters innehåller alkohol. Läs etiketten om drinken ska vara helt alkoholfri.",
+                    "practice": "Läs om de två sorterna bitters i en Old Fashioned. Skriv ned enheten och typen av flasköppning innan du mäter upp en liten dos.",
+                    "question": "Hur kan du få samma dos bitters varje gång?",
+                    "options": [
+                        "Byt till en flaska med större öppning",
+                        "Använd samma öppning och rörelse och räkna stänken",
+                        "Bedöm bara efter färgen"
+                    ]
+                },
+                {
+                    "title": "Syra, socker och fruktkött i färskpressad juice",
+                    "text": "Citron-, lime- och apelsinjuice bidrar alla med citrusdoft. Syra och mängden löst socker varierar med sort, mognad och parti. Att sila bort fruktköttet ändrar konsistensen. Tvätta hela frukten innan du skär den så att smuts från skalet inte hamnar på kniven eller i juicen.",
+                    "practice": "Jämför en Daiquiri och en Whiskey Sour. Förutse vad som händer om du ersätter limejuice med citronjuice. Anteckna din förutsägelse och eventuella mätningar var för sig.",
+                    "question": "Varför kan lika stora volymer av två juicer kräva olika justeringar?",
+                    "options": [
+                        "Glasen är av olika märken",
+                        "Vätskorna måste väga lika mycket",
+                        "Syra, sockerhalt och aromer kan skilja sig åt"
+                    ]
+                },
+                {
+                    "title": "Sockerlagens koncentration och dosering",
+                    "text": "Sockerlag ger sötma som fördelas jämnt. Anteckna om du mäter socker och vatten efter vikt eller volym. Med lika vikter blir ungefär hälften av lagens vikt socker. Med dubbelt så mycket socker som vatten blir det omkring två tredjedelar. Densiteten skiljer sig åt, så enbart viktprocenten räcker inte för att räkna ut hur många gram socker varje milliliter innehåller.",
+                    "practice": "Beräkna sockrets viktprocent för 100 g socker och 100 g vatten, sedan för 100 g socker och 50 g vatten. Jämför lika stora volymer av de två sockerlagen i receptlabbet.",
+                    "question": "Hur många viktprocent socker får du om du blandar 100 g socker och 50 g vatten utan förluster?",
+                    "options": [
+                        "67 %",
+                        "50 %",
+                        "33 %"
+                    ]
+                },
+                {
+                    "title": "Hur stor yta ska du frilägga?",
+                    "text": "Mynta släpper lätt ifrån sig sin doft. En lätt klapp, ett varsamt tryck och långvarigt muddlande ger olika mycket grön smak och bladbitar. Att skiva, mala och låta dra påverkar hur snabbt ingefära, kanel och stjärnanis ger smak. Anpassa förberedelserna efter ingrediensen och receptet.",
+                    "practice": "Jämför en Mojito och en Caipirinha. Hur skyddar du bladen i det ena receptet och hur behandlar du limen i det andra?",
+                    "question": "Hur undviker du bitar av myntablad i drinken?",
+                    "options": [
+                        "Muddla tills bladen blir en massa",
+                        "Ge bladen en lätt klapp eller hantera dem varsamt enligt receptet",
+                        "Mal bladen flera gånger"
+                    ]
+                },
+                {
+                    "title": "När ska bubblorna tillsättas?",
+                    "text": "Sodavatten ger bubblor och späder ut drinken. Tonic ger ofta sötma och beska medan ginger ale ger kryddighet. Kalla drycker och försiktig upphällning hjälper till att behålla kolsyran. Om drinken ska skakas, skaka klart och öppna shakern innan du tillsätter något kolsyrat.",
+                    "practice": "Öppna French 75. Följ champagnen från flaska till glas och se till att den inte hamnar i den stängda shakern.",
+                    "question": "När tillsätter du den mousserande ingrediensen i den här drinken?",
+                    "options": [
+                        "Häll det i shakern, stäng och skaka",
+                        "Skaka det kraftigt med alla andra ingredienser",
+                        "Öppna shakern, sila och fyll sedan upp enligt receptet"
+                    ]
+                },
+                {
+                    "title": "Mejeriprodukter, äggvita och växtbaserat skum",
+                    "text": "Grädde ger fyllighet. Stora molekyler i äggvita och aquafaba hjälper till att stabilisera skum. Produkterna har olika sockerhalt, fetthalt och förmåga att bilda en emulsion. Fråga om allergier i förväg. Välj pastöriserade äggprodukter som är avsedda för ändamålet om receptet innehåller rått ägg.",
+                    "practice": "Öppna Ramos Fizz. Undersök hur grädde, äggvita och sodavatten var för sig påverkar konsistensen. Jämför skummet före och efter torrskakningen.",
+                    "question": "Kan höjden på det simulerade skummet visa om en riktig drink är säker?",
+                    "options": [
+                        "Nej, du måste fortfarande kontrollera ingredienser och hygien",
+                        "Ja, mer skum betyder en säkrare drink",
+                        "Det räcker att tillsätta alkohol"
+                    ]
+                }
+            ]
+        },
+        "equipment": {
+            "title": "Glas och redskap",
+            "intro": "Välj glas efter hur du ska servera drinken och redskap efter ingrediensernas konsistens. Vrid modellerna i guiden för att se insidor, kanter, silhål och handtag.",
+            "goal": "Ta reda på vilka kärl och silar du behöver och hur de ska rengöras för ett visst recept.",
+            "lessons": [
+                {
+                    "title": "Välj rätt serveringsglas",
+                    "text": "Med en fot och ett ben kan du hålla glaset utan att röra kupan. Glas på fot används ofta till korta drinkar som silas från isen och serveras direkt. Ett lågt, brett rocksglas rymmer en stor isbit. Highball- och Collinsglas ger plats för is och mer vätska. Glas med samma namn kan rymma olika mycket.",
+                    "practice": "Jämför ett martiniglas med ett Old Fashioned-glas. Uppskatta hur mycket plats vätskan och isen behöver innan du tittar i glasguiden.",
+                    "question": "Vad kontrollerar du först för en kort drink som ska serveras med en stor iskula?",
+                    "options": [
+                        "Benets längd",
+                        "Glasmynningens innerdiameter och platsen som blir kvar för vätskan",
+                        "Om du har en cocktailpinne"
+                    ]
+                },
+                {
+                    "title": "Plats för is, bubblor och garnering",
+                    "text": "Vätska, is, fruktkött och skum tar alla plats. Lämna lite utrymme under kanten så att glaset är lätt att bära och dricka ur. För sura drycker ska en kopparmugg ha en lämplig invändig beläggning avsedd för kontakt med livsmedel. Sluta använda glas med sprickor eller nagg.",
+                    "practice": "Välj en kopparmugg i den virtuella baren. Lägg i is innan du mäter upp vätskan. Se hur mycket plats som finns kvar, byt till ett mindre glas och håll utkik efter varningen om att glaset är för litet.",
+                    "question": "Vad ska du kontrollera innan du serverar limejuice i en kopparmugg?",
+                    "options": [
+                        "Att alla ytor som drycken vidrör har en lämplig beläggning",
+                        "Hur blank utsidan är",
+                        "Handtagets längd"
+                    ]
+                },
+                {
+                    "title": "Shakrar och rörglas",
+                    "text": "De två delarna i en Bostonshaker sluter tätt i en liten vinkel. Du behöver en separat sil. En tredelad cobblershaker har en inbyggd sil och ett litet lock. En fransk shaker har en metallbägare och ett kupat lock. Ett rörglas lämnas öppet. Den breda öppningen ger skeden plats att röra sig och pipen styr strålen.",
+                    "practice": "Vrid på de tre shakrarna i guiden. Hitta den med inbyggd sil och välj sedan redskap för att röra klara ingredienser.",
+                    "question": "Vad brukar du behöva för att hålla tillbaka is när du häller ur en Bostonshaker?",
+                    "options": [
+                        "En citruspress",
+                        "En isskopa",
+                        "En sil"
+                    ]
+                },
+                {
+                    "title": "Silar och handredskap",
+                    "text": "Fjädern på en Hawthornesil ligger mot shakerns öppning och håller tillbaka större isbitar. En skedformad julepsil används ofta med ett rörglas. En finmaskig sil fångar mindre isflisor och fruktkött. Använd en muddler för att trycka till ingredienser, en barsked för att röra om och ett mätglas för att mäta upp.",
+                    "practice": "Öppna demonstrationen av dubbelsilning för Blackberry Whiskey Smash. Välj först huvudsilen och kontrollera sedan var den finmaskiga silen ska sitta.",
+                    "question": "Hur fångar du upp fint fruktkött som passerar den första silen?",
+                    "options": [
+                        "Håll en finmaskig sil under strålen",
+                        "Skaka snabbare och häll upp direkt",
+                        "Lägg i en isbit till"
+                    ]
+                },
+                {
+                    "title": "Rengör och förvara redskapen",
+                    "text": "Tvätta händerna och rengör arbetsytan innan du börjar. Använd en särskild isskopa för is som ska i drinkar. Ta bort alla spår av ägg, mjölk och nötter från redskapen innan du blandar nästa drink. Följ tillverkarens anvisningar när du tar isär och diskar silar, tätningar och fogar. Skölj noga och låt lufttorka före förvaring. Dra ur mixerns stickpropp före rengöring.",
+                    "practice": "Välj ett recept med äggvita. Lista alla redskap som kommer i kontakt med ägget och ordna dem sedan i den följd du ska rengöra dem. Ta med silens fjäder.",
+                    "question": "Var fastnar rester lättast mellan två drinkar?",
+                    "options": [
+                        "I mönstret på ett glasunderlägg",
+                        "I silens skarvar och fjädervarv",
+                        "På barens strömbrytare för belysningen"
+                    ]
+                }
+            ]
+        },
+        "measure": {
+            "title": "Mät upp och skala recept",
+            "intro": "Skil på mängder, enheter, valfria ingredienser och metod. Läs originalenheterna först och kontrollera hur omräkningen görs innan du ändrar dem.",
+            "goal": "Mät noggrant, jämför två proportioner och förklara hur volymen påverkar alkoholhalten.",
+            "lessons": [
+                {
+                    "title": "Milliliter, centiliter och vätskeuns",
+                    "text": "En centiliter (1 cl) är 10 ml. Bar Assistant använder en vanlig tumregel i baren där 1 oz räknas som 30 ml. Här blir alltså 1½ oz 45 ml. Om mätglaset har markeringar för den exakta volymen ska du följa dem när du häller på riktigt. Ett vätskeuns anger volym medan ett uns som viktenhet anger massa.",
+                    "practice": "Växla mellan ml, cl och oz på en receptsida. Följ en ingrediens, gå tillbaka till originalenheten och kontrollera att den sparade mängden är oförändrad.",
+                    "question": "Hur mycket är 1,5 oz enligt den här tumregeln?",
+                    "options": [
+                        "15 ml",
+                        "45 ml",
+                        "60 ml"
+                    ]
+                },
+                {
+                    "title": "Delar och små mått",
+                    "text": "En del anger ett förhållande. Bestäm hur stor en del ska vara innan du häller. Ett recept med förhållandet 2:1:1 har fyra delar. Till 100 ml behövs då 50 ml, 25 ml och 25 ml. Stänk, droppar och barskedar beror på redskapet. Blad, skivor och hela stycken har ingen allmän omräkning till ml.",
+                    "practice": "Spara ett recept som jämförelse och ändra portionsstorleken. Kontrollera proportionerna i receptlabbet. Välj pennan bredvid en enhet utan standardmått och ange volymen du mätt upp för försöket.",
+                    "question": "Hur mycket av den första ingrediensen behövs till en drink på 80 ml med proportionerna 2:1:1?",
+                    "options": [
+                        "20 ml",
+                        "30 ml",
+                        "40 ml"
+                    ]
+                },
+                {
+                    "title": "Mätglasets båda ändar",
+                    "text": "Ett dubbelt mätglas har två olika volymer och kan ha mindre mått markerade på insidan. Håll det vågrätt och fyll på lite i taget när vätskan närmar sig strecket. Töm helt innan du mäter nästa ingrediens. Dela upp större mängder på flera upphällningar eller använd ett större mått.",
+                    "practice": "Starta övningen för Margarita. Dra flaskan över mätglaset och håll kvar tills du har hällt ungefär halva målmängden. Släpp och fyll på med korta tryck.",
+                    "question": "Hur får du bättre kontroll när du närmar dig målmängden?",
+                    "options": [
+                        "Släpp först och fyll sedan på lite i taget",
+                        "Lyft flaskhalsen högre",
+                        "Luta mätglaset"
+                    ]
+                },
+                {
+                    "title": "Skala recept och blanda i förväg",
+                    "text": "Dela önskat antal portioner med det ursprungliga antalet för att få omräkningsfaktorn. Räkna om alla vätskor med samma faktor och kontrollera att satsen får plats. Planera för is, garnering och kolsyrade ingredienser vid serveringen. Om blandningen redan innehåller vatten tillkommer mer när du skakar eller rör med is.",
+                    "practice": "Räkna om en Negroni till tre portioner. Kontrollera utrymmet i originalglaset och i en bålskål. Gå tillbaka till en portion och se att proportionerna mellan de tre huvudingredienserna är desamma.",
+                    "question": "Vad är oförändrat om alla vätskor skalas lika och utspädningen i procent är densamma?",
+                    "options": [
+                        "Den totala volymen",
+                        "Den beräknade alkoholhalten",
+                        "Den totala mängden ren alkohol"
+                    ]
+                },
+                {
+                    "title": "Alkoholhalt och utspädning",
+                    "text": "Multiplicera varje vätskas volym med alkoholhalten i decimalform och lägg ihop resultaten för att uppskatta volymen ren alkohol. Dela summan med hela vätskevolymen, inklusive smältvatten, och uttryck resultatet i procent. Då får du den färdiga drinkens alkoholhalt. Exempelvis ger 30 ml sprit med 40 % alkohol cirka 12 ml ren alkohol. Med 70 ml alkoholfri drinkmixer blir halten cirka 12 %.",
+                    "practice": "Prova utspädningskalkylatorn i det här kapitlet. Behåll spriten oförändrad och öka mängden smältvatten. Följ mängden ren alkohol och alkoholhalten var för sig.",
+                    "question": "Vad är oförändrat om du bara tillsätter vatten?",
+                    "options": [
+                        "Volymen ren alkohol som redan finns i drinken",
+                        "Den färdiga drinkens alkoholhalt",
+                        "Den totala vätskevolymen"
+                    ]
+                }
+            ]
+        },
+        "ice": {
+            "title": "Is, temperatur och utspädning",
+            "intro": "Se is som en ingrediens som smälter. Följ hur drinken kyls, hur mycket vatten och luft som tillförs och vad som ändras efter servering.",
+            "goal": "Välj is efter hur drinken ska serveras och ta reda på varifrån vattnet i drinken kommer.",
+            "lessons": [
+                {
+                    "title": "Isbitar, krossad is och iskulor",
+                    "text": "Om du delar samma mängd is i mindre bitar får vätskan oftast kontakt med en större isyta. Krossad is fyller små mellanrum och packas lätt i höga glas. En stor isbit eller iskula drar blicken till sig. Isens starttemperatur, fukt på ytan och hur snabbt du blandar påverkar också resultatet.",
+                    "practice": "Prova isbitar, krossad is och en iskula i ett rocksglas i den virtuella baren. Jämför vätskenivån och utrymmet som är kvar. Ångra varje försök innan du byter så att vätskevolymen förblir densamma.",
+                    "question": "Vilken is har vanligtvis störst kontaktyta mot vätskan vid samma vikt?",
+                    "options": [
+                        "En stor iskula",
+                        "Finkrossad is",
+                        "Båda har alltid lika stor kontaktyta"
+                    ]
+                },
+                {
+                    "title": "Så späder isen ut drinken",
+                    "text": "En varmare vätska överför värme till isen. Isen tar upp värmen när den värms eller smälter. Smältvattnet stannar i drinken, så kylningen kan också öka vätskevolymen. Glaset, rumstemperaturen, isens temperatur och hur du blandar spelar roll. Enbart tiden visar inte hur mycket is som smält.",
+                    "practice": "Mät upp en alkoholhaltig ingrediens i rörglaset. Tillsätt is och rör om. Anteckna vätskevolym, utspädning och alkoholhalt före och efter omrörningen. Temperaturen och mängden smältvatten i den virtuella baren är uppskattningar för övning.",
+                    "question": "Vad ökar när isen smälter om inget spills ut?",
+                    "options": [
+                        "Volymen ren alkohol",
+                        "Sockrets massa",
+                        "Mängden vatten i drinken"
+                    ]
+                },
+                {
+                    "title": "Kyl glaset för en drink som serveras utan is",
+                    "text": "En kyld, kort drink tar upp värme från ett varmt glas. Kyl ett lämpligt glas i förväg eller fyll serveringsglaset med isvatten medan du blandar. Töm glaset helt innan du silar så att kylvattnet inte hamnar i drinken.",
+                    "practice": "Öppna övningen för Martini och kontrollera glaset före och efter kylning. Jämför med vanligt vatten på riktigt genom att kyla ett av två likadana glas och låta det andra stå i rumstemperatur.",
+                    "question": "Vad gör du efter kylning med isvatten innan du silar upp drinken?",
+                    "options": [
+                        "Töm ut all is och allt vatten",
+                        "Tillsätt sodavatten först",
+                        "Häll isvattnet i shakern"
+                    ]
+                },
+                {
+                    "title": "Klarhet och luftinblandning",
+                    "text": "När du rör cirkulerar is och vätska utan att mycket luft blandas in. När du skakar kastas vätskan runt så att juice och sockerlag fördelas och luft blandas in. Vilken metod som ger mest smältvatten beror på ismängden och hur länge du blandar.",
+                    "practice": "Jämför lektionerna om Manhattan och Daiquiri. När tillsätts isen? Vilken sil används? Behövs små bubblor i den färdiga drinken?",
+                    "question": "Vilken metod provar du oftast först för en klar drink med mycket få bubblor?",
+                    "options": [
+                        "Mixning i mixer",
+                        "Omrörning",
+                        "Torrskakning"
+                    ]
+                },
+                {
+                    "title": "Ny is eller isen du blandade med?",
+                    "text": "En sil släpper igenom vätska och håller tillbaka större isbitar. Vissa recept kräver ny is i serveringsglaset. I andra häller du upp drinken tillsammans med den krossade isen från blandningen. Valet påverkar fyllnadsnivån, konsistensen och fortsatt utspädning. Använd en finmaskig sil om du vill ha en yta utan isflisor.",
+                    "practice": "Jämför hur Gin & Tonic och Cosmopolitan serveras. Avsätt plats för en stor iskula i ett tomt glas och bestäm sedan om isen från blandningen ska följa med i glaset.",
+                    "question": "Hur fångar du isflisor som passerar den första silen?",
+                    "options": [
+                        "Använd ett större glas",
+                        "Fortsätt skaka",
+                        "Håll en finmaskig sil över serveringsglaset"
+                    ]
+                }
+            ]
+        },
+        "flavor": {
+            "title": "Smak och receptutveckling",
+            "intro": "Börja med balansen mellan sött och syrligt. Undersök beska, doft, fyllighet och konsistens var för sig. Skriv sedan ned vad du lär dig av en kontrollerad jämförelse.",
+            "goal": "Skriv ett recept på en variant som någon annan kan återskapa. Håll modellens uppskattningar och dina egna provningsanteckningar åtskilda.",
+            "lessons": [
+                {
+                    "title": "Följ sötma och syra tillsammans",
+                    "text": "Lika stora volymer av två juicer kan innehålla olika mycket syra och socker. Likörer bidrar med socker, arom och alkohol på samma gång. Lista allt som ger sötma och syra i receptet. Ändra en sak i taget och håll övriga ingredienser och isen oförändrade för att förstå varje ändring.",
+                    "practice": "Öppna Daiquiri i receptlabbet. Behåll originalet som jämförelse och ändra mängden sockerlag. Anteckna hur den totala volymen ändras och kontrollera om andelen limejuice också ändras.",
+                    "question": "Vad ska vara oförändrat när du testar effekten av mer sockerlag?",
+                    "options": [
+                        "Basspriten, juicen och förhållandena vid blandning",
+                        "Bara receptets namn",
+                        "Öka alla ingredienser samtidigt"
+                    ]
+                },
+                {
+                    "title": "Beska, sötma och eftersmak",
+                    "text": "Ett stänk bitters, ett mått bitter aperitif och en portion tonic är väldigt olika doser. En aperitif kan också tillföra mycket sötma. Tonic bidrar med volym och kolsyra. Summan av volymerna säger inte hur besk drinken kommer att smaka. Citrusdoften säger heller inte mycket om syran.",
+                    "practice": "Ställ en Americano bredvid en Negroni. Hitta deras gemensamma källa till beska och följ hur varje drink späds ut. Skriv en separat bedömning av eftersmaken.",
+                    "question": "Vad ger vanligtvis en Gin & Tonic både beska och bubblor?",
+                    "options": [
+                        "Citrusskal",
+                        "Gin",
+                        "Tonic"
+                    ]
+                },
+                {
+                    "title": "Varifrån kommer doften?",
+                    "text": "Mynta vid kanten, oljekörtlar i citrusskalet och flyktiga ämnen i vätskan formar tillsammans det första intrycket. Pressa skalet med den färgade sidan mot drinken så att doftande olja hamnar på ytan. Ett tjockt lager av det vita på skalet kan ge beska om det får ligga och dra.",
+                    "practice": "Pressa olja ur ett citrusskal över ett rocksglas och lägg sedan till garnering. Jämför hur varje moment påverkar volymen med vad som händer när du mäter upp apelsinjuice i glaset.",
+                    "question": "Vad ger framför allt doft vid glaskanten?",
+                    "options": [
+                        "Att tillsätta mycket mer smältvatten",
+                        "Att pressa olja ur citrusskalets utsida över drinken",
+                        "Att tillsätta en sked salt"
+                    ]
+                },
+                {
+                    "title": "Fyllighet och konsistens",
+                    "text": "Sockerlag, sötad kokosgrädde, tjock fruktpuré och äggvita påverkar hur fyllig drinken känns i munnen. Kolsyra och fint skum ger olika upplevelser. En grumlig drink kan innehålla fruktkött, små isflisor, emulgerade oljedroppar eller bubblor. Ta reda på vilka ingredienser och moment som ger konsistensen innan du bestämmer om du ska finsila.",
+                    "practice": "Jämför Espresso Martini och Piña Colada. Vad ger skum, tjocklek och kyla i varje drink? Jämför redskapen och arbetsmomenten.",
+                    "question": "Vad ger ofta en fylligare munkänsla?",
+                    "options": [
+                        "Tillsätta sötad kokosgrädde",
+                        "Byta bara cocktailpinnen",
+                        "Byta glasunderlägg"
+                    ]
+                },
+                {
+                    "title": "Skapa en variant av en klassiker",
+                    "text": "Utgå från hur en sour är uppbyggd med en bas, något syrligt och en sötning. Prova en annan stil på basen utan att ändra de andra mängderna. Kontrollera vad ersättaren tillför i form av socker, aromer och alkohol. Anteckna märken, tillverkningspartier och isens skick även om mängderna är desamma.",
+                    "practice": "Skapa en variant av Sidecar. Prova en apelsinlikör i taget på höger sida i jämförelsen. Anteckna dina ändringar innan du sparar. Kontrollera sedan att du hittar originalet från varianten och tvärtom.",
+                    "question": "Vad mer ändras om du byter en likör mot sockerlag?",
+                    "options": [
+                        "De är alltid likvärdiga",
+                        "Bara färgen spelar roll",
+                        "Både alkoholhalten och doften ändras"
+                    ]
+                },
+                {
+                    "title": "Förutsägelser och provningsanteckningar",
+                    "text": "Receptlabbet uppskattar smaken utifrån tillgängliga ingredienstaggar. Saknade taggar, skillnader mellan märken eller små doser av koncentrerade ingredienser kan göra att modellen underskattar en smak. Anteckna doft, första klunk, konsistens och eftersmak när du provar. Lägg till temperaturen och hur länge drinken har stått.",
+                    "practice": "Jämför stapeldiagrammen och datatäckningen för två versioner. Märk först ut din förutsägelse och skriv ned observationerna separat efter provningen. Du kan också jämföra två alkoholfria drinkar med sodavatten och citrus.",
+                    "question": "Vad kan du dra för slutsats om modellen inte visar någon beska?",
+                    "options": [
+                        "Den riktiga drinken kan inte smaka beskt",
+                        "Du behöver kontrollera ingrediensernas taggar och uppgifter",
+                        "Receptet behöver helt säkert mer sockerlag"
+                    ]
+                }
+            ]
+        },
+        "safety": {
+            "title": "Förvaring och säkerhet",
+            "intro": "Läs etiketterna och kontrollera allergener innan du börjar. Anteckna när produkterna öppnades, rengör redskapen och se över förvaringen när du är klar.",
+            "goal": "Lär dig när ingredienser behöver kylas, hur du förebygger oavsiktlig överföring av allergener och när en produkt behöver bytas ut.",
+            "lessons": [
+                {
+                    "title": "När flaskan har öppnats",
+                    "text": "En öppnad produkt kan behöva förvaras på ett annat sätt. Oxidation kan förändra smaken hos vinbaserade ingredienser som vermouth. Följ producentens anvisningar för förvaring efter öppning och ställ kylvaror i kylskåpet direkt. Märk varje behållare med innehåll, tidpunkt för öppning eller tillredning, ingredienser och beredningsmetod. Utseendet räcker inte för att avgöra om en produkt är säker.",
+                    "practice": "Skriv förvaringsetiketter för en öppnad flaska vermouth och en sats färskpressad juice. Vilka uppgifter behöver du fortfarande kontrollera med producenten eller leverantören?",
+                    "question": "Vad ska styra förvaringen efter öppning?",
+                    "options": [
+                        "Flaskans färg",
+                        "Produktens anvisningar och kraven på livsmedelssäkerhet",
+                        "Hur mycket vätska som är kvar"
+                    ]
+                },
+                {
+                    "title": "Juice och hemgjord sockerlag",
+                    "text": "Skölj hela frukter och grönsaker under rinnande vatten innan du skär dem. Ta bort skadade delar och använd rena redskap. Obehandlad juice kan innehålla sjukdomsframkallande mikroorganismer. Sockerhalt, syra och hygien vid tillredningen påverkar hur länge sockerlag håller. Det finns ingen hållbarhetstid i rumstemperatur som gäller all hemgjord sockerlag. Gör små satser och ställ dem i kylskåpet så snart som möjligt.",
+                    "practice": "Hitta en juice som säljs där du bor och är pastöriserad eller har fått en likvärdig behandling. Kontrollera hur den ska förvaras efter öppning. Planera en sats sockerlag som räcker till det här övningstillfället.",
+                    "question": "Kan enbart klarheten visa att obehandlad färskpressad juice är säker?",
+                    "options": [
+                        "Ja, om den är helt klar",
+                        "Ja, om du tillsätter citron",
+                        "Nej, kontrollera behandlingen och förvaringen"
+                    ]
+                },
+                {
+                    "title": "Ägg, mejeriprodukter och allergener",
+                    "text": "Använd pastöriserade äggprodukter avsedda för ändamålet i drinkar med rått ägg. Kontrollera mejeriprodukter, ägg, nötter och andra ingredienser i förväg. Läs även etiketterna på växtbaserade alternativ. Shakrar, silar och mätglas kan föra över allergener till nästa drink. Att ta bort garneringen efteråt gör inte kontakten ogjord.",
+                    "practice": "Öppna Reading Nook och Pinch Hitter. Leta upp äggvita, orgeat och aquafaba i de båda recepten. Avbryt serveringen om du inte kan säkerställa att ingredienserna och redskapen uppfyller gästens behov.",
+                    "question": "Vad ska du göra när någon berättar om en allergi?",
+                    "options": [
+                        "Kontrollera varje ingrediens och förhindra överföring av allergener",
+                        "Bara ta bort garneringen",
+                        "Späda ut drinken mer"
+                    ]
+                },
+                {
+                    "title": "Redskap och isbehållare",
+                    "text": "Tvätta händerna med tvål och rinnande vatten före och efter hantering av livsmedel. Gnugga i minst 20 sekunder. Rengör arbetsytor, knivar, mätglas och löstagbara delar på silar. Följ produktanvisningarna för rengöring och desinfektion. Använd en ren skopa till is som ska serveras. Ta aldrig is med ett glas. Om glas går sönder i isbehållaren ska du sluta använda den, kasta all is som kan ha berörts och rengöra behållaren grundligt innan du fyller på den igen.",
+                    "practice": "Ordna arbetsplatsen i serveringsordning. Håll rena redskap, använda redskap och is för servering åtskilda. Kontrollera var isskopan ligger.",
+                    "question": "Vad använder du för att ta is ur behållaren?",
+                    "options": [
+                        "Ett tunt serveringsglas",
+                        "En ren isskopa",
+                        "Ett använt dricksglas"
+                    ]
+                },
+                {
+                    "title": "Risker med alkohol och alkoholfria alternativ",
+                    "text": "Alkohol medför hälsorisker även vid låg alkoholhalt. Den som är minderårig, gravid eller ska köra bör avstå från alkohol. Använd aldrig simulatorns uppskattningar för att avgöra om du kan köra. Om en gäst måste undvika alkohol helt ska du kontrollera varje produktetikett och använda rena, separata redskap.",
+                    "practice": "Öva på balansen mellan limejuice, sockerlag och sodavatten som du har kontrollerat är alkoholfria. Läs ett recept med likör och leta efter alkohol som är lätt att missa.",
+                    "question": "Visar en låg alkoholhalt att det är säkert att köra efter att ha druckit?",
+                    "options": [
+                        "Ja, vid en liten portion",
+                        "Ja, om du lägger i mer is",
+                        "Nej. Avstå från alkohol innan du kör"
+                    ]
+                }
+            ]
+        },
+        "zero": {
+            "title": "Alkoholfria drinkar",
+            "intro": "Arbeta med balans, friskhet, doft och konsistens var för sig. Exemplen bygger på uppgifter i katalogen. Kontrollera produkternas egna etiketter och risken för oavsiktlig överföring före servering.",
+            "goal": "Bygg upp en smakprofil i flera lager med juice, örter, te eller kolsyrade drycker.",
+            "lessons": [
+                {
+                    "title": "Kontrollera varje flaska",
+                    "text": "I en del recept som kallas alkoholfria har man bara uteslutit spriten. Andra drinkar måste vara helt fria från alkohol. Ingefärsöl varierar mellan produkter och bitters, jästa drycker och extrakt kan innehålla alkohol. En nolla i katalogen beror på inmatade uppgifter och hur många decimaler som visas. Vid strikta krav ska du välja produkter med etiketter och ingredienser som går att kontrollera.",
+                    "practice": "Läs receptkortet för Shirley Temple. Hitta en ingrediens vars etikett du behöver kontrollera på själva produkten. Öva sedan på att bygga drinken i fritt läge.",
+                    "question": "Visar namnet ”ingefärsöl” i sig att produkten inte innehåller alkohol?",
+                    "options": [
+                        "Nej, kontrollera etiketten på just den produkten",
+                        "Ja",
+                        "Det räcker med färgen"
+                    ]
+                },
+                {
+                    "title": "Ersätt den struktur som spriten ger",
+                    "text": "När du tar bort spriten försvinner både volym och smak. Prova strävheten i te, den lätta beskan i grapefrukt eller stinget i ingefära för att balansera sött och syrligt. Blanda först ingredienserna utan kolsyra. Tillsätt kolsyrat vatten och kontrollera proportionerna. Sötad läsk ändrar också varifrån sockret kommer.",
+                    "practice": "Jämför de två juicerna i Temperance Grapefruit Collins. Ändra bara sockerlagen, kontrollera andelen juice och skriv ned hur du tror att resultatet blir.",
+                    "question": "Vad behöver du kontrollera igen om du byter sodavatten mot sötad läsk?",
+                    "options": [
+                        "Glasets benlängd",
+                        "Källorna till sötma och den totala mängden sötning",
+                        "Cocktailpinnens längd"
+                    ]
+                },
+                {
+                    "title": "Friska dofter före första klunken",
+                    "text": "Gurka, mynta och rosmarin ger dofter som märks redan innan du dricker. Tryck försiktigt på gurkan för att få ut saften. Ge örtbladen en lätt klapp och placera dem vid kanten för att undvika bladbitar i vätskan. Kryddad sockerlag tillför både doft och socker, så kontrollera sötman efter hand.",
+                    "practice": "Öva på att försiktigt trycka till gurkan i Mango Mule. Undersök drinken efter silning. Identifiera kryddiga, örtiga och fruktiga toner i en blandning av ingefära, rosmarin och tranbär.",
+                    "question": "Hur får du doft av färska örter med så få bladbitar som möjligt?",
+                    "options": [
+                        "Mixa bladen till puré",
+                        "Stöta bladen upprepade gånger",
+                        "Ge bladen en lätt klapp och placera dem vid kanten"
+                    ]
+                },
+                {
+                    "title": "Bevara bubblor och konsistens",
+                    "text": "Blanda först tjocka puréer och sockerlag. Kyl kolsyrade ingredienser och tillsätt dem sist i ett öppet glas. Om drinken är tjock lyfter du försiktigt blandningen med en barsked från botten mot ytan så att den fördelas. Undvik kolsyrade vätskor i en stängd shaker så att trycket inte byggs upp och drinken inte rinner över.",
+                    "practice": "Hitta ingredienserna utan kolsyra i övningen för Mango Mule. I vilket kärl ska du hälla ingefärsölen? Jämför det lediga utrymmet i glaset med mängden du tänker hälla i.",
+                    "question": "När ska du tillsätta en kolsyrad dryck?",
+                    "options": [
+                        "Innan shakern stängs och skakas",
+                        "Vid servering i ett öppet glas",
+                        "Medan mixern går på hög hastighet"
+                    ]
+                },
+                {
+                    "title": "Anpassa en klassiker",
+                    "text": "Utgå från en Collins eller Mule för att skapa en longdrink. Behåll balansen mellan syra, sötma och kolsyra samtidigt som du väljer en ny huvudarom. Prova ananasjuice och sötad kokosgrädde för mer fyllighet och avsluta med en lätt beska från tonic. Räkna om hur mycket syra, socker och volym varje ersättning bidrar med.",
+                    "practice": "Utgå från Painkiller (NA) i receptlabbet. Välj ingredienser som är tydligt märkta som alkoholfria. Anteckna skälet till varje byte, faktiska proportioner, förväntad konsistens och val av glas. Spara sedan varianten.",
+                    "question": "Vad är mest användbart att anteckna när du först jämför med ett alkoholhaltigt original?",
+                    "options": [
+                        "Byten, proportioner, metod och förväntade skillnader",
+                        "Bara det nya namnet",
+                        "Bara färgen på glaset"
+                    ]
+                }
+            ]
+        }
+    },
+    "classics": {
+        "gin-tonic": {
+            "title": "Behåll bubblorna",
+            "why": "Ett vinglas rymmer is, gin och tonic med plats för garnering i kupan. Kyl glaset, häll av smältvattnet och tillsätt gin och garnering. Låt tonicen rinna längs en barsked och avsluta med att röra om försiktigt ett varv.",
+            "experiment": "Behåll ginen och ändra tonicen. Jämför total volym och alkoholhalt."
+        },
+        "screwdriver": {
+            "title": "Balans mellan två ingredienser",
+            "why": "Vodkan står för alkoholen. Apelsinjuice ger sötma, syra och fruktkött. Receptet börjar med is. Använd ett mätglas för att hålla proportionerna lika från gång till gång och anteckna eventuella skillnader i juicen separat.",
+            "experiment": "Ändra bara mängden apelsinjuice. Jämför färgen med andelen juice i drinken."
+        },
+        "cuba-libre": {
+            "title": "Skilj på syra och arom",
+            "why": "Ljus rom och cola bildar en longdrink. Limejuice ger syra som balanserar sötman. Ett highballglas ger plats för is och den kolsyrade drycken. Rör försiktigt när du tillsätter colan.",
+            "experiment": "Behåll mängden cola och gör en variant med lite mer limejuice. Jämför balansen mellan sött och syrligt."
+        },
+        "moscow-mule": {
+            "title": "När ska limen i?",
+            "why": "Vodka, ingefärsöl och limejuice fyller olika funktioner. I det här receptet blandar du först vodka och ingefärsöl. Tillsätt sedan limejuice och rör försiktigt. Använd en mugg med hel invändig beläggning avsedd för sura drycker eller servera i glas.",
+            "experiment": "Prova lika mycket av ett annat ingefärsöl med mer eller mindre hetta. Anteckna vad du märker."
+        },
+        "old-fashioned": {
+            "title": "Fördela små mängder",
+            "why": "Sockerlag, aromatisk bitter och den valfria apelsinbittern kan samlas i botten av glaset. Snurra glaset försiktigt så att de blandas innan du lägger i is och häller i bourbon. Var noga med antalet stänk bitters och vattnet från isen.",
+            "experiment": "Håll mängden whisky konstant. Tillsätt is och jämför drinken efter två olika långa omrörningar."
+        },
+        "negroni": {
+            "title": "Bygg direkt i serveringsglaset",
+            "why": "Gin, Campari och söt vermouth ger tillsammans doft och eftersmak. Den här drinken byggs direkt i glaset. Kyl det först, tillsätt is och rör försiktigt tills ingredienserna är jämnt fördelade.",
+            "experiment": "Byt ut ginen mot bourbon. Jämför proportionerna och metoden med en Boulevardier."
+        },
+        "manhattan": {
+            "title": "Rör om i ett rörglas",
+            "why": "Rågwhiskey, söt vermouth och bitters kan blandas utan att bli grumliga. För barskeden mjukt längs glasets insida. Sila upp i ett kylt glas och låt isen stanna i rörglaset.",
+            "experiment": "Ändra andelen söt vermouth och jämför färg, alkoholhalt och förväntad fyllighet."
+        },
+        "martini": {
+            "title": "Så påverkar en liten mängd doften",
+            "why": "Balansen mellan gin och torr vermouth präglar den här versionen. Apelsinbitter och citrusskal ger diskreta aromer. Kyl serveringsglaset, rör drinken, sila bort isen och förbered sedan skalet.",
+            "experiment": "Ändra bara mängden torr vermouth. Jämför andelen gin och den beräknade alkoholhalten."
+        },
+        "daiquiri": {
+            "title": "Skaka en sour med tre ingredienser",
+            "why": "Jämför de tre olika rollerna för ljus rom, limejuice och sockerlag. Blanda först i sötningen. Skaka med is och sila upp i ett kylt coupeglas. Låt isen stanna i shakern.",
+            "experiment": "Håll rom och juice konstanta. Ändra sockerlagen i små steg och anteckna varje ändring."
+        },
+        "margarita": {
+            "title": "Salt på halva kanten",
+            "why": "Apelsinlikör ger både sötma och alkohol. Salta bara utsidan av halva glaskanten så att saltet hålls utanför drinken och du kan jämföra sidorna. Mät upp varje ingrediens för sig, skaka med is och sila.",
+            "experiment": "Uteslut den valfria agavesirapen. Jämför volymen och källorna till sötma med originalet."
+        },
+        "mojito": {
+            "title": "Var rädd om mynta och bubblor",
+            "why": "Blanda först limejuice, socker och mynta försiktigt. Lägg märke till i vilka steg receptet anger att sodavatten ska tillsättas. Is och mynta tar plats i glaset. Lyft blandningen varsamt med barskeden när du har fyllt upp.",
+            "experiment": "I originalet tillsätts sodavatten två gånger. I övningen hälls hela den angivna mängden i på slutet. Kontrollera utrymmet före och efter isen och ta reda på när den första delen egentligen ska tillsättas."
+        },
+        "whiskey-sour": {
+            "title": "Vad ger skummet?",
+            "why": "Bourbon, citronjuice och sockerlag bildar en sour. Äggvita ändrar konsistensen. Följ det aktuella receptet för om äggvita ska ingå och i vilken mängd. Till en riktig drink använder du en pastöriserad äggprodukt avsedd att användas utan upphettning.",
+            "experiment": "Jämför versioner med och utan äggvita. Anteckna skillnaderna i konsistens separat från eventuella ändringar i alkoholhalten."
+        },
+        "cosmopolitan": {
+            "title": "Två juicer i en drink",
+            "why": "Cointreau och limejuice ger citrusdoft och syra. Tranbärsjuice påverkar även färgen. Skaka juicerna och spriten tillsammans och sila upp i ett cocktailglas.",
+            "experiment": "Behåll basspriten och likören oförändrade. Jämför olika mängder tranbärsjuice."
+        },
+        "sidecar": {
+            "title": "Apelsinlikörens olika roller",
+            "why": "Konjak utgör basen, citronjuice ger syra och apelsinlikör tillför alkohol, sötma och arom. Kyl glaset, skaka med is och sila.",
+            "experiment": "Jämför Sidecar och Margarita. Hitta den gemensamma strukturen och markera sedan de olika basspritsorterna och källorna till syra."
+        },
+        "espresso-martini": {
+            "title": "Ett jämnt lager fint skum",
+            "why": "Den här versionen innehåller vodka, kaffelikör, sockerlag och espresso. Kaffets skick och hur du skakar påverkar skummet. Ha ett kylt glas redo. Skaka aldrig het vätska i en stängd shaker.",
+            "experiment": "Ändra mängden kaffelikör. Följ hur sötma, kaffesmak och alkoholhalt ändras tillsammans."
+        },
+        "mai-tai": {
+            "title": "Två sorters rom och två sorters sockerlag",
+            "why": "Blanda lika mycket mörk rom och rhum agricole med orange curaçao och limejuice. Orgeat ger mandelarom med 15 ml och 7,5 ml sockerlag ger sötma. Häll upp direkt ur shakern med isen och se till att allt får plats i glaset. Fråga i förväg om mandelallergi och andra allergier.",
+            "experiment": "Lägg ihop de två mängderna rom. Ändra proportionerna mellan dem utan att ändra den totala mängden."
+        },
+        "pina-colada": {
+            "title": "Mixa tjocka ingredienser med is",
+            "why": "Ananasjuice och sötad kokosgrädde ger drinken fyllighet. Håll nivån under mixerbehållarens maxstreck och sätt på locket enligt anvisningarna innan du mixar. Välj ett stort glas till den luftiga drinken.",
+            "experiment": "Ändra bara mängden sötad kokosgrädde. Jämför hur tjock drinken ser ut med den konsistens du faktiskt upplever."
+        },
+        "french-75": {
+            "title": "Skaka innan du tillsätter champagne",
+            "why": "Skaka gin, citronjuice och sockerlag. Sila upp i ett högt, smalt champagneglas innan du tillsätter champagnen, som ger både alkohol och bubblor. Lämna plats för skum och rör försiktigt.",
+            "experiment": "Byt champagnen mot kolsyrat vatten som du har kontrollerat är alkoholfritt. Jämför alkoholhalten. Ginen innehåller fortfarande alkohol."
+        },
+        "singapore-sling": {
+            "title": "Gå igenom en lång ingredienslista",
+            "why": "Receptet kombinerar gin, flera likörer, bitters, sockerlag och juicer. Använd en checklista och mät upp de små mängderna smaksättare först. Dubbelkolla ananas- och limejuicen på slutet. När du skakar blandas luft in, så lämna plats för skum i hurricaneglaset.",
+            "experiment": "Välj en av de minsta doserna. Jämför dess andel av den totala volymen med hur mycket du tror att den påverkar doften."
+        },
+        "ramos-fizz": {
+            "title": "Bygg upp skummet i steg",
+            "why": "Skaka först med is. Dubbelsila för att ta bort isflisor och skaka sedan utan is för att göra skummet finare. Mät grädde, äggvita och apelsinblomsvatten noggrant. Håll sodavattnet utanför den stängda shakern och häll i det långsamt på slutet.",
+            "experiment": "Följ isen och skummet när omvänd torrskakning visas. Jämför tiden för varje moment med originalanvisningarna."
+        },
+        "b-52": {
+            "title": "Håll tre skikt åtskilda",
+            "why": "Kyl ingredienserna och shotglaset. Följ receptets ordning och häll det andra och tredje skiktet långsamt över en barsked. Sockerhalt och alkoholhalt påverkar varje produkts faktiska densitet. Demonstrationen visar skikten i den ordning de hälls i.",
+            "experiment": "Upprepa med samma mängder och rör om på slutet. Jämför den skiktade och den blandade drinken."
+        },
+        "caipirinha": {
+            "title": "Pressa saft ur en lime",
+            "why": "Tryck försiktigt till lime och socker i botten av glaset för att frigöra saft och lite olja från skalet. Bearbetar du det vita för länge kan det ge beska. Lägg i is, häll i cachaça och rör om.",
+            "experiment": "Anteckna hur du skar limen och hur många gånger du tryckte på den. Titta på de fasta bitarna i simuleringen och anteckna eventuell beska separat när du gör drinken på riktigt."
+        },
+        "bamboo": {
+            "title": "Jämför två vinbaserade ingredienser",
+            "why": "Finosherry och torr vermouth utgör basen i den här versionen. Lite bitters ger djup åt doften. Rör med is, sila upp i ett kylt glas och pressa olja ur ett citrusskal över ytan.",
+            "experiment": "Jämför basen, alkoholhalten och doften vid kanten med en Martini. Vilken smaksättare har de gemensamt?"
+        },
+        "americano": {
+            "title": "Förläng en bittersöt aperitif",
+            "why": "Söt vermouth och Campari utgör basen. Sodavatten ger volym och bubblor. Instruktionerna och fältet för glastyp kan ange olika glas. Välj ett som rymmer både vätskan och isen.",
+            "experiment": "Ställ drinken bredvid en Negroni. Vilka ingredienser är desamma och vilka skiljer sig åt?"
+        },
+        "bloody-mary": {
+            "title": "Tillsätt salta och smakrika kryddor i steg",
+            "why": "Tomatjuice ger fyllighet. Citron, stark chilisås och worcestershiresås påverkar syra, hetta och sälta. Enligt originalet ska du röra försiktigt i ett rörglas och sedan hälla upp i ett rocksglas. Kontrollera enheterna för alla små mängder.",
+            "experiment": "Byt bara tomatjuicen. Kontrollera salthalten på den nya produkten innan du bestämmer om du ska behålla den ursprungliga mängden salt."
+        },
+        "paloma": {
+            "title": "Gör plats för grapefruktläsk",
+            "why": "Tequila blanco och limejuice utgör basen. I originalet häller du i en del av läsken i början och resten i slutet. Blanda försiktigt. Se hur den lilla mängden salt används i receptet.",
+            "experiment": "Jämför de två upphällningarna i anvisningarna med övningen där 120 ml grapefruktläsk tillsätts på en gång. Anvisningarna nämner även ¼ fl oz grapefruktjuice. Övningen följer ingredienslistan där juicen saknas."
+        },
+        "aviation": {
+            "title": "Mät upp viollikör",
+            "why": "Förutom gin och citronjuice ingår maraschino och viollikör, som båda ger sötma och arom. Använd ett mätglas med tydliga markeringar för små mängder likör. Skaka och sila upp i ett kylt glas.",
+            "experiment": "Minska mängden viollikör. Anteckna om färgen och den uppskattade blomdoften ändras samtidigt."
+        },
+        "paper-plane": {
+            "title": "Balansera flera smaker",
+            "why": "Bourbon, Amaro Nonino, Aperol och citronjuice förenar spannmålsaromer, bittersöta smaker och syra. Mät upp varje ingrediens, skaka med is och sila.",
+            "experiment": "Ändra bara mängden citronjuice. Kan du förklara ändringen i alkoholhalt utifrån mängden ren alkohol och den totala vätskevolymen?"
+        },
+        "boulevardier": {
+            "title": "En annan bas och metod",
+            "why": "Bourbon kombineras med söt vermouth och Campari. Rör den här versionen i ett rörglas och sila före servering. Jämför både proportionerna och metoden med en Negroni.",
+            "experiment": "Behåll mängderna av båda smaksättarna, byt bassprit och jämför sedan resultatet med den Negroni som sparats i din bar."
+        }
+    },
+    "techniques": {
+        "measure": {
+            "name": "Mät upp",
+            "definition": "Använd ett mätglas för att hälla upp samma mängd varje gång.",
+            "principle": "Några extra milliliter sockerlag kan ändra balansen i en sour. Se till att du kan hälla upp samma mängd varje gång innan du ändrar receptet.",
+            "scope": "Varje gång du följer ett recept eller jämför varianter.",
+            "steps": [
+                "Håll mätglaset om midjan och kontrollera enheterna och nivåstrecket.",
+                "Häll snabbt i början och sakta sedan ned. Läs av nivån i ögonhöjd.",
+                "Töm mätglaset i rätt kärl innan du mäter upp nästa ingrediens."
+            ],
+            "error": "Att läsa av ett lutande mätglas eller blanda ihop måtten i de två ändarna.",
+            "caution": "Öva med vatten. Mät upp 15 ml tre gånger i samma glas och kontrollera hur nära 45 ml du kommer."
+        },
+        "build": {
+            "name": "Bygg i glaset",
+            "definition": "Tillsätt ingredienserna i rätt ordning direkt i serveringsglaset.",
+            "principle": "Eftersom du inte häller om drinken mellan kärl påverkar ordningen direkt hur mycket den späds ut och hur mycket kolsyra som finns kvar.",
+            "scope": "Kolsyrade longdrinkar som Gin & Tonic och Cuba Libre samt vissa korta drinkar i rocksglas.",
+            "steps": [
+                "Förbered glas och is enligt anvisningarna.",
+                "Mät upp basspriten och de övriga dryckerna utan kolsyra.",
+                "Fyll upp med den kolsyrade drycken. Lyft vid behov försiktigt från botten en gång med en barsked."
+            ],
+            "error": "Att hälla läsk från för hög höjd eller lämna tjock sockerlag i botten.",
+            "caution": "Kontrollera att glaset rymmer alla ingredienser och isen med lite plats över."
+        },
+        "stir": {
+            "name": "Rör om",
+            "definition": "Låt isen och vätskan rotera tillsammans åt samma håll med hjälp av en barsked.",
+            "principle": "När drinken rör sig mot isen kyls den och späds ut gradvis utan att mycket luft blandas in.",
+            "scope": "Klara drinkar på sprit, starkvin och bitters.",
+            "steps": [
+                "Mät upp ingredienserna och tillsätt rikligt med ny is.",
+                "Håll skedens baksida mot glaset. Rulla skaftet mellan fingrarna så att isen roterar som en enhet.",
+                "Kontrollera temperatur och utspädning och sila sedan upp i serveringsglaset."
+            ],
+            "error": "Att slå skeden mot isen eller röra upp en virvel som drar ned små luftbubblor.",
+            "caution": "För en rättvis jämförelse håller du is och starttemperatur lika och ändrar bara antalet varv."
+        },
+        "shake": {
+            "name": "Skaka",
+            "definition": "För is, vätska och luft snabbt fram och tillbaka i en stängd shaker.",
+            "principle": "Isen tumlar runt och vätskans olika skikt glider mot varandra. Då fördelas juice och sockerlag snabbt samtidigt som små luftbubblor blandas in.",
+            "scope": "Korta drinkar med juice, sockerlag eller tjockare ingredienser.",
+            "steps": [
+                "Tillsätt ingredienserna utan kolsyra först och isen sist.",
+                "Kontrollera att shakern är tät. Fatta om båda ändarna, rikta den bort från andra och skaka fram och tillbaka i jämn takt.",
+                "Öppna shakern och sila eller häll upp med isen enligt anvisningarna."
+            ],
+            "error": "Att fylla shakern så mycket att isen knappt kan röra sig.",
+            "caution": "Skaka aldrig heta eller kolsyrade vätskor i en stängd shaker. Häll upp direkt efter skakning för att begränsa fortsatt utspädning."
+        },
+        "dryShake": {
+            "name": "Torrskaka",
+            "definition": "Skaka den skumbildande ingrediensen med de andra vätskorna innan du lägger i is.",
+            "principle": "Utan is och smältvatten kan skumbildande ingredienser som äggvita först blandas ordentligt med luft.",
+            "scope": "Drinkar med äggvita eller helt ägg och recept som anger torrskakning.",
+            "steps": [
+                "Förbered den skumbildande ingrediensen enligt receptet.",
+                "Stäng shakern utan is. Håll ihop skarven stadigt med båda händerna och skaka.",
+                "Öppna shakern, tillsätt is, skaka igen och sila enligt receptet."
+            ],
+            "error": "Att glömma att kyla drinken efter torrskakningen eller missa kvarvarande is i shakern.",
+            "caution": "Använd pastöriserade äggprodukter i drycker som inte hettas upp. Varken torrskakning eller alkohol gör råa ägg säkra."
+        },
+        "reverseDryShake": {
+            "name": "Omvänd torrskakning",
+            "definition": "Skaka med is, sila bort isen och häll sedan tillbaka drinken i den tomma shakern. Skaka igen utan is.",
+            "principle": "Den första skakningen kyler och späder ut drinken. Den sista bygger upp skummet.",
+            "scope": "Skummiga drinkar där receptet anger skakning med is före torrskakningen.",
+            "steps": [
+                "Skaka basen utan kolsyra med is.",
+                "Dubbelsila i ett annat kärl och kasta is som är kvar i shakern.",
+                "Häll tillbaka drinken i shakern, torrskaka och häll upp i glaset. Tillsätt sodavatten på slutet om det ingår i receptet."
+            ],
+            "error": "Att lämna isflisor i shakern eller stänga den med sodavatten i.",
+            "caution": "Recept på samma drink kan skilja sig åt. Följ ordningen i den version du valt."
+        },
+        "muddle": {
+            "name": "Muddla",
+            "definition": "Tryck frukt eller örter mot kärlets botten med en muddler för att frigöra saft eller doft.",
+            "principle": "Frukt behöver så mycket tryck att fruktköttet brister och släpper saft. För blad räcker en lätt beröring för att frigöra doften.",
+            "scope": "Färska ingredienser som limeklyftor, bär och mynta.",
+            "steps": [
+                "Välj ett stabilt kärl med plan botten.",
+                "Tryck ned och vrid lätt när du muddlar frukt. Tryck försiktigt på blad.",
+                "Sluta när du känner doften av örterna eller har tillräckligt med saft. Tillsätt sedan övriga vätskor."
+            ],
+            "error": "Att mosa örterna till en massa eller pressa fram beska ur det vita i citrusskalet.",
+            "caution": "Stabilisera kärlets nedre del med handflatan. Muddla aldrig i tunna glas på fot."
+        },
+        "blend": {
+            "name": "Mixa",
+            "definition": "Blanda vätska, frukt och is i en mixer till en jämn konsistens.",
+            "principle": "Mindre iskristaller ger större kontaktyta mot vätskan. Tillsätter du is i omgångar kan du kontrollera tjocklek och utspädning efter hand.",
+            "scope": "Frysta drinkar och tjockare blandningar med kokosmjölk eller frukt.",
+            "steps": [
+                "Kontrollera att mixern klarar att krossa is. Fyll på vätskor och mjuka ingredienser enligt tillverkarens anvisningar.",
+                "Tillsätt lite is, sätt fast locket och mixa kort.",
+                "Stäng av mixern och kontrollera hur lätt blandningen rinner innan du tillsätter mer is eller fortsätter mixa."
+            ],
+            "error": "Att tillsätta så mycket is att knivarna snurrar fritt utan att nå blandningen eller mixa så länge att drinken blir vattnig.",
+            "caution": "Vänta tills knivarna stannat helt innan du öppnar locket. Håll händer och redskap borta från insidan av en mixer som är i gång."
+        },
+        "layer": {
+            "name": "Skikta",
+            "definition": "Häll nästa ingrediens försiktigt över baksidan av en sked så att den lägger sig ovanpå föregående skikt.",
+            "principle": "Skikten kräver olika densitet och så lite rörelse som möjligt. Socker, alkoholhalt och temperatur kan alla påverka ordningen.",
+            "scope": "Korta drinkar med tydliga skikt eller ett flytande ytskikt, till exempel av grädde.",
+            "steps": [
+                "Häll i det understa skiktet enligt anvisningarna. Placera baksidan av en barsked nära ytan.",
+                "Låt en tunn stråle rinna långsamt över skedens baksida.",
+                "Höj skeden i takt med vätskeytan. Vänta tills skikten har lagt sig innan du tillsätter nästa."
+            ],
+            "error": "Att hälla så snabbt eller från så hög höjd att strålen bryter igenom föregående skikt.",
+            "caution": "Även olika märken av samma ingrediens kan ha olika densitet. Simulatorn visar ordningen du häller i. Prova med små mängder i ett riktigt glas."
+        },
+        "strain": {
+            "name": "Sila",
+            "definition": "Håll tillbaka isen med en sil när du häller upp i serveringsglaset.",
+            "principle": "Tar du bort isen snabbt bromsas fortsatt utspädning. Hålens storlek avgör vilka partiklar som passerar.",
+            "scope": "Rörda eller skakade drinkar som serveras utan is eller över ny is.",
+            "steps": [
+                "Ta fram serveringsglaset och ny is om receptet anger det.",
+                "Sätt silen på kärlet och håll den stadigt på plats.",
+                "Luta kärlet långsamt och rikta en jämn stråle ned i glaset."
+            ],
+            "error": "Att luta kärlet innan silen sitter fast eller hälla med is i en drink som ska serveras utan is.",
+            "caution": "Häll kontrollerat och håll kvar isen i blandningskärlet. Du behöver inte hälla från hög höjd."
+        },
+        "doubleStrain": {
+            "name": "Dubbelsila",
+            "definition": "Håll en finmaskig sil mellan den första silen och serveringsglaset.",
+            "principle": "Den första silen håller tillbaka isen. Den andra fångar små bitar av frukt och örter samt iskristaller.",
+            "scope": "Skakade drinkar som ska ha en slät konsistens eller en ren yta.",
+            "steps": [
+                "Placera den finmaskiga silen över glaset.",
+                "Håll fast den första silen på shakern och häll mitt i den finmaskiga silen.",
+                "Sakta ned och låt de sista dropparna rinna igenom av sig själva."
+            ],
+            "error": "Att pressa vätskan genom en igensatt sil med sked så att små partiklar följer med ned i glaset.",
+            "caution": "Om lite fruktkött ska finnas kvar använder du en enda sil enligt receptet."
+        },
+        "chill": {
+            "name": "Kyl i förväg",
+            "definition": "Kyl serveringsglaset innan du blandar drinken.",
+            "principle": "Ett kylt glas överför mindre värme till drinken. Då håller sig en kort drink utan is kall längre.",
+            "scope": "Drinkar där isen silas bort, som Martini och Manhattan.",
+            "steps": [
+                "Välj ett oskadat glas som tål kylning.",
+                "Fyll det med isvatten medan du blandar drinken.",
+                "Töm glaset precis före upphällning och kontrollera att inget vatten är kvar."
+            ],
+            "error": "Smältvatten som blir kvar i glaset gör första klunken vattnig.",
+            "caution": "Undvik plötsliga temperaturväxlingar när du kyler ett varmt glas."
+        },
+        "rim": {
+            "name": "Dekorera glaskanten",
+            "definition": "Täck hela eller halva glaskantens utsida med salt, socker eller annan smaksättning.",
+            "principle": "Smaksättningen möter tungan vid första klunken. Med halva kanten täckt kan du välja att smaka med eller utan den.",
+            "scope": "Drinkar med salt, socker eller kryddor på kanten.",
+            "steps": [
+                "Strö lite av smaksättningen på en ren, grund tallrik.",
+                "Gnid en citrusklyfta lätt mot utsidan av glaskanten.",
+                "Luta glaset och rulla halva kanten i smaksättningen. Knacka av lösa korn."
+            ],
+            "error": "Om du doppar hela kanten i juice kan salt eller socker följa med ned i drinken.",
+            "caution": "Gör i ordning kanten före upphällning. Kasta använd smaksättning och lägg inte tillbaka den i burken."
+        },
+        "ice": {
+            "name": "Välj is",
+            "definition": "Välj isbitar, krossad is eller en iskula efter receptet och hur drinken ska serveras.",
+            "principle": "Vid samma vikt har mindre isbitar större yta. Starttemperatur, vatten på ytan och rörelse påverkar också utspädningen.",
+            "scope": "Isbitar för skakning eller omrörning, krossad is till frysta drinkar och tropiska longdrinkar och stora bitar till korta drinkar som du smuttar på länge.",
+            "steps": [
+                "Kontrollera att isen är ren och luktfri.",
+                "Se till att isen går igenom glasets öppning och lämnar plats för drinken.",
+                "Använd istång eller isskopa för att lägga i isen. Kontrollera om receptet kräver ny is vid serveringen."
+            ],
+            "error": "Att använda så lite is att den snabbt smälter bort.",
+            "caution": "Håll is till drycker åtskild från is som används för att kyla flaskor. Använd aldrig glas som isskopa."
+        },
+        "top": {
+            "name": "Fyll upp",
+            "definition": "Tillsätt sodavatten, tonic eller mousserande vin som sista vätska.",
+            "principle": "Låg temperatur och varsam hantering hjälper koldioxiden att stanna i vätskan.",
+            "scope": "Highball- och Collinsdrinkar samt drinkar med mousserande vin.",
+            "steps": [
+                "Kyl ingredienserna och blanda basen färdigt.",
+                "Häll långsamt längs glasets insida och följ hur skummet stiger.",
+                "Lyft vid behov försiktigt från botten en gång med en barsked."
+            ],
+            "error": "Att skaka en kolsyrad dryck i en stängd shaker eller röra så mycket att kolsyran försvinner.",
+            "caution": "Hur mycket du behöver fylla på beror på glaset, isen och önskad styrka."
+        },
+        "foam": {
+            "name": "Skapa skum",
+            "definition": "Skaka in luft så att ingredienser som stabiliserar bubblorna kan bilda ett skumlager.",
+            "principle": "Äggvita och lösliga ämnen i kaffe påverkar hur bubblor bildas och hur länge de håller. Den bästa skumtjockleken varierar mellan recept.",
+            "scope": "Espresso Martini, sourdrinkar med äggvita och fizzdrinkar.",
+            "steps": [
+                "Förbered den skumbildande basen enligt receptet och lämna gott om utrymme i shakern.",
+                "Torrskaka eller skaka med is enligt receptet.",
+                "Sila upp i glaset och låt skummet lägga sig innan du garnerar."
+            ],
+            "error": "Att skaka allt längre utan att kontrollera utspädningen eller ingrediensernas temperatur.",
+            "caution": "Använd pastöriserade äggprodukter i drinkar med ägg. Skumhöjden i simulatorn illustrerar bara konsistensen."
+        },
+        "express": {
+            "name": "Pressa ut oljan ur skalet",
+            "definition": "Pressa en remsa citrusskal över drinken med den färgade sidan mot ytan för att frigöra oljorna.",
+            "principle": "Trycket spräcker skalets oljekörtlar och frigör doftande olja på drinkens yta och glaskanten.",
+            "scope": "Citronskal passar friska, korta drinkar. Apelsinskal passar ofta bra med whisky och bittersöta drinkar.",
+            "steps": [
+                "Tvätta och torka frukten och skär sedan en bred, tunn remsa av skalet.",
+                "Vänd den färgade sidan mot drinken och böj kanterna inåt.",
+                "Gnid in kanten, lägg i skalet eller kasta det enligt receptet."
+            ],
+            "error": "Att rikta det vita mot drinken eller sänka ned en tjock skalbit direkt.",
+            "caution": "Undvik att få citrusolja i ögonen. Ingen öppen låga behövs."
+        },
+        "prep": {
+            "name": "Förberedelser",
+            "definition": "Rengör, skär, pressa, sila eller gör sockerlag innan du sätter ihop drinken.",
+            "principle": "När allt är förberett slipper du dröjsmål efter att isen lagts i. För separata anteckningar för varje sats färskpressad juice eller sockerlag.",
+            "scope": "Recept med färsk citrus, smaksatt sockerlag, infusioner eller avancerad garnering.",
+            "steps": [
+                "Läs hela receptet och lista det som behöver göras i förväg.",
+                "Använd rena redskap för att förbereda ingredienserna och håll dem åtskilda.",
+                "Anteckna sats, enheter och tid för tillredning innan du mäter upp."
+            ],
+            "error": "Att byta till samma mängd sockerlag med annan koncentration eller glömma tiden som behövs för förberedelserna.",
+            "caution": "Följ originalanvisningarna för tidskrävande moment som infusion eller klarning. Simulatorn använder färdigberedda ingredienser."
+        },
+        "garnish": {
+            "name": "Garnera",
+            "definition": "Avsluta drinken med citrusskal, örter, frukt eller annan garnering.",
+            "principle": "Garneringen påverkar vad du ser och känner för doft när du för glaset till läpparna.",
+            "scope": "Följ receptet och välj en garnering som passar ingredienserna.",
+            "steps": [
+                "Förbered ren, ätlig garnering.",
+                "Välj en garnering som glaset kan bära och bestäm hur du fäster den.",
+                "Placera den nära näsan och en bit från den sida man dricker från."
+            ],
+            "error": "Tung frukt kan få ett smalt glas på fot att tippa. För mycket örter kan ta över den huvudsakliga doften.",
+            "caution": "Rikta vassa pinnar bort från läpparna och lämna en del av kanten fri att dricka från."
+        }
+    },
+    "gear": {
+        "glasses": {
+            "Cocktail": {
+                "name": "Cocktailglas",
+                "description": "Ett smalt ben bär upp en kupa formad som en uppochnedvänd kon. Den breda kanten för dofterna nära näsan och benet håller varma fingrar borta från kupan.",
+                "usage": "Till kylda, korta drinkar där isen silas bort. Kyl glaset i förväg och lämna lite utrymme under kanten.",
+                "caution": "Den breda, grunda kupan gör det lätt att spilla. Håll i benet och fyll inte för högt."
+            },
+            "Lowball": {
+                "name": "Rocksglas",
+                "description": "De låga, raka sidorna och den tunga botten ger glaset låg tyngdpunkt. En stor isbit får plats genom öppningen.",
+                "usage": "Till drinkar som byggs över is och korta drinkar med tydlig spritkaraktär. En stor isbit gör det lättare att styra utspädningen när du smuttar.",
+                "caution": "Kontrollera att botten är stadig och fri från sprickor innan du muddlar. Sänk ned en stor isbit längs insidan med en istång."
+            },
+            "Highball": {
+                "name": "Highballglas",
+                "description": "Det höga glaset med raka sidor är oftast smalare än ett rocksglas och rymmer flera isbitar ovanpå varandra.",
+                "usage": "Till longdrinkar med sprit och sodavatten, tonic eller juice. Den smala öppningen begränsar vätskans kontakt med luften.",
+                "caution": "Lämna plats för den kolsyrade drycken och häll den långsamt längs glasets insida på slutet."
+            },
+            "Shot": {
+                "name": "Shotglas",
+                "description": "Ett litet glas med tjock botten och raka eller lätt utåtsvängda sidor.",
+                "usage": "Till små skiktade drinkar. Jämför höjden på varje skikt med glaskanten och de andra skikten.",
+                "caution": "Mät med mätglas om glaset saknar kalibrerade måttstreck. Håll skedens baksida nära ytan när du skiktar."
+            },
+            "Coupe": {
+                "name": "Coupeglas",
+                "description": "En grund, rundad kupa svänger utåt ovanför ett smalt ben.",
+                "usage": "Till silade sourdrinkar eller skummiga korta drinkar. Den breda ytan gör det lätt att känna doften och se skummet.",
+                "caution": "Kyl glaset i förväg och lämna plats för skum. Håll i benet så att drinken håller sig kall."
+            },
+            "Margarita": {
+                "name": "Margaritaglas",
+                "description": "Benet bär upp en kupa med två sammanhängande kurvor, en bred ytterkant och en djup mitt.",
+                "usage": "Den breda kanten kan saltas till hälften och kupan rymmer issörjan i en frozen Margarita.",
+                "caution": "Fukta bara kantens utsida. Lämna en del fri så att gästen kan välja var den vill dricka."
+            },
+            "Wine": {
+                "name": "Vinglas",
+                "description": "En rundad kupa smalnar av mot kanten och vilar på ett långt ben med fot.",
+                "usage": "Till vinbaserade longdrinkar och spritzdrinkar. Den stora kupan ger plats för is och frukt.",
+                "caution": "Volymen mäts ända upp till kanten. Lämna utrymme för att snurra glaset och känna doften. Muddla inte hårt i tunt glas."
+            },
+            "Champagne": {
+                "name": "Högt champagneglas",
+                "description": "Den höga, smala kupan och det långa benet ger glaset dess raka silhuett.",
+                "usage": "Till drinkar som avslutas med mousserande vin. Den smala kupan visar bubblorna som stiger och begränsar rörelser vid ytan.",
+                "caution": "Häll i den blandade basen först. Tillsätt mousserande vin försiktigt i omgångar och låt skummet sjunka mellan gångerna."
+            },
+            "Hurricane": {
+                "name": "Hurricaneglas",
+                "description": "Ett kort ben bär upp en rundad kupa som smalnar av vid midjan och vidgas mot kanten.",
+                "usage": "Till fruktiga longdrinkar och drinkar med krossad is. Den utsvängda kanten kan bära stora fruktgarneringar.",
+                "caution": "Källan anger 150 ml i volymfältet och cirka 20 amerikanska vätskeuns i beskrivningen. Simulatorn använder den senare uppskattningen. Mät ditt eget glas innan du häller upp."
+            },
+            "Nick and Nora": {
+                "name": "Nick & Nora-glas",
+                "description": "En djup, mjukt rundad kupa svänger inåt på ett smalt ben. Kanten är smalare än på ett coupeglas.",
+                "usage": "Till små, klara drinkar utan is. Den smalare kanten samlar dofterna och minskar risken för spill när du bär glaset.",
+                "caution": "Kyl glaset och lämna plats för en spiral av citrusskal över kanten. Stora garneringar tar plats i kupan."
+            },
+            "Fizzio": {
+                "name": "Fizzioglas",
+                "description": "Ett smalt ben bär upp en bred, platt och grund kupa med vid kant.",
+                "usage": "För att fördela ett jämnt lager fint skum eller låta en lätt garnering flyta på den breda ytan.",
+                "caution": "Volymen varierar mellan modeller. Ta hänsyn till hur mycket vätska som finns kvar när skummet har lagt sig."
+            },
+            "Julep": {
+                "name": "Julepbägare",
+                "description": "En metallbägare som vidgas lätt mot kanten och har en smal ring vid botten. Metallen leder värme snabbt.",
+                "usage": "Används ofta till mynta och krossad is. Kondens bildas lätt på den kalla metallen.",
+                "caution": "Håll bägaren vid foten eller kanten. Packa krossad is i omgångar och placera myntan nära näsan."
+            },
+            "Absinthe": {
+                "name": "Absintglas",
+                "description": "Kupan vidgas ovanför en rundad eller smal doseringsdel strax ovanför benet.",
+                "usage": "Doseringsdelen hjälper dig att bedöma förhållandet mellan sprit och vatten. Se hur drycken blir grumlig när du späder den.",
+                "caution": "Doseringsdelens storlek varierar. Kontrollera volymen med ett mätglas före användning."
+            },
+            "Glass mug": {
+                "name": "Glasmugg",
+                "description": "En genomskinlig mugg med tjocka, raka väggar och handtag. Genom glaset ser du ingredienserna och fyllnadsnivån.",
+                "usage": "Till longdrinkar, varma drycker och stora fruktdrinkar. Handtaget minskar värmeöverföringen från handen.",
+                "caution": "Kontrollera att glaset är värmetåligt om du ska servera varma drycker. Undvik snabba temperaturväxlingar."
+            },
+            "Copper mug": {
+                "name": "Kopparmugg",
+                "description": "En rundad metallmugg med handtag, ofta med kopparfärgad eller hamrad yta.",
+                "usage": "Det klassiska valet till en Moscow Mule. Kanten känns snabbt kall och muggen rymmer gott om ingefärsöl och is.",
+                "caution": "Välj en mugg med lämplig invändig beläggning avsedd för livsmedel till sura drycker. Byt ut muggen om beläggningen är skadad."
+            },
+            "Tiki": {
+                "name": "Tikimugg",
+                "description": "Ofta gjord av tjock keramik med upphöjda mönster. Formen på insidan varierar.",
+                "usage": "Till tropiska longdrinkar med krossad is. Den stadiga kanten kan bära flera fruktgarneringar.",
+                "caution": "De ogenomskinliga sidorna döljer fyllnadsnivån. Mät volymen med vatten innan du bestämmer mängden is."
+            },
+            "Coconut shell": {
+                "name": "Kokosnötsskal",
+                "description": "Ett naturligt skal med struktur, oregelbunden insida och bred öppning.",
+                "usage": "Till longdrinkar med kokos, rom eller tropisk frukt i huvudrollen.",
+                "caution": "Kontrollera insidan och se till att skalet står stadigt. Använd ett rent skal som är säkert för livsmedel."
+            },
+            "Double Old Fashioned": {
+                "name": "Dubbelt Old Fashioned-glas",
+                "description": "Bredare och djupare än ett vanligt rocksglas med samma tjocka botten och plats för en stor iskula.",
+                "usage": "Till drinkar på is som behöver extra krossad is eller flera sorters drinkmixer.",
+                "caution": "Det större glaset ger mer utrymme. Behåll mängden sprit som anges i receptet."
+            },
+            "Martini": {
+                "name": "Martiniglas",
+                "description": "Ett smalt ben möter en bred V-formad kupa med raka, utåtlutande sidor.",
+                "usage": "Till klara, kylda korta drinkar där isen silas bort. Den breda öppningen framhäver citrusoljorna på ytan.",
+                "caution": "Drinken värms snabbt efter upphällning. Rör klart innan du tar fram det kylda glaset."
+            },
+            "Collins": {
+                "name": "Collinsglas",
+                "description": "Ett högt, smalt glas med raka sidor, ofta högre än ett highballglas i samma serie.",
+                "usage": "Till longdrinkar med citrus och sodavatten. Isen kan staplas jämnt med plats runtom för den kolsyrade drycken.",
+                "caution": "Lyft försiktigt från botten en gång med en barsked. Upprepad kraftig omrörning får kolsyran att försvinna."
+            },
+            "Punch bowl": {
+                "name": "Bålskål",
+                "description": "En stor skål med bred öppning, rundad kropp och låg fot. Modellen är förminskad så att både kanten och ytan syns.",
+                "usage": "Till bål eller flera portioner på en gång. Blanda basen först och tillsätt is och kolsyrade ingredienser strax innan du serverar i små glas.",
+                "caution": "Stöd skålen underifrån när du bär den. Lämna plats för is och en slev. Modellen visar en serveringsskål som inte tål direkt värme."
+            }
+        },
+        "utensils": {
+            "Mixing glass": {
+                "name": "Rörglas",
+                "description": "Ett glas med tung botten och hällpip, ofta tillsammans med en lång barsked.",
+                "usage": "Mät upp ingredienserna innan du tillsätter is. Rör längs insidan och håll sedan tillbaka isen med en sil när du häller upp.",
+                "caution": "Pipen kan inte sila drinken på egen hand. Undvik att slå skedens skaft mot tunt glas."
+            },
+            "Shaker": {
+                "name": "Bostonshaker",
+                "description": "Två metallbägare med olika stora öppningar passar ihop och sluter tätt.",
+                "usage": "Kontrollera tätningen, håll ett stadigt grepp om båda ändarna och skaka så att isen rör sig fram och tillbaka längs hela shakern.",
+                "caution": "Skaka aldrig kolsyrade ingredienser i en stängd shaker. Använd en separat sil när du häller upp."
+            },
+            "Bar spoon": {
+                "name": "Barsked",
+                "description": "En liten sked med långt, smalt och vridet skaft. Vissa har en platt skiva i andra änden.",
+                "usage": "Håll skedens baksida mot glaset och rulla skaftet mjukt mellan fingrarna. Vid skiktning använder du baksidan för att sprida strålen.",
+                "caution": "Barskedar rymmer olika mycket. Kontrollera volymen innan du mäter upp små mängder med skeden."
+            },
+            "Julep Strainer": {
+                "name": "Julepsil",
+                "description": "En grund metallskål med rader av hål och ett handtag som sticker ut över kanten.",
+                "usage": "Sätt silen snett i rörglaset. Håll den på plats och luta glaset så att drinken rinner genom hålen.",
+                "caution": "Om silen inte passar kan is glida förbi kanten. Prova den först i ett tomt glas."
+            },
+            "Hawthorne Strainer": {
+                "name": "Hawthornesil",
+                "description": "En platt skiva med en spiralfjäder på undersidan och flikar som vilar på kanten.",
+                "usage": "Vänd fjädern in mot shakern och håll skivan med pekfingret. Justera mellanrummet mellan skivan och väggen för att styra flödet.",
+                "caution": "En lös sil kan glida ut tillsammans med isen. Ta loss fjädern efter användning och skölj bort fruktköttet."
+            },
+            "Mesh Strainer": {
+                "name": "Finmaskig sil",
+                "description": "En handhållen sil av finmaskigt metallnät, oftast rundad eller konisk.",
+                "usage": "Håll silen över serveringsglaset för att fånga iskristaller, fruktkött och örtbitar som passerar den första silen.",
+                "caution": "Häll långsammare om silen fylls. Hårt tryck kan pressa ned små partiklar i drinken."
+            },
+            "Atomizer": {
+                "name": "Sprejflaska",
+                "description": "En liten flaska med pump och ett munstycke som ger en fin dimma.",
+                "usage": "Spreja ett aromatiskt livsmedel i glaset eller på drinkens yta. Prova först i ett tomt glas för att bedöma mängden.",
+                "caution": "Använd en livsmedelsgodkänd sprejflaska enbart för detta och märk den med innehållet. Spreja bort från ansikten och lågor."
+            },
+            "Muddler": {
+                "name": "Muddler",
+                "description": "Ett kort, massivt redskap med plan eller tandad ände.",
+                "usage": "Greppa den nedre delen av handtaget och tryck försiktigt i ett stadigt kärl. Använd en plan ände till örter och vrid lätt när du pressar frukt.",
+                "caution": "Mynta behöver bara ett lätt tryck. Vassa tänder kan skada tunt glas eller frigöra beska ur det vita i citrusskalet."
+            },
+            "Jigger": {
+                "name": "Dubbelt mätglas",
+                "description": "Två avsmalnande mått i olika storlekar som sitter ihop botten mot botten, ofta med måttstreck på insidan.",
+                "usage": "Håll om midjan och håll mätglaset vågrätt. Läs av i ögonhöjd och häll långsammare nära strecket. Töm helt innan du mäter igen.",
+                "caution": "Kontrollera enheter och markeringar. Ett fullt mått kan rymma olika mycket beroende på märke."
+            },
+            "Zester": {
+                "name": "Citrusrivjärn",
+                "description": "En smal rivyta av metall med små, vassa hål och ett långt handtag.",
+                "usage": "För den tvättade citrusfrukten lätt över rivjärnet för att få tunna strimlor av det färgade skalet.",
+                "caution": "Byt till en ny del av skalet innan du når det vita. Rengör försiktigt med en borste i skärens riktning."
+            },
+            "Channel knife": {
+                "name": "Canneleringskniv",
+                "description": "Ett kortskaftat redskap med ett litet böjt skär som bildar en kanal.",
+                "usage": "Dra kniven jämnt över citrusfrukten så att du får en lång, smal remsa. Linda den runt en pinne för att forma en spiral till garnering.",
+                "caution": "Torka skalet och skär bort från fingrarna. Skär du för djupt följer det vita med."
+            },
+            "Y Peeler": {
+                "name": "Y-skalare",
+                "description": "Ett rörligt, vågrätt blad sitter i en Y-formad ram.",
+                "usage": "Håll den tvättade frukten stadigt och skär en bred, tunn remsa. Böj skalet med den färgade sidan mot glaset för att frigöra oljorna.",
+                "caution": "Skala bort från fingrarna. För mycket av det vita gör remsan svår att böja."
+            },
+            "Bar knife": {
+                "name": "Barkniv",
+                "description": "En kniv med kort blad för att skiva frukt och putsa skal.",
+                "usage": "Håll frukten stadigt på en halkfri skärbräda. Skär jämna skivor och gör sedan ett snitt i varje skiva för glaskanten.",
+                "caution": "Ha garneringen på skärbrädan när du skär. Skär inte i handflatan eller direkt på glaskanten."
+            },
+            "Ice carving knife": {
+                "name": "Iskniv",
+                "description": "En kniv med tjock rygg för att forma kanterna på stora isblock.",
+                "usage": "Använd en särskild halkfri arbetsyta och skyddsutrustning. Öva hemma med is från formar.",
+                "caution": "Håll aldrig is i handen och skär mot handflatan. Simulatorn visar bara kniven för att du ska kunna känna igen den."
+            },
+            "Ice chipper": {
+                "name": "Isgaffel",
+                "description": "En rad korta metalltänder i ett stadigt handtag.",
+                "usage": "För att klyva stora isbitar på en särskild arbetsyta. Nybörjare kan börja med färdigkrossad is.",
+                "caution": "Skydda dig mot flygande isflisor. Bryt aldrig is i ett glas."
+            },
+            "Ice pick": {
+                "name": "Ispik",
+                "description": "En smal metallspets med ett tjockt handtag.",
+                "usage": "Används för professionell isskulptering. Välj den isform du behöver när du övar och kontrollera att den går genom glasets öppning.",
+                "caution": "Sätt på skyddet innan du lägger undan ispiken. Håll inte fast isen med bara händer."
+            },
+            "Cocktail smoker": {
+                "name": "Drinkrök",
+                "description": "En separat rökanordning med kåpa som ger glaset en rökig doft.",
+                "usage": "Använd bara när receptet anger rökning. Simulatorn tar med förberedelsen i de skriftliga anvisningarna.",
+                "caution": "Följ tillverkarens anvisningar i en lämplig miljö. Håll alkohol borta från öppen låga."
+            },
+            "Juicer": {
+                "name": "Citruspress",
+                "description": "En press med gångjärn, rundat presshuvud och en skål med hål.",
+                "usage": "Placera frukthalvan enligt pressens anvisningar. Pressa jämnt och sila sedan bort kärnor och grövre fruktkött.",
+                "caution": "Pressa inte det vita i skalet för hårt. Ta bort fruktkött efter varje användning."
+            },
+            "Straight tongs": {
+                "name": "Garneringspincett",
+                "description": "Långa, smala skänklar för att hantera små garneringar med precision.",
+                "usage": "Ta med rena spetsar tag i basen på en skalspiral eller ett ätligt kronblad och placera garneringen på kanten.",
+                "caution": "Kläm inte mitt på ett ömtåligt kronblad. Förvara pincetten åtskild från istången."
+            },
+            "Ice tongs": {
+                "name": "Istång",
+                "description": "En fjädrande metalltång med böjda eller tandade spetsar.",
+                "usage": "Ta ett stadigt grepp om en isbit och sänk den nära glasets botten eller drinkens yta innan du släpper den. Då stänker det mindre.",
+                "caution": "Lägg tången på en ren bricka efter användning. Håll handtagen borta från is som ska i drinkar."
+            },
+            "Cobbler shaker": {
+                "name": "Cobblershaker",
+                "description": "En tredelad shaker med metallbägare, lock med silhål och en liten huv.",
+                "usage": "Sätt på locket och sedan huven. Ta av huven efter skakningen och håll locket på plats när du häller upp.",
+                "caution": "Ställ shakern upprätt innan du öppnar den. Mycket fruktkött kan täppa till hålen."
+            },
+            "French shaker": {
+                "name": "Fransk shaker",
+                "description": "En metallbägare med kupat lock, oftast utan inbyggd sil.",
+                "usage": "Sätt på locket och kontrollera tätningen. Håll stadigt i båda ändarna och skaka. Öppna och häll genom en Hawthornesil.",
+                "caution": "Rikta shakern bort från andra när du öppnar den. Skaka aldrig kolsyrade drycker i den."
+            },
+            "Ice scoop": {
+                "name": "Isskopa",
+                "description": "En djup, bred skopa med kort skaft för att ta is ur en behållare.",
+                "usage": "Använd en särskild isskopa. Ta is i omgångar och sänk försiktigt ned den i kärlet.",
+                "caution": "Ta aldrig is med ett glas. Förvara skopan på en ren plats utanför isbehållaren."
+            },
+            "Blender": {
+                "name": "Mixer",
+                "description": "En graderad kanna med lock, knivar i botten och en motor.",
+                "usage": "Fyll på vätskor, mjuka ingredienser och is enligt tillverkarens anvisningar. Sätt fast locket, mixa kort och kontrollera iskristallernas storlek.",
+                "caution": "Kontrollera att mixern kan krossa is. Dra ur stickproppen före rengöring och för aldrig ned redskap i en mixer som är i gång."
+            },
+            "Cocktail pick": {
+                "name": "Cocktailpinne",
+                "description": "En smal pinne avsedd för livsmedel, ofta med ett litet handtag i ena änden.",
+                "usage": "Trä körsbär eller oliver på pinnen och lägg den tvärs över glaskanten så att den är lätt att ta bort.",
+                "caution": "Rikta spetsen bort från den sida man dricker från. Se till att en kort pinne inte kan försvinna ned i en ogenomskinlig drink."
+            }
+        },
+        "methods": {
+            "Shake": {
+                "name": "Skaka",
+                "description": "Skaka raskt fram och tillbaka i en shaker för att blanda drinken och få in luft."
+            },
+            "Stir": {
+                "name": "Rör om",
+                "description": "För isen och vätskan i en jämn cirkel längs glasets insida."
+            },
+            "Build": {
+                "name": "Bygg i glaset",
+                "description": "Tillsätt ingredienserna i rätt ordning direkt i serveringsglaset."
+            },
+            "Blend": {
+                "name": "Mixa",
+                "description": "Kör is och ingredienser i en mixer till en slät konsistens."
+            },
+            "Muddle": {
+                "name": "Muddla",
+                "description": "Tryck till frukt eller örter så att saft och arom frigörs."
+            },
+            "Layer": {
+                "name": "Skikta",
+                "description": "Häll vätskorna långsamt över skedens baksida i den ordning skikten kräver."
+            }
+        }
+    }
+}

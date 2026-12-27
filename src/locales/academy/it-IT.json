@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Anatomia di un cocktail",
+      "intro": "Leggi la ricetta partendo dalla base. Individua cosa dà corpo al cocktail, da dove provengono la dolcezza, l’acidità e gli aromi e come il ghiaccio e la guarnizione cambiano il primo sorso.",
+      "goal": "Leggere una ricetta in autonomia e scegliere un cocktail con cui esercitarti.",
+      "lessons": [
+        {
+          "title": "Leggere la ricetta del Gin Tonic",
+          "text": "Un cocktail unisce due o più ingredienti con un metodo preciso. Nel Gin Tonic il gin porta gli aromi del ginepro e di altre piante. L’acqua tonica aggiunge dolcezza, amarezza, bollicine e volume. Il ghiaccio raffredda la bevanda e si scioglie gradualmente. Gli stessi equilibri contano anche in un cocktail analcolico.",
+          "practice": "Apri il Gin Tonic e copri le istruzioni. Da dove vengono le bollicine? Che cosa continua a cambiare mentre il ghiaccio si scioglie?",
+          "question": "Quale azione disperde più anidride carbonica?",
+          "options": [
+            "Raffreddare il bicchiere di servizio",
+            "Travasare rapidamente la tonica avanti e indietro",
+            "Preparare il misurino in anticipo"
+          ]
+        },
+        {
+          "title": "Come classificare i cocktail",
+          "text": "I long drink contengono spesso molto succo o una bibita gassata e si sorseggiano lentamente. Gli short drink sono più piccoli e spesso si servono in un bicchiere freddo. Un sour unisce una base, un ingrediente acido e un dolcificante. Un highball abbina una base a una quantità maggiore di bibita gassata. Un cocktail può rientrare in più categorie.",
+          "practice": "Confronta lo Screwdriver e il Daiquiri. Classificali prima per volume della porzione e poi per equilibrio tra dolce e acido. Le due classificazioni coincidono?",
+          "question": "Da quale ingrediente viene la maggior parte dell’acidità del Daiquiri?",
+          "options": [
+            "Rum",
+            "Sciroppo",
+            "Succo di lime"
+          ]
+        },
+        {
+          "title": "La base, gli ingredienti complementari e la guarnizione",
+          "text": "La base dà solitamente corpo e identità al cocktail. Liquori, succhi e bitter ne regolano la dolcezza, l’acidità, l’amarezza e l’aroma. Anche la guarnizione partecipa al gusto. Gli oli degli agrumi restano in superficie, mentre un rametto di menta porta il profumo vicino al naso. Prima di sostituire un ingrediente, individuane il ruolo.",
+          "practice": "Confronta il Negroni e l’Old Fashioned. Osserva le dosi di Campari e di bitter aromatico. Quale dei due contribuisce anche in modo sostanziale al corpo del cocktail?",
+          "question": "Quale elemento della guarnizione influisce direttamente su ciò che senti al naso?",
+          "options": [
+            "Gli oli degli agrumi e le erbe fresche",
+            "La lunghezza dello stecchino metallico",
+            "Il carattere tipografico dell’etichetta"
+          ]
+        },
+        {
+          "title": "Classici e varianti",
+          "text": "Una ricetta può cambiare con l’epoca, il bar o la persona che la prepara. La scheda mostra ingredienti, istruzioni e fonte salvati in questo bar. Un classico offre un punto di partenza comune. Dai un nome a ogni variante e annota cosa hai cambiato e perché.",
+          "practice": "Apri il Negroni in laboratorio. Conserva l’originale per il confronto e sostituisci il gin con il whisky. Apri il Boulevardier e confronta le proporzioni e i metodi di preparazione.",
+          "question": "Quali informazioni ti aiutano a riprodurre una variante?",
+          "options": [
+            "Una nota che dice che il cocktail era buono",
+            "La ricetta originale, le dosi effettive e i motivi delle modifiche",
+            "Solo il colore del bicchiere"
+          ]
+        },
+        {
+          "title": "Prepararsi al servizio",
+          "text": "Leggi tutta la ricetta prima di iniziare. Individua le preparazioni lunghe, le guarnizioni e gli ingredienti facoltativi. Pulisci il piano di lavoro, prepara i bicchieri e gli utensili e controlla gli ingredienti. Poi raffredda il bicchiere, dosa e aggiungi il ghiaccio come indicato. Una volta aggiunto il ghiaccio, lavora senza interruzioni. Controlla il livello, la forma del ghiaccio e la guarnizione prima di servire.",
+          "practice": "Scegli una ricetta per principianti. Segui i passaggi una volta, poi riprova in modalità Sfida con le istruzioni nascoste. Confronta le dosi che hai usato riga per riga.",
+          "question": "Che cosa devi aver terminato prima di aggiungere il ghiaccio?",
+          "options": [
+            "Fermarti mentre versi per cercare lo spremiagrumi",
+            "Lasciare il ghiaccio in un bicchiere caldo",
+            "Preparare il succo e le guarnizioni"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Sei distillati di base",
+      "intro": "Due distillati della stessa famiglia possono avere gusti molto diversi. Confrontali in una ricetta e risali dagli aromi alle materie prime e ai metodi di produzione.",
+      "goal": "Riconoscere il ruolo di ciascuno dei sei distillati di base e progettare una prova comparativa di sostituzione.",
+      "lessons": [
+        {
+          "title": "Gin e ginepro",
+          "text": "Il ginepro caratterizza il profumo del gin. Altri ingredienti botanici, come le scorze di agrumi e i semi di coriandolo, danno a ogni gin il suo equilibrio di note agrumate, speziate ed erbacee. In un Martini secco si notano anche piccole variazioni del vermouth o della scorza.",
+          "practice": "In un Martini mantieni costanti il vermouth e l’acqua di fusione. Confronta due stili di gin a parità di volume. Verifica prima la gradazione alcolica, poi leggi le schede degli ingredienti.",
+          "question": "Quale aroma dovresti cercare per primo in un gin?",
+          "options": [
+            "Ginepro",
+            "Caramello",
+            "Cocco"
+          ]
+        },
+        {
+          "title": "Vodka, una base delicata",
+          "text": "La vodka può essere distillata da cereali, patate o altre materie prime fermentate. Una distillazione spinta lascia a molte vodke un aroma delicato, anche se ingredienti e lavorazione possono influire sulla consistenza. Nello Screwdriver risaltano la freschezza e l’equilibrio tra dolcezza e acidità del succo d’arancia.",
+          "practice": "Affianca lo Screwdriver e il Cosmopolitan. Da quali ingredienti vengono gli aromi fruttati e l’acidità del Cosmopolitan?",
+          "question": "Cosa devi controllare prima di passare a una vodka aromatizzata?",
+          "options": [
+            "L’altezza della bottiglia",
+            "Gli aromi aggiunti, lo zucchero e la gradazione alcolica",
+            "Il colore dell’etichetta"
+          ]
+        },
+        {
+          "title": "Rum e canna da zucchero",
+          "text": "Il rum si ottiene da prodotti fermentati della canna da zucchero, come il succo fresco o la melassa. Fermentazione, distillazione e invecchiamento ne definiscono le note di frutta, erbe, spezie e rovere. Il colore da solo dice poco sull’età o sulla dolcezza. Il Daiquiri abbina spesso rum chiaro e lime. Con il Mai Tai puoi lavorare su una miscela di rum.",
+          "practice": "Leggi le schede dei due rum del Mai Tai. Mantieni costanti le quantità di alcol puro e di succo. Quali aromi potresti perdere usando un solo rum?",
+          "question": "Basta il colore per sapere quanto è invecchiato un rum?",
+          "options": [
+            "Sì, sempre",
+            "Il rum più scuro è sempre più vecchio",
+            "No, controlla le informazioni del produttore"
+          ]
+        },
+        {
+          "title": "La tequila nel Paloma",
+          "text": "La tequila si produce dall’agave blu in zone delimitate del Messico. I produttori lavorano i cuori di agave, fanno fermentare gli zuccheri e distillano il liquido ottenuto. La tequila blanco presenta spesso note vegetali, pepate e di agave cotta. L’invecchiamento in botte può aggiungere vaniglia e rovere. Quando cambi stile, rivaluta gli agrumi e la dolcezza.",
+          "practice": "Confronta il Margarita e il Paloma. Entrambi usano la tequila. Individua cosa apporta dolcezza e cosa dà volume a ciascun cocktail.",
+          "question": "Quale pianta si usa per produrre la tequila?",
+          "options": [
+            "Agave blu",
+            "Ginepro",
+            "Canna da zucchero"
+          ]
+        },
+        {
+          "title": "Whisky, cereali e rovere",
+          "text": "Per produrre whisky si trasformano gli amidi dei cereali in zuccheri, poi si procede con fermentazione, distillazione e invecchiamento in legno. Il whiskey di segale può essere speziato e secco. Il bourbon ricorda spesso la vaniglia e il caramello. Alcuni whisky scozzesi hanno marcate note di fumo di torba. Anche il produttore e la botte influiscono sul risultato.",
+          "practice": "Prendi un Manhattan o un Old Fashioned come riferimento. Cambia solo il whisky. Annota le note di cereali, rovere e spezie che ti aspetti, poi verifica cosa sfugge alla stima.",
+          "question": "Come puoi isolare la differenza tra due whisky?",
+          "options": [
+            "Cambiare insieme il bitter, lo zucchero e il ghiaccio",
+            "Mantenere invariati gli altri ingredienti e il metodo",
+            "Usare lo stesso sottobicchiere e cambiare tutto il resto"
+          ]
+        },
+        {
+          "title": "Brandy e cognac",
+          "text": "Il brandy si distilla dal vino o da un’altra base di frutta fermentata. Il cognac è un’acquavite di vino prodotta in una zona delimitata secondo regole precise. La frutta, la distillazione e l’invecchiamento possono apportare note di frutta essiccata, fiori, frutta a guscio e legno. Il Sidecar unisce cognac, liquore all’arancia e succo di limone.",
+          "practice": "Apri le schede dei tre ingredienti del Sidecar. Riduci di un quarto il liquore all’arancia. Prevedi come cambieranno la dolcezza e la quantità di alcol puro.",
+          "question": "Cosa può cambiare contemporaneamente se riduci il liquore all’arancia?",
+          "options": [
+            "Solo il colore",
+            "Solo l’acidità",
+            "La dolcezza, l’aroma d’arancia e la quantità di alcol puro"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Ingredienti complementari e sapori",
+      "intro": "Un ingrediente complementare può influire su più aspetti insieme. Individua il contributo di ciascun ingrediente prima di sostituirlo o ridurne la dose.",
+      "goal": "Spiegare il ruolo di liquori, bitter, succhi, sciroppi, erbe, bevande gassate e ingredienti che favoriscono l’emulsione.",
+      "lessons": [
+        {
+          "title": "L’alcol nei liquori",
+          "text": "I liquori aggiungono alcol, dolcezza e aroma. Quelli all’arancia, al caffè, alla frutta a guscio e alle erbe variano molto per contenuto di zucchero e gradazione alcolica. Uno sciroppo può compensare in parte la dolcezza, ma la sostituzione cambia anche la gradazione, l’aroma e il corpo.",
+          "practice": "Usa un Sidecar come riferimento. Sostituisci il liquore all’arancia con lo stesso volume di sciroppo. Senza assaggiare, confronta i dati ed elenca i sapori che pensi di perdere.",
+          "question": "Basta il contenuto di zucchero per valutare un sostituto di un liquore?",
+          "options": [
+            "Controllare anche la gradazione e l’aroma",
+            "Sì, basta lo zucchero",
+            "Conta solo il colore"
+          ]
+        },
+        {
+          "title": "Bitter e aromi concentrati",
+          "text": "I bitter aromatici prendono spesso il loro aroma da erbe, cortecce, radici o spezie. Anche una dose piccola può spiccare. Il volume di uno spruzzo dipende dall’apertura della bottiglia e dal gesto. L’app lo stima. Per ripetere la dose usa la stessa bottiglia, la stessa inclinazione e lo stesso movimento. Alcuni bitter contengono alcol. Per una bevanda del tutto analcolica controlla l’etichetta.",
+          "practice": "Leggi le schede dei due bitter dell’Old Fashioned. Per una piccola dose annota l’unità e il tipo di apertura della bottiglia prima di misurare.",
+          "question": "Come puoi riprodurre una dose di bitter?",
+          "options": [
+            "Passare a una bottiglia con un’apertura più grande",
+            "Usare la stessa apertura e lo stesso gesto contando gli spruzzi",
+            "Basarsi solo sul colore"
+          ]
+        },
+        {
+          "title": "Acidità, zuccheri e polpa nei succhi freschi",
+          "text": "I succhi di limone, lime e arancia apportano tutti aromi di agrumi. Acidità e zuccheri disciolti cambiano con varietà, maturazione e lotto. Filtrare la polpa modifica la consistenza. Lava i frutti interi prima di tagliarli per evitare che lo sporco sulla buccia finisca sulla lama o nel succo.",
+          "practice": "Confronta il Daiquiri e il Whiskey Sour. Prevedi l’effetto della sostituzione del succo di lime con il succo di limone. Annota separatamente la previsione e le eventuali misure.",
+          "question": "Perché due succhi di uguale volume possono richiedere correzioni diverse?",
+          "options": [
+            "I bicchieri sono di marche diverse",
+            "I liquidi devono avere la stessa massa",
+            "Acidità, zuccheri e aromi possono essere diversi"
+          ]
+        },
+        {
+          "title": "Concentrazione e dose dello sciroppo",
+          "text": "Lo sciroppo di zucchero distribuisce la dolcezza in modo uniforme. Annota se misuri lo zucchero e l’acqua in peso o in volume. A pesi uguali, lo zucchero è circa metà del peso dello sciroppo. Con il doppio di zucchero rispetto all’acqua arriva a circa due terzi. Gli sciroppi hanno densità diverse, quindi la percentuale in peso da sola non indica quanti grammi di zucchero contiene ogni millilitro.",
+          "practice": "Calcola la percentuale in peso dello zucchero con 100 g di zucchero e 100 g d’acqua, poi con 100 g di zucchero e 50 g d’acqua. Confronta in laboratorio volumi uguali dei due sciroppi.",
+          "question": "Senza perdite, qual è la percentuale di zucchero in peso in una miscela di 100 g di zucchero e 50 g d’acqua?",
+          "options": [
+            "67%",
+            "50%",
+            "33%"
+          ]
+        },
+        {
+          "title": "Quanta superficie esporre?",
+          "text": "La menta libera facilmente il suo profumo. Un leggero colpo tra le mani, una pressione delicata e una pestatura prolungata producono note vegetali e quantità di frammenti diverse. Taglio, macinazione e infusione cambiano la velocità con cui zenzero, cannella e anice stellato rilasciano gli aromi. Adatta la preparazione all’ingrediente e alla ricetta.",
+          "practice": "Confronta il Mojito e la Caipirinha. Come si proteggono le foglie nel primo e come si lavora il lime nella seconda?",
+          "question": "Come puoi evitare frammenti di menta nel cocktail?",
+          "options": [
+            "Pestare le foglie fino a ottenere una pasta",
+            "Battere leggermente le foglie tra le mani o trattarle delicatamente secondo la ricetta",
+            "Macinare ripetutamente le foglie"
+          ]
+        },
+        {
+          "title": "Quando aggiungere le bollicine",
+          "text": "La soda aggiunge bollicine e diluisce. L’acqua tonica spesso apporta dolcezza e amarezza, il ginger ale note speziate. Bibite fredde e un versaggio delicato aiutano a trattenere l’anidride carbonica. Se la ricetta prevede una shakerata, finisci di agitare e apri lo shaker prima di aggiungere qualsiasi bevanda gassata.",
+          "practice": "Apri il French 75. Segui lo champagne dalla bottiglia al bicchiere e verifica che resti fuori dallo shaker chiuso.",
+          "question": "Quando si aggiunge l’ingrediente frizzante in questo cocktail?",
+          "options": [
+            "Metterlo nello shaker, chiudere e agitare",
+            "Agitarlo energicamente con tutti gli altri ingredienti",
+            "Aprire lo shaker, filtrare e colmare come indicato"
+          ]
+        },
+        {
+          "title": "Latticini, albumi e schiume vegetali",
+          "text": "La panna dà corpo. Le grandi molecole dell’albume e dell’aquafaba aiutano a stabilizzare la schiuma. I prodotti differiscono per contenuto di zuccheri e grassi e per capacità emulsionante. Informati prima su eventuali allergie. Per le ricette con uovo crudo scegli ovoprodotti pastorizzati adatti a questo uso.",
+          "practice": "Apri il Ramos Fizz. Individua il contributo di panna, albume e soda alla consistenza. Confronta la schiuma prima e dopo la shakerata senza ghiaccio.",
+          "question": "L’altezza della schiuma simulata indica se una bevanda reale è sicura?",
+          "options": [
+            "No, bisogna comunque controllare gli ingredienti e l’igiene",
+            "Sì, più schiuma significa maggiore sicurezza",
+            "Basta aggiungere alcol"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Bicchieri e utensili",
+      "intro": "Scegli il bicchiere in base al servizio previsto e gli utensili in funzione della consistenza degli ingredienti. Ruota i modelli nella guida per osservare le pareti interne, i bordi, i fori dei filtri e le impugnature.",
+      "goal": "Individuare i recipienti, i filtri e le operazioni di pulizia necessari per una ricetta.",
+      "lessons": [
+        {
+          "title": "Scegliere il bicchiere di servizio",
+          "text": "Lo stelo permette di tenere il bicchiere senza toccare la coppa. I calici si usano spesso per gli short drink filtrati dal ghiaccio e serviti subito. Un bicchiere basso e largo da whisky accoglie un cubetto grande. I bicchieri highball e Collins lasciano spazio al ghiaccio e ai long drink. Bicchieri con lo stesso nome possono avere capacità diverse.",
+          "practice": "Confronta il bicchiere da Martini con quello da Old Fashioned. Stima lo spazio necessario per liquido e ghiaccio prima di consultare la guida ai bicchieri.",
+          "question": "Cosa controlli per prima cosa per uno short drink servito con una grande sfera di ghiaccio?",
+          "options": [
+            "La lunghezza dello stelo",
+            "Il diametro interno all’imboccatura e lo spazio rimasto per il liquido",
+            "La disponibilità di uno stecchino da cocktail"
+          ]
+        },
+        {
+          "title": "Spazio per ghiaccio, bollicine e guarnizione",
+          "text": "Liquido, ghiaccio, polpa e schiuma occupano spazio. Lascia un margine sotto il bordo per trasportare e sorseggiare la bevanda con facilità. Per le bevande acide verifica che la tazza di rame abbia un rivestimento interno per alimenti adatto a questo uso. Non usare più i bicchieri incrinati o scheggiati.",
+          "practice": "Al banco virtuale scegli una tazza di rame. Aggiungi il ghiaccio prima di dosare il liquido. Verifica lo spazio rimasto, poi passa a un bicchiere più piccolo per confrontarlo e osserva l’avviso di capacità.",
+          "question": "Cosa controlli prima di servire il succo di lime in una tazza di rame?",
+          "options": [
+            "Un rivestimento adatto ovunque la bevanda tocchi la tazza",
+            "Quanto è lucido l’esterno",
+            "La lunghezza del manico"
+          ]
+        },
+        {
+          "title": "Shaker e mixing glass",
+          "text": "Le due parti dello shaker Boston si chiudono con una leggera inclinazione e richiedono un filtro separato. Lo shaker cobbler a tre pezzi ha un filtro integrato e un piccolo tappo. Lo shaker francese ha un bicchiere metallico e un coperchio bombato. Il mixing glass resta aperto. L’ampia imboccatura lascia ruotare il cucchiaio e il beccuccio guida il versaggio.",
+          "practice": "Ruota i tre shaker nella guida. Trova quello con il filtro integrato, poi scegli gli utensili adatti per mescolare ingredienti limpidi.",
+          "question": "Cosa serve di solito per trattenere il ghiaccio quando versi da uno shaker Boston?",
+          "options": [
+            "Uno spremiagrumi",
+            "Una paletta per il ghiaccio",
+            "Un filtro da cocktail"
+          ]
+        },
+        {
+          "title": "Filtri e utensili manuali",
+          "text": "La molla del filtro Hawthorne aderisce all’imboccatura dello shaker e trattiene i pezzi di ghiaccio più grandi. Il filtro Julep, a forma di cucchiaio, si usa spesso con il mixing glass. Un colino a maglia fine trattiene i piccoli frammenti di ghiaccio e la polpa. Usa il pestello per premere, il cucchiaio da bar per mescolare e il misurino per dosare.",
+          "practice": "Apri la dimostrazione della doppia filtrazione del Blackberry Whiskey Smash. Scegli prima il filtro principale, poi controlla dove va il colino a maglia fine.",
+          "question": "Come trattieni la polpa fine che passa attraverso il primo filtro?",
+          "options": [
+            "Mettere un colino a maglia fine sotto il flusso del liquido",
+            "Shakerare più velocemente e versare direttamente",
+            "Aggiungere un altro cubetto"
+          ]
+        },
+        {
+          "title": "Pulire e riporre gli utensili",
+          "text": "Prima di iniziare lavati le mani e pulisci il piano di lavoro. Usa una paletta riservata al ghiaccio per le bevande. Elimina dagli utensili ogni traccia di uova, latte e frutta a guscio prima di preparare un altro cocktail. Segui le istruzioni del produttore per smontare e lavare filtri, guarnizioni e raccordi. Risciacqua bene e lascia asciugare all’aria prima di riporre tutto. Stacca la spina del frullatore prima di pulirlo.",
+          "practice": "Scegli una ricetta con albume. Elenca tutti gli utensili che toccano l’uovo, poi disponili nell’ordine di pulizia. Includi la molla del filtro.",
+          "question": "Dove è più probabile che restino residui tra un cocktail e l’altro?",
+          "options": [
+            "Nel disegno di un sottobicchiere",
+            "Nelle giunzioni del filtro e nelle spire della molla",
+            "Sull’interruttore della luce del bar"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Misurare e adattare le dosi",
+      "intro": "Distingui quantità, unità, ingredienti facoltativi e metodo. Leggi prima le unità originali e verifica la convenzione di conversione prima di cambiarle.",
+      "goal": "Dosare con precisione, confrontare due proporzioni e spiegare come il volume incide sulla concentrazione di alcol.",
+      "lessons": [
+        {
+          "title": "Millilitri, centilitri e once liquide",
+          "text": "Un centilitro (1 cl) equivale a 10 ml. Bar Assistant segue la convenzione diffusa nei bar di considerare 1 oz pari a 30 ml. Qui 1½ oz equivale quindi a 45 ml. Nella preparazione reale segui le tacche esatte del misurino. L’oncia liquida misura un volume, mentre l’oncia di peso misura una massa.",
+          "practice": "Nella scheda di una ricetta passa da ml a cl e poi a oz. Segui un ingrediente, torna all’unità originale e verifica che la quantità salvata sia rimasta invariata.",
+          "question": "Secondo questa convenzione, a quanto corrispondono 1,5 oz?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Parti e piccole dosi",
+          "text": "Una parte esprime una proporzione. Decidi quanto vale prima di versare. Una ricetta in rapporto 2:1:1 ha quattro parti. Per 100 ml servono quindi 50 ml, 25 ml e 25 ml. Spruzzi, gocce e cucchiai da bar dipendono dallo strumento. Foglie, fette e pezzi interi non hanno una conversione universale in ml.",
+          "practice": "Tieni una ricetta come riferimento e modifica la dimensione della porzione. Controlla le proporzioni in laboratorio. Seleziona la matita accanto a un’unità non standard per inserire il volume misurato per questa prova.",
+          "question": "Per 80 ml in rapporto 2:1:1, quanto serve del primo ingrediente?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "I due lati del misurino",
+          "text": "I due lati del misurino doppio hanno capacità diverse e possono avere tacche interne per dosi minori. Tienilo in piano. Quando ti avvicini alla tacca, completa la dose con piccole aggiunte successive. Svuotalo del tutto prima di dosare l’ingrediente successivo. Per dosi maggiori versa in più riprese o usa una misura più grande.",
+          "practice": "Avvia l’esercizio del Margarita. Trascina la bottiglia sopra il misurino. Versa circa metà della dose prevista e rilascia. Poi fai brevi pressioni successive fino alla dose desiderata.",
+          "question": "Quale gesto ti dà più controllo quando sei vicino alla dose prevista?",
+          "options": [
+            "Rilasciare e poi aggiungere piccole quantità",
+            "Alzare di più il collo della bottiglia",
+            "Inclinare il misurino"
+          ]
+        },
+        {
+          "title": "Adattare le dosi e preparare più porzioni",
+          "text": "Dividi le porzioni desiderate per quelle originali per ottenere il fattore di scala. Applicalo a tutti i liquidi e controlla che la miscela entri nel recipiente. Prevedi ghiaccio, guarnizioni e ingredienti gassati per il servizio. Se la miscela contiene già acqua, shakerare o mescolare con ghiaccio ne aggiungerà altra.",
+          "practice": "Porta il Negroni a tre porzioni. Controlla lo spazio nel bicchiere originale e in una bowl da punch. Torna a una porzione e verifica che i tre ingredienti principali mantengano le stesse proporzioni.",
+          "question": "Se tutti i liquidi cambiano nella stessa proporzione e il tasso di diluizione resta uguale, cosa rimane costante?",
+          "options": [
+            "Il volume totale",
+            "La gradazione alcolica stimata",
+            "La quantità totale di alcol puro"
+          ]
+        },
+        {
+          "title": "Gradazione alcolica e diluizione",
+          "text": "Moltiplica il volume di ogni liquido per la sua frazione di alcol, poi somma i risultati per stimare il volume di alcol puro. Dividi la somma per il volume totale del liquido, compresa l’acqua di fusione, ed esprimi il risultato in percentuale per ottenere la gradazione finale. Per esempio, 30 ml di un distillato al 40% vol. contengono circa 12 ml di alcol puro. Aggiungendo 70 ml di bevanda analcolica si arriva a circa il 12% vol.",
+          "practice": "Prova il calcolatore della diluizione del capitolo. Lascia invariato il distillato e aumenta l’acqua di fusione. Osserva separatamente la quantità di alcol puro e la gradazione alcolica.",
+          "question": "Cosa resta invariato se aggiungi solo acqua?",
+          "options": [
+            "Il volume di alcol puro già presente",
+            "La gradazione alcolica finale",
+            "Il volume totale del liquido"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Ghiaccio, temperatura e diluizione",
+      "intro": "Considera il ghiaccio un ingrediente che si scioglie. Osserva come si raffredda la bevanda, quanta acqua e aria incorpora e cosa cambia dopo il servizio.",
+      "goal": "Scegliere il ghiaccio in base al servizio e riconoscere da dove proviene l’acqua nella bevanda.",
+      "lessons": [
+        {
+          "title": "Cubetti, ghiaccio tritato e sfere",
+          "text": "A parità di massa, spezzare il ghiaccio in pezzi piccoli di solito aumenta la superficie a contatto con il liquido. Il ghiaccio tritato riempie gli spazi e si compatta bene nei bicchieri alti. Un cubetto grande o una sfera attira lo sguardo. Anche la temperatura iniziale del ghiaccio, l’umidità superficiale e la velocità di miscelazione influiscono sul risultato.",
+          "practice": "Al banco virtuale prova cubetti, ghiaccio tritato e una sfera in un bicchiere basso. Confronta il livello del liquido e lo spazio libero. Annulla ogni prova prima della successiva per mantenere costante il volume del liquido.",
+          "question": "A parità di massa, quale ghiaccio espone di solito più superficie al liquido?",
+          "options": [
+            "Una sfera grande",
+            "Ghiaccio tritato finemente",
+            "Entrambi espongono sempre la stessa superficie"
+          ]
+        },
+        {
+          "title": "Come il ghiaccio diluisce la bevanda",
+          "text": "Il liquido più caldo cede calore al ghiaccio, che lo assorbe scaldandosi o fondendo. L’acqua di fusione resta nella bevanda, quindi il raffreddamento può aumentare il volume del liquido. Contano il bicchiere, la temperatura ambiente, quella del ghiaccio e la tecnica di miscelazione. Il solo cronometro non indica quanto ghiaccio si sia sciolto.",
+          "practice": "Dosa un ingrediente alcolico nel mixing glass. Aggiungi ghiaccio e mescola. Registra il volume del liquido, la diluizione e la gradazione alcolica prima e dopo la miscelazione. Al banco virtuale la temperatura e l’acqua di fusione sono stime per l’esercizio.",
+          "question": "Se non si rovescia nulla, cosa aumenta quando il ghiaccio si scioglie?",
+          "options": [
+            "Il volume di alcol puro",
+            "La massa dello zucchero",
+            "La quantità d’acqua nella bevanda"
+          ]
+        },
+        {
+          "title": "Raffreddare il bicchiere per un cocktail servito freddo senza ghiaccio",
+          "text": "Uno short drink freddo assorbe calore da un bicchiere caldo. Raffredda in anticipo i bicchieri adatti o riempi quello di servizio con acqua e ghiaccio durante la preparazione. Svuotalo completamente prima di filtrare per non aggiungere quell’acqua alla ricetta.",
+          "practice": "Apri la guida al Martini e osserva il bicchiere prima e dopo il raffreddamento. Per un confronto reale con acqua semplice, raffredda uno di due bicchieri identici e lascia l’altro a temperatura ambiente.",
+          "question": "Dopo aver raffreddato il bicchiere con acqua e ghiaccio, cosa fai prima di filtrare il cocktail?",
+          "options": [
+            "Eliminare tutto il ghiaccio e l’acqua",
+            "Aggiungere prima la soda",
+            "Versare l’acqua ghiacciata nello shaker"
+          ]
+        },
+        {
+          "title": "Limpidezza e aerazione",
+          "text": "Mescolando si fanno circolare ghiaccio e liquido incorporando poca aria. La shakerata agita il liquido, disperde succhi e sciroppi e incorpora aria. A seconda della quantità di ghiaccio e del tempo di miscelazione, l’uno o l’altro metodo può produrre più acqua di fusione.",
+          "practice": "Confronta le lezioni sul Manhattan e sul Daiquiri. Quando si aggiunge il ghiaccio? Quale filtro si usa? Il cocktail finito richiede bollicine fini?",
+          "question": "Quale metodo proveresti per primo per una bevanda limpida con pochissime bollicine?",
+          "options": [
+            "Frullare",
+            "Mescolare",
+            "Shakerare senza ghiaccio"
+          ]
+        },
+        {
+          "title": "Ghiaccio nuovo o ghiaccio di miscelazione?",
+          "text": "Un filtro lascia passare il liquido e trattiene i pezzi di ghiaccio più grandi. La ricetta può richiedere ghiaccio nuovo nel bicchiere o il versaggio con il ghiaccio tritato usato per miscelare. La scelta influisce su livello, consistenza e diluizione successiva. Per una superficie senza frammenti di ghiaccio usa un colino a maglia fine.",
+          "practice": "Confronta il servizio del Gin Tonic e del Cosmopolitan. In un bicchiere vuoto prevedi lo spazio per una grande sfera di ghiaccio, poi decidi se trasferirvi anche il ghiaccio di miscelazione.",
+          "question": "Come trattieni le schegge di ghiaccio che superano il filtro principale?",
+          "options": [
+            "Usare un bicchiere più grande",
+            "Continuare a shakerare",
+            "Tenere un colino a maglia fine sopra il bicchiere di servizio"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Sapori e creazione di ricette",
+      "intro": "Parti dall’equilibrio tra dolcezza e acidità. Esplora separatamente amarezza, aroma, corpo e consistenza, poi annota quello che impari da un confronto controllato.",
+      "goal": "Scrivere una variante che altri possano riprodurre, tenendo separate le stime del modello e le note di degustazione reali.",
+      "lessons": [
+        {
+          "title": "Valutare insieme dolcezza e acidità",
+          "text": "A parità di volume, due succhi possono contenere quantità diverse di acidi e zuccheri. I liquori aggiungono insieme zucchero, aroma e alcol. Elenca le fonti di dolcezza e acidità nella ricetta. Per capire ogni effetto cambia una sola cosa alla volta, lasciando invariati gli altri ingredienti e il ghiaccio.",
+          "practice": "Apri il Daiquiri in laboratorio. Tieni l’originale come riferimento e modifica il volume di sciroppo. Annota la variazione del volume totale e controlla se cambia anche la proporzione di succo di lime.",
+          "question": "Cosa deve restare costante per valutare l’effetto di una dose maggiore di sciroppo?",
+          "options": [
+            "Il distillato di base, il succo e le condizioni di miscelazione",
+            "Solo il nome della ricetta",
+            "Aumentare insieme tutti gli ingredienti"
+          ]
+        },
+        {
+          "title": "Amarezza, dolcezza e finale",
+          "text": "Uno spruzzo di bitter aromatico, una dose di aperitivo amaro e una porzione di acqua tonica sono quantità molto diverse. Un aperitivo può apportare anche molta dolcezza. La tonica aggiunge volume ed effervescenza. La somma di questi volumi non indica quanto amaro si percepirà. Anche il profumo di agrumi è un indice poco affidabile dell’acidità.",
+          "practice": "Affianca un Americano e un Negroni. Trova la fonte comune di amarezza e segui la diluizione di ciascun cocktail. Scrivi una previsione separata sul finale.",
+          "question": "Cosa aggiunge di solito sia amarezza sia bollicine al Gin Tonic?",
+          "options": [
+            "La scorza di agrumi",
+            "Il gin",
+            "L’acqua tonica"
+          ]
+        },
+        {
+          "title": "Da dove viene l’aroma",
+          "text": "La menta sul bordo, le ghiandole oleifere della scorza e i composti volatili del liquido influenzano la prima impressione. Spremi la scorza con il lato colorato rivolto verso la bevanda per depositare gli oli profumati in superficie. Uno strato spesso di parte bianca può cedere amarezza se lasciato in infusione.",
+          "practice": "Spremi una scorza di agrume sopra un bicchiere basso, poi aggiungi una guarnizione. Confronta l’effetto di ciascun gesto sul volume con quello di una dose di succo d’arancia.",
+          "question": "Quale gesto aggiunge soprattutto profumo al bordo del bicchiere?",
+          "options": [
+            "Aggiungere molta più acqua di fusione",
+            "Spremere la parte esterna della scorza sopra la bevanda",
+            "Aggiungere un cucchiaio di sale"
+          ]
+        },
+        {
+          "title": "Corpo e consistenza",
+          "text": "Sciroppo, crema di cocco, purea densa di frutta e albume cambiano la sensazione di pienezza in bocca. L’effervescenza e una schiuma fine danno sensazioni diverse. Una bevanda torbida può contenere polpa, minuscole schegge di ghiaccio, goccioline di olio emulsionato o bollicine. Individua gli ingredienti e i passaggi all’origine della consistenza prima di decidere se filtrare a maglia fine.",
+          "practice": "Confronta l’Espresso Martini e la Piña Colada. Individua cosa produce la schiuma, la densità e il raffreddamento di ciascuno. Confronta gli utensili e i gesti.",
+          "question": "Quale modifica tende a dare più corpo a una bevanda?",
+          "options": [
+            "Aggiungere crema di cocco",
+            "Cambiare solo lo stecchino da cocktail",
+            "Cambiare il sottobicchiere"
+          ]
+        },
+        {
+          "title": "Creare una variante di un classico",
+          "text": "Parti dalla struttura di un sour con una base, una fonte di acidità e un dolcificante. Prova uno stile diverso per la base lasciando fisse le altre dosi. Verifica lo zucchero, gli aromi e l’alcol apportati dal sostituto. Registra marche, lotti e condizioni del ghiaccio anche se le quantità restano uguali.",
+          "practice": "Crea una variante del Sidecar. Prova ogni liquore all’arancia nella colonna destra del confronto. Annota le modifiche prima di salvare, poi controlla di poter risalire dalla variante all’originale e viceversa.",
+          "question": "Cos’altro cambia quando sostituisci un liquore con uno sciroppo?",
+          "options": [
+            "I due sono sempre equivalenti",
+            "Conta solo il colore",
+            "Cambiano la gradazione alcolica e l’aroma"
+          ]
+        },
+        {
+          "title": "Previsioni e note di degustazione",
+          "text": "Il laboratorio stima i sapori dai descrittori disponibili per gli ingredienti. Descrittori mancanti, differenze tra marche e piccole dosi di ingredienti concentrati possono portare a sottostimare un sapore. Durante la degustazione annota aroma, primo sorso, consistenza e finale. Aggiungi la temperatura e il tempo di riposo.",
+          "practice": "Confronta i grafici a barre e la copertura dei dati delle due versioni. Indica prima la tua previsione e registra a parte le osservazioni dopo l’assaggio. Puoi anche confrontare due bevande analcoliche a base di soda e agrumi.",
+          "question": "Se il modello non indica amarezza, cosa puoi concludere?",
+          "options": [
+            "La bevanda reale non può essere amara",
+            "Devi verificare i descrittori e le schede degli ingredienti",
+            "La ricetta richiede sicuramente più sciroppo"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Conservazione e sicurezza",
+      "intro": "Prima di iniziare leggi le etichette e controlla gli allergeni. Alla fine registra quando hai aperto i prodotti, pulisci gli utensili e verifica le condizioni di conservazione.",
+      "goal": "Riconoscere quando refrigerare o sostituire un ingrediente e come prevenire il contatto crociato con allergeni.",
+      "lessons": [
+        {
+          "title": "Dopo l’apertura di una bottiglia",
+          "text": "Dopo l’apertura possono cambiare le condizioni di conservazione. L’ossidazione può alterare il gusto degli ingredienti a base di vino come il vermouth. Segui le indicazioni del produttore dopo l’apertura e riponi subito in frigorifero i prodotti deperibili. Indica su ogni recipiente il contenuto, la data e l’ora di apertura o preparazione, gli ingredienti e il metodo di lavorazione. Il solo aspetto non garantisce la sicurezza.",
+          "practice": "Prepara le etichette di conservazione per una bottiglia di vermouth aperta e una partita di succo fresco. Cosa devi ancora verificare con il produttore o il fornitore?",
+          "question": "Cosa deve guidare la conservazione dopo l’apertura?",
+          "options": [
+            "Il colore della bottiglia",
+            "Le istruzioni del prodotto e i requisiti di sicurezza alimentare",
+            "Il volume di liquido rimasto"
+          ]
+        },
+        {
+          "title": "Succhi e sciroppi fatti in casa",
+          "text": "Sciacqua frutta e verdura intere sotto l’acqua corrente prima di tagliarle. Elimina le parti danneggiate e usa utensili puliti. Il succo non trattato può contenere microrganismi patogeni. Concentrazione di zucchero, acidità e igiene della preparazione influiscono sulla durata dello sciroppo. Non esiste una durata a temperatura ambiente valida per tutti gli sciroppi fatti in casa. Preparane piccole quantità e mettile subito in frigorifero.",
+          "practice": "Trova un succo disponibile in zona, pastorizzato o sottoposto a un trattamento equivalente. Verifica le indicazioni di conservazione dopo l’apertura. Pianifica una quantità di sciroppo di zucchero adatta a questa sessione.",
+          "question": "La limpidezza basta a stabilire se un succo fresco non trattato è sicuro?",
+          "options": [
+            "Sì, se è completamente limpido",
+            "Sì, se aggiungi limone",
+            "No, verifica il trattamento e le condizioni di conservazione"
+          ]
+        },
+        {
+          "title": "Uova, latticini e allergeni",
+          "text": "Per le bevande con uovo crudo scegli ovoprodotti pastorizzati adatti a questo uso. Verifica in anticipo latticini, uova, frutta a guscio e altri ingredienti. Leggi anche le etichette delle alternative vegetali. Shaker, filtri e misurini possono trasferire allergeni alla bevanda successiva. Togliere una guarnizione non annulla il contatto già avvenuto.",
+          "practice": "Apri Reading Nook e Pinch Hitter. Trova l’albume, l’orzata e l’aquafaba nelle due ricette. Se non puoi verificare che gli ingredienti e gli utensili soddisfino le esigenze dell’ospite, interrompi il servizio.",
+          "question": "Cosa fai se una persona ti segnala un’allergia?",
+          "options": [
+            "Verificare ogni ingrediente e prevenire i contatti crociati",
+            "Togliere solo la guarnizione",
+            "Diluire di più la bevanda"
+          ]
+        },
+        {
+          "title": "Utensili e vaschetta del ghiaccio",
+          "text": "Prima e dopo aver maneggiato alimenti, lava le mani con acqua corrente e sapone strofinando per almeno 20 secondi. Pulisci superfici, coltelli, misurini e parti rimovibili dei filtri. Segui le istruzioni dei prodotti per pulire e sanificare. Usa una paletta pulita per il ghiaccio da servire. Non raccoglierlo mai con un bicchiere. Se del vetro si rompe nella vaschetta, smetti di usarla, getta tutto il ghiaccio interessato e pulisci a fondo la vaschetta prima di riempirla.",
+          "practice": "Organizza il banco in ordine di servizio. Tieni separati gli utensili puliti, quelli usati e il ghiaccio da servire. Controlla dove appoggi la paletta.",
+          "question": "Con cosa prelevi il ghiaccio dalla vaschetta?",
+          "options": [
+            "Un bicchiere di servizio sottile",
+            "Una paletta per il ghiaccio pulita",
+            "Un bicchiere già usato"
+          ]
+        },
+        {
+          "title": "Rischi dell’alcol e alternative analcoliche",
+          "text": "Anche a bassa gradazione l’alcol comporta rischi per la salute. I minori, le persone in gravidanza e chi deve guidare dovrebbero evitare l’alcol. Non basarti mai sulle stime del simulatore per decidere se puoi guidare. Se un ospite deve evitare del tutto l’alcol, verifica ogni etichetta e usa utensili puliti e separati.",
+          "practice": "Esercitati a bilanciare succo di lime, sciroppo e soda dopo aver verificato che siano privi di alcol. In una ricetta con liquore cerca le fonti di alcol che possono sfuggire.",
+          "question": "Una bassa gradazione alcolica garantisce che tu possa guidare in sicurezza dopo aver bevuto?",
+          "options": [
+            "Sì, per una piccola porzione",
+            "Sì, se aggiungi altro ghiaccio",
+            "No. Evita l’alcol prima di guidare."
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Cocktail analcolici",
+      "intro": "Lavora separatamente su equilibrio, freschezza, aroma e consistenza. Gli esempi usano i dati del catalogo. Prima di servire verifica le etichette dei prodotti reali e i possibili contatti crociati.",
+      "goal": "Costruire un profilo gustativo articolato con succhi, erbe, tè o bevande gassate.",
+      "lessons": [
+        {
+          "title": "Controllare ogni bottiglia",
+          "text": "Alcune ricette dette analcoliche si limitano a omettere i distillati. Altre bevande devono essere del tutto prive di alcol. Il ginger beer varia da un prodotto all’altro e bitter, bevande fermentate ed estratti possono contenere alcol. Uno zero nel catalogo dipende dai dati inseriti e dalla precisione visualizzata. Se il requisito è rigoroso, usa prodotti con etichette e ingredienti verificabili.",
+          "practice": "Leggi la scheda dello Shirley Temple. Individua un ingrediente di cui devi verificare l’etichetta, poi esercitati a preparare il cocktail in modalità Miscelazione libera.",
+          "question": "Il nome «ginger beer» basta a garantire che il prodotto non contenga alcol?",
+          "options": [
+            "No, controlla l’etichetta del prodotto specifico",
+            "Sì",
+            "Basta il colore"
+          ]
+        },
+        {
+          "title": "Sostituire la struttura data dal distillato",
+          "text": "Omettere un distillato toglie volume e sapore. Prova l’astringenza del tè, la lieve amarezza del pompelmo o il piccante dello zenzero per sostenere l’equilibrio tra dolce e acido. Unisci prima gli ingredienti non gassati, aggiungi acqua frizzante e controlla le proporzioni. Una bibita zuccherata cambia anche le fonti di zucchero.",
+          "practice": "Confronta i due succhi del Temperance Grapefruit Collins. Modifica solo lo sciroppo, controlla la quota di succo e scrivi una previsione sul risultato.",
+          "question": "Cosa devi rivalutare se sostituisci la soda con una bibita zuccherata?",
+          "options": [
+            "La lunghezza dello stelo",
+            "Le fonti di dolcezza e la quantità totale di dolcificante",
+            "La lunghezza dello stecchino da cocktail"
+          ]
+        },
+        {
+          "title": "Aromi freschi prima del primo sorso",
+          "text": "Cetriolo, menta e rosmarino profumano già prima del primo sorso. Premi delicatamente il cetriolo per liberarne il succo. Batti leggermente le foglie aromatiche tra le mani e sistemale vicino al bordo per evitare frammenti nel liquido. Lo sciroppo speziato aggiunge zucchero oltre all’aroma, quindi controlla la dolcezza man mano.",
+          "practice": "Esercitati a premere delicatamente il cetriolo nel Mango Mule ed esamina il cocktail filtrato. In una combinazione di zenzero, rosmarino e mirtillo rosso americano riconosci le note speziate, erbacee e fruttate.",
+          "question": "Come aggiungi profumo di erbe fresche con pochissimi frammenti di foglie?",
+          "options": [
+            "Ridurre le foglie in purea",
+            "Pestare le foglie ripetutamente",
+            "Battere leggermente le foglie e metterle vicino al bordo"
+          ]
+        },
+        {
+          "title": "Conservare bollicine e consistenza",
+          "text": "Mescola prima le puree dense e gli sciroppi. Raffredda gli ingredienti gassati e aggiungili per ultimi in un bicchiere aperto. Per una bevanda densa, solleva delicatamente la miscela con il cucchiaio da bar per distribuirla dal basso verso l’alto. Non mettere liquidi gassati in uno shaker chiuso per evitare accumuli di pressione e fuoriuscite.",
+          "practice": "Individua gli ingredienti non gassati nell’esercizio del Mango Mule. In quale recipiente va il ginger beer? Confronta lo spazio rimasto nel bicchiere con il volume da versare.",
+          "question": "Quando aggiungi una bevanda gassata?",
+          "options": [
+            "Prima di chiudere e shakerare",
+            "Al servizio, in un bicchiere aperto",
+            "Mentre il frullatore gira ad alta velocità"
+          ]
+        },
+        {
+          "title": "Adattare un classico",
+          "text": "Parti da un Collins o un Mule per creare un long drink. Scegli un nuovo aroma dominante mantenendo l’equilibrio tra acidità, dolcezza ed effervescenza. Per un cocktail più ricco prova succo d’ananas e crema di cocco con il finale leggermente amaro della tonica. Ricalcola l’apporto di acidi, zuccheri e volume di ogni sostituto.",
+          "practice": "In laboratorio usa come riferimento il Painkiller (NA). Scegli ingredienti chiaramente indicati come analcolici in etichetta. Annota il motivo di ogni sostituzione, le proporzioni effettive, la consistenza prevista e il bicchiere, poi salva una variante.",
+          "question": "Cosa è più utile annotare nel primo confronto con un originale alcolico?",
+          "options": [
+            "Le sostituzioni, le proporzioni, il metodo e le differenze previste",
+            "Solo il nuovo nome",
+            "Solo il colore del bicchiere"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Conservare le bollicine",
+      "why": "Un calice da vino accoglie ghiaccio, gin e tonica lasciando spazio per la guarnizione. Raffredda il calice, scola l’acqua di fusione, poi aggiungi il gin e la guarnizione. Fai scorrere la tonica lungo il cucchiaio da bar e termina con un solo giro delicato.",
+      "experiment": "Mantieni invariato il gin e cambia la tonica. Confronta il volume totale e la gradazione alcolica."
+    },
+    "screwdriver": {
+      "title": "Bilanciare due ingredienti",
+      "why": "La vodka apporta l’alcol. Il succo d’arancia aggiunge dolcezza, acidità e polpa. La ricetta comincia con il ghiaccio. Usa un misurino per mantenere le proporzioni tra le preparazioni e annota a parte le differenze nel succo.",
+      "experiment": "Cambia solo la quantità di succo d’arancia. Confronta il colore con la quota di succo nel cocktail."
+    },
+    "cuba-libre": {
+      "title": "Distinguere acidità e aroma",
+      "why": "Rum chiaro e cola formano un long drink. L’acidità del succo di lime bilancia la dolcezza. Il bicchiere highball lascia spazio al ghiaccio e alla bibita gassata. Mescola delicatamente quando aggiungi la cola.",
+      "experiment": "Tieni costante la cola e prepara una variante con un po’ più di succo di lime. Confronta l’equilibrio tra dolce e acido."
+    },
+    "moscow-mule": {
+      "title": "Quando aggiungere il lime",
+      "why": "Vodka, ginger beer e succo di lime hanno ruoli diversi. Questa ricetta unisce prima vodka e ginger beer, poi aggiunge il succo di lime e richiede una mescolata delicata. Usa una tazza con rivestimento integro adatto alle bevande acide oppure servi in un bicchiere di vetro.",
+      "experiment": "Prova lo stesso volume di un altro ginger beer con una nota di zenzero più o meno piccante. Annota ciò che noti."
+    },
+    "old-fashioned": {
+      "title": "Distribuire le piccole dosi",
+      "why": "Sciroppo, bitter aromatico e bitter all’arancia facoltativo possono raccogliersi sul fondo. Ruota delicatamente il bicchiere per mescolarli prima di aggiungere ghiaccio e bourbon. Presta attenzione agli spruzzi di bitter e all’acqua di fusione.",
+      "experiment": "Mantieni fissa la dose di whiskey. Aggiungi ghiaccio e confronta il risultato dopo due diversi tempi di miscelazione."
+    },
+    "negroni": {
+      "title": "Preparare nel bicchiere di servizio",
+      "why": "Gin, Campari e vermouth dolce definiscono insieme l’aroma e il finale. Questa versione si prepara direttamente nel bicchiere. Raffreddalo, aggiungi ghiaccio e mescola delicatamente fino a distribuire gli ingredienti in modo uniforme.",
+      "experiment": "Sostituisci il gin con il bourbon. Confronta le proporzioni e il metodo con il Boulevardier."
+    },
+    "manhattan": {
+      "title": "Mescolare nel mixing glass",
+      "why": "Whiskey di segale, vermouth dolce e bitter possono restare limpidi mentre li mescoli. Fai scorrere con regolarità il cucchiaio da bar lungo la parete interna. Filtra in un bicchiere freddo lasciando il ghiaccio nel mixing glass.",
+      "experiment": "Modifica la proporzione di vermouth dolce e confronta colore, gradazione e corpo previsto."
+    },
+    "martini": {
+      "title": "Come una piccola dose cambia l’aroma",
+      "why": "Questa versione si distingue per l’equilibrio tra gin e vermouth secco. Il bitter all’arancia e la scorza di agrumi aggiungono aromi delicati. Raffredda il bicchiere, mescola il cocktail, filtra trattenendo il ghiaccio, poi prepara la scorza.",
+      "experiment": "Cambia solo la dose di vermouth secco. Confronta la quota di gin e la gradazione stimata."
+    },
+    "daiquiri": {
+      "title": "Shakerare un sour a tre ingredienti",
+      "why": "Rum chiaro, succo di lime e sciroppo illustrano tre ruoli distinti. Incorpora prima il dolcificante. Shakera con ghiaccio e filtra in una coppa fredda lasciando il ghiaccio nello shaker.",
+      "experiment": "Mantieni costanti il rum e il succo. Varia la dose di sciroppo a piccoli passi e annota ogni modifica."
+    },
+    "margarita": {
+      "title": "Un mezzo bordo di sale",
+      "why": "Il liquore all’arancia apporta dolcezza e alcol. Sala solo metà del bordo esterno per non far cadere sale nel cocktail e poter confrontare i due lati. Dosa ogni ingrediente separatamente, shakera con ghiaccio e filtra.",
+      "experiment": "Ometti lo sciroppo d’agave facoltativo. Confronta il volume e le fonti di dolcezza con la versione originale."
+    },
+    "mojito": {
+      "title": "Preservare la menta e le bollicine",
+      "why": "Unisci delicatamente succo di lime, zucchero e menta. Nota in quali fasi la ricetta aggiunge la soda. Ghiaccio e menta occupano spazio. Dopo aver colmato il bicchiere, solleva delicatamente la miscela con il cucchiaio da bar.",
+      "experiment": "L’originale aggiunge la soda in due volte. L’esercizio versa tutta la quantità indicata in un’unica aggiunta finale. Controlla lo spazio prima e dopo il ghiaccio e individua il momento della prima aggiunta."
+    },
+    "whiskey-sour": {
+      "title": "Cosa crea la schiuma?",
+      "why": "Bourbon, succo di limone e sciroppo formano il sour. L’albume modifica la consistenza. Segui la ricetta scelta per decidere se usarlo e in quale quantità. Per una bevanda reale scegli un ovoprodotto pastorizzato adatto al consumo senza cottura.",
+      "experiment": "Confronta le versioni con e senza albume. Annota le differenze di consistenza separatamente dalle eventuali variazioni di gradazione."
+    },
+    "cosmopolitan": {
+      "title": "Due succhi in un cocktail",
+      "why": "Cointreau e succo di lime apportano aroma di agrumi e acidità. Il succo di mirtillo rosso americano cambia anche il colore. Shakera i succhi con gli alcolici e filtra in un bicchiere da cocktail.",
+      "experiment": "Mantieni costanti il distillato di base e il liquore. Confronta dosi diverse di succo di mirtillo rosso americano."
+    },
+    "sidecar": {
+      "title": "I ruoli del liquore all’arancia",
+      "why": "Il cognac forma la base, il succo di limone apporta acidità e il liquore all’arancia aggiunge alcol, dolcezza e aroma. Raffredda il bicchiere, shakera con ghiaccio e filtra.",
+      "experiment": "Confronta il Sidecar e il Margarita. Individua la struttura comune, poi evidenzia i diversi distillati di base e le fonti di acidità."
+    },
+    "espresso-martini": {
+      "title": "Uno strato uniforme di schiuma fine",
+      "why": "Questa versione usa vodka, liquore al caffè, sciroppo ed espresso. Le condizioni del caffè e il modo di shakerare influiscono sulla schiuma. Tieni pronto un bicchiere freddo. Non agitare mai liquidi caldi in uno shaker chiuso.",
+      "experiment": "Varia la dose di liquore al caffè. Osserva come cambiano insieme la dolcezza, il sapore di caffè e la gradazione alcolica."
+    },
+    "mai-tai": {
+      "title": "Due rum e due sciroppi",
+      "why": "Rum scuro e rum agricolo in parti uguali si uniscono al curaçao all’arancia e al succo di lime. I 15 ml di orzata apportano aroma di mandorla, i 7,5 ml di sciroppo di zucchero aggiungono dolcezza. Versa direttamente dallo shaker con il ghiaccio lasciando abbastanza spazio nel bicchiere. Verifica prima eventuali allergie alle mandorle o ad altri ingredienti.",
+      "experiment": "Somma le dosi dei due rum. Mantieni fisso il totale e cambia il rapporto tra i due."
+    },
+    "pina-colada": {
+      "title": "Frullare ingredienti densi con ghiaccio",
+      "why": "Il succo d’ananas e la crema di cocco zuccherata danno corpo alla bevanda. Resta sotto il livello massimo della caraffa e monta il coperchio come indicato prima di frullare. Usa un bicchiere grande per la miscela spumosa.",
+      "experiment": "Cambia solo la dose di crema di cocco. Confronta la densità apparente della bevanda con la consistenza che osservi realmente."
+    },
+    "french-75": {
+      "title": "Shakerare prima di aggiungere lo champagne",
+      "why": "Shakera gin, succo di limone e sciroppo. Filtra in una flûte prima di aggiungere lo champagne, che apporta sia alcol sia bollicine. Lascia spazio per la schiuma e mescola delicatamente.",
+      "experiment": "Sostituisci lo champagne con acqua frizzante di cui hai verificato l’assenza di alcol. Confronta la gradazione alcolica. Il gin contiene ancora alcol."
+    },
+    "singapore-sling": {
+      "title": "Controllare un lungo elenco di ingredienti",
+      "why": "La ricetta unisce gin, vari liquori, bitter, sciroppo e succhi. Spunta gli ingredienti dall’elenco, cominciando dalle piccole dosi aromatiche. Ricontrolla alla fine i succhi d’ananas e di lime. La shakerata incorpora aria, quindi lascia spazio per la schiuma nel bicchiere hurricane.",
+      "experiment": "Scegli una delle dosi più piccole. Confronta la sua quota sul volume totale con il probabile contributo all’aroma."
+    },
+    "ramos-fizz": {
+      "title": "Creare la schiuma in più fasi",
+      "why": "Shakera prima con il ghiaccio. Filtra due volte per eliminare le schegge, poi shakera senza ghiaccio per affinare la schiuma. Dosa con cura panna, albume e acqua di fiori d’arancio. Tieni la soda fuori dallo shaker chiuso e versala lentamente alla fine.",
+      "experiment": "Osserva il ghiaccio e la schiuma nella dimostrazione della shakerata inversa, prima con ghiaccio e poi senza. Confronta i tempi di ciascuna fase con le istruzioni originali."
+    },
+    "b-52": {
+      "title": "Mantenere distinti tre strati",
+      "why": "Raffredda gli ingredienti e il bicchierino. Rispetta l’ordine della ricetta e versa lentamente il secondo e il terzo strato su un cucchiaio da bar. Contenuto di zucchero e gradazione influiscono sulla densità reale di ciascun prodotto. La dimostrazione mostra gli strati nell’ordine di versaggio.",
+      "experiment": "Ripeti con le stesse quantità, poi mescola alla fine. Confronta la versione a strati e quella mescolata."
+    },
+    "caipirinha": {
+      "title": "Spremere il lime",
+      "why": "Premi delicatamente lime e zucchero sul fondo del bicchiere per liberare succo e un po’ di oli della scorza. Pestare troppo a lungo la parte bianca può produrre amarezza. Aggiungi ghiaccio, versa la cachaça e mescola.",
+      "experiment": "Annota come hai tagliato il lime e quante volte lo hai premuto. Osserva i solidi nella simulazione e registra separatamente l’eventuale amarezza nella preparazione reale."
+    },
+    "bamboo": {
+      "title": "Confrontare due ingredienti a base di vino",
+      "why": "Sherry fino e vermouth secco formano la base di questa versione. Una piccola dose di bitter dà profondità aromatica. Mescola con ghiaccio, filtra in un bicchiere freddo e spremi una scorza di agrume sulla superficie.",
+      "experiment": "Confronta la base, la gradazione e il profumo sul bordo con quelli di un Martini. Quale ingrediente complementare hanno in comune?"
+    },
+    "americano": {
+      "title": "Allungare un aperitivo dolceamaro",
+      "why": "Vermouth dolce e Campari formano la base. La soda aggiunge volume e bollicine. Il bicchiere indicato nelle istruzioni può differire da quello della scheda. Scegli un bicchiere che contenga tutto il liquido e il ghiaccio.",
+      "experiment": "Affiancalo a un Negroni. Quali ingredienti restano uguali e quali cambiano?"
+    },
+    "bloody-mary": {
+      "title": "Aggiungere i condimenti sapidi per gradi",
+      "why": "Il succo di pomodoro dà corpo. Limone, salsa piccante e salsa Worcestershire regolano acidità, piccantezza e sapidità. L’originale prevede di mescolare delicatamente nel mixing glass e poi versare in un bicchiere basso. Verifica le unità di ogni piccola dose.",
+      "experiment": "Sostituisci solo il succo di pomodoro. Leggi il contenuto di sale del nuovo prodotto prima di decidere se mantenere la dose originale di sale."
+    },
+    "paloma": {
+      "title": "Lasciare spazio per la soda al pompelmo",
+      "why": "Tequila blanco e succo di lime formano la base. L’originale divide la soda tra l’inizio e la fine della preparazione nel bicchiere. Mescola delicatamente e osserva come viene usata la piccola dose di sale.",
+      "experiment": "Confronta le due aggiunte delle istruzioni con il versaggio unico di 120 ml di soda al pompelmo nell’esercizio. Le istruzioni citano anche ¼ fl oz di succo di pompelmo. L’esercizio segue la lista degli ingredienti, che non include questo succo."
+    },
+    "aviation": {
+      "title": "Dosare la crema di violetta",
+      "why": "Accanto a gin e succo di limone, maraschino e crema di violetta aggiungono entrambi dolcezza e aroma. Per piccole dosi di liquore usa un misurino con tacche leggibili. Shakera e filtra in un bicchiere freddo.",
+      "experiment": "Riduci la crema di violetta. Annota se il colore e l’aroma floreale stimato cambiano insieme."
+    },
+    "paper-plane": {
+      "title": "Bilanciare più sapori",
+      "why": "Bourbon, Amaro Nonino, Aperol e succo di limone uniscono aromi di cereali, sapori dolceamari e acidità. Dosa ogni ingrediente, shakera con ghiaccio e filtra.",
+      "experiment": "Modifica solo il succo di limone. Puoi spiegare la variazione della gradazione usando la quantità di alcol puro e il volume totale di liquido?"
+    },
+    "boulevardier": {
+      "title": "Una base e un metodo diversi",
+      "why": "Il bourbon si abbina a vermouth dolce e Campari. Mescola questa versione nel mixing glass e filtra per servire. Nel confronto con il Negroni osserva sia le proporzioni sia il metodo.",
+      "experiment": "Mantieni fisse le dosi dei due ingredienti complementari e cambia il distillato di base. Confronta il risultato con il Negroni salvato nel tuo bar."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Dosare",
+      "definition": "Usa il misurino per versare ogni volta la stessa quantità.",
+      "principle": "Pochi millilitri di sciroppo in più possono cambiare l’equilibrio di un sour. Impara a ripetere le dosi con precisione prima di modificare la ricetta.",
+      "scope": "Ogni volta che prepari una ricetta o confronti varianti.",
+      "steps": [
+        "Tieni il misurino per la parte stretta e controlla le unità e la tacca di riempimento.",
+        "Versa prima rapidamente, poi rallenta. Leggi il livello all’altezza degli occhi.",
+        "Svuota il misurino nel recipiente previsto prima di dosare l’ingrediente successivo."
+      ],
+      "error": "Leggere il livello con il misurino inclinato o confondere le capacità dei due lati.",
+      "caution": "Esercitati con l’acqua. Versa tre dosi da 15 ml nello stesso bicchiere e controlla quanto ti avvicini a 45 ml."
+    },
+    "build": {
+      "name": "Preparare direttamente nel bicchiere",
+      "definition": "Aggiungi gli ingredienti in ordine direttamente nel bicchiere di servizio.",
+      "principle": "Senza travasi, l’ordine di versaggio influisce direttamente su diluizione ed effervescenza.",
+      "scope": "Long drink frizzanti come Gin Tonic e Cuba Libre e alcuni short drink serviti in bicchieri bassi.",
+      "steps": [
+        "Prepara il bicchiere e il ghiaccio come indicato.",
+        "Dosa il distillato di base e gli ingredienti non gassati.",
+        "Colma con la bevanda gassata. Se necessario, solleva delicatamente la miscela dal fondo con un solo movimento del cucchiaio da bar."
+      ],
+      "error": "Versare la soda da troppo in alto o lasciare lo sciroppo denso sul fondo.",
+      "caution": "Verifica che il bicchiere contenga tutti gli ingredienti e il ghiaccio lasciando un piccolo margine."
+    },
+    "stir": {
+      "name": "Mescolare",
+      "definition": "Con il cucchiaio da bar fai girare insieme ghiaccio e liquido in una sola direzione.",
+      "principle": "Scorrendo a contatto con il ghiaccio, il cocktail si raffredda e si diluisce gradualmente incorporando pochissima aria.",
+      "scope": "Cocktail limpidi a base di distillati, vini liquorosi e bitter aromatici.",
+      "steps": [
+        "Dosa gli ingredienti e aggiungi abbondante ghiaccio nuovo.",
+        "Tieni il dorso del cucchiaio contro la parete. Fai ruotare il manico tra le dita in modo che il ghiaccio giri come un blocco unico.",
+        "Controlla la temperatura e la diluizione, poi filtra nel bicchiere di servizio."
+      ],
+      "error": "Urtare il ghiaccio con il cucchiaio o creare un vortice che trascina piccole bolle d’aria.",
+      "caution": "Per un confronto attendibile mantieni uguali il ghiaccio e la temperatura iniziale. Varia solo il numero di giri."
+    },
+    "shake": {
+      "name": "Shakerare",
+      "definition": "Muovi rapidamente avanti e indietro il ghiaccio, il liquido e l’aria nello shaker chiuso.",
+      "principle": "Il movimento del ghiaccio e le forze di taglio nel liquido disperdono rapidamente succo e sciroppo incorporando bollicine d’aria.",
+      "scope": "Short drink con succhi, sciroppi o ingredienti più densi.",
+      "steps": [
+        "Versa prima gli ingredienti non gassati e aggiungi il ghiaccio per ultimo.",
+        "Controlla la chiusura. Afferra le due estremità, orienta lo shaker lontano dalle altre persone e agita avanti e indietro con ritmo regolare.",
+        "Apri lo shaker e filtra o versa insieme al ghiaccio, come indicato."
+      ],
+      "error": "Riempire troppo lo shaker lasciando al ghiaccio poco spazio per muoversi.",
+      "caution": "Non agitare mai liquidi caldi o gassati in uno shaker chiuso. Versa subito dopo aver shakerato per limitare l’ulteriore diluizione."
+    },
+    "dryShake": {
+      "name": "Shakerare senza ghiaccio",
+      "definition": "Shakera l’ingrediente schiumogeno con gli altri liquidi prima di aggiungere il ghiaccio.",
+      "principle": "Senza ghiaccio né acqua di fusione, gli ingredienti schiumogeni come l’albume possono prima incorporare bene l’aria.",
+      "scope": "Cocktail con albume o uovo intero e ricette che prevedono una shakerata senza ghiaccio.",
+      "steps": [
+        "Prepara l’ingrediente schiumogeno come indicato.",
+        "Chiudi lo shaker senza ghiaccio. Tieni saldamente unite le due parti con entrambe le mani e agita.",
+        "Apri lo shaker, aggiungi il ghiaccio, agita di nuovo e filtra come indicato."
+      ],
+      "error": "Dimenticare di raffreddare il cocktail dopo la shakerata senza ghiaccio o non accorgersi dei residui di ghiaccio nello shaker.",
+      "caution": "Usa ovoprodotti pastorizzati nelle bevande senza cottura. Né la shakerata senza ghiaccio né l’alcol rendono sicure le uova crude."
+    },
+    "reverseDryShake": {
+      "name": "Shakerata inversa, con e poi senza ghiaccio",
+      "definition": "Shakera con ghiaccio, filtra per trattenerlo, poi rimetti il cocktail nello shaker vuoto e agita di nuovo senza ghiaccio.",
+      "principle": "La prima shakerata raffredda e diluisce il cocktail. L’ultima forma la schiuma.",
+      "scope": "Cocktail con schiuma per cui la ricetta indica di shakerare con ghiaccio prima della fase senza ghiaccio.",
+      "steps": [
+        "Shakera la base non gassata con il ghiaccio.",
+        "Filtra due volte in un secondo recipiente e getta tutto il ghiaccio rimasto nello shaker.",
+        "Rimetti il cocktail nello shaker, agita senza ghiaccio e versa nel bicchiere. Se prevista, aggiungi la soda alla fine."
+      ],
+      "error": "Lasciare schegge di ghiaccio nello shaker o chiuderlo con la soda all’interno.",
+      "caution": "Le ricette dello stesso cocktail possono variare. Rispetta la sequenza della versione scelta."
+    },
+    "muddle": {
+      "name": "Pestare",
+      "definition": "Premi frutta o erbe contro il fondo del recipiente con un pestello per liberare succo o aroma.",
+      "principle": "La frutta richiede una pressione sufficiente a rompere la polpa e liberare il succo. Alle foglie basta un tocco leggero per sprigionare il profumo.",
+      "scope": "Ingredienti freschi come spicchi di lime, frutti di bosco e menta.",
+      "steps": [
+        "Scegli un recipiente robusto a fondo piatto.",
+        "Per la frutta premi verso il basso con una lieve rotazione. Premi le foglie delicatamente.",
+        "Fermati appena senti il profumo delle erbe o hai abbastanza succo, poi aggiungi gli altri liquidi."
+      ],
+      "error": "Ridurre le erbe in poltiglia o estrarre l’amaro della parte bianca degli agrumi.",
+      "caution": "Tieni ferma la parte bassa del recipiente con il palmo. Non pestare mai in un calice sottile."
+    },
+    "blend": {
+      "name": "Frullare",
+      "definition": "Unisci liquidi, frutta e ghiaccio nel frullatore per ottenere una consistenza uniforme.",
+      "principle": "I cristalli di ghiaccio più piccoli espongono più superficie al liquido. Aggiungendo il ghiaccio per gradi puoi controllare densità e diluizione lungo il percorso.",
+      "scope": "Cocktail ghiacciati e ricette più dense con latte di cocco o frutta.",
+      "steps": [
+        "Verifica che il frullatore possa tritare il ghiaccio. Inserisci i liquidi e gli ingredienti morbidi come indicato dal produttore.",
+        "Aggiungi un po’ di ghiaccio, fissa il coperchio e frulla brevemente.",
+        "Ferma il frullatore e verifica la fluidità prima di aggiungere altro ghiaccio o frullare ancora."
+      ],
+      "error": "Aggiungere tanto ghiaccio da far girare le lame a vuoto o frullare così a lungo da rendere la bevanda acquosa.",
+      "caution": "Attendi che le lame siano del tutto ferme prima di aprire il coperchio. Tieni mani e utensili fuori dal frullatore in funzione."
+    },
+    "layer": {
+      "name": "Stratificare",
+      "definition": "Fai scorrere delicatamente l’ingrediente successivo sul dorso di un cucchiaio perché si posi sullo strato precedente.",
+      "principle": "Gli strati si formano grazie alle differenze di densità e a movimenti minimi. Zucchero, gradazione e temperatura possono influire sull’ordine.",
+      "scope": "Short drink a strati distinti o con uno strato galleggiante, per esempio di panna.",
+      "steps": [
+        "Versa lo strato di fondo come indicato. Avvicina il dorso di un cucchiaio da bar alla superficie.",
+        "Lascia scorrere lentamente un filo sottile sul dorso del cucchiaio.",
+        "Solleva il cucchiaio man mano che il livello sale. Lascia assestare gli strati prima di aggiungere il successivo."
+      ],
+      "error": "Versare troppo velocemente o da troppo in alto rompendo lo strato precedente.",
+      "caution": "La densità dello stesso ingrediente può variare tra marche. Il simulatore mostra l’ordine di aggiunta. Fai una prova con piccole quantità in un bicchiere reale."
+    },
+    "strain": {
+      "name": "Filtrare",
+      "definition": "Trattieni il ghiaccio di miscelazione con un filtro mentre versi nel bicchiere di servizio.",
+      "principle": "Togliere subito il ghiaccio rallenta l’ulteriore diluizione. La dimensione dei fori determina quali particelle passano.",
+      "scope": "Cocktail mescolati o shakerati, serviti senza ghiaccio o con ghiaccio nuovo.",
+      "steps": [
+        "Prepara il bicchiere di servizio e l’eventuale ghiaccio nuovo previsto dalla ricetta.",
+        "Posiziona il filtro sul recipiente e tienilo ben fermo.",
+        "Inclina lentamente il recipiente e dirigi un flusso costante nel bicchiere."
+      ],
+      "error": "Inclinare il recipiente prima di fissare il filtro o versare il ghiaccio di miscelazione in un cocktail da servire senza ghiaccio.",
+      "caution": "Controlla il flusso e trattieni il ghiaccio nel recipiente di preparazione. Non occorre versare dall’alto."
+    },
+    "doubleStrain": {
+      "name": "Doppia filtrazione",
+      "definition": "Tieni un colino a maglia fine tra il filtro principale e il bicchiere di servizio.",
+      "principle": "Il primo filtro trattiene il ghiaccio. Il secondo raccoglie i frammenti di frutta ed erbe e i cristalli di ghiaccio.",
+      "scope": "Cocktail shakerati che richiedono una consistenza liscia o una superficie pulita.",
+      "steps": [
+        "Metti il colino a maglia fine sopra il bicchiere.",
+        "Fissa il filtro principale sullo shaker e versa al centro del colino.",
+        "Rallenta il versaggio e lascia scolare naturalmente le ultime gocce."
+      ],
+      "error": "Forzare il liquido attraverso la maglia ostruita con un cucchiaio spingendo particelle fini nel bicchiere.",
+      "caution": "Se il cocktail deve conservare parte della polpa, usa un solo filtro come indicato nella ricetta."
+    },
+    "chill": {
+      "name": "Raffreddare",
+      "definition": "Raffredda il bicchiere di servizio prima di miscelare il cocktail.",
+      "principle": "Un bicchiere raffreddato cede meno calore alla bevanda. Così uno short drink servito senza ghiaccio resta freddo più a lungo.",
+      "scope": "Cocktail filtrati per trattenere il ghiaccio, come Martini e Manhattan.",
+      "steps": [
+        "Scegli un bicchiere integro adatto al raffreddamento.",
+        "Riempilo con acqua e ghiaccio mentre prepari il cocktail.",
+        "Svuotalo appena prima di versare e verifica che non vi siano residui d’acqua."
+      ],
+      "error": "L’acqua di fusione rimasta nel bicchiere annacqua il primo sorso.",
+      "caution": "Evita sbalzi termici quando raffreddi un bicchiere caldo."
+    },
+    "rim": {
+      "name": "Bordare il bicchiere",
+      "definition": "Rivesti tutto il bordo esterno del bicchiere o solo metà con sale, zucchero o un altro condimento.",
+      "principle": "Il condimento tocca la lingua al primo sorso. Coprendo solo metà del bordo puoi assaggiare con o senza condimento.",
+      "scope": "Cocktail con bordo di sale, zucchero o spezie.",
+      "steps": [
+        "Distribuisci un po’ di condimento su un piatto piano pulito.",
+        "Passa leggermente uno spicchio di agrume all’esterno del bordo.",
+        "Inclina il bicchiere e fai rotolare metà del bordo nel condimento. Picchietta per eliminare i granelli in eccesso."
+      ],
+      "error": "Immergere tutto il bordo nel succo può far finire sale o zucchero nella bevanda.",
+      "caution": "Prepara il bordo prima di versare. Getta il condimento usato senza rimetterlo nel barattolo."
+    },
+    "ice": {
+      "name": "Scegliere il ghiaccio",
+      "definition": "Scegli cubetti, ghiaccio tritato o una sfera in base alla ricetta e al servizio.",
+      "principle": "A parità di peso, i pezzi piccoli espongono più superficie. Anche la temperatura iniziale, l’acqua superficiale e il movimento influiscono sulla diluizione.",
+      "scope": "Cubetti per shakerare o mescolare, ghiaccio tritato per cocktail ghiacciati e long drink tropicali, pezzi grandi per short drink da sorseggiare lentamente.",
+      "steps": [
+        "Verifica che il ghiaccio sia pulito e inodore.",
+        "Assicurati che il ghiaccio passi dall’imboccatura e lasci spazio alla bevanda.",
+        "Aggiungi il ghiaccio con pinze o paletta. Verifica se la ricetta prevede ghiaccio nuovo al servizio."
+      ],
+      "error": "Usare così poco ghiaccio da farlo sciogliere rapidamente.",
+      "caution": "Tieni il ghiaccio delle bevande separato da quello usato per raffreddare le bottiglie. Non raccogliere mai il ghiaccio con un bicchiere."
+    },
+    "top": {
+      "name": "Colmare",
+      "definition": "Aggiungi la soda, l’acqua tonica o il vino spumante come ultimo ingrediente liquido.",
+      "principle": "Il freddo e i gesti delicati aiutano a mantenere disciolta l’anidride carbonica.",
+      "scope": "Highball, Collins e cocktail con vino spumante.",
+      "steps": [
+        "Raffredda gli ingredienti e finisci di miscelare la base.",
+        "Versa lentamente lungo la parete interna e osserva la schiuma che sale.",
+        "Se necessario, solleva delicatamente la miscela dal fondo con un solo movimento del cucchiaio da bar."
+      ],
+      "error": "Agitare una bevanda gassata in uno shaker chiuso o mescolare ripetutamente fino a disperdere le bollicine.",
+      "caution": "La quantità per colmare dipende dal bicchiere, dal ghiaccio e dalla gradazione desiderata."
+    },
+    "foam": {
+      "name": "Creare la schiuma",
+      "definition": "Shakera per incorporare aria e permettere agli ingredienti che stabilizzano le bolle di formare uno strato di schiuma.",
+      "principle": "L’albume e i composti solubili del caffè influiscono sulla formazione e sulla durata delle bolle. Lo spessore ideale della schiuma varia con la ricetta.",
+      "scope": "Espresso Martini, sour con albume e fizz.",
+      "steps": [
+        "Prepara la base schiumogena come indicato e lascia spazio sufficiente nello shaker.",
+        "Shakera senza ghiaccio o con ghiaccio come previsto dalla ricetta.",
+        "Filtra nel bicchiere e lascia assestare la schiuma prima di guarnire."
+      ],
+      "error": "Shakerare sempre più a lungo senza controllare la diluizione o la temperatura degli ingredienti.",
+      "caution": "Usa ovoprodotti pastorizzati nelle bevande con uova. L’altezza della schiuma simulata illustra solo la consistenza."
+    },
+    "express": {
+      "name": "Spremere la scorza",
+      "definition": "Spremi una striscia di scorza di agrume sopra la bevanda con il lato colorato verso la superficie per liberare gli oli.",
+      "principle": "La pressione rompe le ghiandole oleifere della scorza e libera oli aromatici sulla superficie della bevanda e sul bordo del bicchiere.",
+      "scope": "La scorza di limone si adatta agli short drink rinfrescanti. Quella d’arancia accompagna spesso il whisky e i cocktail dolceamari.",
+      "steps": [
+        "Lava e asciuga il frutto, poi ricava una striscia larga e sottile di scorza.",
+        "Rivolgi il lato colorato verso la bevanda e piega i bordi verso l’interno.",
+        "Secondo la ricetta, strofina il bordo, aggiungi la scorza o scartala."
+      ],
+      "error": "Rivolgere la parte bianca verso la bevanda o immergere subito una scorza spessa.",
+      "caution": "Tieni gli oli degli agrumi lontani dagli occhi. Non serve una fiamma libera."
+    },
+    "prep": {
+      "name": "Preparare gli ingredienti",
+      "definition": "Prima di assemblare il cocktail lava, taglia, spremi, filtra o prepara gli sciroppi.",
+      "principle": "Avere tutto pronto limita le attese dopo l’aggiunta del ghiaccio. Registra separatamente ogni lotto di succo fresco o sciroppo.",
+      "scope": "Ricette con agrumi freschi, sciroppi aromatizzati, infusioni o guarnizioni elaborate.",
+      "steps": [
+        "Leggi l’intera ricetta ed elenca le operazioni da svolgere in anticipo.",
+        "Prepara gli ingredienti con utensili puliti e tienili separati.",
+        "Prima di dosare, annota il lotto, le unità e l’ora di preparazione."
+      ],
+      "error": "Sostituire a parità di volume sciroppi di concentrazioni diverse o trascurare il tempo necessario per i preparativi.",
+      "caution": "Per procedimenti lunghi come l’infusione o la chiarificazione consulta le istruzioni originali. Il simulatore usa ingredienti già preparati."
+    },
+    "garnish": {
+      "name": "Guarnire",
+      "definition": "Completa il cocktail con una scorza di agrume, erbe, frutta o un’altra guarnizione.",
+      "principle": "La guarnizione influisce su ciò che vedi e senti al naso quando avvicini il bicchiere alle labbra.",
+      "scope": "Segui la ricetta e scegli una guarnizione che si abbini agli ingredienti.",
+      "steps": [
+        "Prepara guarnizioni pulite e commestibili.",
+        "Scegli una guarnizione che il bicchiere possa sostenere e decidi come fissarla.",
+        "Mettila vicino al naso e lontano dal lato da cui si beve."
+      ],
+      "error": "Un frutto pesante può sbilanciare un calice sottile. Troppe erbe possono coprire l’aroma principale.",
+      "caution": "Orienta gli stecchini appuntiti lontano dalle labbra e lascia libera parte del bordo per bere."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Coppetta da cocktail",
+        "description": "Uno stelo sottile sostiene un cono rovesciato. L’ampia apertura avvicina gli aromi al naso e lo stelo tiene le dita calde lontane dalla coppa.",
+        "usage": "Per short drink freddi filtrati dal ghiaccio. Raffredda il bicchiere e lascia un piccolo margine sotto il bordo.",
+        "caution": "La coppa larga e poco profonda facilita le fuoriuscite. Tieni il bicchiere per lo stelo e non riempirlo troppo."
+      },
+      "Lowball": {
+        "name": "Bicchiere basso da whisky",
+        "description": "Le pareti basse e dritte e il fondo pesante abbassano il baricentro. L’imboccatura può accogliere un cubetto grande.",
+        "usage": "Per cocktail preparati direttamente sul ghiaccio e short drink in cui domina il distillato. Un cubetto grande aiuta a controllare la diluizione tra un sorso e l’altro.",
+        "caution": "Prima di pestare verifica che il fondo sia robusto e senza crepe. Con le pinze fai scendere un cubetto grande lungo la parete interna."
+      },
+      "Highball": {
+        "name": "Bicchiere highball",
+        "description": "Questo bicchiere alto dalle pareti dritte è di solito più stretto di un bicchiere basso. Può contenere più cubetti sovrapposti.",
+        "usage": "Per long drink con un distillato e soda, acqua tonica o succo. L’imboccatura stretta limita la superficie esposta all’aria.",
+        "caution": "Lascia spazio per la bevanda gassata e versala lentamente lungo la parete interna alla fine."
+      },
+      "Shot": {
+        "name": "Bicchierino",
+        "description": "Piccolo bicchiere con fondo spesso e pareti dritte o leggermente svasate.",
+        "usage": "Per piccoli cocktail a strati. Controlla l’altezza di ogni strato rispetto al bordo e agli altri strati.",
+        "caution": "Se mancano tacche calibrate usa un misurino. Durante la stratificazione tieni il dorso del cucchiaio vicino alla superficie."
+      },
+      "Coupe": {
+        "name": "Coppa da cocktail",
+        "description": "Una coppa arrotondata e poco profonda si allarga sopra uno stelo sottile.",
+        "usage": "Per sour filtrati e short drink con schiuma. L’ampia superficie permette di apprezzare il profumo e vedere bene la schiuma.",
+        "caution": "Raffredda la coppa e lascia spazio per la schiuma. Tienila per lo stelo per mantenere il cocktail freddo."
+      },
+      "Margarita": {
+        "name": "Bicchiere da Margarita",
+        "description": "Lo stelo sostiene una coppa a doppia curva, con un bordo ampio e un centro profondo.",
+        "usage": "L’ampio bordo si presta a essere salato per metà. La coppa contiene anche la consistenza granulosa di un Margarita ghiacciato.",
+        "caution": "Inumidisci solo l’esterno del bordo. Lasciane libera una parte per poter scegliere da dove bere."
+      },
+      "Wine": {
+        "name": "Calice da vino",
+        "description": "La coppa arrotondata si restringe verso l’orlo e poggia su un lungo stelo sopra la base.",
+        "usage": "Per long drink a base di vino e spritz. La coppa ampia lascia spazio a ghiaccio e frutta.",
+        "caution": "La capacità si misura fino all’orlo. Lascia spazio per far ruotare la bevanda e sentirne il profumo. Evita di pestare con forza nel vetro sottile."
+      },
+      "Champagne": {
+        "name": "Flûte da champagne",
+        "description": "La coppa alta e stretta e lo stelo lungo danno alla flûte la sua linea slanciata.",
+        "usage": "Per cocktail completati con vino spumante. La coppa stretta evidenzia le bollicine che salgono e limita il movimento in superficie.",
+        "caution": "Versa prima la base miscelata. Aggiungi delicatamente lo spumante in più riprese lasciando calare la schiuma tra un’aggiunta e l’altra."
+      },
+      "Hurricane": {
+        "name": "Bicchiere hurricane",
+        "description": "Uno stelo corto sostiene una coppa arrotondata che si restringe al centro e si allarga sul bordo.",
+        "usage": "Per long drink fruttati e cocktail con ghiaccio tritato. Il bordo svasato può sostenere guarnizioni di frutta grandi.",
+        "caution": "La fonte riporta 150 ml nel campo della capacità e circa 20 once liquide statunitensi nella descrizione. Il simulatore adotta la seconda stima. Misura il tuo bicchiere prima di versare."
+      },
+      "Nick and Nora": {
+        "name": "Calice Nick & Nora",
+        "description": "Una coppa profonda, lievemente arrotondata e ripiegata verso l’interno poggia su uno stelo sottile. L’imboccatura è più stretta di quella di una coppa da cocktail.",
+        "usage": "Per piccoli cocktail limpidi serviti senza ghiaccio. Il bordo più stretto concentra gli aromi e riduce le fuoriuscite durante il trasporto.",
+        "caution": "Raffredda il bicchiere e lascia spazio per una scorza a spirale sul bordo. Le guarnizioni ingombranti occupano spazio nella coppa."
+      },
+      "Fizzio": {
+        "name": "Bicchiere Fizzio",
+        "description": "Uno stelo sottile sostiene una coppa ampia, piatta e poco profonda con un bordo largo.",
+        "usage": "L’ampia superficie permette di distribuire uno strato uniforme di schiuma fine o di far galleggiare una guarnizione leggera.",
+        "caution": "La capacità dipende dal modello. Considera il volume di liquido che resterà una volta assestata la schiuma."
+      },
+      "Julep": {
+        "name": "Bicchiere da Julep",
+        "description": "Bicchiere metallico con pareti leggermente svasate e un sottile anello alla base. Il metallo conduce rapidamente il calore.",
+        "usage": "Spesso usato con menta e ghiaccio tritato. Sul metallo freddo si forma facilmente condensa.",
+        "caution": "Tieni il bicchiere per la base o il bordo. Compatta il ghiaccio tritato in più fasi e posiziona la menta vicino al naso."
+      },
+      "Absinthe": {
+        "name": "Bicchiere da assenzio",
+        "description": "La coppa si allarga sopra un rigonfiamento o un piccolo serbatoio appena sopra lo stelo.",
+        "usage": "Il serbatoio aiuta a valutare il rapporto tra distillato e acqua. Osserva come la bevanda si intorbida durante la diluizione.",
+        "caution": "Le dimensioni del serbatoio variano. Verificane la capacità con un misurino prima dell’uso."
+      },
+      "Glass mug": {
+        "name": "Boccale di vetro",
+        "description": "Boccale trasparente con pareti dritte e spesse e un manico. Puoi vedere gli ingredienti e il livello di riempimento.",
+        "usage": "Per long drink, bevande calde o abbondanti bevande alla frutta. Il manico limita il trasferimento di calore dalla mano.",
+        "caution": "Per le bevande calde verifica che il vetro sia resistente al calore. Evita gli sbalzi termici."
+      },
+      "Copper mug": {
+        "name": "Tazza di rame",
+        "description": "Tazza metallica arrotondata con manico, spesso con finitura ramata o martellata.",
+        "usage": "La scelta classica per il Moscow Mule. Il bordo diventa subito freddo al tatto e la tazza contiene abbondante ginger beer e ghiaccio.",
+        "caution": "Per le bevande acide usa una tazza con un rivestimento per alimenti adatto. Sostituiscila se il rivestimento è danneggiato."
+      },
+      "Tiki": {
+        "name": "Tazza tiki",
+        "description": "Spesso in ceramica spessa con decorazioni in rilievo. La forma interna varia.",
+        "usage": "Per long drink tropicali con ghiaccio tritato. Il bordo robusto può sostenere più guarnizioni di frutta.",
+        "caution": "Le pareti opache nascondono il livello di riempimento. Misura la capacità con acqua prima di decidere quanto ghiaccio aggiungere."
+      },
+      "Coconut shell": {
+        "name": "Guscio di cocco",
+        "description": "Guscio naturale dalla superficie ruvida, con interno irregolare e ampia apertura.",
+        "usage": "Per long drink con cocco, rum o frutta tropicale.",
+        "caution": "Verifica l’interno e la stabilità della base. Usa un guscio pulito e adatto al contatto alimentare."
+      },
+      "Double Old Fashioned": {
+        "name": "Bicchiere doppio Old Fashioned",
+        "description": "Più largo e profondo di un bicchiere basso standard, con lo stesso fondo spesso e spazio per una sfera grande di ghiaccio.",
+        "usage": "Per cocktail con ghiaccio che richiedono molto ghiaccio tritato o più ingredienti complementari.",
+        "caution": "Il bicchiere grande offre più spazio. Mantieni la dose di distillato prevista dalla ricetta."
+      },
+      "Martini": {
+        "name": "Bicchiere da Martini",
+        "description": "Uno stelo sottile si unisce a un’ampia coppa a V con pareti dritte e svasate.",
+        "usage": "Per short drink limpidi e freddi filtrati dal ghiaccio. L’ampia apertura valorizza gli oli di agrumi in superficie.",
+        "caution": "Il cocktail si scalda in fretta una volta versato. Finisci di mescolare prima di prendere il bicchiere freddo."
+      },
+      "Collins": {
+        "name": "Bicchiere Collins",
+        "description": "Bicchiere alto e sottile dalle pareti dritte, spesso più alto di un highball della stessa serie.",
+        "usage": "Per long drink con agrumi e soda. I cubetti si impilano lasciando spazio intorno per la bibita gassata.",
+        "caution": "Solleva delicatamente la miscela dal fondo con un solo gesto del cucchiaio da bar. Mescolare energicamente più volte disperde le bollicine."
+      },
+      "Punch bowl": {
+        "name": "Bowl da punch",
+        "description": "Grande recipiente arrotondato con apertura larga e piede basso. La scala del modello permette di vedere sia il bordo sia la superficie.",
+        "usage": "Per punch o cocktail preparati in più porzioni. Miscela prima la base. Aggiungi ghiaccio e ingredienti gassati appena prima di servire in piccoli bicchieri.",
+        "caution": "Sostieni la base durante il trasporto. Lascia spazio per ghiaccio e mestolo. Il modello rappresenta un recipiente di servizio non adatto al calore diretto."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Mixing glass",
+        "description": "Bicchiere dal fondo pesante con beccuccio, di solito abbinato a un lungo cucchiaio da bar.",
+        "usage": "Dosa gli ingredienti prima di aggiungere il ghiaccio. Mescola lungo la parete interna, poi trattieni il ghiaccio con un filtro mentre versi.",
+        "caution": "Il solo beccuccio non filtra la bevanda. Evita di urtare il vetro sottile con il manico del cucchiaio."
+      },
+      "Shaker": {
+        "name": "Shaker Boston",
+        "description": "Due bicchieri metallici con imboccature di diametro diverso si incastrano formando una chiusura ermetica.",
+        "usage": "Controlla la tenuta, afferra saldamente le due estremità e agita in modo che il ghiaccio percorra tutto lo shaker nei due sensi.",
+        "caution": "Non agitare mai ingredienti gassati nello shaker chiuso. Usa un filtro separato per versare."
+      },
+      "Bar spoon": {
+        "name": "Cucchiaio da bar",
+        "description": "Piccolo cucchiaio con manico lungo, sottile e a spirale. Alcuni modelli hanno un disco piatto all’altra estremità.",
+        "usage": "Tieni il dorso del cucchiaio contro il vetro e fai ruotare il manico con regolarità tra le dita. Per stratificare, distribuisci il flusso sul dorso.",
+        "caution": "La capacità dei cucchiai da bar varia. Verifica il volume prima di usarne uno per piccole dosi."
+      },
+      "Julep Strainer": {
+        "name": "Filtro Julep",
+        "description": "Una conca metallica poco profonda con file di fori e un manico che sporge oltre il bordo.",
+        "usage": "Inseriscilo inclinato nel mixing glass. Tienilo fermo e inclina il bicchiere per far passare il cocktail dai fori.",
+        "caution": "Se il filtro non aderisce, il ghiaccio può scivolare di lato. Verifica prima la misura nel bicchiere vuoto."
+      },
+      "Hawthorne Strainer": {
+        "name": "Filtro Hawthorne",
+        "description": "Un disco piatto con una molla a spirale sotto e alette che poggiano sul bordo.",
+        "usage": "Rivolgi la molla verso l’interno dello shaker e tieni fermo il disco con l’indice. Regola la distanza tra disco e parete per controllare il flusso.",
+        "caution": "Un filtro non fissato può scivolare insieme al ghiaccio. Dopo l’uso togli la molla e risciacqua i residui di polpa."
+      },
+      "Mesh Strainer": {
+        "name": "Colino a maglia fine",
+        "description": "Colino a mano in rete metallica fine, di solito rotondo o conico.",
+        "usage": "Tienilo sopra il bicchiere di servizio per trattenere i cristalli di ghiaccio, la polpa e i pezzetti di erbe che passano dal primo filtro.",
+        "caution": "Rallenta quando il colino si riempie. Una pressione eccessiva può far passare particelle fini nella bevanda."
+      },
+      "Atomizer": {
+        "name": "Nebulizzatore",
+        "description": "Flaconcino con pompa e ugello per una nebulizzazione fine.",
+        "usage": "Nebulizza un ingrediente aromatico alimentare nel bicchiere o sulla superficie della bevanda. Prova lo spruzzo in un bicchiere vuoto per stimare la dose.",
+        "caution": "Usa un nebulizzatore riservato agli alimenti ed etichettane il contenuto. Spruzza lontano da volti e fiamme."
+      },
+      "Muddler": {
+        "name": "Pestello",
+        "description": "Utensile corto e robusto con estremità piatta o dentata.",
+        "usage": "Impugna la metà inferiore del manico e premi delicatamente in un recipiente robusto. Per le erbe usa l’estremità piatta, per la frutta aggiungi una lieve rotazione.",
+        "caution": "Alla menta basta una lieve pressione. Denti affilati possono danneggiare il vetro sottile o estrarre l’amaro della parte bianca degli agrumi."
+      },
+      "Jigger": {
+        "name": "Misurino doppio",
+        "description": "Due misure coniche di capacità diverse unite alla base, spesso con tacche interne.",
+        "usage": "Tieni il misurino in piano afferrandolo per la parte stretta. Leggi all’altezza degli occhi e rallenta vicino alla tacca. Svuotalo completamente prima della misura successiva.",
+        "caution": "Controlla le unità e le tacche. La capacità a colmo può variare tra marche."
+      },
+      "Zester": {
+        "name": "Grattugia per scorze",
+        "description": "Stretta superficie metallica con piccoli fori affilati e un manico lungo.",
+        "usage": "Passa delicatamente l’agrume lavato sulla grattugia per ricavare sottili scaglie di scorza colorata.",
+        "caution": "Spostati su una zona nuova prima di raggiungere la parte bianca. Pulisci delicatamente con una spazzola nel senso delle lame."
+      },
+      "Channel knife": {
+        "name": "Rigalimoni",
+        "description": "Utensile a manico corto con una piccola scanalatura tagliente curva.",
+        "usage": "Fallo scorrere con regolarità sull’agrume per tagliare una striscia lunga e stretta. Avvolgila intorno a un’asticella per ottenere una spirale decorativa.",
+        "caution": "Asciuga prima la scorza e taglia lontano dalle dita. Un taglio troppo profondo asporta anche la parte bianca."
+      },
+      "Y Peeler": {
+        "name": "Pelagrumi a Y",
+        "description": "Una lama orizzontale basculante è montata su un telaio a Y.",
+        "usage": "Tieni fermo il frutto lavato e taglia una striscia larga e sottile. Piega la scorza con il lato colorato verso il bicchiere per liberarne gli oli.",
+        "caution": "Sbuccia allontanando la lama dalle dita. Troppa parte bianca rende difficile piegare la striscia."
+      },
+      "Bar knife": {
+        "name": "Coltello da bar",
+        "description": "Coltello a lama corta per affettare la frutta e rifilare le scorze.",
+        "usage": "Tieni ferma la frutta su un tagliere antiscivolo. Taglia fette uniformi e pratica un’incisione in ciascuna per fissarla al bordo.",
+        "caution": "Taglia la guarnizione sul tagliere. Evita di rifilarla sul palmo della mano o direttamente sul bordo del bicchiere."
+      },
+      "Ice carving knife": {
+        "name": "Coltello da intaglio per ghiaccio",
+        "description": "Lama dal dorso spesso per rifinire gli spigoli di grandi blocchi di ghiaccio.",
+        "usage": "Usa un piano antiscivolo dedicato e dispositivi di protezione. Per esercitarti a casa usa ghiaccio ottenuto con gli stampi.",
+        "caution": "Non tenere mai il ghiaccio in mano tagliando verso il palmo. Il simulatore mostra l’utensile solo per imparare a riconoscerlo."
+      },
+      "Ice chipper": {
+        "name": "Rompighiaccio a denti",
+        "description": "Una fila di denti metallici corti fissati a un manico robusto.",
+        "usage": "Serve per dividere grossi pezzi di ghiaccio su un piano dedicato. Per iniziare puoi usare ghiaccio già tritato.",
+        "caution": "Proteggiti dalle schegge di ghiaccio. Non rompere mai il ghiaccio dentro un bicchiere."
+      },
+      "Ice pick": {
+        "name": "Punteruolo da ghiaccio",
+        "description": "Una singola punta metallica sottile con manico spesso.",
+        "usage": "Per l’intaglio professionale del ghiaccio. Per l’esercizio scegli la forma di ghiaccio necessaria e verifica che passi dall’imboccatura del bicchiere.",
+        "caution": "Rimetti la protezione prima di riporre il punteruolo. Evita di tenere fermo il ghiaccio a mani nude."
+      },
+      "Cocktail smoker": {
+        "name": "Affumicatore per cocktail",
+        "description": "Un dispositivo di affumicatura separato con copertura lascia nel bicchiere un aroma affumicato.",
+        "usage": "Usalo solo quando la ricetta prevede l’affumicatura. Il simulatore registra questa preparazione nelle istruzioni scritte.",
+        "caution": "Segui le istruzioni del produttore in un ambiente adatto. Tieni l’alcol lontano dalle fiamme libere."
+      },
+      "Juicer": {
+        "name": "Spremiagrumi",
+        "description": "Pressa a cerniera con testa arrotondata e coppetta forata.",
+        "usage": "Posiziona la metà dell’agrume secondo il modello della pressa. Premi con regolarità, poi filtra semi e polpa grossolana.",
+        "caution": "Evita di comprimere troppo la parte bianca. Elimina la polpa dopo ogni utilizzo."
+      },
+      "Straight tongs": {
+        "name": "Pinzetta per guarnizioni",
+        "description": "Due bracci lunghi e sottili per maneggiare con precisione piccole guarnizioni.",
+        "usage": "Con le punte pulite afferra alla base una scorza a spirale o un petalo commestibile e appoggialo sul bordo.",
+        "caution": "Evita di stringere il centro di un petalo delicato. Tieni la pinzetta separata dalle pinze per il ghiaccio."
+      },
+      "Ice tongs": {
+        "name": "Pinze per il ghiaccio",
+        "description": "Pinze metalliche elastiche con punte curve o dentate.",
+        "usage": "Afferra saldamente un pezzo di ghiaccio e abbassalo vicino al fondo del bicchiere o alla superficie della bevanda prima di lasciarlo per limitare gli schizzi.",
+        "caution": "Dopo l’uso appoggia le pinze su un vassoio pulito. Tieni i manici fuori dal ghiaccio destinato alle bevande."
+      },
+      "Cobbler shaker": {
+        "name": "Shaker cobbler",
+        "description": "Shaker a tre pezzi con bicchiere metallico, coperchio forato per filtrare e piccolo tappo.",
+        "usage": "Monta prima il coperchio e poi il tappo. Dopo aver shakerato, togli il tappo e tieni fermo il coperchio mentre versi.",
+        "caution": "Metti lo shaker in verticale prima di aprirlo. Molta polpa può ostruire i fori."
+      },
+      "French shaker": {
+        "name": "Shaker francese",
+        "description": "Bicchiere metallico con coperchio bombato, di solito privo di filtro incorporato.",
+        "usage": "Monta il coperchio e verifica la tenuta. Afferra saldamente le due estremità e agita. Apri e versa attraverso un filtro Hawthorne.",
+        "caution": "All’apertura orienta lo shaker lontano dalle altre persone. Non agitarvi mai bevande gassate."
+      },
+      "Ice scoop": {
+        "name": "Paletta per il ghiaccio",
+        "description": "Paletta profonda e larga con manico corto per prelevare il ghiaccio dalla vaschetta.",
+        "usage": "Usa una paletta dedicata per prelevare il ghiaccio a più riprese e accompagnarlo delicatamente nel recipiente.",
+        "caution": "Non raccogliere mai il ghiaccio con un bicchiere. Conserva la paletta in un luogo pulito fuori dalla vaschetta."
+      },
+      "Blender": {
+        "name": "Frullatore",
+        "description": "Caraffa graduata con coperchio, lame sul fondo e motore.",
+        "usage": "Inserisci liquidi, ingredienti morbidi e ghiaccio secondo le indicazioni del produttore. Fissa il coperchio, frulla brevemente e controlla la dimensione dei cristalli di ghiaccio.",
+        "caution": "Verifica che il frullatore possa tritare il ghiaccio. Stacca la spina prima di pulirlo e non introdurre mai utensili nel frullatore in funzione."
+      },
+      "Cocktail pick": {
+        "name": "Stecchino da cocktail",
+        "description": "Stecchino sottile per alimenti, spesso con una piccola impugnatura a un’estremità.",
+        "usage": "Infila ciliegie o olive sullo stecchino e appoggialo di traverso sul bordo per poterlo togliere facilmente.",
+        "caution": "Orienta la punta lontano dal lato da cui si beve. Assicurati che uno stecchino corto non possa sparire in una bevanda opaca."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Shakerare",
+        "description": "Agita energicamente lo shaker avanti e indietro per miscelare e aerare il cocktail."
+      },
+      "Stir": {
+        "name": "Mescolare",
+        "description": "Fai girare con regolarità il ghiaccio e il liquido lungo la parete interna del bicchiere."
+      },
+      "Build": {
+        "name": "Preparare direttamente nel bicchiere",
+        "description": "Aggiungi gli ingredienti in ordine direttamente nel bicchiere di servizio."
+      },
+      "Blend": {
+        "name": "Frullare",
+        "description": "Usa il frullatore per unire il ghiaccio e gli ingredienti in una miscela liscia."
+      },
+      "Muddle": {
+        "name": "Pestare",
+        "description": "Premi la frutta o le erbe per liberare succo e aroma."
+      },
+      "Layer": {
+        "name": "Stratificare",
+        "description": "Versa lentamente ogni liquido sul dorso di un cucchiaio nell’ordine previsto per gli strati."
+      }
+    }
+  }
+}

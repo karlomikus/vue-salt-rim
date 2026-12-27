@@ -1,0 +1,1310 @@
+{
+    "chapters": {
+        "start": {
+            "title": "De opbouw van een cocktail",
+            "intro": "Lees een recept vanuit de basis. Wat geeft de cocktail zijn volheid? Waar komen zoet, zuur en aroma vandaan? Let ook op wat ijs en garnering doen met de eerste slok.",
+            "goal": "Leer zelfstandig een recept lezen en kies een cocktail om mee te oefenen.",
+            "lessons": [
+                {
+                    "title": "Het recept voor een Gin & Tonic lezen",
+                    "text": "Bij een cocktail combineer je twee of meer ingrediënten op een bepaalde manier. In een Gin & Tonic geeft gin de geur van jeneverbessen en andere plantaardige aroma’s. Tonic zorgt voor zoet, bitter, bubbels en volume. Het ijs koelt de cocktail en smelt er langzaam in. Ook bij een alcoholvrije cocktail spelen die elementen op elkaar in.",
+                    "practice": "Open de Gin & Tonic en dek de bereidingswijze af. Waar komen de bubbels vandaan? Wat blijft er veranderen terwijl het ijs smelt?",
+                    "question": "Waardoor gaat het meeste koolzuur verloren?",
+                    "options": [
+                        "Het serveerglas voorkoelen",
+                        "De tonic snel heen en weer schenken",
+                        "Het barmaatje alvast klaarzetten"
+                    ]
+                },
+                {
+                    "title": "Cocktails indelen",
+                    "text": "Longdrinks bevatten vaak veel sap of een bruisende mixer. Je drinkt ze rustig op. Korte cocktails zijn kleiner en worden vaak in een voorgekoeld glas geserveerd. Een sour combineert een basisdrank met een zuur en een zoetmiddel. Bij een highball komt bij de basisdrank een grotere hoeveelheid bruisende mixer. Een cocktail kan in meerdere categorieën vallen.",
+                    "practice": "Vergelijk de Screwdriver en de Daiquiri. Deel ze eerst in op portiegrootte en daarna op de balans tussen zoet en zuur. Krijg je dezelfde indeling?",
+                    "question": "Waar haalt een Daiquiri het meeste zuur vandaan?",
+                    "options": [
+                        "Rum",
+                        "Siroop",
+                        "Limoensap"
+                    ]
+                },
+                {
+                    "title": "Basisdrank, smaakmakers en garnering",
+                    "text": "De basisdrank geeft meestal de volheid en het karakter. Met likeur, sap en bitters stuur je zoet, zuur, bitter en aroma bij. Ook de garnering draagt bij aan de smaak. Citrusolie blijft op het oppervlak liggen, terwijl een takje munt de geur tot bij je neus brengt. Bepaal de rol van elk ingrediënt voordat je het vervangt.",
+                    "practice": "Vergelijk een Negroni met een Old Fashioned. Let op de hoeveelheden Campari en bitters. Welke van de twee draagt ook flink bij aan de volheid van de cocktail?",
+                    "question": "Welk deel van de garnering beïnvloedt direct wat je ruikt?",
+                    "options": [
+                        "Citrusolie en verse kruiden",
+                        "De lengte van het metalen prikkertje",
+                        "Het lettertype op het etiket"
+                    ]
+                },
+                {
+                    "title": "Klassiekers en varianten",
+                    "text": "Een recept kan per tijdperk, bar of maker verschillen. Op de detailpagina vind je de ingrediënten, bereidingswijze en bron die in deze bar zijn opgeslagen. Een klassieker geeft je een gezamenlijk vertrekpunt. Geef elke variant een eigen naam en noteer wat je hebt veranderd en waarom.",
+                    "practice": "Open de Negroni in het receptenlab. Bewaar het origineel ter vergelijking en vervang de gin door whisky. Open de Boulevardier en vergelijk de verhoudingen en bereidingswijzen.",
+                    "question": "Welke aantekeningen helpen je om een variant precies na te maken?",
+                    "options": [
+                        "Een notitie dat de cocktail lekker was",
+                        "Het oorspronkelijke recept, de gebruikte hoeveelheden en de redenen voor de aanpassingen",
+                        "Alleen de kleur van het glas"
+                    ]
+                },
+                {
+                    "title": "Alles klaarzetten",
+                    "text": "Lees het hele recept voordat je begint. Let op lange voorbereidingen, garnering en optionele ingrediënten. Maak je werkplek schoon, zet glazen en gereedschap klaar en controleer je ingrediënten. Koel het glas voor, meet af en voeg ijs toe volgens het recept. Werk vlot en gelijkmatig door zodra het ijs erin zit. Controleer vóór het serveren het vulniveau, de vorm van het ijs en de garnering.",
+                    "practice": "Kies een beginnersrecept. Volg de stappen één keer en probeer het dan zelfstandig met de instructies verborgen. Vergelijk de hoeveelheden die je hebt gebruikt per ingrediënt.",
+                    "question": "Wat moet klaar zijn voordat je ijs toevoegt?",
+                    "options": [
+                        "Halverwege het schenken stoppen om een citruspers te zoeken",
+                        "IJs in een warm glas laten staan",
+                        "Het sap en de garnering voorbereiden"
+                    ]
+                }
+            ]
+        },
+        "spirits": {
+            "title": "Zes basisdranken",
+            "intro": "Twee dranken uit dezelfde familie kunnen heel anders smaken. Vergelijk ze in een recept en ga na welke aroma’s uit de grondstoffen en de bereiding komen.",
+            "goal": "Bepaal de rol van elk van de zes basisdranken en bedenk hoe je een vervanging naast het origineel kunt testen.",
+            "lessons": [
+                {
+                    "title": "Gin en jeneverbes",
+                    "text": "Jeneverbes bepaalt het aroma van gin. Andere plantaardige ingrediënten, zoals citrusschil en korianderzaad, geven elke gin een eigen balans van citrus, specerijen en kruiden. In een droge Martini vallen zelfs kleine verschillen in vermout of citrusschil op.",
+                    "practice": "Houd in een Martini de hoeveelheid vermout en smeltwater gelijk. Vergelijk twee soorten gin in gelijke hoeveelheden. Controleer eerst het alcoholpercentage en lees dan de informatie over beide gins.",
+                    "question": "Welk aroma zoek je het eerst in gin?",
+                    "options": [
+                        "Jeneverbes",
+                        "Karamel",
+                        "Kokos"
+                    ]
+                },
+                {
+                    "title": "Wodka als subtiele basis",
+                    "text": "Wodka kan worden gedistilleerd uit vergist graan, aardappelen of andere grondstoffen. Door de verregaande distillatie hebben veel wodka’s een licht aroma. Grondstoffen en bewerking kunnen wel de textuur beïnvloeden. In een Screwdriver vallen vooral de versheid en de zoetzure balans van het sinaasappelsap op.",
+                    "practice": "Zet de Screwdriver en de Cosmopolitan naast elkaar. Welke ingrediënten geven de Cosmopolitan zijn fruitige aroma’s en zijn zuur?",
+                    "question": "Wat controleer je voordat je overstapt op wodka met een smaakje?",
+                    "options": [
+                        "De hoogte van de fles",
+                        "Toegevoegde smaakstoffen, suiker en alcoholpercentage",
+                        "De kleur van het etiket"
+                    ]
+                },
+                {
+                    "title": "Rum en suikerriet",
+                    "text": "Rum wordt gemaakt van vergiste suikerrietproducten zoals vers suikerrietsap of melasse. Gisting, distillatie en rijping bepalen de tonen van fruit, kruiden, specerijen en eikenhout. De kleur alleen zegt weinig over leeftijd of zoetheid. Een Daiquiri combineert vaak lichte rum met limoen. Bij de Mai-Tai kun je met een combinatie van verschillende soorten rum werken.",
+                    "practice": "Lees de beschrijvingen van de twee soorten rum in de Mai-Tai. Houd de hoeveelheden pure alcohol en sap gelijk. Welke aroma’s zou je missen als je maar één rum gebruikt?",
+                    "question": "Kun je aan de kleur alleen zien hoelang rum heeft gerijpt?",
+                    "options": [
+                        "Ja, altijd",
+                        "Donkere rum is altijd ouder",
+                        "Nee, kijk bij de informatie van de producent"
+                    ]
+                },
+                {
+                    "title": "Tequila in een Paloma",
+                    "text": "Tequila wordt in bepaalde regio’s van Mexico gemaakt van blauwe agave. Producenten bewerken de harten van de agave, laten de suikers vergisten en distilleren de vloeistof. Bij blanco tequila proef je vaak groene, peperige tonen en gegaarde agave. Vatrijping kan vanille en eikenhout toevoegen. Controleer bij een andere stijl opnieuw de balans tussen citrus en zoet.",
+                    "practice": "Vergelijk de Margarita met de Paloma. Beide bevatten tequila. Wat zorgt in elke cocktail voor zoetheid en wat voor volume?",
+                    "question": "Van welke plant wordt tequila gemaakt?",
+                    "options": [
+                        "Blauwe agave",
+                        "Jeneverbes",
+                        "Suikerriet"
+                    ]
+                },
+                {
+                    "title": "Whisky, graan en eikenhout",
+                    "text": "Om whisky te maken zetten producenten graanzetmeel om in suikers. Daarna volgen gisting, distillatie en rijping op hout. Roggewhiskey kan kruidig en droog smaken. Bourbon doet vaak denken aan vanille en karamel. Sommige Schotse whisky’s hebben een duidelijke turfrookgeur. Ook de producent en het vat hebben invloed op het resultaat.",
+                    "practice": "Neem een Manhattan of Old Fashioned als uitgangspunt. Verander alleen de whisky. Noteer welke tonen van graan, eikenhout en specerijen je verwacht en kijk welke daarvan in de schatting ontbreken.",
+                    "question": "Hoe onderzoek je alleen het verschil tussen twee whisky’s?",
+                    "options": [
+                        "Tegelijk de bitters, de suiker en het ijs veranderen",
+                        "De andere ingrediënten en de bereidingswijze gelijk houden",
+                        "Hetzelfde viltje gebruiken en al het andere veranderen"
+                    ]
+                },
+                {
+                    "title": "Brandy en cognac",
+                    "text": "Brandy wordt gedistilleerd uit wijn of een andere vergiste fruitbasis. Cognac is druivenbrandewijn die volgens vaste regels in een afgebakend gebied wordt gemaakt. Het fruit, de distillatie en de rijping kunnen tonen van gedroogd fruit, bloemen, noten en hout geven. De Sidecar combineert cognac, sinaasappellikeur en citroensap.",
+                    "practice": "Open de gegevens van alle drie de ingrediënten van de Sidecar. Gebruik een kwart minder sinaasappellikeur. Voorspel hoe de zoetheid en de hoeveelheid pure alcohol veranderen.",
+                    "question": "Wat kan er tegelijk veranderen als je minder sinaasappellikeur gebruikt?",
+                    "options": [
+                        "Alleen de kleur",
+                        "Alleen de zuurgraad",
+                        "De zoetheid, het sinaasappelaroma en de hoeveelheid pure alcohol"
+                    ]
+                }
+            ]
+        },
+        "mixers": {
+            "title": "Mixers en smaak",
+            "intro": "Eén mixer kan meerdere eigenschappen tegelijk veranderen. Ga na wat elk ingrediënt bijdraagt voordat je het vervangt of minder inschenkt.",
+            "goal": "Leg de rol uit van likeuren, bitters, sap, siropen, kruiden, bruisende mixers en ingrediënten die helpen een emulsie te vormen.",
+            "lessons": [
+                {
+                    "title": "Alcohol in likeuren",
+                    "text": "Likeuren geven alcohol, zoetheid en aroma. Sinaasappel-, koffie-, noten- en kruidenlikeuren verschillen sterk in suikergehalte en alcoholpercentage. Siroop kan een deel van het zoet opvangen. Ook het alcoholpercentage, het aroma en de volheid veranderen dan.",
+                    "practice": "Neem de Sidecar als uitgangspunt. Vervang de sinaasappellikeur door hetzelfde volume siroop. Vergelijk de cijfers zonder te proeven en noteer welke smaken je denkt te verliezen.",
+                    "question": "Kun je een vervanger voor likeur beoordelen op alleen het suikergehalte?",
+                    "options": [
+                        "Controleer ook het alcoholpercentage en het aroma",
+                        "Ja, het suikergehalte volstaat",
+                        "Alleen de kleur telt"
+                    ]
+                },
+                {
+                    "title": "Bitters en geconcentreerde smaken",
+                    "text": "Bitters ontlenen hun smaak vaak aan kruiden, schors, wortels of specerijen. Zelfs een kleine dosis valt al op. De grootte van een scheutje hangt af van de flesopening en de schenkbeweging. De app geeft hiervoor een schatting. Gebruik steeds dezelfde fles, hoek en beweging om gelijkmatig te doseren. Sommige bitters bevatten alcohol. Controleer het etiket als de cocktail helemaal alcoholvrij moet zijn.",
+                    "practice": "Lees de beschrijvingen van de twee soorten bitters in de Old Fashioned. Noteer bij een kleine dosis de eenheid en het type flesopening voordat je gaat afmeten.",
+                    "question": "Hoe krijg je telkens dezelfde hoeveelheid bitters?",
+                    "options": [
+                        "Overstappen op een fles met een grotere opening",
+                        "Dezelfde opening en beweging gebruiken en de scheutjes tellen",
+                        "Alleen op de kleur afgaan"
+                    ]
+                },
+                {
+                    "title": "Zuur, suiker en vruchtvlees in vers sap",
+                    "text": "Citroen-, limoen- en sinaasappelsap geven allemaal een citrusaroma. De zuurgraad en de hoeveelheid opgeloste suikers verschillen per ras, rijpheid en partij. Het uitzeven van vruchtvlees verandert de textuur. Was de hele vrucht voordat je hem snijdt. Voorkom dat vuil van de schil op het mes of in het sap komt.",
+                    "practice": "Vergelijk een Daiquiri met een Whiskey Sour. Voorspel wat er gebeurt als je limoensap door citroensap vervangt. Noteer je verwachting en eventuele metingen apart.",
+                    "question": "Waarom kun je bij gelijke volumes van twee sappen andere aanpassingen nodig hebben?",
+                    "options": [
+                        "De glazen zijn van verschillende merken",
+                        "De vloeistoffen moeten evenveel wegen",
+                        "Zuurgraad, suikergehalte en aroma’s kunnen verschillen"
+                    ]
+                },
+                {
+                    "title": "Concentratie en dosering van siroop",
+                    "text": "Suikersiroop geeft een zoetheid die zich gelijkmatig verdeelt. Noteer of je suiker en water op gewicht of volume afmeet. Bij gelijke gewichten bestaat de siroop voor ongeveer de helft van het gewicht uit suiker. Neem je twee keer zoveel suiker als water, dan is dat ongeveer twee derde. De dichtheden verschillen. Het gewichtspercentage suiker alleen vertelt je dus niet hoeveel gram suiker er in elke milliliter zit.",
+                    "practice": "Bereken het gewichtspercentage suiker bij 100 g suiker en 100 g water en daarna bij 100 g suiker en 50 g water. Vergelijk gelijke volumes van beide siropen in het receptenlab.",
+                    "question": "Welk gewichtspercentage suiker krijg je bij het mengen van 100 g suiker met 50 g water zonder verlies?",
+                    "options": [
+                        "67%",
+                        "50%",
+                        "33%"
+                    ]
+                },
+                {
+                    "title": "Hoeveel oppervlak maak je vrij?",
+                    "text": "Munt geeft zijn geur makkelijk af. Een lichte tik, zacht aandrukken of lang kneuzen levert telkens een andere hoeveelheid groene smaak en stukjes blad op. Snijden, malen en laten trekken beïnvloeden hoe snel gember, kaneel en steranijs smaak afgeven. Stem de voorbereiding af op het ingrediënt en het recept.",
+                    "practice": "Vergelijk een Mojito met een Caipirinha. Hoe blijven de blaadjes in het ene recept heel en hoe bewerk je de limoen in het andere?",
+                    "question": "Hoe voorkom je stukjes muntblad in de cocktail?",
+                    "options": [
+                        "Doorkneuzen tot de blaadjes een pasta vormen",
+                        "De blaadjes een lichte tik geven of voorzichtig behandelen zoals aangegeven",
+                        "De blaadjes herhaaldelijk fijnmalen"
+                    ]
+                },
+                {
+                    "title": "Wanneer voeg je de bubbels toe?",
+                    "text": "Sodawater geeft bubbels en verdunt de cocktail. Tonic voegt vaak zoet en bitter toe, ginger ale een kruidige toets. Een koude mixer en rustig schenken helpen het koolzuur te behouden. Moet je shaken, schud dan eerst en open de shaker voordat je een koolzuurhoudende mixer toevoegt.",
+                    "practice": "Open de French 75. Volg de champagne van fles tot glas en controleer of die buiten de gesloten shaker blijft.",
+                    "question": "Wanneer voeg je het bruisende ingrediënt aan deze cocktail toe?",
+                    "options": [
+                        "Doe het in de shaker, sluit die af en schud",
+                        "Schud het krachtig met alle andere ingrediënten",
+                        "Open de shaker, zeef de cocktail en vul aan volgens het recept"
+                    ]
+                },
+                {
+                    "title": "Zuivel, eiwit en plantaardig schuim",
+                    "text": "Room geeft de cocktail meer volheid. Grote moleculen in eiwit en aquafaba helpen schuim stabiel te houden. Producten verschillen in suiker- en vetgehalte en in hun vermogen om een emulsie te vormen. Vraag vooraf naar allergieën. Gebruik voor recepten met rauw ei gepasteuriseerde eiproducten die daarvoor geschikt zijn.",
+                    "practice": "Open de Ramos Fizz. Onderzoek wat room, eiwit en sodawater elk doen met de textuur. Vergelijk het schuim vóór en na het droog shaken.",
+                    "question": "Kun je aan de hoogte van het gesimuleerde schuim zien of een echte cocktail veilig is?",
+                    "options": [
+                        "Nee, je moet de ingrediënten en de hygiëne nog steeds controleren",
+                        "Ja, meer schuim betekent een veiligere cocktail",
+                        "Alcohol toevoegen is genoeg"
+                    ]
+                }
+            ]
+        },
+        "equipment": {
+            "title": "Glazen en gereedschap",
+            "intro": "Kies het glas op basis van de manier van serveren en het gereedschap op basis van de textuur van de ingrediënten. Draai de modellen in de gids om de binnenwanden, randen, zeefgaatjes en handgrepen te bekijken.",
+            "goal": "Bepaal welke bekers, glazen, zeven en schoonmaakstappen je voor een recept nodig hebt.",
+            "lessons": [
+                {
+                    "title": "Het juiste serveerglas kiezen",
+                    "text": "Een steel maakt het mogelijk het glas vast te houden zonder de kelk aan te raken. Glazen op een steel worden vaak gebruikt voor korte cocktails die zonder ijs worden uitgeschonken en direct geserveerd. In een laag, breed rocks-glas past een groot ijsblok. In highball- en Collins-glazen is ruimte voor ijs en een groter volume drank. Glazen met dezelfde naam kunnen een verschillende inhoud hebben.",
+                    "practice": "Vergelijk een martiniglas met een oldfashionedglas. Schat hoeveel ruimte de vloeistof en het ijs innemen en controleer daarna de glazengids.",
+                    "question": "Wat controleer je als eerste bij een korte cocktail op een grote ijsbol?",
+                    "options": [
+                        "De lengte van de steel",
+                        "De binnendiameter van de rand en de ruimte die voor de vloeistof overblijft",
+                        "Of je een cocktailprikker hebt"
+                    ]
+                },
+                {
+                    "title": "Ruimte voor ijs, bubbels en garnering",
+                    "text": "Vloeistof, ijs, vruchtvlees en schuim nemen allemaal ruimte in. Laat onder de rand wat ruimte vrij om het glas makkelijk te kunnen dragen en eruit te drinken. Controleer bij zure dranken of de koperen mok aan de binnenkant een geschikte, voedselveilige laag heeft. Gebruik glazen met een barst of scherfje eraf niet meer.",
+                    "practice": "Kies aan de virtuele bar een koperen mok. Voeg ijs toe voordat je de vloeistof afmeet en inschenkt. Kijk hoeveel ruimte er overblijft, wissel naar een kleiner glas en let op de waarschuwing voor te weinig ruimte.",
+                    "question": "Wat controleer je voordat je limoensap in een koperen mok serveert?",
+                    "options": [
+                        "Of de mok overal waar de drank hem raakt een geschikte beschermlaag heeft",
+                        "Hoe glanzend de buitenkant is",
+                        "De lengte van het oor"
+                    ]
+                },
+                {
+                    "title": "Cocktailshakers en mengglazen",
+                    "text": "De twee delen van een Boston-shaker sluiten onder een kleine hoek op elkaar aan. Je hebt er een losse zeef bij nodig. Een driedelige cobbler-shaker heeft een ingebouwde zeef en een kleine dop. Een Franse shaker bestaat uit een metalen beker en een bol deksel. Een mengglas blijft open. Door de brede opening kan de lepel vrij draaien en de tuit stuurt de straal.",
+                    "practice": "Draai de drie shakers in de gids. Zoek het model met ingebouwde zeef en kies daarna het gereedschap om heldere ingrediënten te roeren.",
+                    "question": "Waarmee houd je meestal het ijs tegen als je uit een Boston-shaker schenkt?",
+                    "options": [
+                        "Een citruspers",
+                        "Een ijsschep",
+                        "Een zeef"
+                    ]
+                },
+                {
+                    "title": "Zeven en handgereedschap",
+                    "text": "De veer van een Hawthorne-zeef sluit aan op de opening van de shaker en houdt grote stukken ijs tegen. Een lepelvormige julepzeef past vaak goed bij een mengglas. Een fijne zeef vangt kleine ijssplinters en vruchtvlees op. Gebruik een stamper om te kneuzen, een barlepel om te roeren en een barmaatje om af te meten.",
+                    "practice": "Open de demonstratie van dubbel zeven bij de Blackberry Whiskey Smash. Kies eerst de hoofdzeef en kijk dan waar de fijne zeef hoort.",
+                    "question": "Hoe vang je fijn vruchtvlees op dat door de eerste zeef komt?",
+                    "options": [
+                        "Houd een fijne zeef onder de straal",
+                        "Schud sneller en schenk direct uit",
+                        "Voeg nog een ijsblokje toe"
+                    ]
+                },
+                {
+                    "title": "Gereedschap schoonmaken en opbergen",
+                    "text": "Was je handen en maak het werkblad schoon voordat je begint. Gebruik voor ijs dat in dranken gaat een aparte ijsschep. Verwijder alle resten van ei, melk en noten van het gereedschap voor je een volgende cocktail maakt. Volg de aanwijzingen van de fabrikant bij het demonteren en reinigen van zeven, afdichtingen en verbindingen. Spoel goed af en laat aan de lucht drogen voordat je alles opbergt. Haal de stekker van de blender uit het stopcontact voor je hem schoonmaakt.",
+                    "practice": "Kies een recept met eiwit. Maak een lijst van alle hulpmiddelen die met het ei in aanraking komen en zet ze in de volgorde waarin je ze schoonmaakt. Denk ook aan de veer van de zeef.",
+                    "question": "Waar blijven tussen twee bereidingen het makkelijkst restjes zitten?",
+                    "options": [
+                        "In het patroon op een viltje",
+                        "In de naden en veerwindingen van de zeef",
+                        "Op de lichtschakelaar van de bar"
+                    ]
+                }
+            ]
+        },
+        "measure": {
+            "title": "Afmeten en omrekenen",
+            "intro": "Houd hoeveelheden, eenheden, optionele ingrediënten en bereidingswijze uit elkaar. Lees eerst de oorspronkelijke eenheden en ga na welke omrekenregels gelden voordat je iets aanpast.",
+            "goal": "Meet nauwkeurig af, vergelijk twee verhoudingen en leg uit hoe het volume het alcoholpercentage beïnvloedt.",
+            "lessons": [
+                {
+                    "title": "Milliliters, centiliters en vloeistofons",
+                    "text": "Eén centiliter (1 cl) is 10 ml. In Bar Assistant geldt de gangbare barregel dat 1 oz overeenkomt met 30 ml. Hier is 1½ oz dus 45 ml. Staat de precieze inhoud op je barmaatje, volg dan bij het echte schenken die maatstrepen. Een vloeistofons is een volumemaat. De ounce als gewichtseenheid geeft massa aan.",
+                    "practice": "Wissel op een receptpagina tussen ml, cl en oz. Volg één ingrediënt, zet de oorspronkelijke eenheid terug en controleer of de opgeslagen hoeveelheid gelijk is gebleven.",
+                    "question": "Hoeveel is 1,5 oz volgens deze regel?",
+                    "options": [
+                        "15 ml",
+                        "45 ml",
+                        "60 ml"
+                    ]
+                },
+                {
+                    "title": "Delen en kleine maten",
+                    "text": "Een deel drukt een verhouding uit. Bepaal vóór het schenken hoe groot één deel is. Een recept van 2:1:1 heeft vier delen. Voor 100 ml heb je dus 50 ml, 25 ml en 25 ml nodig. Scheutjes, druppels en barlepels hangen af van het gereedschap. Blaadjes, plakjes en hele stuks hebben geen vaste omrekening naar ml.",
+                    "practice": "Bewaar een recept ter vergelijking en pas de portiegrootte aan. Controleer de verhoudingen in het receptenlab. Klik op het potlood naast een afwijkende eenheid om het volume in te vullen dat je voor deze proef hebt gemeten.",
+                    "question": "Hoeveel van het eerste ingrediënt heb je nodig voor een cocktail van 80 ml in de verhouding 2:1:1?",
+                    "options": [
+                        "20 ml",
+                        "30 ml",
+                        "40 ml"
+                    ]
+                },
+                {
+                    "title": "Beide kanten van het barmaatje",
+                    "text": "Een dubbel barmaatje heeft twee verschillende maten en soms kleinere maatstrepen aan de binnenkant. Houd het recht en schenk het laatste beetje in kleine porties bij tot aan de streep. Leeg het volledig voordat je het volgende ingrediënt afmeet. Verdeel grotere hoeveelheden over meerdere schenkbeurten of gebruik een grotere maat.",
+                    "practice": "Start de Margarita-oefening. Sleep de fles boven het barmaatje en houd hem daar tot je ongeveer de helft van de gewenste hoeveelheid hebt. Laat los en vul in korte beurten aan.",
+                    "question": "Hoe houd je meer controle als je de gewenste hoeveelheid nadert?",
+                    "options": [
+                        "Eerst loslaten en dan in kleine beetjes aanvullen",
+                        "De hals van de fles hoger optillen",
+                        "Het barmaatje kantelen"
+                    ]
+                },
+                {
+                    "title": "Hoeveelheden omrekenen en vooraf mengen",
+                    "text": "Deel het gewenste aantal porties door het oorspronkelijke aantal om de omrekenfactor te vinden. Pas alle vloeistoffen met die factor aan en controleer of alles in de mengbeker past. Plan ijs, garnering en koolzuurhoudende ingrediënten voor het serveren. Zit er al water in het mengsel, dan komt er door shaken of roeren met ijs nog meer bij.",
+                    "practice": "Reken de Negroni om naar drie porties. Kijk hoeveel ruimte er is in het oorspronkelijke glas en in een punchschaal. Ga terug naar één portie en controleer of de verhoudingen van de drie hoofdingrediënten gelijk blijven.",
+                    "question": "Wat blijft gelijk als je alle vloeistoffen in dezelfde verhouding aanpast en het verdunningspercentage niet verandert?",
+                    "options": [
+                        "Het totale volume",
+                        "Het geschatte alcoholpercentage",
+                        "De totale hoeveelheid pure alcohol"
+                    ]
+                },
+                {
+                    "title": "Alcoholpercentage en verdunning",
+                    "text": "Vermenigvuldig het volume van elke vloeistof met het aandeel alcohol als kommagetal en tel de uitkomsten op. Dat geeft een schatting van het volume pure alcohol. Deel de som door het totale volume vloeistof inclusief smeltwater en druk de uitkomst uit als percentage. Zo krijg je het uiteindelijke alcoholpercentage. Een maatje van 30 ml sterke drank van 40% bevat ongeveer 12 ml pure alcohol. Met 70 ml alcoholvrije mixer erbij wordt het alcoholpercentage ongeveer 12%.",
+                    "practice": "Probeer de verdunningscalculator in dit hoofdstuk. Houd de sterke drank gelijk en verhoog de hoeveelheid smeltwater. Volg de hoeveelheid pure alcohol en het alcoholpercentage apart.",
+                    "question": "Wat blijft gelijk als je alleen water toevoegt?",
+                    "options": [
+                        "Het volume pure alcohol dat al in de cocktail zit",
+                        "Het uiteindelijke alcoholpercentage",
+                        "Het totale volume vloeistof"
+                    ]
+                }
+            ]
+        },
+        "ice": {
+            "title": "IJs, temperatuur en verdunning",
+            "intro": "Zie ijs als een ingrediënt dat smelt. Volg hoe de cocktail afkoelt, hoeveel water en lucht erin komen en wat er na het serveren verandert.",
+            "goal": "Kies ijs dat bij de manier van serveren past en ga na waar het water in de cocktail vandaan komt.",
+            "lessons": [
+                {
+                    "title": "IJsblokjes, fijngestampt ijs en ijsbollen",
+                    "text": "Verdeel je dezelfde hoeveelheid ijs in kleinere stukken, dan komt er meestal meer ijsoppervlak in aanraking met de vloeistof. Fijngestampt ijs vult kleine ruimtes op en past goed in hoge glazen. Een groot ijsblok of een ijsbol is een blikvanger. Ook de begintemperatuur van het ijs, vocht op het oppervlak en de snelheid van mengen spelen mee.",
+                    "practice": "Probeer aan de virtuele bar ijsblokjes, fijngestampt ijs en een ijsbol in een rocks-glas. Vergelijk het vloeistofniveau en de ruimte die overblijft. Maak elke proef ongedaan voordat je wisselt, zodat het volume vloeistof gelijk blijft.",
+                    "question": "Bij welke ijsvorm raakt er bij gelijk gewicht meestal meer oppervlak de vloeistof?",
+                    "options": [
+                        "Een grote ijsbol",
+                        "Fijngestampt ijs",
+                        "Bij beide is het oppervlak altijd gelijk"
+                    ]
+                },
+                {
+                    "title": "Hoe ijs een cocktail verdunt",
+                    "text": "Een warmere vloeistof geeft warmte af aan het ijs. Het ijs neemt die warmte op als het opwarmt of smelt. Het smeltwater blijft in de cocktail. Bij het koelen kan het volume vloeistof dus toenemen. Het glas, de kamer- en ijstemperatuur en de mengtechniek tellen allemaal mee. Met alleen een timer weet je niet hoeveel ijs er is gesmolten.",
+                    "practice": "Meet een alcoholhoudend ingrediënt af in het mengglas. Voeg ijs toe en roer. Noteer het volume vloeistof, de verdunning en het alcoholpercentage vóór en na het roeren. De temperatuur en het smeltwater in de virtuele bar zijn schattingen om mee te oefenen.",
+                    "question": "Wat neemt toe naarmate het ijs smelt, als je niets morst?",
+                    "options": [
+                        "Het volume pure alcohol",
+                        "Het gewicht van de suiker",
+                        "De hoeveelheid water in de cocktail"
+                    ]
+                },
+                {
+                    "title": "Een glas voorkoelen voor een cocktail zonder ijs",
+                    "text": "Een korte, koude cocktail neemt warmte op uit een warm glas. Koel een geschikt glas vooraf of vul het serveerglas met ijswater terwijl je de cocktail maakt. Leeg het glas volledig vóór het zeven, zodat het koelwater niet in de cocktail komt.",
+                    "practice": "Open de Martini-les en bekijk het glas vóór en na het koelen. Vergelijk dit in het echt met gewoon water. Koel één van twee gelijke glazen en laat het andere op kamertemperatuur.",
+                    "question": "Wat doe je na het koelen met ijswater voordat je de cocktail in het glas zeeft?",
+                    "options": [
+                        "Al het ijs en water uit het glas halen",
+                        "Eerst sodawater toevoegen",
+                        "Het ijswater in de shaker gieten"
+                    ]
+                },
+                {
+                    "title": "Helderheid en luchtigheid",
+                    "text": "Bij het roeren draaien ijs en vloeistof rond en meng je weinig lucht in. Bij het shaken klotst de vloeistof heen en weer. Zo verdeel je sap en siroop en meng je lucht in. Welke methode meer smeltwater geeft, hangt af van de hoeveelheid ijs en de duur van het mengen.",
+                    "practice": "Vergelijk de lessen over de Manhattan en de Daiquiri. Wanneer gaat het ijs erbij? Welke zeef gebruik je? Heeft de uiteindelijke cocktail fijne belletjes nodig?",
+                    "question": "Welke methode probeer je meestal eerst voor een heldere cocktail met heel weinig belletjes?",
+                    "options": [
+                        "Mixen in de blender",
+                        "Roeren",
+                        "Droog shaken"
+                    ]
+                },
+                {
+                    "title": "Vers ijs of het ijs van het mengen?",
+                    "text": "Een zeef laat vloeistof door en houdt grote stukken ijs tegen. Sommige recepten vragen om vers ijs in het serveerglas, bij andere schenk je het fijngestampte ijs van het mengen mee. Die keuze beïnvloedt het vulniveau, de textuur en de verdere verdunning. Gebruik een fijne zeef als je geen ijssplinters op het oppervlak wilt.",
+                    "practice": "Vergelijk hoe een Gin & Tonic en een Cosmopolitan worden geserveerd. Reserveer in een leeg glas ruimte voor een grote ijsbol. Beslis daarna of het ijs van het mengen mee moet naar het serveerglas.",
+                    "question": "Hoe vang je ijssplinters op die door de eerste zeef komen?",
+                    "options": [
+                        "Een groter glas gebruiken",
+                        "Blijven shaken",
+                        "Een fijne zeef boven het serveerglas houden"
+                    ]
+                }
+            ]
+        },
+        "flavor": {
+            "title": "Smaak en receptontwerp",
+            "intro": "Begin bij de balans tussen zoet en zuur. Onderzoek bitterheid, geur, volheid en textuur apart. Noteer daarna wat een gecontroleerde vergelijking je leert.",
+            "goal": "Schrijf een variant uit die iemand anders kan namaken. Houd modelschattingen en echte proefnotities gescheiden.",
+            "lessons": [
+                {
+                    "title": "Zoet en zuur samen volgen",
+                    "text": "Gelijke volumes van twee sappen kunnen verschillende hoeveelheden zuur en suiker bevatten. Likeuren voegen tegelijk suiker, aroma en alcohol toe. Noteer alle bronnen van zoet en zuur in het recept. Verander telkens maar één ding en houd de andere ingrediënten en het ijs gelijk. Zo zie je het effect van elke aanpassing.",
+                    "practice": "Open de Daiquiri in het receptenlab. Bewaar het origineel ter vergelijking en pas de hoeveelheid siroop aan. Noteer de verandering in totaalvolume en kijk of het aandeel limoensap ook verandert.",
+                    "question": "Wat houd je gelijk als je het effect van extra siroop test?",
+                    "options": [
+                        "De basisdrank, het sap en de mengomstandigheden",
+                        "Alleen de naam van het recept",
+                        "Van alle ingrediënten tegelijk meer gebruiken"
+                    ]
+                },
+                {
+                    "title": "Bitter, zoet en afdronk",
+                    "text": "Een scheutje bitters, een maatje bitter aperitief en een portie tonic zijn heel verschillende doseringen. Een aperitief kan ook behoorlijk zoet zijn. Tonic voegt volume en koolzuur toe. Als je die volumes optelt, weet je nog niet hoe bitter de cocktail zal smaken. Ook het citrusaroma zegt weinig over de zuurgraad.",
+                    "practice": "Zet een Americano naast een Negroni. Zoek de gemeenschappelijke bron van bitterheid en ga na hoe elke cocktail wordt verdund. Schrijf een aparte voorspelling voor de afdronk.",
+                    "question": "Wat geeft een Gin & Tonic meestal zowel bitterheid als bubbels?",
+                    "options": [
+                        "Citrusschil",
+                        "Gin",
+                        "Tonic"
+                    ]
+                },
+                {
+                    "title": "Waar aroma vandaan komt",
+                    "text": "Munt aan de rand, oliekliertjes in de citrusschil en vluchtige stoffen in de vloeistof bepalen samen de eerste indruk. Knijp de schil uit met de gekleurde kant naar de cocktail zodat er geurige olie op het oppervlak komt. Een dikke laag wit aan de schil kan bij lang trekken bitterheid afgeven.",
+                    "practice": "Knijp citrusolie uit boven een rocks-glas en voeg daarna een garnering toe. Vergelijk de invloed van beide handelingen op het volume met die van een afgemeten hoeveelheid sinaasappelsap.",
+                    "question": "Wat voegt vooral aroma toe aan de glasrand?",
+                    "options": [
+                        "Veel extra smeltwater toevoegen",
+                        "De buitenkant van een citrusschil boven de cocktail uitknijpen",
+                        "Een lepel zout toevoegen"
+                    ]
+                },
+                {
+                    "title": "Volheid en textuur",
+                    "text": "Siroop, gezoete kokosroom, dikke fruitpuree en eiwit veranderen hoe vol een cocktail in de mond aanvoelt. Koolzuur en fijn schuim geven elk een ander gevoel. Troebelheid kan komen door vruchtvlees, fijne ijssplinters, geëmulgeerde oliedruppels of belletjes. Bepaal eerst welke ingrediënten en stappen die textuur geven voordat je besluit of je fijn gaat zeven.",
+                    "practice": "Vergelijk de Espresso Martini en de Piña Colada. Wat zorgt bij elke cocktail voor schuim, dikte en koeling? Vergelijk het gereedschap en de handelingen.",
+                    "question": "Waardoor voelt een cocktail vaak voller aan?",
+                    "options": [
+                        "Gezoete kokosroom toevoegen",
+                        "Alleen de cocktailprikker vervangen",
+                        "Het viltje vervangen"
+                    ]
+                },
+                {
+                    "title": "Een variant op een klassieker maken",
+                    "text": "Begin met een sour, een combinatie van een basisdrank, een zuur en een zoetmiddel. Probeer een andere stijl basisdrank en houd de overige hoeveelheden gelijk. Controleer wat de vervanger aan suiker, aroma’s en alcohol toevoegt. Noteer merken, partijen en de toestand van het ijs, ook als de hoeveelheden gelijk blijven.",
+                    "practice": "Maak een variant op de Sidecar. Probeer rechts in de vergelijking de sinaasappellikeuren één voor één uit. Noteer je wijzigingen vóór het opslaan. Kijk daarna of je vanuit de variant bij het origineel komt en andersom.",
+                    "question": "Wat verandert er nog meer als je een likeur vervangt door siroop?",
+                    "options": [
+                        "Ze zijn altijd gelijkwaardig",
+                        "Alleen de kleur telt",
+                        "Zowel het alcoholpercentage als het aroma verandert"
+                    ]
+                },
+                {
+                    "title": "Voorspellingen en proefnotities",
+                    "text": "Het receptenlab schat de smaak aan de hand van de beschikbare ingrediëntlabels. Ontbrekende labels, merkverschillen of kleine hoeveelheden van sterk geconcentreerde ingrediënten kunnen zorgen dat het model een smaak onderschat. Noteer bij het proeven de geur, eerste slok, textuur en afdronk. Schrijf ook de temperatuur op en hoelang de cocktail heeft gestaan.",
+                    "practice": "Vergelijk de staafdiagrammen en de gegevensdekking van twee versies. Markeer eerst je voorspelling en noteer na het proeven je waarnemingen apart. Je kunt ook twee alcoholvrije cocktails met sodawater en citrus vergelijken.",
+                    "question": "Wat kun je concluderen als het model geen bitterheid aangeeft?",
+                    "options": [
+                        "De echte cocktail kan niet bitter smaken",
+                        "Je moet de labels en de gegevens van de ingrediënten controleren",
+                        "Er moet beslist meer siroop bij"
+                    ]
+                }
+            ]
+        },
+        "safety": {
+            "title": "Bewaren en veilig werken",
+            "intro": "Lees vóór je begint de etiketten en controleer op allergenen. Noteer na afloop wanneer producten zijn geopend, maak het gereedschap schoon en controleer de bewaaromstandigheden.",
+            "goal": "Herken wanneer je ingrediënten moet koelen, kruiscontact met allergenen moet voorkomen of een product moet vervangen.",
+            "lessons": [
+                {
+                    "title": "Na het openen van een fles",
+                    "text": "Na opening kan een product andere bewaaromstandigheden nodig hebben. Oxidatie kan de smaak van ingrediënten op wijnbasis, zoals vermout, veranderen. Volg de bewaarinstructies van de producent voor geopende producten en zet bederfelijke producten snel in de koelkast. Zet op elke verpakking de inhoud, het tijdstip van openen of bereiden, de ingrediënten en de bereidingswijze. Aan het uiterlijk alleen zie je niet of een product veilig is.",
+                    "practice": "Maak bewaaretiketten voor een geopende fles vermout en een portie vers sap. Wat moet je nog bij de producent of leverancier navragen?",
+                    "question": "Wat bepaalt hoe je een product na opening bewaart?",
+                    "options": [
+                        "De kleur van de fles",
+                        "De productinstructies en voedselveiligheidseisen",
+                        "Hoeveel vloeistof er over is"
+                    ]
+                },
+                {
+                    "title": "Sap en zelfgemaakte siropen",
+                    "text": "Spoel hele groenten en vruchten vóór het snijden onder stromend water af. Verwijder beschadigde delen en gebruik schoon gereedschap. Onbehandeld sap kan ziekteverwekkers bevatten. Het suikergehalte, de zuurgraad en de hygiëne bij de bereiding beïnvloeden de houdbaarheid van siroop. Er is geen vaste houdbaarheid op kamertemperatuur die voor elke zelfgemaakte siroop geldt. Maak kleine hoeveelheden en zet ze snel in de koelkast.",
+                    "practice": "Zoek een plaatselijk verkrijgbaar sap dat gepasteuriseerd is of een gelijkwaardige behandeling heeft gehad. Controleer het bewaaradvies na opening. Bereken hoeveel suikersiroop je voor deze oefensessie nodig hebt.",
+                    "question": "Kun je alleen aan de helderheid zien of onbehandeld vers sap veilig is?",
+                    "options": [
+                        "Ja, als het helemaal helder is",
+                        "Ja, als je citroen toevoegt",
+                        "Nee, controleer de behandeling en bewaaromstandigheden"
+                    ]
+                },
+                {
+                    "title": "Eieren, zuivel en allergenen",
+                    "text": "Gebruik voor cocktails met rauw ei gepasteuriseerde eiproducten die daarvoor geschikt zijn. Controleer vooraf de zuivel, eieren, noten en andere ingrediënten. Lees ook de etiketten van plantaardige alternatieven. Shakers, zeven en barmaatjes kunnen allergenen overbrengen naar de volgende cocktail. De garnering verwijderen maakt dat contact niet ongedaan.",
+                    "practice": "Open Reading Nook en Pinch Hitter. Zoek in de twee recepten naar eiwit, orgeat en aquafaba. Serveer de cocktail niet als je niet kunt bevestigen dat de ingrediënten en het gereedschap aan de eisen van de gast voldoen.",
+                    "question": "Wat doe je als iemand een allergie meldt?",
+                    "options": [
+                        "Elk ingrediënt controleren en kruiscontact voorkomen",
+                        "Alleen de garnering verwijderen",
+                        "De cocktail verder verdunnen"
+                    ]
+                },
+                {
+                    "title": "Gereedschap en ijsbak",
+                    "text": "Was je handen met zeep en stromend water voor en na het hanteren van voedsel. Wrijf ze minstens 20 seconden goed in. Reinig werkbladen, messen, barmaatjes en losse onderdelen van zeven. Volg de productinstructies voor reinigen en desinfecteren. Gebruik een schone schep voor serveerijs. Schep nooit ijs met een glas. Komt er gebroken glas in de ijsbak, gebruik de bak dan niet meer, gooi al het mogelijk besmette ijs weg en reinig de bak grondig voordat je hem weer vult.",
+                    "practice": "Richt je werkplek in op volgorde van serveren. Houd schoon gereedschap, gebruikt gereedschap en serveerijs apart. Controleer waar de ijsschep ligt.",
+                    "question": "Waarmee haal je ijs uit de ijsbak?",
+                    "options": [
+                        "Een dun serveerglas",
+                        "Een schone ijsschep",
+                        "Een gebruikt drinkglas"
+                    ]
+                },
+                {
+                    "title": "Risico’s van alcohol en alcoholvrije keuzes",
+                    "text": "Ook een laag alcoholpercentage brengt gezondheidsrisico’s met zich mee. Drink geen alcohol als je minderjarig of zwanger bent of nog gaat rijden. Gebruik nooit schattingen uit de simulator om te beslissen of je kunt rijden. Moet een gast alcohol volledig vermijden, controleer dan het etiket van elk product en gebruik apart, schoon gereedschap.",
+                    "practice": "Oefen met het in balans brengen van limoensap, siroop en sodawater waarvan je hebt gecontroleerd dat ze alcoholvrij zijn. Lees een recept met likeur en zoek naar alcoholbronnen die je gemakkelijk over het hoofd ziet.",
+                    "question": "Betekent een laag alcoholpercentage dat je na het drinken veilig kunt rijden?",
+                    "options": [
+                        "Ja, bij een kleine portie",
+                        "Ja, als je extra ijs toevoegt",
+                        "Nee. Drink geen alcohol voordat je gaat rijden"
+                    ]
+                }
+            ]
+        },
+        "zero": {
+            "title": "Alcoholvrije cocktails",
+            "intro": "Besteed apart aandacht aan balans, frisheid, aroma en textuur. De voorbeelden gebruiken catalogusgegevens. Controleer de echte productetiketten en mogelijk kruiscontact vóór het serveren.",
+            "goal": "Bouw een gelaagd smaakprofiel op met sap, kruiden, thee of bruisende mixers.",
+            "lessons": [
+                {
+                    "title": "Controleer elke fles",
+                    "text": "Sommige recepten die alcoholvrij heten, laten alleen de sterke drank weg. Andere cocktails mogen helemaal geen alcohol bevatten. Gemberbier verschilt per product. Bitters, vergiste dranken en extracten kunnen alcohol bevatten. Een nul in de catalogus hangt af van de ingevoerde gegevens en de getoonde nauwkeurigheid. Gebruik bij strikte eisen producten waarvan je het etiket en de ingrediënten kunt controleren.",
+                    "practice": "Lees de receptkaart van de Shirley Temple. Zoek een ingrediënt waarvan je het echte etiket moet controleren. Oefen daarna de bereiding in de vrije modus.",
+                    "question": "Weet je alleen door de naam ‘gemberbier’ of een product geen alcohol bevat?",
+                    "options": [
+                        "Nee, controleer het etiket van dat specifieke product",
+                        "Ja",
+                        "De kleur zegt genoeg"
+                    ]
+                },
+                {
+                    "title": "De structuur van de basisdrank vervangen",
+                    "text": "Laat je de sterke drank weg, dan verlies je volume en smaak. Probeer het samentrekkende van thee, het lichte bittertje van grapefruit of de pittigheid van gember om zoet en zuur in balans te brengen. Meng eerst de ingrediënten zonder koolzuur, voeg bruiswater toe en controleer de verhoudingen. Met gezoete frisdrank heb je er ook een bron van suiker bij.",
+                    "practice": "Vergelijk de twee sappen in de Temperance Grapefruit Collins. Verander alleen de siroop, kijk welk aandeel het sap heeft en noteer wat je van het resultaat verwacht.",
+                    "question": "Wat controleer je opnieuw als je sodawater vervangt door gezoete frisdrank?",
+                    "options": [
+                        "De lengte van de steel",
+                        "De bronnen van zoetheid en de totale hoeveelheid zoetmiddel",
+                        "De lengte van de cocktailprikker"
+                    ]
+                },
+                {
+                    "title": "Frisse aroma’s vóór de eerste slok",
+                    "text": "Komkommer, munt en rozemarijn ruik je al vóór je drinkt. Druk komkommer zacht aan om sap vrij te maken. Geef kruidenblaadjes een lichte tik en leg ze bij de rand zodat er weinig stukjes in de cocktail komen. Kruidensiroop geeft naast aroma ook suiker. Controleer dus tussendoor de zoetheid.",
+                    "practice": "Oefen bij de Mango Mule met het zacht aandrukken van komkommer. Bekijk de cocktail na het zeven. Zoek bij een combinatie van gember, rozemarijn en cranberry de tonen van specerijen, kruiden en fruit.",
+                    "question": "Hoe geef je de cocktail de geur van verse kruiden met zo weinig mogelijk bladstukjes?",
+                    "options": [
+                        "De blaadjes pureren",
+                        "Steeds opnieuw op de blaadjes stampen",
+                        "De blaadjes een lichte tik geven en bij de rand leggen"
+                    ]
+                },
+                {
+                    "title": "Bubbels en textuur behouden",
+                    "text": "Meng eerst dikke purees en siropen. Koel bruisende ingrediënten en voeg ze als laatste toe in een open glas. Til een dik mengsel voorzichtig van onder naar boven met een barlepel om het te verdelen. Doe geen koolzuurhoudende vloeistof in een gesloten shaker. Zo voorkom je drukopbouw en overlopen.",
+                    "practice": "Zoek de ingrediënten zonder koolzuur in de Mango Mule-oefening. Waar schenk je het gemberbier in? Vergelijk de vrije ruimte in het glas met de hoeveelheid die je wilt schenken.",
+                    "question": "Wanneer voeg je een bruisende drank toe?",
+                    "options": [
+                        "Voordat je de shaker sluit en schudt",
+                        "Bij het serveren in een open glas",
+                        "Terwijl de blender op hoge snelheid draait"
+                    ]
+                },
+                {
+                    "title": "Een klassieker aanpassen",
+                    "text": "Neem een Collins of Mule als uitgangspunt voor een longdrink. Behoud de balans van zuur, zoet en koolzuur en kies een nieuw hoofdaroma. Probeer voor meer volheid ananassap en gezoete kokosroom met een lichtbittere afdronk van tonic. Reken bij elke vervanging opnieuw uit hoeveel zuur, suiker en volume het ingrediënt bijdraagt.",
+                    "practice": "Gebruik de Painkiller (NA) als uitgangspunt in het receptenlab. Kies ingrediënten die volgens het etiket duidelijk alcoholvrij zijn. Noteer per vervanging de reden, de werkelijke verhoudingen, de verwachte textuur en het gekozen glas. Sla de variant daarna op.",
+                    "question": "Wat kun je bij de eerste vergelijking met het alcoholhoudende origineel het best noteren?",
+                    "options": [
+                        "Vervangingen, verhoudingen, bereidingswijze en verwachte verschillen",
+                        "Alleen de nieuwe naam",
+                        "Alleen de kleur van het glas"
+                    ]
+                }
+            ]
+        }
+    },
+    "classics": {
+        "gin-tonic": {
+            "title": "De bubbels behouden",
+            "why": "In de kelk van een wijnglas is naast het ijs, de gin en de tonic nog plaats voor garnering. Koel het glas voor, giet het smeltwater af en voeg de gin en de garnering toe. Schenk de tonic langs een barlepel en roer tot slot één keer voorzichtig.",
+            "experiment": "Houd de gin gelijk en verander de tonic. Vergelijk het totale volume en het alcoholpercentage."
+        },
+        "screwdriver": {
+            "title": "Twee ingrediënten in balans",
+            "why": "Wodka levert de alcohol. Sinaasappelsap geeft zoetheid, zuur en vruchtvlees. Begin volgens het recept met ijs. Meet af met een barmaatje om de verhouding steeds gelijk te houden. Noteer verschillen tussen de sappen apart.",
+            "experiment": "Pas alleen de hoeveelheid sinaasappelsap aan. Vergelijk de kleur met het aandeel sap in de cocktail."
+        },
+        "cuba-libre": {
+            "title": "Zuur en aroma uit elkaar houden",
+            "why": "Lichte rum en cola vormen samen een longdrink. Het zuur van het limoensap brengt het zoet in balans. In een highballglas is plaats voor ijs en de bruisende mixer. Roer voorzichtig als je de cola toevoegt.",
+            "experiment": "Houd de hoeveelheid cola gelijk en maak een variant met iets meer limoensap. Vergelijk de balans tussen zoet en zuur."
+        },
+        "moscow-mule": {
+            "title": "Wanneer voeg je de limoen toe?",
+            "why": "Wodka, gemberbier en limoensap hebben elk een eigen rol. Meng in dit recept eerst de wodka met het gemberbier. Voeg dan limoensap toe en roer voorzichtig. Gebruik een mok met een intacte binnenlaag die geschikt is voor zure dranken of serveer in een glas.",
+            "experiment": "Probeer dezelfde hoeveelheid van een ander gemberbier met meer of minder pit. Noteer wat je opvalt."
+        },
+        "old-fashioned": {
+            "title": "Kleine hoeveelheden verdelen",
+            "why": "Siroop, aromatische bitters en de optionele sinaasappelbitters kunnen onder in het glas blijven liggen. Wals het glas voorzichtig om ze te mengen voordat je ijs en bourbon toevoegt. Let op het aantal scheutjes bitters en het smeltwater.",
+            "experiment": "Houd de hoeveelheid whisky gelijk. Voeg ijs toe en vergelijk de cocktail na twee verschillende roertijden."
+        },
+        "negroni": {
+            "title": "Bereiden in het serveerglas",
+            "why": "Gin, Campari en zoete vermout bepalen samen het aroma en de afdronk. Deze cocktail maak je direct in het glas. Koel het voor, voeg ijs toe en roer de ingrediënten voorzichtig tot ze gelijkmatig gemengd zijn.",
+            "experiment": "Vervang de gin door bourbon. Vergelijk de verhoudingen en de bereidingswijze met die van de Boulevardier."
+        },
+        "manhattan": {
+            "title": "Roeren in een mengglas",
+            "why": "Roggewhiskey, zoete vermout en bitters kunnen bij het mengen helder blijven. Laat de barlepel soepel langs de binnenwand glijden. Zeef in een voorgekoeld glas en laat het ijs in het mengglas achter.",
+            "experiment": "Verander het aandeel zoete vermout en vergelijk kleur, alcoholpercentage en verwachte volheid."
+        },
+        "martini": {
+            "title": "Wat een kleine hoeveelheid met de geur doet",
+            "why": "De verhouding tussen gin en droge vermout is kenmerkend voor deze versie. Sinaasappelbitters en citrusschil geven subtiele aroma’s. Koel het serveerglas voor, roer de cocktail, zeef het ijs eruit en maak dan de schil klaar.",
+            "experiment": "Verander alleen de hoeveelheid droge vermout. Vergelijk het aandeel gin en het geschatte alcoholpercentage."
+        },
+        "daiquiri": {
+            "title": "Een sour met drie ingrediënten shaken",
+            "why": "Vergelijk de drie verschillende rollen van lichte rum, limoensap en siroop. Meng het zoetmiddel er eerst door. Shake met ijs en zeef in een gekoeld coupeglas. Laat het ijs in de shaker achter.",
+            "experiment": "Houd de rum en het sap gelijk. Pas de siroop in kleine stappen aan en noteer elke wijziging."
+        },
+        "margarita": {
+            "title": "Een halve zoutrand",
+            "why": "Sinaasappellikeur brengt zowel zoetheid als alcohol. Breng alleen aan de buitenkant van de helft van de glasrand zout aan. Zo blijft het zout uit de cocktail en kun je de twee kanten vergelijken. Meet elk ingrediënt apart af, shake met ijs en zeef.",
+            "experiment": "Laat de optionele agavesiroop weg. Vergelijk het volume en de bronnen van zoetheid met die van het origineel."
+        },
+        "mojito": {
+            "title": "Munt en bubbels sparen",
+            "why": "Meng eerst limoensap, suiker en munt voorzichtig. Let op de stappen waarin je volgens het recept sodawater toevoegt. IJs en munt nemen ruimte in het glas in. Til het mengsel na het bijschenken voorzichtig op met de barlepel.",
+            "experiment": "In het origineel gaat het sodawater er in twee keer bij. In deze oefening schenk je de hele opgegeven hoeveelheid in één keer aan het eind in. Controleer de ruimte vóór en na het toevoegen van ijs en zoek uit waar de eerste scheut hoort."
+        },
+        "whiskey-sour": {
+            "title": "Waar komt het schuim vandaan?",
+            "why": "Bourbon, citroensap en siroop vormen de sour. Eiwit verandert de textuur. Kijk in het huidige recept of en hoeveel eiwit je gebruikt. Kies voor een echte cocktail een gepasteuriseerd eiproduct dat geschikt is voor rauw gebruik.",
+            "experiment": "Vergelijk een versie met en zonder eiwit. Noteer de verschillen in textuur apart van de veranderingen in alcoholpercentage."
+        },
+        "cosmopolitan": {
+            "title": "Twee sappen in één cocktail",
+            "why": "Cointreau en limoensap zorgen voor citrusaroma en zuur. Cranberrysap verandert ook de kleur. Shake de sappen en sterke drank samen en zeef in een cocktailglas.",
+            "experiment": "Houd de basisdrank en de likeur gelijk. Vergelijk verschillende hoeveelheden cranberrysap."
+        },
+        "sidecar": {
+            "title": "De rollen van sinaasappellikeur",
+            "why": "Cognac vormt de basis, citroensap geeft zuur en sinaasappellikeur levert alcohol, zoetheid en aroma. Koel het glas voor, shake met ijs en zeef.",
+            "experiment": "Vergelijk de Sidecar en de Margarita. Zoek de gemeenschappelijke opbouw en markeer de verschillende basisdranken en zuurbronnen."
+        },
+        "espresso-martini": {
+            "title": "Een gelijkmatige laag fijn schuim",
+            "why": "Deze versie bevat wodka, koffielikeur, siroop en espresso. De staat van de koffie en de manier van shaken beïnvloeden het schuim. Zet een gekoeld glas klaar. Schud nooit hete vloeistof in een gesloten shaker.",
+            "experiment": "Pas de hoeveelheid koffielikeur aan. Kijk hoe zoetheid, koffiesmaak en alcoholpercentage tegelijk veranderen."
+        },
+        "mai-tai": {
+            "title": "Twee soorten rum en twee siropen",
+            "why": "Combineer gelijke hoeveelheden donkere rum en rhum agricole met oranje curaçao en limoensap. De 15 ml orgeat geeft amandelaroma en 7,5 ml suikersiroop maakt de cocktail zoeter. Schenk rechtstreeks uit de shaker met het ijs erbij en houd daarvoor ruimte vrij in het glas. Vraag vooraf naar amandelallergie en andere allergieën.",
+            "experiment": "Tel de twee hoeveelheden rum bij elkaar op. Verander de verhouding tussen beide en houd het totaal gelijk."
+        },
+        "pina-colada": {
+            "title": "Dikke ingrediënten met ijs in de blender",
+            "why": "Ananassap en gezoete kokosroom geven deze cocktail zijn volheid. Blijf onder de maximale vulstreep van de blenderkan en plaats het deksel volgens de aanwijzingen voordat je de blender aanzet. Kies voor het luchtige resultaat een groot glas.",
+            "experiment": "Verander alleen de hoeveelheid gezoete kokosroom. Vergelijk hoe dik de cocktail eruitziet met de textuur die je in werkelijkheid waarneemt."
+        },
+        "french-75": {
+            "title": "Eerst shaken, dan champagne toevoegen",
+            "why": "Shake de gin, het citroensap en de siroop. Zeef in een champagneflûte en voeg daarna de champagne toe, die zowel alcohol als bubbels levert. Laat ruimte voor schuim en roer voorzichtig.",
+            "experiment": "Vervang de champagne door bruiswater waarvan je zeker weet dat het alcoholvrij is. Vergelijk het alcoholpercentage. De gin bevat nog steeds alcohol."
+        },
+        "singapore-sling": {
+            "title": "Een lange ingrediëntenlijst controleren",
+            "why": "Dit recept combineert gin, meerdere likeuren, bitters, siroop en sappen. Werk met een checklist. Meet eerst de kleine hoeveelheden smaakmakers af en controleer aan het eind nogmaals het ananas- en limoensap. Bij het shaken meng je lucht in, dus houd in het hurricaneglas ruimte voor schuim.",
+            "experiment": "Kies een van de kleinste hoeveelheden. Vergelijk het aandeel in het totale volume met de verwachte bijdrage aan het aroma."
+        },
+        "ramos-fizz": {
+            "title": "Schuim in stappen opbouwen",
+            "why": "Shake eerst met ijs. Zeef dubbel om ijssplinters te verwijderen en shake daarna zonder ijs voor fijner schuim. Meet room, eiwit en oranjebloesemwater zorgvuldig af. Houd sodawater uit de gesloten shaker en schenk het er pas aan het eind langzaam bij.",
+            "experiment": "Let tijdens de demonstratie van omgekeerd droog shaken op het ijs en het schuim. Vergelijk de timing van elke stap met de oorspronkelijke instructies."
+        },
+        "b-52": {
+            "title": "Drie lagen gescheiden houden",
+            "why": "Koel de ingrediënten en het shotglas voor. Houd de volgorde van het recept aan en schenk de tweede en derde laag langzaam over een barlepel. Suikergehalte en alcoholpercentage beïnvloeden de werkelijke dichtheid van elk product. De demonstratie toont de lagen in schenkvolgorde.",
+            "experiment": "Herhaal met dezelfde hoeveelheden en roer aan het eind. Vergelijk de gelaagde en gemengde versie."
+        },
+        "caipirinha": {
+            "title": "Sap uit een limoen drukken",
+            "why": "Druk de limoen en suiker voorzichtig aan op de bodem van het glas. Zo komt sap vrij met een beetje olie uit de schil. Lang wrijven over het witte deel kan bitterheid geven. Voeg ijs toe, schenk de cachaça erbij en roer.",
+            "experiment": "Noteer hoe je de limoen hebt gesneden en hoe vaak je hem hebt aangedrukt. Bekijk de vaste delen in de simulatie en noteer eventuele bitterheid bij de echte bereiding apart."
+        },
+        "bamboo": {
+            "title": "Twee ingrediënten op wijnbasis vergelijken",
+            "why": "Fino-sherry en droge vermout vormen de basis van deze versie. Een kleine hoeveelheid bitters geeft het aroma meer diepte. Roer met ijs, zeef in een gekoeld glas en knijp olie uit een citrusschil boven het oppervlak.",
+            "experiment": "Vergelijk de basisdrank, het alcoholpercentage en de geur aan de rand met een Martini. Welke smaakmaker komt in beide voor?"
+        },
+        "americano": {
+            "title": "Een bitterzoet aperitief langer maken",
+            "why": "Zoete vermout en Campari vormen de basis. Sodawater geeft volume en bubbels. De geschreven instructies en het veld voor het glastype kunnen verschillen. Kies een glas waarin alle vloeistof en het ijs passen.",
+            "experiment": "Zet de cocktail naast een Negroni. Welke ingrediënten blijven gelijk en welke veranderen?"
+        },
+        "bloody-mary": {
+            "title": "Hartige smaakmakers stapsgewijs toevoegen",
+            "why": "Tomatensap geeft volheid. Citroen, hete saus en worcestersaus bepalen het zuur, de pit en de hartige smaak. Het origineel vraagt om voorzichtig roeren in een mengglas en vervolgens uitschenken in een rocks-glas. Controleer bij elke kleine hoeveelheid de eenheid.",
+            "experiment": "Vervang alleen het tomatensap. Lees het zoutgehalte van het nieuwe product voordat je beslist of je evenveel zout toevoegt als in het origineel."
+        },
+        "paloma": {
+            "title": "Plaats voor grapefruitfrisdrank",
+            "why": "Blanco tequila en limoensap vormen de basis. In het origineel schenk je een deel van de frisdrank aan het begin en de rest aan het eind in. Meng voorzichtig. Ga na hoe de kleine hoeveelheid zout in het recept wordt gebruikt.",
+            "experiment": "Vergelijk de twee schenkbeurten in de instructies met de ene keer dat je in de oefening 120 ml grapefruitfrisdrank toevoegt. De instructies noemen ook ¼ fl oz grapefruitsap. De oefening volgt de ingrediëntenlijst, waarin dat sap ontbreekt."
+        },
+        "aviation": {
+            "title": "Viooltjeslikeur afmeten",
+            "why": "Naast gin en citroensap geven maraschino en viooltjeslikeur elk zoetheid en aroma. Kies voor kleine hoeveelheden likeur een barmaatje met duidelijke maatstrepen. Shake en zeef in een gekoeld glas.",
+            "experiment": "Gebruik minder viooltjeslikeur. Noteer of de kleur en de geschatte bloemengeur tegelijk veranderen."
+        },
+        "paper-plane": {
+            "title": "Meerdere smaken in balans",
+            "why": "Bourbon, Amaro Nonino, Aperol en citroensap combineren graanaroma’s, bitterzoete smaken en zuur. Meet elk ingrediënt af, shake met ijs en zeef.",
+            "experiment": "Verander alleen de hoeveelheid citroensap. Kun je met het volume pure alcohol en het totale volume vloeistof de verandering in alcoholpercentage verklaren?"
+        },
+        "boulevardier": {
+            "title": "Een andere basis en bereidingswijze",
+            "why": "Bourbon gaat hier samen met zoete vermout en Campari. Roer deze versie in een mengglas en zeef voor het serveren. Let bij het vergelijken met een Negroni op zowel de verhoudingen als de bereidingswijze.",
+            "experiment": "Houd de hoeveelheden van de twee smaakmakers gelijk en verander de basisdrank. Vergelijk het resultaat met de Negroni die in je bar is opgeslagen."
+        }
+    },
+    "techniques": {
+        "measure": {
+            "name": "Afmeten",
+            "definition": "Gebruik een barmaatje om telkens dezelfde hoeveelheid in te schenken.",
+            "principle": "Een paar milliliter extra siroop kan de balans van een sour veranderen. Zorg eerst dat je steeds evenveel inschenkt voordat je het recept aanpast.",
+            "scope": "Elke keer dat je een recept maakt of varianten vergelijkt.",
+            "steps": [
+                "Houd het barmaatje bij de taille vast en controleer de eenheden en de maatstreep.",
+                "Schenk eerst vlot en vertraag dan. Lees het niveau op ooghoogte af.",
+                "Leeg het barmaatje in het bedoelde glas of de mengbeker voordat je het volgende ingrediënt afmeet."
+            ],
+            "error": "Aflezen terwijl het barmaatje scheef staat of de inhoud van de twee kanten verwisselen.",
+            "caution": "Oefen met water. Meet drie keer 15 ml af in hetzelfde glas en kijk hoe dicht je bij 45 ml uitkomt."
+        },
+        "build": {
+            "name": "In het glas bereiden",
+            "definition": "Voeg de ingrediënten in de juiste volgorde rechtstreeks aan het serveerglas toe.",
+            "principle": "Omdat je niets overgiet, heeft de schenkvolgorde direct invloed op de verdunning en het behoud van koolzuur.",
+            "scope": "Bruisende longdrinks zoals de Gin & Tonic en Cuba Libre en sommige korte cocktails in een rocks-glas.",
+            "steps": [
+                "Zet glas en ijs klaar zoals aangegeven.",
+                "Meet de basisdrank en de mixers zonder koolzuur af.",
+                "Vul aan met de bruisende mixer. Til het mengsel zo nodig één keer voorzichtig van de bodem op met een barlepel."
+            ],
+            "error": "De frisdrank van te hoog inschenken of dikke siroop op de bodem laten liggen.",
+            "caution": "Controleer of alle ingrediënten en het ijs in het glas passen en er wat ruimte overblijft."
+        },
+        "stir": {
+            "name": "Roeren",
+            "definition": "Draai met een barlepel het ijs en de vloeistof samen in één richting rond.",
+            "principle": "Terwijl de cocktail langs het ijs beweegt, koelt hij geleidelijk af en verdunt hij. Er komt nauwelijks lucht bij.",
+            "scope": "Heldere cocktails met sterke drank, versterkte wijn en bitters.",
+            "steps": [
+                "Meet de ingrediënten af en voeg ruim vers ijs toe.",
+                "Houd de bolle kant van de lepel tegen het glas. Rol de steel tussen je vingers zodat het ijs als één geheel ronddraait.",
+                "Controleer temperatuur en verdunning en zeef de cocktail in het serveerglas."
+            ],
+            "error": "Met de lepel tegen het ijs tikken of zo hard roeren dat een draaikolk kleine belletjes meetrekt.",
+            "caution": "Houd voor een eerlijke vergelijking het ijs en de begintemperatuur gelijk. Verander alleen het aantal omwentelingen."
+        },
+        "shake": {
+            "name": "Shaken",
+            "definition": "Beweeg ijs, vloeistof en lucht snel heen en weer in een gesloten shaker.",
+            "principle": "Het tuimelende ijs en de langs elkaar bewegende vloeistoflagen verdelen sap en siroop snel en mengen fijne belletjes door de cocktail.",
+            "scope": "Korte cocktails met sap, siroop of dikkere ingrediënten.",
+            "steps": [
+                "Doe eerst de ingrediënten zonder koolzuur in de shaker en voeg het ijs als laatste toe.",
+                "Controleer of de shaker goed dichtzit. Pak beide uiteinden vast, richt hem weg van anderen en schud in een vast ritme heen en weer.",
+                "Open de shaker en zeef of schenk met ijs en al uit, zoals aangegeven."
+            ],
+            "error": "De shaker zo vol doen dat het ijs te weinig bewegingsruimte heeft.",
+            "caution": "Shake nooit hete of koolzuurhoudende vloeistoffen in een gesloten shaker. Schenk na het shaken meteen uit om verdere verdunning te beperken."
+        },
+        "dryShake": {
+            "name": "Droog shaken",
+            "definition": "Shake het schuimvormende ingrediënt samen met de andere vloeistoffen voordat je ijs toevoegt.",
+            "principle": "Zonder ijs of smeltwater kunnen schuimvormers zoals eiwit zich eerst goed met lucht mengen.",
+            "scope": "Cocktails met eiwit of een heel ei en recepten die droog shaken voorschrijven.",
+            "steps": [
+                "Bereid het schuimvormende ingrediënt voor volgens het recept.",
+                "Sluit de shaker zonder ijs. Houd de verbinding met beide handen stevig vast en schud.",
+                "Open de shaker, voeg ijs toe, shake opnieuw en zeef volgens het recept."
+            ],
+            "error": "Vergeten de cocktail na het droog shaken te koelen of achtergebleven ijs in de shaker over het hoofd zien.",
+            "caution": "Gebruik gepasteuriseerde eiproducten in cocktails die niet worden verhit. Droog shaken en alcohol maken rauw ei niet veilig."
+        },
+        "reverseDryShake": {
+            "name": "Omgekeerd droog shaken",
+            "definition": "Shake met ijs en zeef het ijs eruit. Giet de cocktail terug in de lege shaker en shake opnieuw zonder ijs.",
+            "principle": "De eerste keer koel en verdun je de cocktail. De laatste keer bouw je het schuim op.",
+            "scope": "Schuimige cocktails waarbij je volgens het recept eerst met ijs en dan droog moet shaken.",
+            "steps": [
+                "Shake de basis zonder koolzuur met ijs.",
+                "Zeef dubbel in een tweede beker en gooi het ijs uit de shaker weg.",
+                "Giet de cocktail terug in de shaker, shake droog en schenk uit in het glas. Voeg zo nodig aan het eind sodawater toe."
+            ],
+            "error": "IJssplinters in de shaker achterlaten of de shaker sluiten met sodawater erin.",
+            "caution": "Recepten voor dezelfde cocktail kunnen verschillen. Volg de volgorde van de versie die je hebt gekozen."
+        },
+        "muddle": {
+            "name": "Kneuzen",
+            "definition": "Druk fruit of kruiden met een stamper tegen de bodem van het glas of de beker om sap of aroma vrij te maken.",
+            "principle": "Fruit heeft genoeg druk nodig om het vruchtvlees open te breken en sap vrij te geven. Bij blaadjes is lichte druk genoeg om de geur vrij te maken.",
+            "scope": "Verse ingrediënten zoals limoenpartjes, bessen en munt.",
+            "steps": [
+                "Kies een stevige beker of een stevig glas met een vlakke bodem.",
+                "Druk bij fruit naar beneden en draai een beetje. Druk blaadjes voorzichtig aan.",
+                "Stop zodra je de kruiden ruikt of genoeg sap hebt. Voeg daarna de overige vloeistoffen toe."
+            ],
+            "error": "Kruiden tot moes stampen of bittere stoffen uit de witte laag van citrusschil persen.",
+            "caution": "Houd de onderkant van de beker met je handpalm stevig op zijn plaats. Kneus nooit in een dunwandig glas op een steel."
+        },
+        "blend": {
+            "name": "Mixen in de blender",
+            "definition": "Mix vloeistoffen, fruit en ijs in de blender tot een gelijkmatig geheel.",
+            "principle": "Bij kleinere ijskristallen komt meer oppervlak in contact met de vloeistof. Voeg ijs in stappen toe, dan kun je de dikte en verdunning tussendoor controleren.",
+            "scope": "IJskoude, halfbevroren cocktails en dikkere recepten met kokosmelk of fruit.",
+            "steps": [
+                "Controleer of de blender ijs kan vermalen. Vul de kan met vloeistoffen en zachte ingrediënten volgens de aanwijzingen van de fabrikant.",
+                "Voeg wat ijs toe, zet het deksel goed vast en mix kort.",
+                "Zet de blender uit en controleer hoe makkelijk het mengsel vloeit voordat je meer ijs toevoegt of verder mixt."
+            ],
+            "error": "Zoveel ijs toevoegen dat de messen vrij ronddraaien of zo lang mixen dat de cocktail waterig wordt.",
+            "caution": "Wacht tot de messen helemaal stilstaan voordat je het deksel opent. Houd handen en gereedschap uit een draaiende blender."
+        },
+        "layer": {
+            "name": "Laagjes maken",
+            "definition": "Schenk het volgende ingrediënt voorzichtig over de bolle kant van een lepel zodat het op de vorige laag blijft liggen.",
+            "principle": "Voor laagjes heb je verschil in dichtheid en zo weinig mogelijk beweging nodig. Suiker, alcoholpercentage en temperatuur kunnen de volgorde beïnvloeden.",
+            "scope": "Korte cocktails met duidelijke lagen of een drijvend toplaagje, bijvoorbeeld van room.",
+            "steps": [
+                "Schenk de onderste laag in zoals aangegeven. Houd de bolle kant van de barlepel vlak boven het oppervlak.",
+                "Laat een dun straaltje langzaam over de bolle kant van de lepel lopen.",
+                "Beweeg de lepel mee omhoog met het vloeistofniveau. Laat de lagen tot rust komen voordat je de volgende toevoegt."
+            ],
+            "error": "Te snel of van te hoog schenken waardoor de straal door de vorige laag breekt.",
+            "caution": "Zelfs verschillende merken van hetzelfde ingrediënt kunnen een andere dichtheid hebben. De simulator toont de schenkvolgorde. Test met kleine hoeveelheden in een echt glas."
+        },
+        "strain": {
+            "name": "Zeven",
+            "definition": "Houd het ijs uit de mengbeker tegen met een zeef terwijl je de cocktail in het serveerglas schenkt.",
+            "principle": "Door het ijs snel te verwijderen rem je verdere verdunning. De grootte van de openingen bepaalt welke deeltjes door de zeef komen.",
+            "scope": "Geroerde of geshakete cocktails die zonder ijs of op vers ijs worden geserveerd.",
+            "steps": [
+                "Zet het serveerglas en eventueel vers ijs klaar volgens het recept.",
+                "Plaats de zeef op de mengbeker en houd hem stevig op zijn plaats.",
+                "Kantel de beker langzaam en richt een gelijkmatige straal in het glas."
+            ],
+            "error": "Al kantelen voordat de zeef vastzit of het ijs meeschenken in een cocktail die zonder ijs hoort te worden geserveerd.",
+            "caution": "Schenk beheerst en houd het ijs in de mengbeker. Je hoeft niet van grote hoogte te schenken."
+        },
+        "doubleStrain": {
+            "name": "Dubbel zeven",
+            "definition": "Houd een fijne zeef tussen de hoofdzeef en het serveerglas.",
+            "principle": "De eerste zeef houdt het ijs tegen. De tweede vangt kleine stukjes fruit en kruiden en fijne ijskristallen op.",
+            "scope": "Geshakete cocktails die een gladde textuur of een schoon oppervlak moeten hebben.",
+            "steps": [
+                "Houd de fijne zeef boven het glas.",
+                "Zet de hoofdzeef stevig op de shaker en schenk in het midden van de fijne zeef.",
+                "Schenk langzamer en laat de laatste druppels vanzelf doorlopen."
+            ],
+            "error": "Met een lepel vloeistof door een verstopte zeef drukken, waardoor fijne deeltjes in het glas terechtkomen.",
+            "caution": "Moet er wat vruchtvlees in de cocktail blijven, gebruik dan volgens het recept één zeef."
+        },
+        "chill": {
+            "name": "Voorkoelen",
+            "definition": "Koel het serveerglas voordat je de cocktail mengt.",
+            "principle": "Een koud glas geeft minder warmte af aan de cocktail. Daardoor blijft een korte cocktail zonder ijs langer koud.",
+            "scope": "Cocktails waarbij je het ijs eruit zeeft, zoals de Martini en Manhattan.",
+            "steps": [
+                "Kies een onbeschadigd glas dat geschikt is om te koelen.",
+                "Vul het glas met ijswater terwijl je de cocktail mengt.",
+                "Leeg het glas vlak voor het uitschenken en controleer of er geen water achterblijft."
+            ],
+            "error": "Achtergebleven smeltwater maakt de eerste slok waterig.",
+            "caution": "Vermijd plotselinge temperatuurverschillen als je een warm glas koelt."
+        },
+        "rim": {
+            "name": "Glasrand versieren",
+            "definition": "Breng zout, suiker of een andere smaakmaker aan langs de hele buitenrand van het glas of de helft ervan.",
+            "principle": "De smaakmaker raakt je tong bij de eerste slok. Bij een halve rand kun je met en zonder smaakmaker proeven.",
+            "scope": "Cocktails met een rand van zout, suiker of specerijen.",
+            "steps": [
+                "Strooi wat van de smaakmaker op een schoon, ondiep bord.",
+                "Wrijf met een partje citrusvrucht licht over de buitenkant van de glasrand.",
+                "Kantel het glas en rol de helft van de rand door de smaakmaker. Tik losse korrels eraf."
+            ],
+            "error": "Als je de hele rand in sap doopt, kan er zout of suiker in de cocktail belanden.",
+            "caution": "Maak de rand klaar vóór het inschenken. Gooi de gebruikte smaakmaker weg en doe hem niet terug in de pot."
+        },
+        "ice": {
+            "name": "IJs kiezen",
+            "definition": "Kies ijsblokjes, fijngestampt ijs of een ijsbol op basis van het recept en de manier van serveren.",
+            "principle": "Bij gelijk gewicht hebben kleinere stukjes ijs meer oppervlak. Ook de begintemperatuur, water op het oppervlak en de beweging beïnvloeden de verdunning.",
+            "scope": "IJsblokjes om te shaken of te roeren, fijngestampt ijs voor halfbevroren cocktails en tropische longdrinks en grote stukken voor korte cocktails die je rustig drinkt.",
+            "steps": [
+                "Controleer of het ijs schoon en geurloos is.",
+                "Kijk of het ijs door de opening van het glas past en er ruimte overblijft voor de cocktail.",
+                "Voeg het ijs toe met een ijstang of ijsschep. Kijk of het recept om vers ijs bij het serveren vraagt."
+            ],
+            "error": "Zo weinig ijs gebruiken dat het meteen wegsmelt.",
+            "caution": "Houd ijs voor in dranken apart van ijs waarmee je flessen koelt. Gebruik nooit een glas om ijs te scheppen."
+        },
+        "top": {
+            "name": "Aanvullen",
+            "definition": "Voeg sodawater, tonic of mousserende wijn als laatste vloeistof toe.",
+            "principle": "Kou en voorzichtig schenken helpen het koolzuur in de vloeistof te houden.",
+            "scope": "Highballs, Collins-cocktails en cocktails met mousserende wijn.",
+            "steps": [
+                "Koel de ingrediënten en meng de basis volledig.",
+                "Schenk langzaam langs de binnenwand en let op het opkomende schuim.",
+                "Til het mengsel zo nodig één keer voorzichtig met een barlepel van de bodem op."
+            ],
+            "error": "Een bruisende mixer shaken in een gesloten shaker of zo vaak roeren dat alle prik verdwijnt.",
+            "caution": "Hoeveel je bijschenkt hangt af van het glas, het ijs en de gewenste sterkte."
+        },
+        "foam": {
+            "name": "Schuim maken",
+            "definition": "Meng door te shaken lucht in de cocktail zodat ingrediënten die de belletjes stabiliseren een schuimlaag kunnen vormen.",
+            "principle": "Eiwit en oplosbare stoffen in koffie beïnvloeden hoe belletjes ontstaan en hoelang ze blijven bestaan. De ideale dikte van de schuimlaag verschilt per recept.",
+            "scope": "Espresso Martini, sours met eiwit en fizz-cocktails.",
+            "steps": [
+                "Maak de schuimvormende basis klaar volgens het recept en laat voldoende ruimte in de shaker.",
+                "Shake droog of met ijs zoals het recept voorschrijft.",
+                "Zeef in het glas en laat het schuim tot rust komen voordat je garneert."
+            ],
+            "error": "Steeds langer shaken zonder de verdunning of de temperatuur van de ingrediënten te controleren.",
+            "caution": "Gebruik gepasteuriseerde eiproducten voor cocktails met ei. De schuimhoogte in de simulator geeft alleen een indruk van de textuur."
+        },
+        "express": {
+            "name": "Olie uit de schil knijpen",
+            "definition": "Knijp een reep citrusschil boven de cocktail uit met de gekleurde kant naar het oppervlak om de olie vrij te maken.",
+            "principle": "Door het knijpen barsten de oliekliertjes in de schil open en komt er geurige olie op de cocktail en de glasrand.",
+            "scope": "Citroenschil past goed bij frisse, korte cocktails. Sinaasappelschil doet het vaak goed bij whisky en bitterzoete cocktails.",
+            "steps": [
+                "Was en droog de vrucht en snijd een brede, dunne reep schil af.",
+                "Houd de gekleurde kant naar de cocktail en buig de randen naar binnen.",
+                "Wrijf de rand in, voeg de schil toe of gooi hem weg volgens het recept."
+            ],
+            "error": "Het witte deel naar de cocktail richten of een dik stuk schil meteen onderdompelen.",
+            "caution": "Houd citrusolie uit je ogen. Een open vlam is niet nodig."
+        },
+        "prep": {
+            "name": "Voorbereiden",
+            "definition": "Maak schoon, snijd, pers en zeef of bereid siropen voordat je de cocktail samenstelt.",
+            "principle": "Door alles klaar te zetten voorkom je oponthoud zodra het ijs erin zit. Houd van elke portie vers sap of siroop apart de gegevens bij.",
+            "scope": "Recepten met verse citrusvruchten, gearomatiseerde siroop, infusies of bewerkelijke garnering.",
+            "steps": [
+                "Lees het hele recept en noteer wat je van tevoren moet doen.",
+                "Gebruik schoon gereedschap om de ingrediënten voor te bereiden en houd de ingrediënten apart.",
+                "Noteer de partij, eenheden en bereidingstijd voordat je gaat afmeten."
+            ],
+            "error": "Evenveel siroop van een andere concentratie gebruiken of vergeten hoeveel tijd de voorbereiding kost.",
+            "caution": "Volg de oorspronkelijke instructies voor tijdrovende bewerkingen zoals laten trekken of klaren. In de simulator zijn de ingrediënten al voorbereid."
+        },
+        "garnish": {
+            "name": "Garneren",
+            "definition": "Werk de cocktail af met citrusschil, kruiden, fruit of een andere garnering.",
+            "principle": "De garnering beïnvloedt wat je ziet en ruikt als je het glas naar je lippen brengt.",
+            "scope": "Volg het recept en kies een garnering die bij de ingrediënten past.",
+            "steps": [
+                "Maak schone, eetbare garnering klaar.",
+                "Kies een garnering die het glas kan dragen en bepaal hoe je die vastmaakt.",
+                "Plaats de garnering dicht bij de neus en uit de buurt van de plek waar je drinkt."
+            ],
+            "error": "Zwaar fruit kan een slank glas op een steel uit balans brengen. Te veel kruiden kunnen het hoofdaroma overheersen.",
+            "caution": "Richt scherpe prikkers weg van de lippen en laat een deel van de rand vrij om te drinken."
+        }
+    },
+    "gear": {
+        "glasses": {
+            "Cocktail": {
+                "name": "Cocktailglas",
+                "description": "Een slanke steel draagt een omgekeerde kegel. De brede rand brengt aroma’s dicht bij de neus en de steel houdt warme vingers weg van de kelk.",
+                "usage": "Voor gekoelde, korte cocktails die je zonder het ijs uitschenkt. Koel het glas voor en laat een beetje ruimte onder de rand.",
+                "caution": "Uit de brede, ondiepe kelk mors je makkelijk. Houd het glas bij de steel vast en vul het niet te ver."
+            },
+            "Lowball": {
+                "name": "Rocks-glas",
+                "description": "Door de lage, rechte wanden en dikke bodem heeft dit glas een laag zwaartepunt. Door de opening past een groot ijsblok.",
+                "usage": "Voor cocktails die je op ijs in het glas bereidt en korte cocktails waarin de basisdrank vooropstaat. Een groot ijsblok helpt de verdunning te beheersen tijdens het drinken.",
+                "caution": "Controleer vóór het kneuzen of de bodem stevig en onbeschadigd is. Laat een groot ijsblok met een tang langs de binnenwand zakken."
+            },
+            "Highball": {
+                "name": "Highballglas",
+                "description": "Dit hoge glas met rechte wanden is meestal smaller dan een rocks-glas en biedt plaats aan meerdere ijsblokjes boven elkaar.",
+                "usage": "Voor longdrinks met sterke drank en sodawater, tonic of sap. Door de smalle opening komt minder vloeistof in contact met de lucht.",
+                "caution": "Laat ruimte voor de bruisende mixer en schenk die aan het eind langzaam langs de binnenwand in."
+            },
+            "Shot": {
+                "name": "Shotglas",
+                "description": "Een klein glas met een dikke bodem en rechte of iets uitlopende wanden.",
+                "usage": "Voor kleine cocktails in laagjes. Vergelijk de hoogte van elke laag met de glasrand en de andere lagen.",
+                "caution": "Meet af met een barmaatje als het glas geen geijkte maatstrepen heeft. Houd bij het maken van laagjes de bolle kant van de lepel dicht bij het oppervlak."
+            },
+            "Coupe": {
+                "name": "Coupeglas",
+                "description": "Een ondiepe, ronde kelk waaiert boven een slanke steel naar buiten uit.",
+                "usage": "Voor gezeefde sours of schuimige korte cocktails. Door het brede oppervlak kun je de geur goed waarnemen en het schuim goed zien.",
+                "caution": "Koel het glas voor en laat ruimte voor schuim. Houd het bij de steel vast om de cocktail koel te houden."
+            },
+            "Margarita": {
+                "name": "Margaritaglas",
+                "description": "Op de steel rust een kelk met een dubbele ronding, een brede buitenrand en een diep midden.",
+                "usage": "De brede rand is geschikt voor een halve zoutrand en de kelk biedt ruimte aan de ijsmassa van een frozen Margarita.",
+                "caution": "Bevochtig alleen de buitenkant van de rand. Laat een deel kaal zodat de gast kan kiezen waar die drinkt."
+            },
+            "Wine": {
+                "name": "Wijnglas",
+                "description": "Een ronde kelk versmalt naar de rand en staat op een lange steel met voet.",
+                "usage": "Voor longdrinks op wijnbasis en spritzes. De ruime kelk biedt plaats aan ijs en fruit.",
+                "caution": "De inhoud wordt tot aan de rand gemeten. Houd ruimte over om te walsen en de geur op te nemen. Vermijd krachtig kneuzen in dun glas."
+            },
+            "Champagne": {
+                "name": "Champagneflûte",
+                "description": "De hoge, smalle kelk en de lange steel geven de flûte zijn slanke vorm.",
+                "usage": "Voor cocktails die je afmaakt met mousserende wijn. In de smalle kelk zie je de bubbels opstijgen en blijft het oppervlak rustig.",
+                "caution": "Schenk eerst de gemengde basis in. Voeg de mousserende wijn voorzichtig in delen toe en laat het schuim tussendoor zakken."
+            },
+            "Hurricane": {
+                "name": "Hurricaneglas",
+                "description": "Een korte steel draagt een ronde kelk die in het midden versmalt en naar de rand toe uitloopt.",
+                "usage": "Voor fruitige longdrinks en cocktails met fijngestampt ijs. De uitlopende rand kan grote stukken fruit als garnering dragen.",
+                "caution": "De bron vermeldt 150 ml bij de inhoud en ongeveer 20 US fl oz in de beschrijving. De simulator gebruikt de tweede schatting. Meet je eigen glas voordat je inschenkt."
+            },
+            "Nick and Nora": {
+                "name": "Nick & Nora-glas",
+                "description": "Een diepe, licht afgeronde kelk buigt op een slanke steel naar binnen. De rand is smaller dan bij een coupeglas.",
+                "usage": "Voor kleine, heldere cocktails zonder ijs. De smallere rand bundelt aroma’s en helpt morsen tijdens het dragen te voorkomen.",
+                "caution": "Koel het glas voor en laat ruimte voor een krul citrusschil over de rand. Grote garneringen nemen plaats in de kelk in."
+            },
+            "Fizzio": {
+                "name": "Fizzioglas",
+                "description": "Een slanke steel draagt een brede, platte, ondiepe kelk met een wijde rand.",
+                "usage": "Voor een gelijkmatige laag fijn schuim of een lichte garnering die op het brede oppervlak drijft.",
+                "caution": "De inhoud verschilt per model. Houd rekening met het volume vloeistof dat na het zakken van het schuim overblijft."
+            },
+            "Julep": {
+                "name": "Julepbeker",
+                "description": "Een metalen beker die naar boven iets wijder uitloopt en onderaan een smalle ring heeft. Het metaal geleidt warmte snel.",
+                "usage": "Vaak gebruikt voor munt en fijngestampt ijs. Op het koude metaal vormt zich snel condens.",
+                "caution": "Houd de beker bij de voet of de rand vast. Vul hem in stappen met fijngestampt ijs en plaats de munt dicht bij de neus."
+            },
+            "Absinthe": {
+                "name": "Absintglas",
+                "description": "Vlak boven de steel zit een bolle of smalle maatkamer waarboven de kelk wijder wordt.",
+                "usage": "De maatkamer helpt de verhouding tussen absint en water te bepalen. Kijk hoe de drank bij het verdunnen troebel wordt.",
+                "caution": "De inhoud van de maatkamer verschilt per glas. Controleer die vóór gebruik met een barmaatje."
+            },
+            "Glass mug": {
+                "name": "Glazen mok",
+                "description": "Een doorzichtige mok met dikke, rechte wanden en een oor. Door het glas zie je de ingrediënten en het vulniveau.",
+                "usage": "Voor longdrinks, warme dranken of grote fruitcocktails. Door het oor geeft je hand minder warmte aan de drank af.",
+                "caution": "Controleer voor warme dranken of het glas hittebestendig is. Vermijd plotselinge temperatuurwisselingen."
+            },
+            "Copper mug": {
+                "name": "Koperen mok",
+                "description": "Een ronde metalen mok met een oor, vaak koperkleurig of met een gehamerd oppervlak.",
+                "usage": "De klassieke keuze voor een Moscow Mule. De rand voelt snel koud aan en in de mok past veel gemberbier en ijs.",
+                "caution": "Gebruik voor zure dranken een mok met een geschikte, voedselveilige binnenlaag. Vervang de mok als die laag beschadigd is."
+            },
+            "Tiki": {
+                "name": "Tikimok",
+                "description": "Vaak van dik keramiek met een reliëf. De vorm aan de binnenkant verschilt per mok.",
+                "usage": "Voor tropische longdrinks met fijngestampt ijs. De stevige rand kan meerdere fruitgarneringen dragen.",
+                "caution": "Door de ondoorzichtige wanden zie je het vulniveau niet. Meet de inhoud met water voordat je kiest hoeveel ijs je toevoegt."
+            },
+            "Coconut shell": {
+                "name": "Kokosnootschaal",
+                "description": "Een natuurlijke, ruwe schaal met een onregelmatige binnenkant en een brede opening.",
+                "usage": "Voor longdrinks waarin kokos, rum of tropisch fruit vooropstaat.",
+                "caution": "Controleer de binnenkant en kijk of de schaal stabiel staat. Gebruik een schone, voedselveilige schaal."
+            },
+            "Double Old Fashioned": {
+                "name": "Dubbel oldfashionedglas",
+                "description": "Breder en dieper dan een gewoon rocks-glas, met dezelfde dikke bodem en ruimte voor een grote ijsbol.",
+                "usage": "Voor cocktails op ijs met extra fijngestampt ijs of meerdere mixers.",
+                "caution": "Het grotere glas geeft meer ruimte. Houd de hoeveelheid sterke drank uit het recept aan."
+            },
+            "Martini": {
+                "name": "Martiniglas",
+                "description": "Op een slanke steel staat een brede V-vormige kelk met rechte, uitlopende wanden.",
+                "usage": "Voor heldere, gekoelde korte cocktails die je zonder ijs uitschenkt. De brede opening laat de citrusolie op het oppervlak goed uitkomen.",
+                "caution": "Na het inschenken warmt de cocktail snel op. Roer de cocktail af voordat je het gekoelde glas tevoorschijn haalt."
+            },
+            "Collins": {
+                "name": "Collinsglas",
+                "description": "Een hoog, smal glas met rechte wanden, vaak hoger dan een highballglas uit dezelfde serie.",
+                "usage": "Voor longdrinks met citrus en sodawater. Het ijs stapelt netjes op met daaromheen nog plaats voor de bruisende mixer.",
+                "caution": "Til het mengsel met een barlepel één keer voorzichtig van de bodem op. Bij herhaaldelijk stevig roeren gaat koolzuur verloren."
+            },
+            "Punch bowl": {
+                "name": "Punchschaal",
+                "description": "Een grote ronde schaal met een brede opening en een lage voet. Het model is verkleind zodat je de rand en het oppervlak tegelijk kunt zien.",
+                "usage": "Voor punch of meerdere porties tegelijk. Meng eerst de basis. Voeg ijs en bruisende ingrediënten pas toe vlak voor je in kleine glazen serveert.",
+                "caution": "Ondersteun de schaal bij het dragen aan de onderkant. Laat ruimte voor ijs en een opscheplepel. Het model stelt een serveerschaal voor die niet direct op een warmtebron mag."
+            }
+        },
+        "utensils": {
+            "Mixing glass": {
+                "name": "Mengglas",
+                "description": "Een glas met zware bodem en schenktuit, meestal gebruikt met een lange barlepel.",
+                "usage": "Meet de ingrediënten af voordat je ijs toevoegt. Roer langs de binnenwand en houd bij het uitschenken het ijs met een zeef tegen.",
+                "caution": "De schenktuit zelf zeeft niet. Tik niet met de lepelsteel tegen dun glas."
+            },
+            "Shaker": {
+                "name": "Boston-shaker",
+                "description": "Twee metalen bekers met openingen van verschillende diameter sluiten op elkaar aan en vormen een dichte verbinding.",
+                "usage": "Controleer de sluiting, houd beide uiteinden stevig vast en schud zodat het ijs over de volle lengte van de shaker heen en weer gaat.",
+                "caution": "Shake nooit koolzuurhoudende ingrediënten in een gesloten shaker. Gebruik bij het uitschenken een losse zeef."
+            },
+            "Bar spoon": {
+                "name": "Barlepel",
+                "description": "Een kleine lepel met een lange, slanke, gedraaide steel. Sommige hebben aan het andere uiteinde een plat schijfje.",
+                "usage": "Houd de bolle kant van de lepel tegen het glas en draai de steel soepel tussen je vingers. Gebruik bij het maken van laagjes de bolle kant om de straal te spreiden.",
+                "caution": "Niet elke barlepel heeft dezelfde inhoud. Controleer het volume voordat je er kleine hoeveelheden mee afmeet."
+            },
+            "Julep Strainer": {
+                "name": "Julepzeef",
+                "description": "Een ondiepe metalen kom met rijen gaatjes en een handvat dat over de rand uitsteekt.",
+                "usage": "Zet de zeef schuin in het mengglas. Houd hem op zijn plaats en kantel het glas zodat de cocktail door de gaatjes stroomt.",
+                "caution": "Bij een slechte pasvorm glipt er ijs langs de rand. Probeer de zeef eerst in een leeg glas."
+            },
+            "Hawthorne Strainer": {
+                "name": "Hawthorne-zeef",
+                "description": "Een plat plaatje met een spiraalveer aan de onderkant en lipjes die op de rand rusten.",
+                "usage": "Plaats de veer naar binnen in de shaker en houd de plaat met je wijsvinger op zijn plaats. Verander de opening tussen plaat en wand om de straal te regelen.",
+                "caution": "Een losse zeef kan met het ijs naar buiten glijden. Neem de veer na gebruik los en spoel het vruchtvlees eruit."
+            },
+            "Mesh Strainer": {
+                "name": "Fijne zeef",
+                "description": "Een handzeef van fijn metaalgaas, meestal rond of kegelvormig.",
+                "usage": "Houd de zeef boven het serveerglas om ijskristallen, vruchtvlees en stukjes kruiden op te vangen die door de eerste zeef komen.",
+                "caution": "Schenk langzamer als de zeef volloopt. Door hard te drukken kun je fijne deeltjes in de cocktail duwen."
+            },
+            "Atomizer": {
+                "name": "Verstuiver",
+                "description": "Een klein flesje met een pompje en een fijn vernevelende spuitmond.",
+                "usage": "Verstuif een voor consumptie geschikt aromatisch ingrediënt op het glas of het oppervlak van de cocktail. Test de hoeveelheid in een leeg glas.",
+                "caution": "Gebruik een aparte verstuiver voor levensmiddelen en zet de inhoud op een etiket. Spuit weg van gezichten en vlammen."
+            },
+            "Muddler": {
+                "name": "Stamper",
+                "description": "Een kort, stevig stuk gereedschap met een plat of gekarteld uiteinde.",
+                "usage": "Pak de onderste helft van de steel vast en druk voorzichtig in een stevige beker. Gebruik voor kruiden een plat uiteinde en draai bij fruit een beetje mee.",
+                "caution": "Bij munt is lichte druk genoeg. Scherpe tanden kunnen dun glas beschadigen of bitterheid uit het witte deel van citrusschil halen."
+            },
+            "Jigger": {
+                "name": "Dubbel barmaatje",
+                "description": "Twee taps toelopende maatbekertjes van verschillende grootte, met de bodems aan elkaar en vaak met maatstrepen aan de binnenkant.",
+                "usage": "Pak het maatje bij de taille en houd het recht. Lees op ooghoogte af en schenk langzamer bij de maatstreep. Leeg het helemaal voor de volgende meting.",
+                "caution": "Controleer de eenheden en de maatstrepen. De inhoud van een vol maatje verschilt per merk."
+            },
+            "Zester": {
+                "name": "Citrusrasp",
+                "description": "Een smal metalen raspvlak met kleine, scherpe gaatjes en een lange greep.",
+                "usage": "Haal de gewassen citrusvrucht licht over de rasp om fijne sliertjes van de gekleurde schil te halen.",
+                "caution": "Ga naar een nieuw stukje schil voordat je de witte laag raakt. Reinig voorzichtig met een borsteltje in de richting van de snijranden."
+            },
+            "Channel knife": {
+                "name": "Canneleermes",
+                "description": "Een korte greep met een klein gebogen snijgootje.",
+                "usage": "Trek het mes gelijkmatig over de citrusvrucht om een lange, smalle reep te snijden. Wikkel de reep rond een staafje om een krul te maken voor de garnering.",
+                "caution": "Droog de schil en snijd van je vingers af. Snijd je te diep, dan neem je het witte deel mee."
+            },
+            "Y Peeler": {
+                "name": "Y-dunschiller",
+                "description": "Een beweegbaar horizontaal mesje in een Y-vormig frame.",
+                "usage": "Houd de gewassen vrucht stil en snijd er een brede, dunne reep af. Buig de schil met de gekleurde kant naar het glas om de olie vrij te maken.",
+                "caution": "Schil van je vingers af. Te veel wit maakt de reep moeilijk buigbaar."
+            },
+            "Bar knife": {
+                "name": "Barmes",
+                "description": "Een mes met een kort lemmet om fruit te snijden en schillen bij te werken.",
+                "usage": "Houd het fruit stevig op een antislipsnijplank. Snijd gelijke plakjes en maak in elk een inkeping voor de glasrand.",
+                "caution": "Snijd de garnering op de plank. Snijd niet in je handpalm of op de glasrand."
+            },
+            "Ice carving knife": {
+                "name": "IJssnijmes",
+                "description": "Een mes met een dikke rug om de randen van grote ijsblokken bij te werken.",
+                "usage": "Gebruik een speciaal antislipwerkblad en beschermingsmiddelen. Oefen thuis met ijs uit een vorm.",
+                "caution": "Houd ijs nooit in je hand om naar je handpalm toe te snijden. De simulator toont dit mes alleen om het te leren herkennen."
+            },
+            "Ice chipper": {
+                "name": "IJsvork",
+                "description": "Een rij korte metalen tanden in een stevige greep.",
+                "usage": "Om grote stukken ijs op een daarvoor bestemd werkblad te splijten. Beginners kunnen met kant-en-klaar fijngestampt ijs beginnen.",
+                "caution": "Bescherm jezelf tegen rondvliegende splinters. Breek nooit ijs in een glas."
+            },
+            "Ice pick": {
+                "name": "IJspriem",
+                "description": "Eén dunne metalen punt met een dik handvat.",
+                "usage": "Voor het professioneel bewerken van ijs. Kies bij het oefenen de gewenste ijsvorm en controleer of die door de glasopening past.",
+                "caution": "Plaats de beschermkap voordat je de priem opbergt. Houd het ijs niet met blote handen op zijn plaats."
+            },
+            "Cocktail smoker": {
+                "name": "Cocktailroker",
+                "description": "Een apart rookapparaat met afdekking dat een rookaroma in het glas achterlaat.",
+                "usage": "Gebruik dit alleen als het recept rook voorschrijft. In de simulator staat deze voorbereiding in de geschreven instructies.",
+                "caution": "Volg de aanwijzingen van de fabrikant in een geschikte omgeving. Houd alcohol uit de buurt van open vuur."
+            },
+            "Juicer": {
+                "name": "Citruspers",
+                "description": "Een scharnierende pers met een ronde kop en een geperforeerd bakje.",
+                "usage": "Leg de halve citrusvrucht volgens de gebruiksaanwijzing in de pers. Knijp gelijkmatig en zeef daarna pitjes en grof vruchtvlees uit het sap.",
+                "caution": "Druk niet te hard op het witte deel van de schil. Verwijder na elk gebruik het vruchtvlees."
+            },
+            "Straight tongs": {
+                "name": "Garneerpincet",
+                "description": "Lange, slanke armen om kleine garneringen nauwkeurig te plaatsen.",
+                "usage": "Pak met de schone punten de onderkant van een schilkrul of eetbaar bloemblaadje vast en leg de garnering op de rand.",
+                "caution": "Knijp niet in het midden van een kwetsbaar bloemblaadje. Houd de pincet apart van de ijstang."
+            },
+            "Ice tongs": {
+                "name": "IJstang",
+                "description": "Een verende metalen tang met gebogen of gekartelde punten.",
+                "usage": "Pak één stuk ijs stevig vast en laat het pas los vlak bij de bodem van het glas of het oppervlak van de cocktail. Zo spat de drank minder.",
+                "caution": "Leg de tang na gebruik op een schoon dienblad. Houd de handgrepen uit het serveerijs."
+            },
+            "Cobbler shaker": {
+                "name": "Cobbler-shaker",
+                "description": "Een driedelige shaker met een metalen beker, een deksel met zeefgaatjes en een kleine dop.",
+                "usage": "Plaats eerst het deksel en daarna de dop. Haal na het shaken de dop eraf en houd het deksel vast bij het uitschenken.",
+                "caution": "Zet de shaker rechtop voordat je hem opent. Veel vruchtvlees kan de gaatjes verstoppen."
+            },
+            "French shaker": {
+                "name": "Franse shaker",
+                "description": "Een metalen beker met een bol deksel, meestal zonder ingebouwde zeef.",
+                "usage": "Plaats het deksel en controleer de sluiting. Pak beide uiteinden stevig vast en schud. Open de shaker en schenk uit door een Hawthorne-zeef.",
+                "caution": "Richt de shaker bij het openen weg van anderen. Shake er nooit koolzuurhoudende dranken in."
+            },
+            "Ice scoop": {
+                "name": "IJsschep",
+                "description": "Een diepe, brede schep met een korte greep om ijs uit een ijsbak te halen.",
+                "usage": "Gebruik een aparte schep om ijs in porties uit de bak te halen en laat het voorzichtig in het glas of de beker zakken.",
+                "caution": "Schep nooit ijs met een glas. Bewaar de schep op een schone plek buiten de ijsbak."
+            },
+            "Blender": {
+                "name": "Blender",
+                "description": "Een mengkan met deksel en maatverdeling, met messen onderin en een motor.",
+                "usage": "Voeg vloeistoffen, zachte ingrediënten en ijs toe volgens de aanwijzingen van de fabrikant. Zet het deksel vast, mix kort en controleer de grootte van de ijskristallen.",
+                "caution": "Controleer of de blender ijs kan vermalen. Haal vóór het schoonmaken de stekker eruit en steek nooit gereedschap in een draaiende blender."
+            },
+            "Cocktail pick": {
+                "name": "Cocktailprikker",
+                "description": "Een dunne prikker die veilig is voor contact met voedsel, vaak met een kleine greep aan één kant.",
+                "usage": "Rijg kersen of olijven aan de prikker en leg hem over de glasrand zodat je hem makkelijk kunt wegnemen.",
+                "caution": "Richt de punt weg van de drinkkant. Zorg dat een korte prikker niet in een ondoorzichtige cocktail kan verdwijnen."
+            }
+        },
+        "methods": {
+            "Shake": {
+                "name": "Shaken",
+                "description": "Schud vlot heen en weer in een shaker om de cocktail te mengen en luchtig te maken."
+            },
+            "Stir": {
+                "name": "Roeren",
+                "description": "Beweeg het ijs en de vloeistof in een soepele cirkel langs de binnenwand van het glas."
+            },
+            "Build": {
+                "name": "In het glas bereiden",
+                "description": "Voeg de ingrediënten in de juiste volgorde rechtstreeks aan het serveerglas toe."
+            },
+            "Blend": {
+                "name": "Mixen in de blender",
+                "description": "Mix het ijs en de ingrediënten in de blender tot een glad geheel."
+            },
+            "Muddle": {
+                "name": "Kneuzen",
+                "description": "Druk fruit of kruiden aan om sap en aroma vrij te maken."
+            },
+            "Layer": {
+                "name": "Laagjes maken",
+                "description": "Schenk de vloeistoffen in de volgorde van de lagen langzaam over de bolle kant van een lepel."
+            }
+        }
+    }
+}

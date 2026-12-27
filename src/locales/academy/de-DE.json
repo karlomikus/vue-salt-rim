@@ -1,0 +1,1310 @@
+{
+  "chapters": {
+    "start": {
+      "title": "Wie ein Cocktail aufgebaut ist",
+      "intro": "Lies das Rezept von der Basis aus. Finde heraus, was dem Cocktail Körper gibt, woher Süße, Säure und Aroma kommen und wie Eis und Garnitur den ersten Schluck verändern.",
+      "goal": "Lies ein Rezept selbstständig und wähle einen Cocktail zum Üben aus.",
+      "lessons": [
+        {
+          "title": "Das Rezept für einen Gin Tonic lesen",
+          "text": "Für einen Cocktail werden mindestens zwei Zutaten nach einer bestimmten Methode kombiniert. Im Gin Tonic steuert der Gin Wacholder und weitere Pflanzenaromen bei. Das Tonic Water bringt Süße, Bitterkeit, Kohlensäure und Volumen. Das Eis kühlt und schmilzt nach und nach im Glas. Auch bei alkoholfreien Cocktails kommt es auf dieses Zusammenspiel an.",
+          "practice": "Öffne den Gin Tonic und verdecke die Anleitung. Woher kommen die Bläschen? Was verändert sich fortlaufend, während das Eis schmilzt?",
+          "question": "Wobei entweicht am meisten Kohlensäure?",
+          "options": [
+            "Das Servierglas vorkühlen",
+            "Das Tonic Water schnell hin- und hergießen",
+            "Den Messbecher vorab bereitstellen"
+          ]
+        },
+        {
+          "title": "So lassen sich Cocktails einteilen",
+          "text": "Longdrinks enthalten oft viel Saft oder eine kohlensäurehaltige Zutat und laden zum langsamen Genießen ein. Shortdrinks sind kleiner und werden oft im vorgekühlten Glas serviert. Ein Sour verbindet Basis, Säure und Süße. Ein Highball kombiniert eine Basis mit einer größeren Menge eines kohlensäurehaltigen Getränks. Ein Cocktail kann in mehrere Kategorien passen.",
+          "practice": "Vergleiche Screwdriver und Daiquiri. Ordne sie zuerst nach Portionsgröße ein, dann nach dem Zusammenspiel von Süße und Säure. Kommst du zu derselben Einteilung?",
+          "question": "Woher stammt der größte Teil der Säure in einem Daiquiri?",
+          "options": [
+            "Rum",
+            "Sirup",
+            "Limettensaft"
+          ]
+        },
+        {
+          "title": "Basis, ergänzende Zutaten und Garnitur",
+          "text": "Die Basis gibt dem Cocktail meist Körper und Charakter. Liköre, Säfte und Bitter verändern Süße, Säure, Bitterkeit und Aroma. Auch die Garnitur trägt zum Geschmack bei. Zitrusöle bleiben an der Oberfläche, ein Minzzweig bringt seinen Duft direkt an die Nase. Kläre die Aufgabe jeder Zutat, bevor du sie ersetzt.",
+          "practice": "Vergleiche Negroni und Old Fashioned. Achte auf die Mengen an Campari und Cocktailbitter. Welche dieser Zutaten trägt auch wesentlich zum Körper des Cocktails bei?",
+          "question": "Was an der Garnitur beeinflusst unmittelbar, was du riechst?",
+          "options": [
+            "Zitrusöle und frische Kräuter",
+            "Die Länge des Metallspießes",
+            "Die Schriftart auf dem Etikett"
+          ]
+        },
+        {
+          "title": "Klassiker und Varianten",
+          "text": "Ein Rezept kann sich je nach Zeit, Bar oder Person am Tresen unterscheiden. Die Detailseite zeigt Zutaten, Anleitung und Quelle so, wie sie in dieser Bar gespeichert sind. Ein Klassiker ist ein gemeinsamer Ausgangspunkt. Gib jeder Variante einen eigenen Namen und halte fest, was du aus welchem Grund geändert hast.",
+          "practice": "Öffne den Negroni im Labor. Behalte das Original zum Vergleich und ersetze den Gin durch Whisky. Öffne den Boulevardier und vergleiche die Mengenverhältnisse und Zubereitungsarten.",
+          "question": "Welche Angaben helfen dir, eine Variante erneut zuzubereiten?",
+          "options": [
+            "Die Notiz, dass sie gut geschmeckt hat",
+            "Originalrezept, tatsächliche Mengen und Gründe für die Änderungen",
+            "Nur die Farbe des Glases"
+          ]
+        },
+        {
+          "title": "Vor dem Servieren",
+          "text": "Lies zuerst das ganze Rezept. Achte auf lange Vorbereitungszeiten, Garnituren und optionale Zutaten. Reinige die Arbeitsfläche, lege Gläser und Werkzeuge bereit und prüfe deine Zutaten. Kühle dann das Glas vor, miss die Zutaten ab und gib das Eis nach Anleitung hinzu. Sobald das Eis im Spiel ist, arbeite ohne Unterbrechung weiter. Prüfe vor dem Servieren Füllstand, Eisform und Garnitur.",
+          "practice": "Wähle ein Einsteigerrezept. Folge einmal den Schritten. Versuche es dann im Modus „Herausforderung“ mit ausgeblendeter Anleitung und vergleiche die verwendeten Mengen Zeile für Zeile.",
+          "question": "Was solltest du erledigen, bevor das Eis hinzukommt?",
+          "options": [
+            "Mitten im Eingießen nach einer Saftpresse suchen",
+            "Eis in einem warmen Glas stehen lassen",
+            "Saft und Garnituren vorbereiten"
+          ]
+        }
+      ]
+    },
+    "spirits": {
+      "title": "Sechs Basisspirituosen",
+      "intro": "Zwei Spirituosen derselben Familie können ganz unterschiedlich schmecken. Vergleiche sie in einem Rezept und finde heraus, wie Rohstoffe und Herstellung ihre Aromen prägen.",
+      "goal": "Erkenne die Rolle der sechs Basisspirituosen und plane einen direkten Vergleich mit einer Ersatzzutat.",
+      "lessons": [
+        {
+          "title": "Gin und Wacholder",
+          "text": "Wacholder bestimmt das Aroma von Gin. Weitere pflanzliche Zutaten wie Zitrusschalen und Koriandersamen geben jedem Gin seine eigene Balance aus Zitrus-, Gewürz- und Kräuternoten. In einem trockenen Martini fallen schon kleine Änderungen beim Wermut oder bei der Zeste auf.",
+          "practice": "Halte beim Martini die Mengen an Wermut und Schmelzwasser konstant. Vergleiche zwei Gin-Stile in gleicher Menge. Prüfe zuerst den Alkoholgehalt in Volumenprozent und lies dann die Zutatenprofile.",
+          "question": "Auf welches Aroma solltest du bei Gin zuerst achten?",
+          "options": [
+            "Wacholder",
+            "Karamell",
+            "Kokosnuss"
+          ]
+        },
+        {
+          "title": "Wodka als dezente Basis",
+          "text": "Wodka kann aus vergorenem Getreide, Kartoffeln oder anderen Rohstoffen destilliert werden. Durch intensive Destillation haben viele Wodkas ein dezentes Aroma. Rohstoffe und Verarbeitung können die Textur dennoch beeinflussen. Im Screwdriver treten Frische und Süße-Säure-Spiel des Orangensafts hervor.",
+          "practice": "Stelle Screwdriver und Cosmopolitan gegenüber. Welche Zutaten geben dem Cosmopolitan seine Fruchtaromen und seine Säure?",
+          "question": "Was solltest du vor dem Wechsel zu aromatisiertem Wodka prüfen?",
+          "options": [
+            "Die Höhe der Flasche",
+            "Zugesetzte Aromen, Zucker und Alkoholgehalt",
+            "Die Farbe des Etiketts"
+          ]
+        },
+        {
+          "title": "Rum und Zuckerrohr",
+          "text": "Rum entsteht aus vergorenen Zuckerrohrprodukten wie frischem Zuckerrohrsaft oder Melasse. Gärung, Destillation und Reifung prägen Frucht-, Kräuter-, Gewürz- und Eichennoten. Die Farbe allein verrät wenig über Alter oder Süße. Der Daiquiri verbindet oft hellen Rum mit Limette. Beim Mai Tai kannst du mit einer Mischung aus mehreren Rumsorten arbeiten.",
+          "practice": "Lies die Profile beider Rumsorten im Mai Tai. Halte die Mengen an Reinalkohol und Saft konstant. Welche Aromen könnten verloren gehen, wenn du nur eine Sorte verwendest?",
+          "question": "Erkennst du allein an der Farbe, wie lange ein Rum gereift ist?",
+          "options": [
+            "Ja, immer",
+            "Dunklerer Rum ist immer älter",
+            "Nein, prüfe die Angaben des Herstellers"
+          ]
+        },
+        {
+          "title": "Tequila in der Paloma",
+          "text": "Tequila wird in bestimmten Regionen Mexikos aus der Blauen Agave hergestellt. Die Agavenherzen werden verarbeitet, der Zucker vergoren und die Flüssigkeit destilliert. Tequila Blanco zeigt oft pflanzliche, pfeffrige Noten und Aromen gegarter Agave. Fassreifung kann Vanille und Eiche hinzufügen. Prüfe bei einem Stilwechsel das Verhältnis von Zitrus und Süße neu.",
+          "practice": "Vergleiche Margarita und Paloma. Beide enthalten Tequila. Was gibt dem jeweiligen Cocktail Süße, was sorgt für Volumen?",
+          "question": "Aus welcher Pflanze wird Tequila hergestellt?",
+          "options": [
+            "Blaue Agave",
+            "Wacholder",
+            "Zuckerrohr"
+          ]
+        },
+        {
+          "title": "Whisky, Getreide und Eiche",
+          "text": "Für Whisky wird Getreidestärke in Zucker umgewandelt. Auf Gärung und Destillation folgt die Reifung im Holzfass. Roggenwhiskey kann würzig und trocken schmecken, Bourbon erinnert oft an Vanille und Karamell. Manche schottischen Whiskys haben deutliche Torfrauchnoten. Auch Hersteller und Fass prägen das Ergebnis.",
+          "practice": "Nimm einen Manhattan oder Old Fashioned als Referenz. Wechsle nur den Whisky. Notiere vorab, welche Getreide-, Eichen- und Gewürznoten du erwartest. Prüfe dann, was die Schätzung nicht erfasst.",
+          "question": "Wie lässt sich der Unterschied zwischen zwei Whiskys gezielt untersuchen?",
+          "options": [
+            "Bitter, Zucker und Eis gleichzeitig wechseln",
+            "Die übrigen Zutaten und die Methode beibehalten",
+            "Nur den Untersetzer beibehalten und alles andere ändern"
+          ]
+        },
+        {
+          "title": "Brandy und Cognac",
+          "text": "Brandy wird aus Wein oder einer anderen vergorenen Fruchtbasis destilliert. Cognac ist ein Weinbrand aus einer festgelegten Region mit klaren Produktionsvorschriften. Frucht, Destillation und Reifung können Noten von Trockenfrüchten, Blüten, Nüssen und Holz beisteuern. Der Sidecar verbindet Cognac, Orangenlikör und Zitronensaft.",
+          "practice": "Öffne die Profile aller drei Zutaten des Sidecar. Reduziere den Orangenlikör um ein Viertel. Was passiert voraussichtlich mit der Süße und der Menge an Reinalkohol?",
+          "question": "Was kann sich gleichzeitig ändern, wenn du weniger Orangenlikör verwendest?",
+          "options": [
+            "Nur die Farbe",
+            "Nur die Säure",
+            "Süße, Orangenaroma und Menge an Reinalkohol"
+          ]
+        }
+      ]
+    },
+    "mixers": {
+      "title": "Mischzutaten und Geschmack",
+      "intro": "Eine Mischzutat kann mehrere Eigenschaften zugleich verändern. Finde heraus, was jede Zutat beiträgt, bevor du sie ersetzt oder weniger davon verwendest.",
+      "goal": "Erkläre die Aufgaben von Likören, Cocktailbittern, Säften, Sirupen, Kräutern, kohlensäurehaltigen Getränken und Zutaten, die eine Emulsion unterstützen.",
+      "lessons": [
+        {
+          "title": "Der Alkohol in Likören",
+          "text": "Liköre bringen Alkohol, Süße und Aroma ins Glas. Orangen-, Kaffee-, Nuss- und Kräuterliköre unterscheiden sich stark im Zucker- und Alkoholgehalt. Mit Sirup kannst du einen Teil der Süße ersetzen. Der Austausch verändert aber auch Alkoholgehalt, Aroma und Körper.",
+          "practice": "Nimm einen Sidecar als Referenz. Ersetze den Orangenlikör durch die gleiche Menge Sirup. Vergleiche die Werte ohne zu probieren und liste die Aromen auf, die voraussichtlich fehlen werden.",
+          "question": "Genügt der Zuckergehalt, um einen Ersatz für einen Likör zu beurteilen?",
+          "options": [
+            "Auch Alkoholgehalt und Aroma prüfen",
+            "Ja, der Zuckergehalt genügt",
+            "Nur die Farbe zählt"
+          ]
+        },
+        {
+          "title": "Cocktailbitter und konzentrierte Aromen",
+          "text": "Cocktailbitter erhalten ihr Aroma oft aus Kräutern, Rinden, Wurzeln oder Gewürzen. Schon eine kleine Dosis kann deutlich hervortreten. Wie groß ein Spritzer ausfällt, hängt von der Flaschenöffnung und deiner Bewegung ab. Die App schätzt das Volumen. Verwende für wiederholbare Mengen dieselbe Flasche und halte Winkel und Bewegung gleich. Manche Bitter enthalten Alkohol. Prüfe für ein strikt alkoholfreies Getränk das Etikett.",
+          "practice": "Lies die Profile der beiden Bitter im Old Fashioned. Halte bei kleinen Mengen vor dem Abmessen die Einheit und die Art der Flaschenöffnung fest.",
+          "question": "Wie kannst du eine bestimmte Menge Bitter erneut abmessen?",
+          "options": [
+            "Zu einer Flasche mit größerer Öffnung wechseln",
+            "Die gleiche Öffnung und Bewegung nutzen und die Spritzer zählen",
+            "Nur nach der Farbe gehen"
+          ]
+        },
+        {
+          "title": "Säure, Zucker und Fruchtfleisch in frischem Saft",
+          "text": "Zitronen-, Limetten- und Orangensaft liefern Zitrusaromen. Säure und gelöste Zucker variieren je nach Sorte, Reife und Charge. Das Abseihen des Fruchtfleischs verändert die Textur. Wasche die ganzen Früchte vor dem Schneiden, damit kein Schmutz von der Schale ans Messer oder in den Saft gelangt.",
+          "practice": "Vergleiche Daiquiri und Whiskey Sour. Was erwartest du, wenn du Limettensaft durch Zitronensaft ersetzt? Notiere deine Vermutung getrennt von eventuellen Messwerten.",
+          "question": "Warum können zwei Säfte bei gleichem Volumen unterschiedliche Anpassungen erfordern?",
+          "options": [
+            "Die Gläser sind von verschiedenen Marken",
+            "Die Flüssigkeiten müssen die gleiche Masse haben",
+            "Säure, Zucker und Aromen können sich unterscheiden"
+          ]
+        },
+        {
+          "title": "Konzentration und Dosierung von Sirup",
+          "text": "Zuckersirup verteilt die Süße gleichmäßig. Notiere, ob du Zucker und Wasser nach Gewicht oder Volumen abmisst. Bei gleichen Gewichten macht Zucker etwa die Hälfte des Sirupgewichts aus. Bei doppelt so viel Zucker wie Wasser sind es etwa zwei Drittel. Die Sirupe haben unterschiedliche Dichten. Aus dem Gewichtsanteil allein kannst du deshalb nicht ablesen, wie viele Gramm Zucker ein Milliliter enthält.",
+          "practice": "Berechne den Zuckeranteil nach Gewicht für 100 g Zucker mit 100 g Wasser, dann für 100 g Zucker mit 50 g Wasser. Vergleiche im Labor gleiche Volumina beider Sirupe.",
+          "question": "Welchen Gewichtsanteil hat Zucker in einer Mischung aus 100 g Zucker und 50 g Wasser, wenn nichts verloren geht?",
+          "options": [
+            "67 %",
+            "50 %",
+            "33 %"
+          ]
+        },
+        {
+          "title": "Wie viel Oberfläche freilegen?",
+          "text": "Minze gibt ihr Aroma leicht frei. Kurzes Anschlagen, sanftes Andrücken und langes Zerstoßen erzeugen unterschiedlich starke grüne Noten und unterschiedlich viele Blattstücke. Schneiden, Mahlen und Ziehenlassen beeinflussen, wie schnell Ingwer, Zimt und Sternanis ihr Aroma abgeben. Passe die Vorbereitung an Zutat und Rezept an.",
+          "practice": "Vergleiche Mojito und Caipirinha. Wie schont das eine Rezept die Blätter, wie behandelt das andere die Limette?",
+          "question": "Wie vermeidest du Minzstückchen im Getränk?",
+          "options": [
+            "Die Blätter zu einer Paste zerstoßen",
+            "Die Blätter kurz anschlagen oder nach Anleitung sanft behandeln",
+            "Die Blätter wiederholt zermahlen"
+          ]
+        },
+        {
+          "title": "Wann kommen die Bläschen ins Glas?",
+          "text": "Sodawasser bringt Kohlensäure und verdünnt. Tonic Water steuert oft Süße und Bitterkeit bei, Ginger Ale eine würzige Note. Gekühlte Getränke und behutsames Eingießen helfen, Kohlendioxid zu bewahren. Wenn das Rezept Schütteln vorsieht, schüttle zuerst und öffne den Shaker, bevor du etwas Kohlensäurehaltiges hinzugibst.",
+          "practice": "Öffne den French 75. Verfolge den Champagner von der Flasche bis ins Glas und achte darauf, dass er nicht in den geschlossenen Shaker gelangt.",
+          "question": "Wann gibst du bei diesem Cocktail die kohlensäurehaltige Zutat hinzu?",
+          "options": [
+            "In den Shaker geben, verschließen und schütteln",
+            "Kräftig mit allen anderen Zutaten schütteln",
+            "Shaker öffnen, abseihen und nach Anleitung auffüllen"
+          ]
+        },
+        {
+          "title": "Milchprodukte, Eiweiß und pflanzlicher Schaum",
+          "text": "Sahne verleiht Körper. Große Moleküle in Eiweiß und Aquafaba stabilisieren den Schaum. Produkte unterscheiden sich in Zucker- und Fettgehalt sowie in ihrer Fähigkeit, Emulsionen zu bilden. Frage vorab nach Allergien. Für Rezepte mit rohem Ei verwende pasteurisierte Eiprodukte, die dafür geeignet sind.",
+          "practice": "Öffne den Ramos Fizz. Welchen Einfluss haben Sahne, Eiweiß und Sodawasser jeweils auf die Textur? Vergleiche den Schaum vor und nach dem Schütteln ohne Eis.",
+          "question": "Zeigt die Höhe des simulierten Schaums, ob ein echtes Getränk sicher ist?",
+          "options": [
+            "Nein, Zutaten und Hygiene müssen weiterhin geprüft werden",
+            "Ja, mehr Schaum bedeutet mehr Sicherheit",
+            "Die Zugabe von Alkohol reicht aus"
+          ]
+        }
+      ]
+    },
+    "equipment": {
+      "title": "Gläser und Werkzeuge",
+      "intro": "Wähle das Glas passend zur Servierweise und die Werkzeuge passend zur Beschaffenheit der Zutaten. Drehe die Modelle im Leitfaden, um Innenwände, Ränder, Sieböffnungen und Griffe zu untersuchen.",
+      "goal": "Bestimme, welche Gefäße, Siebe und Reinigungsschritte das Rezept erfordert.",
+      "lessons": [
+        {
+          "title": "Das passende Servierglas wählen",
+          "text": "Am Stiel kannst du ein Glas halten, ohne den Kelch zu berühren. In Stielgläsern werden oft kurze Cocktails serviert, die man vom Eis abseiht und sofort reicht. Ein niedriges, breites Tumblerglas bietet Platz für einen großen Eiswürfel. Highball- und Collins-Gläser fassen Eis und längere Drinks. Gleich benannte Gläser können unterschiedlich viel fassen.",
+          "practice": "Vergleiche das Martini- mit dem Old-Fashioned-Glas. Schätze den Platzbedarf für Flüssigkeit und Eis, bevor du im Gläserleitfaden nachsiehst.",
+          "question": "Was prüfst du bei einem kurzen Cocktail mit einer großen Eiskugel zuerst?",
+          "options": [
+            "Die Stiellänge",
+            "Den Innendurchmesser am Rand und den Restplatz für Flüssigkeit",
+            "Ob ein Cocktailspieß vorhanden ist"
+          ]
+        },
+        {
+          "title": "Platz für Eis, Bläschen und Garnitur",
+          "text": "Flüssigkeit, Eis, Fruchtfleisch und Schaum brauchen Platz. Lass bis zum Glasrand etwas frei, damit man den Cocktail bequem tragen und trinken kann. Prüfe bei säurehaltigen Getränken, ob der Kupferbecher innen eine dafür geeignete, lebensmittelechte Auskleidung hat. Verwende Gläser mit Rissen oder abgesplitterten Stellen nicht weiter.",
+          "practice": "Wähle an der virtuellen Bar einen Kupferbecher. Gib zuerst Eis hinein und miss dann die Flüssigkeit ab. Prüfe den freien Platz, wechsle zu einem kleineren Glas und achte auf die Kapazitätswarnung.",
+          "question": "Was ist vor dem Servieren von Limettensaft im Kupferbecher zu prüfen?",
+          "options": [
+            "Eine geeignete Auskleidung überall dort, wo das Getränk den Becher berührt",
+            "Der Glanz der Außenseite",
+            "Die Länge des Henkels"
+          ]
+        },
+        {
+          "title": "Shaker und Rührgläser",
+          "text": "Beide Hälften des Boston-Shakers schließen leicht schräg ab. Dafür brauchst du ein separates Sieb. Der dreiteilige Cobbler-Shaker hat ein eingebautes Sieb und eine kleine Kappe. Der französische Shaker besteht aus Metallbecher und gewölbtem Deckel. Das Rührglas bleibt offen. Die breite Öffnung lässt dem Löffel Platz, der Ausguss lenkt den Strahl.",
+          "practice": "Drehe die drei Shaker im Leitfaden. Finde den mit eingebautem Sieb und wähle dann die Werkzeuge zum Rühren klarer Zutaten.",
+          "question": "Was hält das Eis beim Ausgießen aus dem Boston-Shaker üblicherweise zurück?",
+          "options": [
+            "Eine Zitruspresse",
+            "Eine Eisschaufel",
+            "Ein Barsieb"
+          ]
+        },
+        {
+          "title": "Siebe und Handwerkzeuge",
+          "text": "Die Feder des Hawthorne-Siebs schmiegt sich an den Rand des Shakers und hält große Eisstücke zurück. Das löffelförmige Julep-Sieb passt gut zum Rührglas. Ein Feinsieb fängt kleinere Eissplitter und Fruchtfleisch auf. Nutze einen Stößel zum Andrücken, einen Barlöffel zum Rühren und einen Messbecher zum Abmessen.",
+          "practice": "Öffne die Vorführung zum doppelten Abseihen beim Blackberry Whiskey Smash. Wähle zuerst das Hauptsieb und prüfe dann, wo das Feinsieb hingehört.",
+          "question": "Wie fängst du feines Fruchtfleisch auf, das durch das erste Sieb gelangt?",
+          "options": [
+            "Ein Feinsieb in den Flüssigkeitsstrahl halten",
+            "Schneller schütteln und direkt eingießen",
+            "Einen weiteren Eiswürfel hinzufügen"
+          ]
+        },
+        {
+          "title": "Werkzeuge reinigen und aufbewahren",
+          "text": "Wasche dir die Hände und reinige die Arbeitsfläche. Verwende für Eis, das ins Getränk kommt, eine eigene Eisschaufel. Entferne alle Spuren von Ei, Milch und Nüssen von den Werkzeugen, bevor du den nächsten Cocktail zubereitest. Zerlege und reinige Siebe, Dichtungen und Verbindungen nach Herstellerangaben. Spüle gründlich nach und lass alles vor dem Verstauen an der Luft trocknen. Ziehe vor der Reinigung des Standmixers den Netzstecker.",
+          "practice": "Wähle ein Rezept mit Eiweiß. Liste alle Werkzeuge auf, die mit dem Ei in Berührung kommen, und bestimme die Reihenfolge der Reinigung. Denke auch an die Siebfeder.",
+          "question": "Wo bleiben zwischen zwei Cocktails am ehesten Rückstände zurück?",
+          "options": [
+            "Im Muster eines Untersetzers",
+            "An den Nähten und zwischen den Federwindungen des Siebs",
+            "Am Lichtschalter der Bar"
+          ]
+        }
+      ]
+    },
+    "measure": {
+      "title": "Abmessen und Umrechnen",
+      "intro": "Unterscheide zwischen Mengen, Einheiten, optionalen Zutaten und Zubereitungsart. Lies zuerst die Originaleinheiten und prüfe die Umrechnungsregel, bevor du sie änderst.",
+      "goal": "Miss genau ab, vergleiche zwei Mengenverhältnisse und erkläre, wie sich das Volumen auf die Alkoholkonzentration auswirkt.",
+      "lessons": [
+        {
+          "title": "Milliliter, Zentiliter und Flüssigunzen",
+          "text": "Ein Zentiliter (1 cl) entspricht 10 ml. Wie in vielen Bars entspricht 1 oz in Bar Assistant rechnerisch 30 ml. Daher zählen 1½ oz hier als 45 ml. Für die tatsächliche Zubereitung gelten die genauen Markierungen deines Messbechers. Eine Flüssigunze misst Volumen, eine Gewichtsunze dagegen Masse.",
+          "practice": "Wechsle auf einer Rezeptseite zwischen ml, cl und oz. Behalte eine Zutat im Blick, kehre zur Originaleinheit zurück und prüfe, ob die gespeicherte Menge unverändert ist.",
+          "question": "Wie viel sind 1,5 oz nach dieser Regel?",
+          "options": [
+            "15 ml",
+            "45 ml",
+            "60 ml"
+          ]
+        },
+        {
+          "title": "Teile und kleine Maßeinheiten",
+          "text": "Ein Teil beschreibt ein Verhältnis. Lege vor dem Eingießen fest, wie groß ein Teil sein soll. Ein Rezept im Verhältnis 2:1:1 hat vier Teile. Bei 100 ml sind das 50 ml, 25 ml und 25 ml. Spritzer, Tropfen und Barlöffel hängen vom Werkzeug ab. Für Blätter, Scheiben und ganze Stücke gibt es keine allgemeine Umrechnung in ml.",
+          "practice": "Behalte ein Rezept als Referenz und ändere die Portionsgröße. Prüfe die Anteile im Labor. Wähle den Stift neben einer unüblichen Einheit, um das für diesen Versuch gemessene Volumen einzutragen.",
+          "question": "Wie viel der ersten Zutat brauchst du für 80 ml im Verhältnis 2:1:1?",
+          "options": [
+            "20 ml",
+            "30 ml",
+            "40 ml"
+          ]
+        },
+        {
+          "title": "Beide Seiten des Messbechers",
+          "text": "Die beiden Seiten eines Doppelmessbechers fassen unterschiedlich viel und haben manchmal innen Markierungen für kleinere Mengen. Halte ihn waagerecht. Ergänze die letzten kleinen Mengen in mehreren Schritten, sobald sich der Pegel der Markierung nähert. Leere ihn vollständig, bevor du die nächste Zutat abmisst. Miss größere Mengen in mehreren Durchgängen ab oder nimm ein größeres Maß.",
+          "practice": "Starte die Margarita-Übung. Ziehe die Flasche über den Messbecher. Gieße etwa die Hälfte der Zielmenge ein und lass los. Drücke dann mehrmals kurz, bis du die Zielmenge erreicht hast.",
+          "question": "Wie behältst du kurz vor der Zielmenge die beste Kontrolle?",
+          "options": [
+            "Erst loslassen, dann in kleinen Mengen nachgießen",
+            "Den Flaschenhals weiter anheben",
+            "Den Messbecher kippen"
+          ]
+        },
+        {
+          "title": "Mengen anpassen und mehrere Portionen vorbereiten",
+          "text": "Teile die gewünschte Anzahl an Portionen durch die ursprüngliche Anzahl. Multipliziere die Mengen aller Flüssigkeiten mit diesem Faktor und prüfe, ob alles ins Gefäß passt. Plane Eis, Garnituren und Kohlensäurehaltiges für den Service ein. Enthält die Mischung bereits Wasser, kommt beim Schütteln oder Rühren mit Eis noch mehr hinzu.",
+          "practice": "Rechne den Negroni auf drei Portionen um. Prüfe den Platz im ursprünglichen Glas und in einer Bowleschüssel. Gehe auf eine Portion zurück und kontrolliere, ob das Verhältnis der drei Hauptzutaten gleich bleibt.",
+          "question": "Was bleibt gleich, wenn alle Flüssigkeitsmengen im selben Verhältnis verändert werden und der Verdünnungsgrad gleich bleibt?",
+          "options": [
+            "Gesamtvolumen",
+            "Geschätzter Alkoholgehalt",
+            "Gesamtmenge an Reinalkohol"
+          ]
+        },
+        {
+          "title": "Alkoholgehalt und Verdünnung",
+          "text": "Multipliziere das Volumen jeder Flüssigkeit mit ihrem Alkoholanteil und addiere die Ergebnisse. Das ergibt die geschätzte Menge an Reinalkohol. Teile sie durch das gesamte Flüssigkeitsvolumen einschließlich Schmelzwasser und drücke das Ergebnis in Prozent aus. So erhältst du den Alkoholgehalt im fertigen Getränk. 30 ml einer Spirituose mit 40 Vol.-% enthalten etwa 12 ml Reinalkohol. Mit 70 ml alkoholfreier Zugabe hat das Getränk etwa 12 Vol.-%.",
+          "practice": "Probiere den Verdünnungsrechner in diesem Kapitel aus. Lass die Spirituose unverändert und erhöhe die Schmelzwassermenge. Beobachte die Menge an Reinalkohol und den Alkoholgehalt getrennt.",
+          "question": "Was bleibt gleich, wenn du nur Wasser zugibst?",
+          "options": [
+            "Das bereits enthaltene Volumen an Reinalkohol",
+            "Der Alkoholgehalt des fertigen Getränks",
+            "Das gesamte Flüssigkeitsvolumen"
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "title": "Eis, Temperatur und Verdünnung",
+      "intro": "Betrachte Eis als eine Zutat, die schmilzt. Beobachte, wie das Getränk abkühlt, wie viel Wasser und Luft es aufnimmt und was sich nach dem Servieren verändert.",
+      "goal": "Wähle das Eis passend zur Servierweise aus und bestimme, woher das Wasser im Getränk stammt.",
+      "lessons": [
+        {
+          "title": "Eiswürfel, zerstoßenes Eis und Eiskugeln",
+          "text": "Teilt man dieselbe Menge Eis in kleinere Stücke, kommt meist mehr Oberfläche mit der Flüssigkeit in Berührung. Zerstoßenes Eis füllt Lücken und passt gut in hohe Gläser. Ein großer Würfel oder eine Kugel zieht im Glas die Blicke auf sich. Auch Ausgangstemperatur und Oberflächenfeuchte des Eises sowie die Geschwindigkeit beim Mixen beeinflussen das Ergebnis.",
+          "practice": "Probiere an der virtuellen Bar Würfel, zerstoßenes Eis und eine Kugel in einem niedrigen Tumbler aus. Vergleiche den Flüssigkeitsstand und den freien Platz. Mache jede Zugabe vor dem Wechsel rückgängig, damit das Flüssigkeitsvolumen gleich bleibt.",
+          "question": "Welche Eisform bietet bei gleicher Masse meist mehr Kontaktfläche mit der Flüssigkeit?",
+          "options": [
+            "Eine große Kugel",
+            "Fein zerstoßenes Eis",
+            "Beide haben immer die gleiche Kontaktfläche"
+          ]
+        },
+        {
+          "title": "Wie Eis ein Getränk verdünnt",
+          "text": "Die wärmere Flüssigkeit gibt Wärme ans Eis ab. Das Eis nimmt diese Wärme auf und wird wärmer oder schmilzt. Das Schmelzwasser bleibt im Getränk. Deshalb kann beim Kühlen das Flüssigkeitsvolumen steigen. Glas, Raumtemperatur, Eistemperatur und Mixtechnik wirken mit. An der Zeit allein lässt sich die geschmolzene Eismenge nicht ablesen.",
+          "practice": "Miss eine alkoholische Zutat ins Rührglas ab. Gib Eis hinzu und rühre. Halte vor und nach dem Rühren Flüssigkeitsvolumen, Verdünnung und Alkoholgehalt fest. Temperatur und Schmelzwasser in der virtuellen Bar sind Schätzwerte für die Übung.",
+          "question": "Was nimmt beim Schmelzen des Eises zu, wenn nichts verschüttet wird?",
+          "options": [
+            "Das Volumen an Reinalkohol",
+            "Die Zuckermasse",
+            "Die Wassermenge im Getränk"
+          ]
+        },
+        {
+          "title": "Das Glas für einen kalt und ohne Eis servierten Cocktail vorkühlen",
+          "text": "Ein gekühlter Shortdrink nimmt Wärme aus einem warmen Glas auf. Kühle geeignete Gläser vor oder fülle das Servierglas während der Zubereitung mit Eiswasser. Leere es vor dem Abseihen vollständig, damit kein Kühlwasser ins Getränk gelangt.",
+          "practice": "Öffne die Martini-Anleitung und prüfe das Glas vor und nach dem Vorkühlen. Für einen echten Vergleich mit reinem Wasser kühle eines von zwei gleichen Gläsern vor und lass das andere bei Raumtemperatur.",
+          "question": "Was machst du nach dem Vorkühlen mit Eiswasser, bevor du den Cocktail abseihst?",
+          "options": [
+            "Eis und Wasser vollständig ausleeren",
+            "Erst Sodawasser hinzufügen",
+            "Das Eiswasser in den Shaker gießen"
+          ]
+        },
+        {
+          "title": "Klarheit und Lufteintrag",
+          "text": "Beim Rühren kreisen Eis und Flüssigkeit, ohne viel Luft aufzunehmen. Beim Schütteln wird die Flüssigkeit verwirbelt, Säfte und Sirup verteilen sich und Luft wird eingearbeitet. Je nach Eismenge und Dauer kann bei der einen oder der anderen Methode mehr Schmelzwasser entstehen.",
+          "practice": "Vergleiche die Lektionen zu Manhattan und Daiquiri. Wann kommt das Eis hinzu? Welches Sieb wird verwendet? Soll das fertige Getränk feine Bläschen haben?",
+          "question": "Welche Methode probierst du bei einem klaren Getränk mit sehr wenigen Bläschen normalerweise zuerst?",
+          "options": [
+            "Im Mixer pürieren",
+            "Rühren",
+            "Ohne Eis schütteln"
+          ]
+        },
+        {
+          "title": "Frisches Eis oder Eis aus der Zubereitung?",
+          "text": "Ein Barsieb lässt Flüssigkeit durch und hält größere Eisstücke zurück. Mal verlangt ein Rezept frisches Eis im Servierglas, mal wird der Cocktail mit dem zum Mixen verwendeten zerstoßenen Eis eingegossen. Das beeinflusst Füllstand, Textur und weitere Verdünnung. Mit einem Feinsieb hältst du die Oberfläche frei von Eissplittern.",
+          "practice": "Vergleiche die Servierweise von Gin Tonic und Cosmopolitan. Plane in einem leeren Glas Platz für eine große Eiskugel ein und entscheide dann, ob du das Eis aus der Zubereitung mit ins Glas gibst.",
+          "question": "Wie fängst du Eissplitter auf, die durch das Hauptsieb gelangen?",
+          "options": [
+            "Ein größeres Glas nehmen",
+            "Weiterschütteln",
+            "Ein Feinsieb über das Servierglas halten"
+          ]
+        }
+      ]
+    },
+    "flavor": {
+      "title": "Geschmack und Rezeptentwicklung",
+      "intro": "Beginne mit dem Gleichgewicht von Süße und Säure. Untersuche Bitterkeit, Aroma, Körper und Textur einzeln. Halte dann die Ergebnisse eines kontrollierten Vergleichs fest.",
+      "goal": "Schreibe eine Variante auf, die andere nachmixen können. Trenne dabei Modellschätzungen von echten Verkostungsnotizen.",
+      "lessons": [
+        {
+          "title": "Süße und Säure gemeinsam betrachten",
+          "text": "Zwei Säfte können bei gleichem Volumen unterschiedliche Mengen an Säure und Zucker enthalten. Liköre liefern gleichzeitig Zucker, Aroma und Alkohol. Liste alle Quellen von Süße und Säure im Rezept auf. Ändere immer nur eine Sache, damit du die Wirkung erkennst. Lass die übrigen Zutaten und das Eis gleich.",
+          "practice": "Öffne den Daiquiri im Labor. Behalte das Original als Referenz und ändere die Sirupmenge. Notiere, wie sich das Gesamtvolumen ändert, und prüfe, ob sich auch der Limettensaftanteil verschiebt.",
+          "question": "Was sollte bei einem Versuch mit mehr Sirup gleich bleiben?",
+          "options": [
+            "Basisspirituose, Saft und Bedingungen beim Mixen",
+            "Nur der Rezeptname",
+            "Alle Zutatenmengen gleichzeitig erhöhen"
+          ]
+        },
+        {
+          "title": "Bitterkeit, Süße und Abgang",
+          "text": "Ein Spritzer Cocktailbitter, eine Portion Bitteraperitif und eine Portion Tonic Water sind sehr unterschiedliche Mengen. Ein Aperitif kann auch viel Süße beisteuern. Tonic Water bringt Volumen und Kohlensäure. Aus der Summe dieser Volumina lässt sich die wahrgenommene Bitterkeit nicht ablesen. Ebenso wenig verrät ein Zitrusaroma zuverlässig die Säure.",
+          "practice": "Vergleiche Americano und Negroni. Finde die gemeinsame Quelle der Bitterkeit und verfolge, wie jeder Cocktail verdünnt wird. Notiere eine eigene Vorhersage zum Abgang.",
+          "question": "Was bringt beim Gin Tonic normalerweise Bitterkeit und Bläschen zugleich?",
+          "options": [
+            "Zitrusschale",
+            "Gin",
+            "Tonic Water"
+          ]
+        },
+        {
+          "title": "Woher das Aroma kommt",
+          "text": "Minze am Glasrand, Öldrüsen in der Zeste und flüchtige Stoffe in der Flüssigkeit prägen den ersten Eindruck. Drücke die Zeste mit der farbigen Seite zum Getränk aus. So landet das duftende Öl auf der Oberfläche. Eine dicke weiße Innenschicht kann beim Ziehen Bitterkeit abgeben.",
+          "practice": "Drücke eine Zitruszeste über einem niedrigen Tumbler aus und gib dann eine Garnitur hinzu. Vergleiche die jeweilige Volumenänderung mit der Zugabe einer abgemessenen Menge Orangensaft.",
+          "question": "Was bringt vor allem Aroma an den Glasrand?",
+          "options": [
+            "Viel mehr Schmelzwasser hinzufügen",
+            "Die äußere Zitrusschale über dem Getränk ausdrücken",
+            "Einen Löffel Salz hinzufügen"
+          ]
+        },
+        {
+          "title": "Körper und Textur",
+          "text": "Sirup, Kokoscreme, dickes Fruchtpüree und Eiweiß beeinflussen die Fülle im Mund. Kohlensäure und feiner Schaum fühlen sich unterschiedlich an. Trübungen können von Fruchtfleisch, winzigen Eissplittern, emulgierten Öltröpfchen oder Bläschen stammen. Bestimme zuerst, welche Zutaten und Schritte die Textur erzeugen. Entscheide dann, ob du fein abseihst.",
+          "practice": "Vergleiche Espresso Martini und Piña Colada. Was sorgt jeweils für Schaum, Dickflüssigkeit und Kühlung? Stelle die verwendeten Werkzeuge und Handgriffe gegenüber.",
+          "question": "Welche Änderung verleiht einem Cocktail oft mehr Fülle?",
+          "options": [
+            "Kokoscreme hinzufügen",
+            "Nur den Cocktailspieß wechseln",
+            "Den Untersetzer austauschen"
+          ]
+        },
+        {
+          "title": "Einen Klassiker abwandeln",
+          "text": "Beginne mit dem Aufbau eines Sour aus Basis, Säurequelle und Süßungsmittel. Probiere eine andere Stilrichtung der Basis aus und lass die übrigen Mengen gleich. Prüfe, wie viel Zucker und Alkohol sowie welche Aromen der Ersatz mitbringt. Notiere Marken, Chargen und den Zustand des Eises auch bei unveränderten Mengen.",
+          "practice": "Erstelle eine Sidecar-Variante. Probiere auf der rechten Vergleichsseite nacheinander verschiedene Orangenliköre aus. Notiere die Änderung vor dem Speichern. Prüfe dann, ob du von der Variante zum Original und wieder zurück findest.",
+          "question": "Was verändert sich noch, wenn du einen Likör durch Sirup ersetzt?",
+          "options": [
+            "Beide sind immer gleichwertig",
+            "Nur die Farbe zählt",
+            "Alkoholgehalt und Aroma verändern sich"
+          ]
+        },
+        {
+          "title": "Vorhersagen und Verkostungsnotizen",
+          "text": "Das Labor schätzt den Geschmack anhand der hinterlegten Zutatenmerkmale. Fehlende Angaben, Markenunterschiede und kleine Mengen hochkonzentrierter Zutaten können dazu führen, dass es eine Note unterschätzt. Notiere bei der Verkostung Duft, ersten Schluck, Textur und Abgang. Ergänze Temperatur und Standzeit.",
+          "practice": "Vergleiche Balkendiagramme und Datenabdeckung zweier Versionen. Kennzeichne zuerst deine Vorhersage und notiere die Beobachtungen nach der Verkostung getrennt davon. Du kannst auch zwei alkoholfreie Getränke mit Sodawasser und Zitrusfrüchten vergleichen.",
+          "question": "Was lässt sich daraus schließen, wenn das Modell keine Bitterkeit anzeigt?",
+          "options": [
+            "Das echte Getränk kann nicht bitter schmecken",
+            "Du solltest die Merkmale und Einträge der Zutaten prüfen",
+            "Das Rezept braucht auf jeden Fall mehr Sirup"
+          ]
+        }
+      ]
+    },
+    "safety": {
+      "title": "Aufbewahrung und Sicherheit",
+      "intro": "Lies die Etiketten und prüfe vor Beginn die Allergene. Halte anschließend fest, wann die Produkte geöffnet wurden, reinige die Werkzeuge und prüfe die Lagerbedingungen.",
+      "goal": "Erkenne, wann Zutaten gekühlt oder ersetzt werden müssen und wie du die Übertragung von Allergenen vermeidest.",
+      "lessons": [
+        {
+          "title": "Nach dem Öffnen einer Flasche",
+          "text": "Nach dem Öffnen können andere Lagerbedingungen gelten. Bei Zutaten auf Weinbasis wie Wermut kann Oxidation den Geschmack verändern. Beachte die Herstellerhinweise zur Aufbewahrung nach dem Öffnen und kühle Verderbliches umgehend. Vermerke auf jedem Behälter Inhalt, Öffnungs- oder Zubereitungszeitpunkt, Zutaten und Verarbeitungsmethode. Das Aussehen allein belegt keine Sicherheit.",
+          "practice": "Schreibe Etiketten für eine geöffnete Flasche Wermut und frisch zubereiteten Saft. Was musst du noch beim Hersteller oder Lieferanten erfragen?",
+          "question": "Wonach richtet sich die Lagerung nach dem Öffnen?",
+          "options": [
+            "Nach der Flaschenfarbe",
+            "Nach Produkthinweisen und Anforderungen an die Lebensmittelsicherheit",
+            "Nach der übrigen Flüssigkeitsmenge"
+          ]
+        },
+        {
+          "title": "Saft und selbst gemachte Sirupe",
+          "text": "Spüle Obst und Gemüse vor dem Schneiden im Ganzen unter fließendem Wasser ab. Entferne beschädigte Stellen und benutze sauberes Werkzeug. Unbehandelter Saft kann Krankheitserreger enthalten. Zuckerkonzentration, Säure und Hygiene bei der Herstellung beeinflussen die Haltbarkeit von Sirup. Für selbst gemachte Sirupe gibt es keine einheitliche Haltbarkeit bei Raumtemperatur. Bereite kleine Mengen zu und kühle sie umgehend.",
+          "practice": "Suche einen vor Ort erhältlichen Saft, der pasteurisiert oder gleichwertig behandelt wurde. Prüfe die Lagerhinweise nach dem Öffnen. Plane so viel Zuckersirup ein, wie du für diese Übung brauchst.",
+          "question": "Kannst du allein an der Klarheit erkennen, ob unbehandelter Frischsaft sicher ist?",
+          "options": [
+            "Ja, wenn er ganz klar ist",
+            "Ja, wenn du Zitrone zugibst",
+            "Nein, prüfe Behandlung und Lagerbedingungen"
+          ]
+        },
+        {
+          "title": "Eier, Milchprodukte und Allergene",
+          "text": "Verwende für Getränke mit rohem Ei pasteurisierte Eiprodukte, die dafür geeignet sind. Prüfe vorab Milchprodukte, Eier, Nüsse und weitere Zutaten. Lies auch die Etiketten pflanzlicher Alternativen. Shaker, Siebe und Messbecher können Allergene ins nächste Getränk übertragen. Eine Garnitur nachträglich zu entfernen macht diesen Kontakt nicht rückgängig.",
+          "practice": "Öffne Reading Nook und Pinch Hitter. Suche in beiden Rezepten nach Eiweiß, Orgeat und Aquafaba. Serviere nichts, wenn du nicht sicherstellen kannst, dass Zutaten und Werkzeuge den Anforderungen des Gastes entsprechen.",
+          "question": "Was machst du, wenn dich jemand auf eine Allergie hinweist?",
+          "options": [
+            "Jede Zutat prüfen und die Übertragung von Allergenen vermeiden",
+            "Nur die Garnitur entfernen",
+            "Das Getränk stärker verdünnen"
+          ]
+        },
+        {
+          "title": "Werkzeuge und Eisbehälter",
+          "text": "Wasche dir vor und nach dem Umgang mit Lebensmitteln die Hände unter fließendem Wasser mit Seife. Reibe sie mindestens 20 Sekunden lang ein. Reinige Arbeitsflächen, Messer, Messbecher und abnehmbare Siebteile. Beachte die Produkthinweise zu Reinigung und Desinfektion. Benutze für das Eis eine saubere Eisschaufel, niemals ein Glas. Geht Glas im Eisbehälter zu Bruch, verwende den Behälter nicht weiter. Entsorge das gesamte betroffene Eis und reinige den Behälter gründlich, bevor du ihn neu füllst.",
+          "practice": "Richte den Arbeitsplatz in der Reihenfolge des Servierens ein. Trenne sauberes Werkzeug, benutztes Werkzeug und Eis für die Getränke. Prüfe den Ablageort der Eisschaufel.",
+          "question": "Womit nimmst du Eis aus dem Behälter?",
+          "options": [
+            "Mit einem dünnwandigen Servierglas",
+            "Mit einer sauberen Eisschaufel",
+            "Mit einem benutzten Trinkglas"
+          ]
+        },
+        {
+          "title": "Alkoholrisiken und alkoholfreie Alternativen",
+          "text": "Auch bei geringem Alkoholgehalt bestehen gesundheitliche Risiken. Minderjährige, Schwangere und Personen, die noch fahren möchten, sollten auf Alkohol verzichten. Entscheide niemals anhand der Simulation, ob du fahren kannst. Muss ein Gast Alkohol vollständig meiden, prüfe jedes Produktetikett und verwende gesonderte, saubere Werkzeuge.",
+          "practice": "Übe das Ausbalancieren von Limettensaft, Sirup und Sodawasser, nachdem du alle drei auf Alkoholfreiheit geprüft hast. Suche in einem Rezept mit Likör nach leicht übersehenen Alkoholquellen.",
+          "question": "Belegt ein geringer Alkoholgehalt, dass du nach dem Trinken sicher fahren kannst?",
+          "options": [
+            "Ja, bei einer kleinen Portion",
+            "Ja, mit zusätzlichem Eis",
+            "Nein. Verzichte vor dem Fahren auf Alkohol."
+          ]
+        }
+      ]
+    },
+    "zero": {
+      "title": "Alkoholfreie Cocktails",
+      "intro": "Plane Balance, Frische, Aroma und Textur jeweils für sich. Die Beispiele beruhen auf den Katalogdaten. Prüfe vor dem Servieren die tatsächlichen Produktetiketten und mögliche Übertragungen durch Kontakt.",
+      "goal": "Entwickle mit Saft, Kräutern, Tee oder kohlensäurehaltigen Zutaten einen vielschichtigen Geschmack.",
+      "lessons": [
+        {
+          "title": "Jede Flasche prüfen",
+          "text": "Manche als alkoholfrei bezeichneten Rezepte verzichten lediglich auf Spirituosen. Andere Getränke dürfen keinerlei Alkohol enthalten. Ginger Beer variiert je nach Produkt. Bitter, vergorene Getränke und Extrakte können Alkohol enthalten. Eine Null im Katalog hängt von den eingegebenen Daten und der Anzeigegenauigkeit ab. Nutze bei strengen Anforderungen Produkte, deren Etiketten und Zutaten du überprüfen kannst.",
+          "practice": "Lies das Rezept für den Shirley Temple. Finde eine Zutat, bei der du das Produktetikett prüfen musst, und übe dann die Zubereitung im Modus „Frei mixen“.",
+          "question": "Garantiert der Name „Ginger Beer“ allein, dass das Produkt keinen Alkohol enthält?",
+          "options": [
+            "Nein, prüfe das Etikett des jeweiligen Produkts",
+            "Ja",
+            "Die Farbe genügt"
+          ]
+        },
+        {
+          "title": "Die Rolle der Spirituose ersetzen",
+          "text": "Lässt du die Spirituose weg, fehlen Volumen und Geschmack. Probiere die herbe, zusammenziehende Wirkung von Tee, die leichte Bitterkeit von Grapefruit oder die Schärfe von Ingwer als Ergänzung zum Süße-Säure-Spiel. Mische erst die stillen Zutaten, gib Sprudelwasser hinzu und prüfe die Anteile. Mit gesüßter Limonade kommt eine weitere Zuckerquelle hinzu.",
+          "practice": "Vergleiche die beiden Säfte im Temperance Grapefruit Collins. Ändere nur die Sirupmenge, prüfe den Saftanteil und schreibe deine Erwartung für das Ergebnis auf.",
+          "question": "Was musst du neu prüfen, wenn du Sodawasser durch gesüßte Limonade ersetzt?",
+          "options": [
+            "Die Länge des Glasstiels",
+            "Die Quellen der Süße und die Gesamtmenge der Süßungsmittel",
+            "Die Länge des Cocktailspießes"
+          ]
+        },
+        {
+          "title": "Frische Aromen vor dem ersten Schluck",
+          "text": "Gurke, Minze und Rosmarin duften schon vor dem ersten Schluck. Drücke Gurke sanft an, um Saft freizusetzen. Schlage Kräuterblätter leicht an und platziere sie am Rand, damit keine Stückchen in die Flüssigkeit gelangen. Gewürzsirup bringt neben Aroma auch Zucker ein. Prüfe daher zwischendurch die Süße.",
+          "practice": "Übe beim Mango Mule, die Gurke sanft anzudrücken, und schau dir das abgeseihte Getränk an. Ordne in einer Mischung aus Ingwer, Rosmarin und Cranberry die würzigen, kräuterigen und fruchtigen Noten zu.",
+          "question": "Wie sorgst du für frischen Kräuterduft mit möglichst wenigen Blattstücken im Getränk?",
+          "options": [
+            "Die Blätter pürieren",
+            "Die Blätter wiederholt zerstoßen",
+            "Die Blätter leicht anschlagen und am Rand platzieren"
+          ]
+        },
+        {
+          "title": "Bläschen und Textur erhalten",
+          "text": "Mische dickflüssige Pürees und Sirupe zuerst. Kühle kohlensäurehaltige Zutaten und gib sie zuletzt ins offene Glas. Hebe dickflüssige Mischungen mit einem Barlöffel sanft von unten nach oben an, um sie zu verteilen. Kohlensäurehaltige Flüssigkeiten gehören nicht in den geschlossenen Shaker. So vermeidest du Druckaufbau und Überlaufen.",
+          "practice": "Finde in der Mango-Mule-Übung die Zutaten ohne Kohlensäure. In welches Gefäß gehört das Ginger Beer? Vergleiche den freien Platz im Glas mit der vorgesehenen Menge.",
+          "question": "Wann gibst du ein kohlensäurehaltiges Getränk hinzu?",
+          "options": [
+            "Vor dem Verschließen und Schütteln",
+            "Beim Servieren im offenen Glas",
+            "Bei laufendem Standmixer auf hoher Stufe"
+          ]
+        },
+        {
+          "title": "Einen Klassiker anpassen",
+          "text": "Nimm einen Collins oder Mule als Ausgangspunkt für einen Longdrink. Wähle ein neues Leitaroma und behalte das Gleichgewicht aus Säure, Süße und Kohlensäure bei. Für mehr Fülle probiere Ananassaft und Kokoscreme mit einem leicht bitteren Abschluss durch Tonic Water. Berechne für jeden Ersatz neu, wie viel Säure, Zucker und Volumen er beiträgt.",
+          "practice": "Nimm im Labor den Painkiller (NA) als Referenz. Wähle eindeutig als alkoholfrei gekennzeichnete Zutaten. Notiere für jeden Austausch den Grund, die tatsächlichen Verhältnisse, die erwartete Textur und das Glas. Speichere dann eine Variante.",
+          "question": "Was hältst du beim ersten Vergleich mit einem alkoholischen Original am besten fest?",
+          "options": [
+            "Ersatzzutaten, Verhältnisse, Methode und erwartete Unterschiede",
+            "Nur den neuen Namen",
+            "Nur die Farbe des Glases"
+          ]
+        }
+      ]
+    }
+  },
+  "classics": {
+    "gin-tonic": {
+      "title": "Die Kohlensäure erhalten",
+      "why": "Ein Weinglas bietet Platz für Eis, Gin und Tonic Water und lässt im Kelch noch Raum für die Garnitur. Kühle das Glas vor und gieße das Schmelzwasser ab. Gib Gin und Garnitur hinein. Lass das Tonic Water am Barlöffel entlang einlaufen und rühre zum Schluss einmal sanft um.",
+      "experiment": "Lass den Gin unverändert und wechsle das Tonic Water. Vergleiche Gesamtvolumen und Alkoholgehalt."
+    },
+    "screwdriver": {
+      "title": "Zwei Zutaten ins Gleichgewicht bringen",
+      "why": "Wodka liefert den Alkohol. Orangensaft bringt Süße, Säure und Fruchtfleisch. Das Rezept beginnt mit Eis. Verwende einen Messbecher, damit das Verhältnis von einer Zubereitung zur nächsten gleich bleibt. Halte Unterschiede beim Saft getrennt fest.",
+      "experiment": "Ändere nur die Orangensaftmenge. Vergleiche die Farbe mit dem Saftanteil im Cocktail."
+    },
+    "cuba-libre": {
+      "title": "Säure und Aroma unterscheiden",
+      "why": "Heller Rum und Cola ergeben einen Longdrink. Limettensaft gleicht die Süße mit seiner Säure aus. Ein Highballglas lässt Platz für Eis und die sprudelnde Cola. Rühre nach dem Eingießen der Cola vorsichtig um.",
+      "experiment": "Behalte die Colamenge bei und gib der Variante etwas mehr Limettensaft. Vergleiche das Gleichgewicht von Süße und Säure."
+    },
+    "moscow-mule": {
+      "title": "Wann die Limette hinzukommt",
+      "why": "Wodka, Ginger Beer und Limettensaft erfüllen unterschiedliche Aufgaben. Dieses Rezept kombiniert zuerst Wodka und Ginger Beer. Dann kommt der Limettensaft hinzu und du rührst sanft um. Nutze einen Becher mit unbeschädigter, für säurehaltige Getränke geeigneter Auskleidung oder serviere im Glas.",
+      "experiment": "Probiere die gleiche Menge eines anderen Ginger Beers mit mehr oder weniger Ingwerschärfe. Halte deine Beobachtungen fest."
+    },
+    "old-fashioned": {
+      "title": "Kleine Mengen gleichmäßig verteilen",
+      "why": "Sirup, aromatischer Cocktailbitter und optionaler Orangenbitter können sich am Glasboden sammeln. Schwenke das Glas sanft, um sie vor der Zugabe von Eis und Bourbon zu mischen. Achte besonders auf die Zahl der Bitterspritzer und auf das Schmelzwasser.",
+      "experiment": "Behalte die Whiskeymenge bei. Gib Eis hinzu und vergleiche das Getränk nach zwei unterschiedlichen Rührzeiten."
+    },
+    "negroni": {
+      "title": "Direkt im Servierglas zubereiten",
+      "why": "Gin, Campari und süßer Wermut prägen gemeinsam Aroma und Abgang. Diese Fassung wird direkt im Glas zubereitet. Kühle es vor, gib Eis hinzu und rühre die Zutaten sanft, bis sie gleichmäßig vermischt sind.",
+      "experiment": "Ersetze Gin durch Bourbon. Vergleiche Verhältnisse und Zubereitungsart mit dem Boulevardier."
+    },
+    "manhattan": {
+      "title": "Im Rührglas rühren",
+      "why": "Roggenwhiskey, süßer Wermut und Cocktailbitter können beim Mischen klar bleiben. Führe den Barlöffel gleichmäßig an der Innenwand entlang. Seihe in ein vorgekühltes Glas ab und lass das Eis im Rührglas zurück.",
+      "experiment": "Ändere den Anteil des süßen Wermuts. Vergleiche Farbe, Alkoholgehalt und erwartete Fülle."
+    },
+    "martini": {
+      "title": "Wie kleine Mengen das Aroma verändern",
+      "why": "Das Verhältnis von Gin und trockenem Wermut bestimmt diese Variante. Orangenbitter und Zitruszeste bringen feine Aromen. Kühle das Servierglas vor, rühre den Cocktail, seihe ihn vom Eis ab und bereite dann die Zeste vor.",
+      "experiment": "Ändere nur die Menge des trockenen Wermuts. Vergleiche Ginanteil und geschätzten Alkoholgehalt."
+    },
+    "daiquiri": {
+      "title": "Einen Sour aus drei Zutaten schütteln",
+      "why": "Heller Rum, Limettensaft und Sirup zeigen drei unterschiedliche Aufgaben. Rühre das Süßungsmittel zuerst ein. Schüttle mit Eis und seihe in eine vorgekühlte Cocktailschale ab. Das Eis bleibt im Shaker.",
+      "experiment": "Halte die Mengen an Rum und Saft konstant. Ändere die Sirupmenge in kleinen Schritten und notiere jede Änderung."
+    },
+    "margarita": {
+      "title": "Ein halber Salzrand",
+      "why": "Orangenlikör bringt Süße und Alkohol. Salze nur die Hälfte des äußeren Glasrands. So gelangt kein Salz ins Getränk und du kannst beide Seiten vergleichen. Miss jede Zutat einzeln ab, schüttle mit Eis und seihe ab.",
+      "experiment": "Lass den optionalen Agavensirup weg. Vergleiche Volumen und Quellen der Süße mit dem Original."
+    },
+    "mojito": {
+      "title": "Minze und Kohlensäure schonen",
+      "why": "Vermische zuerst Limettensaft, Zucker und Minze behutsam. Achte darauf, wann das Rezept in mehreren Schritten Sodawasser hinzugibt. Eis und Minze brauchen Platz im Glas. Hebe die Mischung nach dem Auffüllen mit dem Barlöffel sanft an.",
+      "experiment": "Im Original kommt das Sodawasser zweimal hinzu. Die Übung gibt die insgesamt angegebene Menge am Ende auf einmal hinzu. Prüfe den freien Platz vor und nach der Eiszugabe. Finde heraus, wann die erste Portion ins Glas gehört."
+    },
+    "whiskey-sour": {
+      "title": "Wie entsteht der Schaum?",
+      "why": "Bourbon, Zitronensaft und Sirup bilden den Sour. Eiweiß verändert die Textur. Ob und wie viel du verwendest, steht im jeweiligen Rezept. Für ein echtes Getränk wähle ein pasteurisiertes Eiprodukt, das für den rohen Verzehr geeignet ist.",
+      "experiment": "Vergleiche Versionen mit und ohne Eiweiß. Halte Texturunterschiede getrennt von Veränderungen des Alkoholgehalts fest."
+    },
+    "cosmopolitan": {
+      "title": "Zwei Säfte in einem Cocktail",
+      "why": "Cointreau und Limettensaft bringen Zitrusaroma und Säure. Cranberrysaft verändert auch die Farbe. Schüttle die Säfte mit den Spirituosen und seihe in ein Cocktailglas ab.",
+      "experiment": "Halte Basisspirituose und Likör konstant. Vergleiche unterschiedliche Mengen Cranberrysaft."
+    },
+    "sidecar": {
+      "title": "Die Aufgaben des Orangenlikörs",
+      "why": "Cognac bildet die Basis, Zitronensaft bringt Säure und Orangenlikör steuert Alkohol, Süße und Aroma bei. Kühle das Glas vor, schüttle mit Eis und seihe ab.",
+      "experiment": "Vergleiche Sidecar und Margarita. Finde den gemeinsamen Aufbau und markiere dann die unterschiedlichen Basisspirituosen und Säurequellen."
+    },
+    "espresso-martini": {
+      "title": "Eine gleichmäßige Schicht feinen Schaums",
+      "why": "Diese Version enthält Wodka, Kaffeelikör, Sirup und Espresso. Die Beschaffenheit des Kaffees und die Art des Schüttelns beeinflussen den Schaum. Stelle ein vorgekühltes Glas bereit. Schüttle niemals heiße Flüssigkeit in einem geschlossenen Shaker.",
+      "experiment": "Ändere die Menge Kaffeelikör. Beobachte, wie sich Süße, Kaffeearoma und Alkoholgehalt gemeinsam verändern."
+    },
+    "mai-tai": {
+      "title": "Zwei Rumsorten und zwei Sirupe",
+      "why": "Dunkler Rum und Rhum agricole treffen zu gleichen Teilen auf Orangen-Curaçao und Limettensaft. 15 ml Orgeat geben Mandelaroma, 7,5 ml Zuckersirup bringen Süße. Gieße den Cocktail mit dem Eis direkt aus dem Shaker ein. Lass dafür genug Platz im Glas. Frage vorher nach Mandel- und anderen Allergien.",
+      "experiment": "Addiere beide Rummengen. Halte die Summe konstant und ändere das Verhältnis der beiden Sorten."
+    },
+    "pina-colada": {
+      "title": "Dickflüssige Zutaten mit Eis pürieren",
+      "why": "Ananassaft und gesüßte Kokoscreme verleihen dem Cocktail Körper. Bleibe unter der maximalen Füllmarke des Mixbehälters und setze vor dem Mixen den Deckel nach Anleitung auf. Nimm für das luftige Ergebnis ein großes Glas.",
+      "experiment": "Ändere nur die Kokoscrememenge. Vergleiche, wie dickflüssig der Cocktail aussieht und welche Textur du tatsächlich feststellst."
+    },
+    "french-75": {
+      "title": "Erst schütteln, dann Champagner hinzufügen",
+      "why": "Schüttle Gin, Zitronensaft und Sirup. Seihe in eine Champagnerflöte ab und gib erst dann den Champagner hinzu. Er bringt Alkohol und Bläschen. Lass Platz für Schaum und rühre behutsam um.",
+      "experiment": "Ersetze den Champagner durch nachweislich alkoholfreies Sprudelwasser. Vergleiche den Alkoholgehalt. Der Gin enthält weiterhin Alkohol."
+    },
+    "singapore-sling": {
+      "title": "Eine lange Zutatenliste prüfen",
+      "why": "Dieses Rezept kombiniert Gin, mehrere Liköre, Cocktailbitter, Sirup und Säfte. Arbeite die Liste ab und miss die kleinen, aromagebenden Mengen zuerst. Prüfe zum Schluss den Ananas- und Limettensaft nochmals. Beim Schütteln kommt Luft hinzu. Lass im Hurricaneglas Platz für Schaum.",
+      "experiment": "Wähle eine der kleinsten Mengen. Vergleiche ihren Anteil am Gesamtvolumen mit ihrem vermutlichen Beitrag zum Aroma."
+    },
+    "ramos-fizz": {
+      "title": "Schaum in Etappen aufbauen",
+      "why": "Schüttle zuerst mit Eis. Seihe doppelt ab, um Eissplitter zu entfernen, und schüttle dann ohne Eis, um den Schaum zu verfeinern. Miss Sahne, Eiweiß und Orangenblütenwasser genau ab. Halte Sodawasser vom geschlossenen Shaker fern und gieße es erst ganz am Ende langsam hinzu.",
+      "experiment": "Beobachte Eis und Schaum in der Vorführung zum umgekehrten Trockenschütteln. Vergleiche die Dauer jeder Phase mit der Originalanleitung."
+    },
+    "b-52": {
+      "title": "Drei Schichten getrennt halten",
+      "why": "Kühle Zutaten und Schnapsglas vor. Halte die Reihenfolge des Rezepts ein und gieße die zweite und dritte Schicht langsam über einen Barlöffel ein. Zucker- und Alkoholgehalt beeinflussen die tatsächliche Dichte jedes Produkts. Die Vorführung zeigt die Schichten in der Reihenfolge des Eingießens.",
+      "experiment": "Wiederhole den Versuch mit denselben Mengen und rühre am Ende um. Vergleiche die geschichtete mit der gemischten Fassung."
+    },
+    "caipirinha": {
+      "title": "Saft aus der Limette pressen",
+      "why": "Drücke Limette und Zucker am Glasboden sanft an, um Saft und etwas Schalenöl freizusetzen. Langes Zerreiben der weißen Innenhaut kann Bitterkeit hervorbringen. Gib Eis hinzu, gieße Cachaça ein und rühre um.",
+      "experiment": "Notiere den Schnitt der Limette und die Anzahl der Druckbewegungen. Schau dir die festen Bestandteile in der Simulation an. Notiere die Bitterkeit bei einer echten Zubereitung getrennt davon."
+    },
+    "bamboo": {
+      "title": "Zwei Zutaten auf Weinbasis vergleichen",
+      "why": "Fino-Sherry und trockener Wermut bilden hier die Basis. Eine kleine Dosis Cocktailbitter vertieft das Aroma. Rühre mit Eis, seihe in ein vorgekühltes Glas ab und drücke eine Zitruszeste über der Oberfläche aus.",
+      "experiment": "Vergleiche Basis, Alkoholgehalt und Duft am Glasrand mit einem Martini. Welche ergänzende Zutat haben beide gemeinsam?"
+    },
+    "americano": {
+      "title": "Einen bittersüßen Aperitif verlängern",
+      "why": "Süßer Wermut und Campari bilden die Basis. Sodawasser bringt Volumen und Kohlensäure. Anleitung und Glasangabe können voneinander abweichen. Nimm ein Glas, in das die ganze Flüssigkeit und das Eis passen.",
+      "experiment": "Stelle ihn einem Negroni gegenüber. Welche Zutaten bleiben gleich und welche ändern sich?"
+    },
+    "bloody-mary": {
+      "title": "Herzhafte Würze schrittweise zugeben",
+      "why": "Tomatensaft verleiht Körper. Zitrone, scharfe Sauce und Worcestershiresauce steuern Säure, Schärfe und Würze. Laut Original rührst du behutsam im Rührglas und gießt dann in einen niedrigen Tumbler. Prüfe bei jeder kleinen Menge die Einheit.",
+      "experiment": "Tausche nur den Tomatensaft aus. Lies den Salzgehalt des neuen Produkts, bevor du entscheidest, ob du die ursprüngliche Salzmenge beibehältst."
+    },
+    "paloma": {
+      "title": "Platz für Grapefruitlimonade lassen",
+      "why": "Tequila Blanco und Limettensaft bilden die Basis. Im Original kommt ein Teil der Limonade zu Beginn und der Rest zum Schluss ins Glas. Mische vorsichtig und prüfe, wie die kleine Salzmenge verwendet wird.",
+      "experiment": "Vergleiche die zwei Zugaben in der Anleitung mit der einmaligen Zugabe von 120 ml Grapefruitlimonade in der Übung. Die Anleitung nennt außerdem ¼ fl oz Grapefruitsaft. Die Übung folgt der Zutatenliste, in der dieser Saft fehlt."
+    },
+    "aviation": {
+      "title": "Veilchenlikör abmessen",
+      "why": "Neben Gin und Zitronensaft bringen Maraschino und Veilchenlikör jeweils Süße und Aroma. Nutze für kleine Likörmengen einen Messbecher mit gut lesbaren Markierungen. Schüttle und seihe in ein vorgekühltes Glas ab.",
+      "experiment": "Reduziere den Veilchenlikör. Notiere, ob sich die Farbe und das geschätzte Blütenaroma gemeinsam verändern."
+    },
+    "paper-plane": {
+      "title": "Mehrere Geschmacksnoten ausbalancieren",
+      "why": "Bourbon, Amaro Nonino, Aperol und Zitronensaft vereinen Getreidearomen, bittersüße Noten und Säure. Miss jede Zutat ab, schüttle mit Eis und seihe ab.",
+      "experiment": "Ändere nur die Zitronensaftmenge. Kannst du die Änderung des Alkoholgehalts anhand der Reinalkoholmenge und des gesamten Flüssigkeitsvolumens erklären?"
+    },
+    "boulevardier": {
+      "title": "Andere Basis, andere Methode",
+      "why": "Bourbon trifft auf süßen Wermut und Campari. Rühre diese Fassung im Rührglas und seihe sie zum Servieren ab. Vergleiche beim Negroni sowohl die Mengenverhältnisse als auch die Zubereitungsart.",
+      "experiment": "Lass die Mengen beider ergänzenden Zutaten gleich und tausche die Basisspirituose aus. Vergleiche das Ergebnis mit dem Negroni deiner Bar."
+    }
+  },
+  "techniques": {
+    "measure": {
+      "name": "Abmessen",
+      "definition": "Mit dem Messbecher gießt du jedes Mal die gleiche Menge ein.",
+      "principle": "Schon wenige Milliliter Sirup zusätzlich können die Balance eines Sour verändern. Übe zuerst gleichmäßiges Abmessen, bevor du das Rezept anpasst.",
+      "scope": "Bei jeder Zubereitung und beim Vergleich von Varianten.",
+      "steps": [
+        "Halte den Messbecher an der schmalen Mitte und prüfe Einheit und Füllmarke.",
+        "Gieße anfangs zügig und dann langsamer ein. Lies den Füllstand auf Augenhöhe ab.",
+        "Leere den Messbecher ins vorgesehene Gefäß, bevor du die nächste Zutat abmisst."
+      ],
+      "error": "Den Messbecher schräg ablesen oder die Größen der beiden Seiten verwechseln.",
+      "caution": "Übe mit Wasser. Miss dreimal 15 ml in dasselbe Glas ab und prüfe, wie nahe du an 45 ml kommst."
+    },
+    "build": {
+      "name": "Direkt im Glas zubereiten",
+      "definition": "Gib die Zutaten der Reihe nach direkt ins Servierglas.",
+      "principle": "Da du nichts umfüllst, wirkt sich die Reihenfolge beim Eingießen unmittelbar auf Verdünnung und Kohlensäure aus.",
+      "scope": "Sprudelnde Longdrinks wie Gin Tonic und Cuba Libre sowie manche kurzen Cocktails im niedrigen Tumbler.",
+      "steps": [
+        "Bereite Glas und Eis nach Anleitung vor.",
+        "Miss die Basisspirituose und die Zutaten ohne Kohlensäure ab.",
+        "Fülle mit der kohlensäurehaltigen Zutat auf. Hebe die Mischung bei Bedarf mit dem Barlöffel einmal sanft vom Boden her an."
+      ],
+      "error": "Sodawasser aus zu großer Höhe eingießen oder dicken Sirup am Boden lassen.",
+      "caution": "Prüfe, ob das Glas alle Zutaten und das Eis fasst und noch etwas Platz lässt."
+    },
+    "stir": {
+      "name": "Rühren",
+      "definition": "Bewege Eis und Flüssigkeit mit einem Barlöffel gemeinsam in eine Richtung.",
+      "principle": "Die Bewegung am Eis entlang kühlt und verdünnt den Cocktail allmählich. Dabei gelangt nur wenig Luft hinein.",
+      "scope": "Klare Cocktails mit Spirituosen, aufgespriteten Weinen und Cocktailbittern.",
+      "steps": [
+        "Miss die Zutaten ab und gib reichlich frisches Eis hinzu.",
+        "Führe den Löffelrücken an der Glaswand entlang. Rolle den Stiel zwischen den Fingern, damit sich das Eis geschlossen dreht.",
+        "Prüfe Temperatur und Verdünnung und seihe dann ins Servierglas ab."
+      ],
+      "error": "Mit dem Löffel ans Eis schlagen oder einen Strudel erzeugen, der kleine Luftblasen einzieht.",
+      "caution": "Halte für einen aussagekräftigen Vergleich Eis und Ausgangstemperatur gleich. Ändere nur die Anzahl der Umdrehungen."
+    },
+    "shake": {
+      "name": "Schütteln",
+      "definition": "Bewege Eis, Flüssigkeit und Luft im geschlossenen Shaker schnell hin und her.",
+      "principle": "Die Bewegung der Eiswürfel und die Scherkräfte in der Flüssigkeit verteilen Saft und Sirup schnell und arbeiten feine Luftblasen ein.",
+      "scope": "Kurze Cocktails mit Saft, Sirup oder dickflüssigeren Zutaten.",
+      "steps": [
+        "Gib zuerst die Zutaten ohne Kohlensäure und zuletzt das Eis hinzu.",
+        "Prüfe den Verschluss. Halte beide Enden fest, richte den Shaker von anderen Personen weg und schüttle ihn gleichmäßig hin und her.",
+        "Öffne den Shaker und seihe nach Anleitung ab oder gieße mit dem Eis ein."
+      ],
+      "error": "Den Shaker so voll machen, dass sich das Eis kaum bewegen kann.",
+      "caution": "Schüttle niemals heiße oder kohlensäurehaltige Flüssigkeiten in einem geschlossenen Shaker. Gieße nach dem Schütteln zügig aus, um weitere Verdünnung zu begrenzen."
+    },
+    "dryShake": {
+      "name": "Ohne Eis schütteln",
+      "definition": "Schüttle die schaumbildende Zutat vor der Eiszugabe mit den übrigen Flüssigkeiten.",
+      "principle": "Ohne Eis und Schmelzwasser können sich schaumbildende Zutaten wie Eiweiß zunächst gut mit Luft vermischen.",
+      "scope": "Cocktails mit Eiweiß oder ganzem Ei sowie Rezepte, die Schütteln ohne Eis vorsehen.",
+      "steps": [
+        "Bereite die schaumbildende Zutat nach Anleitung vor.",
+        "Schließe den Shaker ohne Eis. Halte beide Teile mit beiden Händen fest zusammen und schüttle.",
+        "Öffne den Shaker, gib Eis hinzu, schüttle erneut und seihe nach Anleitung ab."
+      ],
+      "error": "Nach dem Schütteln ohne Eis die Kühlung vergessen oder Eisreste im Shaker übersehen.",
+      "caution": "Verwende für Getränke ohne Erhitzen pasteurisierte Eiprodukte. Weder Schütteln ohne Eis noch Alkohol macht rohe Eier sicher."
+    },
+    "reverseDryShake": {
+      "name": "Erst mit, dann ohne Eis schütteln",
+      "definition": "Schüttle mit Eis, seihe das Eis ab, gib das Getränk in den leeren Shaker zurück und schüttle erneut ohne Eis.",
+      "principle": "Das erste Schütteln kühlt und verdünnt den Cocktail. Das letzte baut den Schaum auf.",
+      "scope": "Schaumige Cocktails, bei denen das Rezept zuerst Schütteln mit Eis und anschließend ohne Eis vorsieht.",
+      "steps": [
+        "Schüttle die Basis ohne Kohlensäure mit Eis.",
+        "Seihe doppelt in ein zweites Gefäß ab und entferne alles übrige Eis aus dem Shaker.",
+        "Gib den Cocktail zurück in den Shaker, schüttle ohne Eis und gieße ins Glas. Gib Sodawasser gegebenenfalls erst ganz am Ende hinzu."
+      ],
+      "error": "Eissplitter im Shaker lassen oder ihn mit Sodawasser darin verschließen.",
+      "caution": "Für denselben Cocktail gibt es unterschiedliche Rezepte. Halte dich an die Reihenfolge der gewählten Version."
+    },
+    "muddle": {
+      "name": "Zerdrücken",
+      "definition": "Drücke Früchte oder Kräuter mit einem Stößel gegen den Gefäßboden, um Saft oder Aroma freizusetzen.",
+      "principle": "Früchte brauchen genug Druck, damit das Fruchtfleisch aufbricht und Saft austritt. Blätter duften schon bei sanftem Druck.",
+      "scope": "Frische Zutaten wie Limettenspalten, Beeren und Minze.",
+      "steps": [
+        "Wähle ein stabiles Gefäß mit flachem Boden.",
+        "Drücke bei Früchten nach unten und drehe dabei leicht. Drücke Blätter sanft an.",
+        "Hör auf, sobald die Kräuter duften oder genug Saft ausgetreten ist. Gib dann die restlichen Flüssigkeiten hinzu."
+      ],
+      "error": "Kräuter zu Brei zerreiben oder Bitterstoffe aus der weißen Zitrusschale pressen.",
+      "caution": "Stabilisiere das Gefäß unten mit der Handfläche. Verwende den Stößel niemals in dünnwandigen Stielgläsern."
+    },
+    "blend": {
+      "name": "Im Mixer pürieren",
+      "definition": "Verarbeite Flüssigkeiten, Früchte und Eis im Standmixer zu einer gleichmäßigen Mischung.",
+      "principle": "Kleinere Eiskristalle bieten mehr Kontaktfläche mit der Flüssigkeit. Wenn du das Eis nach und nach zugibst, kannst du Konsistenz und Verdünnung zwischendurch prüfen.",
+      "scope": "Geeiste Cocktails und dickflüssigere Rezepte mit Kokosmilch oder Früchten.",
+      "steps": [
+        "Prüfe, ob der Mixer Eis zerkleinern darf. Fülle Flüssigkeiten und weiche Zutaten nach Herstellerangabe ein.",
+        "Gib etwas Eis hinzu, befestige den Deckel und mixe kurz.",
+        "Stoppe den Mixer. Prüfe, wie gut die Mischung fließt, bevor du mehr Eis zugibst oder weitermixt."
+      ],
+      "error": "So viel Eis zugeben, dass die Messer leer laufen, oder so lange mixen, dass der Cocktail wässrig wird.",
+      "caution": "Öffne den Deckel erst, wenn die Messer vollständig stillstehen. Halte Hände und Werkzeuge aus dem laufenden Mixer fern."
+    },
+    "layer": {
+      "name": "Schichten",
+      "definition": "Lass die nächste Zutat behutsam über den Löffelrücken laufen, sodass sie auf der vorherigen Schicht liegt.",
+      "principle": "Schichten entstehen durch Dichteunterschiede und möglichst wenig Bewegung. Zucker, Alkoholgehalt und Temperatur können die Reihenfolge beeinflussen.",
+      "scope": "Kurze Cocktails mit getrennten Schichten oder einer schwimmenden Deckschicht, etwa aus Sahne.",
+      "steps": [
+        "Gieße die unterste Schicht nach Anleitung ein. Halte den Rücken eines Barlöffels dicht über die Oberfläche.",
+        "Lass einen dünnen Strahl langsam über den Löffelrücken laufen.",
+        "Hebe den Löffel mit steigendem Pegel an. Lass die Schichten zur Ruhe kommen, bevor du die nächste hinzufügst."
+      ],
+      "error": "Zu schnell oder aus zu großer Höhe gießen und dadurch die vorige Schicht durchbrechen.",
+      "caution": "Selbst verschiedene Marken derselben Zutat können unterschiedliche Dichten haben. Die Simulation zeigt die Reihenfolge der Zugaben. Teste mit kleinen Mengen in einem echten Glas."
+    },
+    "strain": {
+      "name": "Abseihen",
+      "definition": "Halte beim Eingießen ins Servierglas das Eis aus der Zubereitung mit einem Sieb zurück.",
+      "principle": "Schnelles Entfernen des Eises bremst die weitere Verdünnung. Die Größe der Öffnungen bestimmt, welche Teilchen hindurchgelangen.",
+      "scope": "Gerührte oder geschüttelte Cocktails, die ohne Eis oder auf frischem Eis serviert werden.",
+      "steps": [
+        "Stelle das Servierglas und gegebenenfalls frisches Eis nach Rezept bereit.",
+        "Setze das Sieb passend auf das Gefäß und halte es fest.",
+        "Neige das Gefäß langsam und lenke einen gleichmäßigen Strahl ins Glas."
+      ],
+      "error": "Das Gefäß neigen, bevor das Sieb fest sitzt, oder Eis in einen ohne Eis servierten Cocktail gießen.",
+      "caution": "Kontrolliere den Strahl und halte das Eis im Mixgefäß. Du brauchst nicht aus großer Höhe zu gießen."
+    },
+    "doubleStrain": {
+      "name": "Doppelt abseihen",
+      "definition": "Halte ein Feinsieb zwischen das Hauptsieb und das Servierglas.",
+      "principle": "Das erste Sieb hält Eis zurück. Das zweite fängt kleine Frucht- und Kräuterstückchen sowie Eiskristalle auf.",
+      "scope": "Geschüttelte Cocktails, bei denen eine glatte Textur oder eine saubere Oberfläche gewünscht ist.",
+      "steps": [
+        "Halte das Feinsieb über das Glas.",
+        "Halte das Hauptsieb am Shaker fest und gieße in die Mitte des Feinsiebs.",
+        "Gieße langsamer und lass die letzten Tropfen von allein ablaufen."
+      ],
+      "error": "Flüssigkeit mit dem Löffel durch verstopfte Maschen drücken und dabei kleine Teilchen ins Glas befördern.",
+      "caution": "Soll etwas Fruchtfleisch im Cocktail bleiben, verwende nach Rezept nur ein Sieb."
+    },
+    "chill": {
+      "name": "Vorkühlen",
+      "definition": "Kühle das Servierglas vor dem Mixen.",
+      "principle": "Ein vorgekühltes Glas gibt weniger Wärme an das Getränk ab. So bleibt ein ohne Eis servierter Shortdrink länger kalt.",
+      "scope": "Vom Eis abgeseihte Cocktails wie Martini und Manhattan.",
+      "steps": [
+        "Wähle ein unbeschädigtes Glas, das sich zum Vorkühlen eignet.",
+        "Fülle das Glas mit Eiswasser, während du den Cocktail mixt.",
+        "Leere es unmittelbar vor dem Eingießen und prüfe, ob noch Wasser darin ist."
+      ],
+      "error": "Schmelzwasser im Glas macht den ersten Schluck wässrig.",
+      "caution": "Vermeide beim Kühlen eines warmen Glases abrupte Temperaturwechsel."
+    },
+    "rim": {
+      "name": "Glasrand verzieren",
+      "definition": "Bedecke den äußeren Glasrand ganz oder zur Hälfte mit Salz, Zucker oder einem anderen Gewürz.",
+      "principle": "Schon beim ersten Schluck berührt die Würze deine Zunge. Bei einem halben Rand kannst du mit oder ohne Würze trinken.",
+      "scope": "Cocktails mit Salz-, Zucker- oder Gewürzrand.",
+      "steps": [
+        "Verteile etwas von der gewünschten Zutat auf einem sauberen, flachen Teller.",
+        "Reibe die Außenseite des Glasrands leicht mit einer Zitrusspalte ein.",
+        "Neige das Glas und rolle den halben Rand durch die Würze. Klopfe lose Körner ab."
+      ],
+      "error": "Beim Eintauchen des ganzen Rands in Saft können Salz oder Zucker ins Getränk gelangen.",
+      "caution": "Bereite den Rand vor dem Eingießen vor. Entsorge die benutzte Würze und gib sie nicht zurück in den Vorratsbehälter."
+    },
+    "ice": {
+      "name": "Eis auswählen",
+      "definition": "Wähle Eiswürfel, zerstoßenes Eis oder eine Kugel passend zu Rezept und Servierweise.",
+      "principle": "Bei gleichem Eisgewicht bieten kleinere Stücke mehr Oberfläche. Ausgangstemperatur, Wasser auf der Oberfläche und Bewegung beeinflussen die Verdünnung ebenfalls.",
+      "scope": "Würfel zum Schütteln oder Rühren, zerstoßenes Eis für gefrorene Cocktails und tropische Longdrinks, große Stücke für langsam getrunkene Shortdrinks.",
+      "steps": [
+        "Prüfe, ob das Eis sauber und geruchlos ist.",
+        "Achte darauf, dass das Eis durch die Öffnung passt und genug Platz für das Getränk bleibt.",
+        "Nutze eine Zange oder Schaufel für das Eis. Prüfe, ob zum Servieren frisches Eis vorgesehen ist."
+      ],
+      "error": "So wenig Eis verwenden, dass es schnell wegschmilzt.",
+      "caution": "Halte Eis für Getränke von Eis zum Flaschenkühlen getrennt. Schöpfe Eis niemals mit einem Glas."
+    },
+    "top": {
+      "name": "Auffüllen",
+      "definition": "Gib als letzte flüssige Zutat Sodawasser, Tonic Water oder Schaumwein hinzu.",
+      "principle": "Kälte und behutsames Eingießen helfen, Kohlendioxid in Lösung zu halten.",
+      "scope": "Highballs, Collins- und Schaumweincocktails.",
+      "steps": [
+        "Kühle die Zutaten und mische die Basis fertig.",
+        "Gieße langsam an der Innenwand entlang und beobachte, wie der Schaum steigt.",
+        "Hebe die Mischung bei Bedarf einmal sanft mit dem Barlöffel vom Boden her an."
+      ],
+      "error": "Eine kohlensäurehaltige Zutat im geschlossenen Shaker schütteln oder so oft umrühren, dass die Kohlensäure entweicht.",
+      "caution": "Die Menge zum Auffüllen hängt vom Glas, vom Eis und vom gewünschten Alkoholgehalt ab."
+    },
+    "foam": {
+      "name": "Schaum erzeugen",
+      "definition": "Arbeite durch Schütteln Luft ein. Zutaten, die Luftbläschen stabilisieren, bilden so eine Schaumschicht.",
+      "principle": "Eiweiß und lösliche Stoffe im Kaffee beeinflussen, wie Bläschen entstehen und wie lange sie halten. Die gewünschte Schaumhöhe variiert je nach Rezept.",
+      "scope": "Espresso Martini, Sours mit Eiweiß und Fizzes.",
+      "steps": [
+        "Bereite die schaumbildende Basis nach Anleitung vor und lass im Shaker genügend Platz.",
+        "Schüttle je nach Rezept ohne Eis oder mit Eis.",
+        "Seihe ins Glas ab und lass den Schaum vor dem Garnieren zur Ruhe kommen."
+      ],
+      "error": "Immer länger schütteln, ohne die Verdünnung oder die Temperatur der Zutaten zu prüfen.",
+      "caution": "Verwende für eihaltige Getränke pasteurisierte Eiprodukte. Die simulierte Schaumhöhe veranschaulicht lediglich die Textur."
+    },
+    "express": {
+      "name": "Zeste ausdrücken",
+      "definition": "Drücke einen Streifen Zitrusschale mit der farbigen Seite zum Getränk aus, um die Öle freizusetzen.",
+      "principle": "Der Druck öffnet die Öldrüsen der Schale. Die aromatischen Öle gelangen auf die Oberfläche des Getränks und an den Glasrand.",
+      "scope": "Zitronenzeste passt zu erfrischenden Shortdrinks. Orangenzeste ergänzt oft Whisky und bittersüße Cocktails.",
+      "steps": [
+        "Wasche und trockne die Frucht. Schneide dann einen breiten, dünnen Schalenstreifen ab.",
+        "Richte die farbige Seite zum Getränk und biege die Ränder nach innen.",
+        "Reibe je nach Rezept den Rand ein, gib die Zeste hinzu oder entsorge sie."
+      ],
+      "error": "Die weiße Innenseite zum Getränk richten oder ein dickes Schalenstück sofort eintauchen.",
+      "caution": "Halte Zitrusöl von den Augen fern. Eine offene Flamme ist nicht nötig."
+    },
+    "prep": {
+      "name": "Vorbereiten",
+      "definition": "Erledige Waschen, Schneiden, Entsaften, Filtern oder die Sirupherstellung vor dem Mixen.",
+      "principle": "Wenn alles bereitsteht, entstehen nach der Eiszugabe weniger Verzögerungen. Halte jede Charge frischen Safts oder Sirups getrennt fest.",
+      "scope": "Rezepte mit frischen Zitrusfrüchten, aromatisierten Sirupen, Aufgüssen oder aufwendigen Garnituren.",
+      "steps": [
+        "Lies das ganze Rezept und liste die Arbeiten auf, die du vorab erledigen musst.",
+        "Bereite die Zutaten mit sauberen Werkzeugen vor und bewahre sie getrennt auf.",
+        "Notiere vor dem Abmessen Charge, Einheiten und Zubereitungszeitpunkt."
+      ],
+      "error": "Gleich große Mengen unterschiedlich konzentrierter Sirupe austauschen oder den Zeitbedarf der Vorbereitung übersehen.",
+      "caution": "Beachte bei längeren Verfahren wie Infusion oder Klärung die Originalanleitung. Die Simulation arbeitet mit vorbereiteten Zutaten."
+    },
+    "garnish": {
+      "name": "Garnieren",
+      "definition": "Vollende den Cocktail mit einer Zitruszeste, Kräutern, Früchten oder einer anderen Garnitur.",
+      "principle": "Die Garnitur beeinflusst, was du siehst und riechst, wenn du das Glas an die Lippen führst.",
+      "scope": "Folge dem Rezept und wähle eine Garnitur, die zu den Zutaten passt.",
+      "steps": [
+        "Bereite saubere, essbare Garnituren vor.",
+        "Wähle eine Garnitur, die das Glas tragen kann, und entscheide, wie du sie befestigst.",
+        "Platziere sie nahe der Nase und lass die Trinkseite frei."
+      ],
+      "error": "Schwere Früchte können ein schlankes Stielglas aus dem Gleichgewicht bringen. Zu viele Kräuter können das Hauptaroma überdecken.",
+      "caution": "Richte spitze Spieße von den Lippen weg und lass einen Teil des Glasrands zum Trinken frei."
+    }
+  },
+  "gear": {
+    "glasses": {
+      "Cocktail": {
+        "name": "Cocktailglas",
+        "description": "Ein schlanker Stiel trägt einen umgekehrten Kegel. Die breite Öffnung bringt Aromen nahe an die Nase, der Stiel hält warme Finger vom Kelch fern.",
+        "usage": "Für gekühlte, vom Eis abgeseihte Shortdrinks. Kühle das Glas vor und lass unter dem Rand etwas Platz.",
+        "caution": "Aus dem breiten, flachen Kelch schwappt leicht etwas über. Halte das Glas am Stiel und fülle es nicht zu voll."
+      },
+      "Lowball": {
+        "name": "Niedriger Tumbler",
+        "description": "Kurze, gerade Wände und ein schwerer Boden sorgen für einen niedrigen Schwerpunkt. Die Öffnung lässt einen großen Eiswürfel durch.",
+        "usage": "Für direkt auf Eis zubereitete Cocktails und spirituosenbetonte Shortdrinks. Ein großer Würfel hilft, die Verdünnung beim langsamen Trinken zu steuern.",
+        "caution": "Prüfe vor dem Zerdrücken, ob der Boden stabil und rissfrei ist. Lass einen großen Eiswürfel mit der Zange an der Innenwand hinabgleiten."
+      },
+      "Highball": {
+        "name": "Highballglas",
+        "description": "Das hohe, geradwandige Glas ist meist schmaler als ein niedriger Tumbler. Mehrere Eiswürfel passen übereinander.",
+        "usage": "Für Longdrinks aus einer Spirituose und Sodawasser, Tonic Water oder Saft. Die enge Öffnung begrenzt die Kontaktfläche zur Luft.",
+        "caution": "Lass Platz für die kohlensäurehaltige Zutat und gieße sie zum Schluss langsam an der Innenwand entlang ein."
+      },
+      "Shot": {
+        "name": "Schnapsglas",
+        "description": "Kleines Glas mit dickem Boden und geraden oder leicht ausgestellten Wänden.",
+        "usage": "Für kleine, geschichtete Cocktails. Prüfe die Höhe jeder Schicht im Verhältnis zum Glasrand und zu den anderen Schichten.",
+        "caution": "Miss mit einem Messbecher ab, wenn genaue Markierungen fehlen. Halte den Löffelrücken beim Schichten dicht über die Oberfläche."
+      },
+      "Coupe": {
+        "name": "Cocktailschale",
+        "description": "Eine flache, abgerundete Schale wölbt sich über einem schlanken Stiel nach außen.",
+        "usage": "Für abgeseihte Sours und schaumige Shortdrinks. Die breite Oberfläche bringt Aroma und Schaum gut zur Geltung.",
+        "caution": "Kühle das Glas vor und lass Platz für Schaum. Halte es am Stiel, damit der Cocktail kühl bleibt."
+      },
+      "Margarita": {
+        "name": "Margaritaglas",
+        "description": "Der Kelch auf dem Stiel hat zwei ineinander übergehende Rundungen, einen breiten Rand und eine tiefe Mitte.",
+        "usage": "Der breite Rand eignet sich für einen halben Salzrand. In den Kelch passt auch das halb gefrorene Gemisch einer Frozen Margarita.",
+        "caution": "Befeuchte nur die Außenseite des Rands. Lass einen Teil frei, damit man die Trinkseite wählen kann."
+      },
+      "Wine": {
+        "name": "Weinglas",
+        "description": "Der runde Kelch verengt sich nach oben und sitzt auf einem langen Stiel mit Fuß.",
+        "usage": "Für Longdrinks auf Weinbasis und Spritz-Varianten. Der große Kelch lässt Platz für Eis und Früchte.",
+        "caution": "Das Fassungsvermögen gilt bis zum Rand. Lass Platz zum Schwenken und Riechen. Drücke in dünnem Glas keine Zutaten kräftig an."
+      },
+      "Champagne": {
+        "name": "Champagnerflöte",
+        "description": "Der hohe, schmale Kelch und der lange Stiel geben der Flöte ihre aufrechte Form.",
+        "usage": "Für Cocktails, die mit Schaumwein aufgefüllt werden. Der schmale Kelch zeigt den Aufstieg der Bläschen und hält die Oberfläche ruhig.",
+        "caution": "Gib zuerst die gemischte Basis hinein. Gieße den Schaumwein vorsichtig in mehreren Etappen dazu und lass den Schaum dazwischen absinken."
+      },
+      "Hurricane": {
+        "name": "Hurricaneglas",
+        "description": "Ein kurzer Stiel trägt einen bauchigen Kelch, der sich in der Mitte verengt und am Rand wieder öffnet.",
+        "usage": "Für fruchtige Longdrinks und Cocktails mit zerstoßenem Eis. Der ausgestellte Rand trägt auch große Fruchtgarnituren.",
+        "caution": "Die Quelle nennt im Kapazitätsfeld 150 ml, in der Beschreibung etwa 20 US-Flüssigunzen. Die Simulation verwendet die zweite Schätzung. Miss dein Glas vor dem Eingießen aus."
+      },
+      "Nick and Nora": {
+        "name": "Nick-&-Nora-Glas",
+        "description": "Der tiefe, sanft gerundete Kelch auf schlankem Stiel zieht sich nach innen. Die Öffnung ist enger als bei einer Cocktailschale.",
+        "usage": "Für kleine, klare Getränke ohne Eis. Die engere Öffnung bündelt die Aromen und verringert das Risiko, beim Tragen etwas zu verschütten.",
+        "caution": "Kühle das Glas vor und lass am Rand Platz für eine gedrehte Zeste. Große Garnituren nehmen im Kelch viel Raum ein."
+      },
+      "Fizzio": {
+        "name": "Fizzio-Glas",
+        "description": "Ein schlanker Stiel trägt eine breite, flache Schale mit weiter Öffnung.",
+        "usage": "Auf der breiten Fläche lässt sich feiner Schaum gleichmäßig verteilen oder eine leichte Garnitur schwimmen lassen.",
+        "caution": "Die Kapazität hängt vom Modell ab. Beachte, wie viel Flüssigkeit übrig bleibt, wenn sich der Schaum gesetzt hat."
+      },
+      "Julep": {
+        "name": "Julep-Becher",
+        "description": "Metallbecher mit leicht ausgestellten Wänden und schmalem Ring am Boden. Das Metall leitet Wärme schnell.",
+        "usage": "Häufig für Minze und zerstoßenes Eis. Auf dem kalten Metall bildet sich leicht Kondenswasser.",
+        "caution": "Halte den Becher am Boden oder Rand. Fülle zerstoßenes Eis in Etappen ein und platziere die Minze nahe der Nase."
+      },
+      "Absinthe": {
+        "name": "Absinthglas",
+        "description": "Über einer Ausbuchtung oder einem schmalen Reservoir direkt über dem Stiel weitet sich der Kelch.",
+        "usage": "Das Reservoir hilft, das Verhältnis von Spirituose und Wasser abzuschätzen. Beobachte die Trübung beim Verdünnen.",
+        "caution": "Die Größe des Reservoirs variiert. Prüfe sein Volumen vor Gebrauch mit einem Messbecher."
+      },
+      "Glass mug": {
+        "name": "Glaskrug",
+        "description": "Durchsichtiger, dickwandiger Krug mit geraden Seiten und Henkel. Zutaten und Füllstand sind gut sichtbar.",
+        "usage": "Für Longdrinks, Heißgetränke oder große Fruchtgetränke. Der Henkel begrenzt die Wärmeübertragung von der Hand.",
+        "caution": "Prüfe bei heißen Getränken, ob das Glas hitzebeständig ist. Vermeide abrupte Temperaturwechsel."
+      },
+      "Copper mug": {
+        "name": "Kupferbecher",
+        "description": "Rundlicher Metallbecher mit Henkel, oft kupferfarben oder mit gehämmerter Oberfläche.",
+        "usage": "Der Klassiker für einen Moscow Mule. Der Rand fühlt sich schnell kalt an und der Becher fasst reichlich Ginger Beer und Eis.",
+        "caution": "Verwende für säurehaltige Getränke einen Becher mit geeigneter, lebensmittelechter Auskleidung. Ersetze ihn, wenn die Auskleidung beschädigt ist."
+      },
+      "Tiki": {
+        "name": "Tiki-Becher",
+        "description": "Oft aus dickwandiger Keramik mit Reliefdekor. Die Innenform variiert.",
+        "usage": "Für tropische Longdrinks mit zerstoßenem Eis. Der stabile Rand trägt mehrere Fruchtgarnituren.",
+        "caution": "Die undurchsichtigen Wände verdecken den Füllstand. Miss das Fassungsvermögen mit Wasser aus, bevor du die Eismenge festlegst."
+      },
+      "Coconut shell": {
+        "name": "Kokosnussschale",
+        "description": "Natürliche Schale mit strukturierter Oberfläche, unregelmäßigem Innenraum und großer Öffnung.",
+        "usage": "Für Longdrinks mit Kokos, Rum oder tropischen Früchten.",
+        "caution": "Prüfe die Innenseite und den sicheren Stand. Verwende eine saubere, lebensmittelechte Schale."
+      },
+      "Double Old Fashioned": {
+        "name": "Doppeltes Old-Fashioned-Glas",
+        "description": "Breiter und tiefer als ein gewöhnlicher niedriger Tumbler, mit ebenso dickem Boden und Platz für eine große Eiskugel.",
+        "usage": "Für auf Eis servierte Cocktails mit extra viel zerstoßenem Eis oder mehreren Mischzutaten.",
+        "caution": "Das größere Glas bietet mehr Platz. Behalte die im Rezept angegebene Spirituosenmenge bei."
+      },
+      "Martini": {
+        "name": "Martiniglas",
+        "description": "Ein schlanker Stiel geht in einen breiten V-förmigen Kelch mit geraden, ausgestellten Seiten über.",
+        "usage": "Für klare, gekühlte Shortdrinks, die vom Eis abgeseiht werden. Die große Öffnung bringt Zitrusöle auf der Oberfläche zur Geltung.",
+        "caution": "Nach dem Eingießen erwärmt sich der Cocktail schnell. Hole das gekühlte Glas erst heraus, wenn du fertig gerührt hast."
+      },
+      "Collins": {
+        "name": "Collinsglas",
+        "description": "Hohes, schlankes Glas mit geraden Seiten, oft höher als ein Highballglas derselben Serie.",
+        "usage": "Für Longdrinks mit Zitrusfrüchten und Sodawasser. Um die aufeinanderliegenden Eiswürfel bleibt Platz für eine sprudelnde Zutat.",
+        "caution": "Hebe die Mischung mit dem Barlöffel einmal sanft vom Boden an. Durch wiederholtes kräftiges Rühren entweicht Kohlensäure."
+      },
+      "Punch bowl": {
+        "name": "Bowleschüssel",
+        "description": "Große, weit geöffnete Schüssel mit rundem Körper und niedrigem Fuß. Das Modell ist so verkleinert, dass Rand und Oberfläche sichtbar sind.",
+        "usage": "Für Punsch oder mehrere vorab gemischte Portionen. Mische die Basis zuerst. Gib Eis und kohlensäurehaltige Zutaten erst kurz vor dem Servieren in kleinen Gläsern hinzu.",
+        "caution": "Stütze die Schüssel beim Tragen am Boden. Lass Platz für Eis und Kelle. Das Modell zeigt eine Servierschüssel, die sich nicht zum direkten Erhitzen eignet."
+      }
+    },
+    "utensils": {
+      "Mixing glass": {
+        "name": "Rührglas",
+        "description": "Ein Glas mit schwerem Boden und Ausguss, meist in Kombination mit einem langen Barlöffel.",
+        "usage": "Miss vor der Eiszugabe die Zutaten ab. Rühre an der Innenwand entlang und halte beim Ausgießen das Eis mit einem Sieb zurück.",
+        "caution": "Der Ausguss allein siebt das Getränk nicht. Schlage mit dem Löffelstiel nicht gegen dünnes Glas."
+      },
+      "Shaker": {
+        "name": "Boston-Shaker",
+        "description": "Zwei Metallbecher mit unterschiedlich großen Öffnungen passen dicht ineinander.",
+        "usage": "Prüfe den Verschluss, halte beide Enden fest und schüttle so, dass das Eis von einem Ende zum anderen und zurück wandert.",
+        "caution": "Schüttle nie kohlensäurehaltige Zutaten im geschlossenen Shaker. Nutze zum Ausgießen ein separates Sieb."
+      },
+      "Bar spoon": {
+        "name": "Barlöffel",
+        "description": "Kleiner Löffel mit langem, schlankem, gedrehtem Stiel. Manche Modelle haben am anderen Ende eine flache Scheibe.",
+        "usage": "Halte den Löffelrücken an der Glaswand und drehe den Stiel gleichmäßig zwischen den Fingern. Beim Schichten verteilt der Löffelrücken den Strahl.",
+        "caution": "Barlöffel fassen unterschiedlich viel. Prüfe das Volumen, bevor du damit kleine Mengen abmisst."
+      },
+      "Julep Strainer": {
+        "name": "Julep-Sieb",
+        "description": "Eine flache Metallschale mit Lochreihen und einem Griff, der über den Glasrand ragt.",
+        "usage": "Setze es schräg ins Rührglas. Halte es fest und neige das Glas, damit der Cocktail durch die Löcher fließt.",
+        "caution": "Sitzt das Sieb schlecht, rutscht Eis am Rand vorbei. Prüfe den Sitz zuerst im leeren Glas."
+      },
+      "Hawthorne Strainer": {
+        "name": "Hawthorne-Sieb",
+        "description": "Eine flache Platte mit einer Spiralfeder auf der Unterseite und Laschen, die auf dem Rand aufliegen.",
+        "usage": "Richte die Feder ins Innere des Shakers und halte die Platte mit dem Zeigefinger fest. Steuere den Durchfluss über den Abstand zwischen Platte und Gefäßwand.",
+        "caution": "Ein loses Sieb kann mit dem Eis herausrutschen. Nimm die Feder nach Gebrauch ab und spüle Fruchtfleischreste aus."
+      },
+      "Mesh Strainer": {
+        "name": "Feinsieb",
+        "description": "Ein Handsieb mit feinem Metallgewebe, meist rund oder kegelförmig.",
+        "usage": "Halte es über das Servierglas. Es fängt Eiskristalle, Fruchtfleisch und Kräuterstückchen auf, die das erste Sieb passieren.",
+        "caution": "Gieße langsamer, wenn sich das Sieb füllt. Durch starken Druck können feine Teilchen ins Getränk gelangen."
+      },
+      "Atomizer": {
+        "name": "Zerstäuber",
+        "description": "Kleines Fläschchen mit Pumpe und feiner Sprühdüse.",
+        "usage": "Sprühe eine zum Verzehr geeignete aromatische Zutat ins Glas oder auf die Getränkeoberfläche. Probiere den Sprühstoß im leeren Glas aus, um die Menge abzuschätzen.",
+        "caution": "Nutze einen eigenen lebensmittelechten Zerstäuber und beschrifte ihn mit dem Inhalt. Sprühe nicht in Richtung von Gesichtern oder Flammen."
+      },
+      "Muddler": {
+        "name": "Stößel",
+        "description": "Kurzes, massives Werkzeug mit glattem oder gezahntem Ende.",
+        "usage": "Greife die untere Hälfte des Stiels und drücke in einem stabilen Gefäß sanft nach unten. Nutze für Kräuter ein flaches Ende und drehe bei Früchten leicht mit.",
+        "caution": "Minze braucht nur leichten Druck. Scharfe Zähne können dünnes Glas beschädigen oder Bitterstoffe aus der weißen Zitrusschale lösen."
+      },
+      "Jigger": {
+        "name": "Doppelmessbecher",
+        "description": "Zwei verschieden große, konische Messbecher sind an den Böden verbunden. Oft haben sie innen Markierungen.",
+        "usage": "Halte den Messbecher an der schmalen Mitte waagerecht. Lies auf Augenhöhe ab und gieße dicht an der Markierung langsamer ein. Leere ihn vor der nächsten Messung ganz.",
+        "caution": "Prüfe Einheiten und Markierungen. Das Volumen eines vollen Messbechers kann sich von Marke zu Marke unterscheiden."
+      },
+      "Zester": {
+        "name": "Zestenreibe",
+        "description": "Schmale Metallreibfläche mit kleinen, scharfkantigen Öffnungen und langem Griff.",
+        "usage": "Führe die gewaschene Zitrusfrucht leicht über die Reibe, um feine Späne der farbigen Schale zu lösen.",
+        "caution": "Wechsle die Stelle, bevor du die weiße Innenhaut erreichst. Reinige die Reibe behutsam mit einer Bürste in Klingenrichtung."
+      },
+      "Channel knife": {
+        "name": "Ziseliermesser",
+        "description": "Kurzer Griff mit einer kleinen gebogenen Schneidrinne.",
+        "usage": "Ziehe das Messer gleichmäßig über die Zitrusfrucht, um einen langen, schmalen Streifen zu schneiden. Wickle ihn für eine Spirale um einen Stab.",
+        "caution": "Trockne die Schale vorab und schneide von den Fingern weg. Bei einem zu tiefen Schnitt nimmst du die weiße Innenhaut mit."
+      },
+      "Y Peeler": {
+        "name": "Y-Schäler",
+        "description": "Eine bewegliche Querklinge sitzt in einem Y-förmigen Rahmen.",
+        "usage": "Halte die gewaschene Frucht fest und schneide einen breiten, dünnen Streifen ab. Biege die Schale mit der farbigen Seite zum Glas, um ihre Öle freizusetzen.",
+        "caution": "Schäle von den Fingern weg. Mit zu viel weißer Innenhaut lässt sich der Streifen schlecht biegen."
+      },
+      "Bar knife": {
+        "name": "Barmesser",
+        "description": "Messer mit kurzer Klinge zum Schneiden von Obstscheiben und Zuschneiden von Zesten.",
+        "usage": "Halte die Frucht auf einem rutschfesten Schneidebrett fest. Schneide gleichmäßige Scheiben und setze je einen Schlitz für den Glasrand.",
+        "caution": "Lass die Garnitur beim Schneiden auf dem Brett. Schneide weder in der Handfläche noch direkt am Glasrand."
+      },
+      "Ice carving knife": {
+        "name": "Eisschnitzmesser",
+        "description": "Klinge mit dickem Rücken zum Bearbeiten der Kanten großer Eisblöcke.",
+        "usage": "Nutze eine dafür vorgesehene rutschfeste Arbeitsfläche und Schutzausrüstung. Verwende für Übungen zu Hause Eis aus Formen.",
+        "caution": "Halte Eis niemals in der Hand, um zur Handfläche hin zu schneiden. Die Simulation zeigt dieses Werkzeug nur zum Kennenlernen."
+      },
+      "Ice chipper": {
+        "name": "Eisbrecher",
+        "description": "Eine Reihe kurzer Metallzinken mit stabilem Griff.",
+        "usage": "Zum Teilen großer Eisstücke auf einer eigenen Arbeitsfläche. Für den Einstieg eignet sich fertig zerstoßenes Eis.",
+        "caution": "Schütze dich vor herumfliegenden Eissplittern. Zerkleinere Eis niemals im Glas."
+      },
+      "Ice pick": {
+        "name": "Eispickel",
+        "description": "Einzelne schlanke Metallspitze mit dickem Griff.",
+        "usage": "Für professionelles Eisschnitzen. Wähle für die Übung die gewünschte Eisform aus und prüfe, ob sie durch die Glasöffnung passt.",
+        "caution": "Setze vor dem Verstauen die Schutzkappe auf. Halte das Eis nicht mit bloßen Händen fest."
+      },
+      "Cocktail smoker": {
+        "name": "Cocktail-Räuchergerät",
+        "description": "Ein separates Räuchergerät mit Abdeckung hinterlässt ein Raucharoma im Glas.",
+        "usage": "Verwende es nur, wenn das Rezept Rauch vorsieht. Die Simulation hält diese Vorbereitung in der schriftlichen Anleitung fest.",
+        "caution": "Beachte die Herstellerhinweise und nutze eine geeignete Umgebung. Halte Alkohol von offenen Flammen fern."
+      },
+      "Juicer": {
+        "name": "Zitruspresse",
+        "description": "Gelenkpresse mit abgerundetem Presskopf und gelochter Schale.",
+        "usage": "Lege die Fruchthälfte der Bauart der Presse entsprechend ein. Drücke gleichmäßig und seihe Kerne und grobes Fruchtfleisch ab.",
+        "caution": "Quetsche die weiße Innenhaut nicht zu stark. Entferne nach jedem Gebrauch das Fruchtfleisch."
+      },
+      "Straight tongs": {
+        "name": "Garnierpinzette",
+        "description": "Lange, schlanke Schenkel zum präzisen Greifen kleiner Garnituren.",
+        "usage": "Greife eine gedrehte Zeste oder ein essbares Blütenblatt mit sauberen Spitzen am Ansatz und lege es an den Rand.",
+        "caution": "Drücke empfindliche Blütenblätter nicht in der Mitte zusammen. Halte die Pinzette getrennt von der Eiszange."
+      },
+      "Ice tongs": {
+        "name": "Eiszange",
+        "description": "Federnde Metallzange mit gebogenen oder gezahnten Spitzen.",
+        "usage": "Greife ein Eisstück fest und senke es nahe an den Glasboden oder die Getränkeoberfläche ab. Lass es erst dort los, um Spritzer zu vermeiden.",
+        "caution": "Lege die Zange nach Gebrauch auf ein sauberes Tablett. Die Griffe dürfen das Eis für die Getränke nicht berühren."
+      },
+      "Cobbler shaker": {
+        "name": "Cobbler-Shaker",
+        "description": "Dreiteiliger Shaker mit Metallbecher, Siebdeckel und kleiner Kappe.",
+        "usage": "Setze erst den Deckel und dann die Kappe auf. Entferne nach dem Schütteln die Kappe und halte beim Ausgießen den Deckel fest.",
+        "caution": "Stelle den Shaker vor dem Öffnen aufrecht hin. Viel Fruchtfleisch kann die Löcher verstopfen."
+      },
+      "French shaker": {
+        "name": "Französischer Shaker",
+        "description": "Metallbecher mit gewölbtem Deckel, meist ohne eingebautes Sieb.",
+        "usage": "Setze den Deckel auf und prüfe den Verschluss. Halte beide Enden fest und schüttle. Öffne den Shaker und gieße durch ein Hawthorne-Sieb aus.",
+        "caution": "Richte den Shaker beim Öffnen von anderen Personen weg. Schüttle darin nie kohlensäurehaltige Getränke."
+      },
+      "Ice scoop": {
+        "name": "Eisschaufel",
+        "description": "Tiefe, breite Schaufel mit kurzem Griff zum Entnehmen von Eis aus dem Behälter.",
+        "usage": "Entnimm das Eis portionsweise mit einer eigenen Eisschaufel und lass es sanft ins Gefäß gleiten.",
+        "caution": "Schöpfe Eis niemals mit einem Glas. Bewahre die Schaufel an einem sauberen Ort außerhalb des Eisbehälters auf."
+      },
+      "Blender": {
+        "name": "Standmixer",
+        "description": "Mixbehälter mit Deckel, Skala, Messern am Boden und einem Motor.",
+        "usage": "Fülle Flüssigkeiten, weiche Zutaten und Eis nach Herstellerangabe ein. Befestige den Deckel, mixe kurz und prüfe die Größe der Eiskristalle.",
+        "caution": "Prüfe, ob der Mixer Eis zerkleinern kann. Ziehe vor dem Reinigen den Stecker und stecke niemals Werkzeuge in den laufenden Mixer."
+      },
+      "Cocktail pick": {
+        "name": "Cocktailspieß",
+        "description": "Dünner, lebensmittelechter Spieß, oft mit einem kleinen Griff an einem Ende.",
+        "usage": "Spieße Kirschen oder Oliven auf und lege den Spieß quer über den Rand, damit er leicht zu entnehmen ist.",
+        "caution": "Richte die Spitze von der Trinkseite weg. Achte darauf, dass ein kurzer Spieß nicht unbemerkt in einem undurchsichtigen Getränk versinkt."
+      }
+    },
+    "methods": {
+      "Shake": {
+        "name": "Schütteln",
+        "description": "Schüttle den Shaker kräftig hin und her, um die Zutaten zu mischen und Luft einzuarbeiten."
+      },
+      "Stir": {
+        "name": "Rühren",
+        "description": "Führe Eis und Flüssigkeit in einer gleichmäßigen Kreisbewegung an der Glasinnenwand entlang."
+      },
+      "Build": {
+        "name": "Direkt im Glas zubereiten",
+        "description": "Gib die Zutaten der Reihe nach direkt ins Servierglas."
+      },
+      "Blend": {
+        "name": "Im Mixer pürieren",
+        "description": "Verarbeite Eis und Zutaten im Standmixer zu einer glatten Mischung."
+      },
+      "Muddle": {
+        "name": "Zerdrücken",
+        "description": "Drücke Früchte oder Kräuter an, um Saft und Aroma freizusetzen."
+      },
+      "Layer": {
+        "name": "Schichten",
+        "description": "Gieße die Flüssigkeiten in der für die Schichten vorgesehenen Reihenfolge langsam über den Löffelrücken."
+      }
+    }
+  }
+}
