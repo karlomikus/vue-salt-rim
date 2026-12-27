@@ -7,8 +7,8 @@
                     <ImageThumb :image="cocktail.images[0]"></ImageThumb>
                 </template>
                 <template #content>
-                    <h5 class="sr-list-item-title">{{ cocktail.name }}</h5>
-                    <p v-if="cocktail.ingredients">{{ cocktail.ingredients.map((i) => i.ingredient.name).join(", ") }}</p>
+                    <h5 class="sr-list-item-title">{{ name(cocktail) }}</h5>
+                    <p v-if="cocktail.ingredients">{{ cocktail.ingredients.map((i) => name(i.ingredient)).join("、") }}</p>
                 </template>
             </ListItemContainer>
         </div>
@@ -19,6 +19,8 @@
 </template>
 
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const {name}=useBarLanguage();
 import { ref, watch } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";

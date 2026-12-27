@@ -11,6 +11,6 @@ const props = defineProps<{
 <template>
     <div class="block-container block-container--padded">
         <h2 class="block-container__title">{{ props.collection.name }}</h2>
-        <p>{{ props.collection.description ?? "n/a" }}</p>
+        <p>{{ props.collection.description ?? "—" }}</p>
     </div>
 </template>

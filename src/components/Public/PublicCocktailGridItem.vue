@@ -5,14 +5,16 @@
         </h3>
         <div class="public-cocktail-grid-item__content">
             <div class="public-cocktail-grid-item__title">
-                {{ cocktail.name }}
+                {{ localName(cocktail) }}
             </div>
-            <div class="public-cocktail-grid-item__ingredients">{{ cocktail.ingredients.map((i) => i.name).join(", ") }}</div>
+            <div class="public-cocktail-grid-item__ingredients">{{ cocktail.ingredients.map(localName).join(" · ") }}</div>
         </div>
     </RouterLink>
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { computed } from "vue";
 import type { components } from "@/api/api";
 import { useRoute } from "vue-router";

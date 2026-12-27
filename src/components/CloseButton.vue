@@ -2,12 +2,12 @@
 import IconClose from "./Icons/IconClose.vue";
 
 const emit = defineEmits(["closed"]);
-withDefaults(defineProps<{ label?: string }>(), { label: "Close" });
+defineProps<{ label?: string }>();
 </script>
 
 <template>
     <div class="close-button-container">
-        <button class="button button--close" type="button" :aria-label="label" @click.prevent="emit('closed')">
+        <button class="button button--close" type="button" :aria-label="label ?? $t('close')" @click.prevent="emit('closed')">
             <IconClose></IconClose>
         </button>
     </div>

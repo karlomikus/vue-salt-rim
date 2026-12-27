@@ -15,7 +15,7 @@ const emit = defineEmits(["listUpdated"]);
 const { t } = useI18n();
 const toast = useSaltRimToast();
 const props = defineProps<{
-    ingredient: IngredientBasic;
+    ingredient: Pick<IngredientBasic, "id"|"name"|"slug">;
 }>();
 
 function toggle() {

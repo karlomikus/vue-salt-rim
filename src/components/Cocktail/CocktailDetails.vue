@@ -1,4 +1,16 @@
+<script lang="ts">
+import { register } from "swiper/element/bundle";
+import "swiper/css";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
+
+register();
+</script>
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+import RecipeKnowledge from "@/components/Knowledge/RecipeKnowledge.vue";
+import RecipeSteps from "@/components/Knowledge/RecipeSteps.vue";
+import KnowledgeEditor from "@/components/Knowledge/KnowledgeEditor.vue";
 import { ref, computed, watch, onMounted } from "vue";
 import { useEventListener } from "@vueuse/core";
 import { micromark } from "micromark";
@@ -37,6 +49,8 @@ import CocktailRecipeScaler from "./../Cocktail/CocktailRecipeScaler.vue";
 import CocktailDetailsFacts from "./CocktailDetailsFacts.vue";
 import SaltRimSkeleton from "@/components/SaltRimSkeleton.vue";
 
+const { text, separator, name: label } = useBarLanguage();
+
 type Cocktail = components["schemas"]["Cocktail"];
 type Bar = components["schemas"]["Bar"];
 type Note = components["schemas"]["Note"];
@@ -45,6 +59,14 @@ type CocktailBasic = components["schemas"]["CocktailBasic"];
 type CocktailPrice = components["schemas"]["CocktailPrice"];
 
 const { t } = useI18n();
+const slideLabels = computed(() => ({
+    prevSlideMessage: t("imageupload.previous"),
+    nextSlideMessage: t("imageupload.next"),
+    firstSlideMessage: t("imageupload.first"),
+    lastSlideMessage: t("imageupload.last"),
+    paginationBulletMessage: t("imageupload.show", { index: "{{index}}" }),
+    slideLabelMessage: t("imageupload.position", { index: "{{index}}", total: "{{slidesLength}}" }),
+}));
 const appState = new AppState();
 const standardDrinkRegion = ref<"us" | "uk">(appState.standardDrinkRegion);
 const route = useRoute();
@@ -110,29 +132,13 @@ const completeCocktailPrices = computed(() => {
     return cocktailPrices.value.filter((price) => price.prices_per_ingredient.length > 0);
 });
 
-const parsedInstructions = computed(() => {
-    if (!cocktail.value.instructions) {
-        return null;
-    }
-
-    return micromark(cocktail.value.instructions);
-});
-
-const parsedDescription = computed(() => {
-    if (!cocktail.value.description) {
-        return null;
-    }
-
-    return micromark(cocktail.value.description);
-});
-
-const parsedGarnish = computed(() => {
-    if (!cocktail.value.garnish) {
-        return null;
-    }
-
-    return micromark(cocktail.value.garnish);
-});
+function content(field:"instructions"|"description"|"garnish") {
+    const source = text(cocktail.value, field);
+    return source?micromark(source):null;
+}
+const parsedInstructions=computed(()=>content("instructions"));
+const parsedDescription=computed(()=>content("description"));
+const parsedGarnish=computed(()=>content("garnish"));
 
 const calculatedCalories = computed(() => {
     if (!cocktail.value.calories) {
@@ -189,7 +195,7 @@ async function fetchCocktail(idOrSlug: string) {
         return;
     }
 
-    useTitle(cocktail.value.name);
+    useTitle(label(cocktail.value));
     isLoading.value = false;
 
     // Automatic target volume dilution
@@ -207,12 +213,12 @@ async function fetchCocktail(idOrSlug: string) {
 }
 
 async function deleteCocktail() {
-    confirm.show(t("cocktail.confirm-delete", { name: cocktail.value.name }), {
+    confirm.show(t("cocktail.confirm-delete", { name: label(cocktail.value) }), {
         onResolved: (dialog: any) => {
             dialog.close();
             BarAssistantClient.deleteCocktail(cocktail.value.id)
                 .then(() => {
-                    toast.default(t("cocktail.delete-success", { name: cocktail.value.name }));
+                    toast.default(t("cocktail.delete-success", { name: label(cocktail.value) }));
                     router.push({ name: "cocktails" });
                     dialog.close();
                 })
@@ -282,7 +288,7 @@ async function fetchFavorites() {
 }
 
 async function copy() {
-    confirm.show(t("cocktail.confirm-copy", { name: cocktail.value.name }), {
+    confirm.show(t("cocktail.confirm-copy", { name: label(cocktail.value) }), {
         onResolved: (dialog: any) => {
             dialog.close();
             isLoading.value = true;
@@ -332,7 +338,7 @@ function favorite() {
         .then((resp) => {
             isFavorited.value = resp?.data?.is_favorited ?? false;
             isLoadingFavorite.value = false;
-            toast.default(isFavorited.value ? t("cocktail.favorited", { name: cocktail.value.name }) : t("cocktail.unfavorited", { name: cocktail.value.name }));
+            toast.default(isFavorited.value ? t("cocktail.favorited", { name: label(cocktail.value) }) : t("cocktail.unfavorited", { name: label(cocktail.value) }));
         })
         .catch((e) => {
             isLoadingFavorite.value = false;
@@ -424,7 +430,7 @@ fetchShoppingList();
     </div>
     <div v-else>
         <PageHeader>
-            {{ cocktail.name }}
+            {{ label(cocktail) }}
             <small>
                 <template v-if="cocktail.parent_cocktail">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14">
@@ -432,7 +438,7 @@ fetchShoppingList();
                             d="M10.0001 19.0001L19 19.0002L19 17.0002L12.0001 17.0001L12 6.8283L15.9497 10.778L17.364 9.36381L11 2.99985L4.63603 9.36381L6.05025 10.778L10 6.82825L10.0001 19.0001Z"
                         ></path>
                     </svg>
-                    <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.parent_cocktail.slug } }">{{ cocktail.parent_cocktail.name }}</RouterLink>
+                    <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.parent_cocktail.slug } }">{{ label(cocktail.parent_cocktail) }}</RouterLink>
                     &middot;
                 </template>
                 <DateFormatter :date="cocktail.created_at" format="short" />
@@ -576,7 +582,7 @@ fetchShoppingList();
         <article class="cocktail-details">
             <div class="cocktail-details__column-image">
                 <div class="cocktail-details__graphic">
-                    <swiper-container v-if="cocktail.images && cocktail.images.length > 0" navigation="true" :pagination="{ clickable: true }" follow-finger="false">
+                    <swiper-container v-if="cocktail.images?.length" navigation="true" :pagination="{ clickable: true }" :a11y="slideLabels" follow-finger="false">
                         <swiper-slide v-for="image in sortedImages" :key="image.sort">
                             <img v-if="image.url" :src="image.url" :alt="image.copyright ?? ''" />
                             <div v-if="image.copyright" class="cocktail-details__graphic__copyright">
@@ -584,7 +590,7 @@ fetchShoppingList();
                             </div>
                         </swiper-slide>
                     </swiper-container>
-                    <img v-else src="/no-cocktail.jpg" alt="This cocktail does not have an image." />
+                    <img v-else src="/no-cocktail.jpg" :alt="$t('ui.noPhoto')" />
                 </div>
             </div>
             <div class="cocktail-details__column-sidebar">
@@ -606,11 +612,13 @@ fetchShoppingList();
                 <SimilarCocktails v-model="cocktail"></SimilarCocktails>
             </div>
             <div class="cocktail-details__column-content">
+                <RecipeKnowledge :drink="cocktail" />
                 <div class="block-container block-container--padded">
                     <h3 class="block-container__title">{{ t("facts") }}</h3>
                     <CocktailDetailsFacts v-if="cocktail" :cocktail="cocktail" @rating-changed="onRatingChanged"></CocktailDetailsFacts>
-                    <h3 class="block-container__title">{{ t("description") }}</h3>
-                    <div class="has-markdown" v-html="parsedDescription"></div>
+                    <h3 v-if="parsedDescription" class="block-container__title">{{ t("learn.brief") }}</h3>
+                    <div v-if="parsedDescription" class="has-markdown" v-html="parsedDescription"></div>
+                    <KnowledgeEditor v-if="cocktail.access?.can_edit" :key="cocktail.id" :entity="cocktail" @refresh="fetchCocktail(cocktail.slug)" />
                 </div>
                 <UnitConverter @unit-changed="(u: 'ml' | 'oz' | 'cl') => (currentUnit = u)">
                     <div v-if="cocktail.ingredients && cocktail.ingredients.length > 0" class="block-container block-container--padded">
@@ -641,6 +649,7 @@ fetchShoppingList();
                             <li v-for="ing in cocktail.ingredients" :key="ing.sort">
                                 <CocktailIngredientView
                                     :cocktail-ingredient="ing"
+                                    :zh-note="cocktail.zh?.ingredient_notes?.[ing.ingredient.catalog_id??'']"
                                     :shopping-list="userShoppingListIngredients"
                                     :scale-factor="ingredientScaleFactor"
                                     :units="currentUnit"
@@ -662,10 +671,11 @@ fetchShoppingList();
                     <div v-if="cocktail.utensils && cocktail.utensils.length > 0">
                         <br />
                         <strong>{{ t("utensils.title") }}</strong
-                        >: {{ cocktail.utensils.map((u) => u.name).join(", ") }}
+                        >: {{ cocktail.utensils.map(label).join(separator) }}
                     </div>
+                    <RecipeSteps v-if="cocktail.steps.length" :key="cocktail.id" :drink="cocktail" />
                 </div>
-                <div v-if="cocktail.garnish" class="block-container block-container--padded">
+                <div v-if="parsedGarnish" class="block-container block-container--padded">
                     <h3 class="block-container__title">{{ t("garnish") }}</h3>
                     <div class="has-markdown" v-html="parsedGarnish"></div>
                 </div>
@@ -927,7 +937,7 @@ swiper-container {
 }
 
 .cocktail-reviews__empty {
-    opacity: 0.65;
+    opacity: 0.7;
     margin: 0;
 }
 </style>

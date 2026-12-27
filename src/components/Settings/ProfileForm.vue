@@ -12,24 +12,24 @@
             <div class="block-container block-container--padded">
                 <div class="form-group">
                     <label class="form-label form-label--required" for="name">{{ $t("users.display-name") }}:</label>
-                    <input id="name" v-model="user.name" class="form-input" type="text" required />
+                    <input id="name" :disabled="isLoading" v-model="user.name" class="form-input" type="text" required />
                 </div>
                 <div class="form-group">
                     <label class="form-label form-label--required" for="email">{{ $t("email") }}:</label>
-                    <input id="email" v-model="user.email" class="form-input" type="email" required />
+                    <input id="email" :disabled="isLoading" v-model="user.email" class="form-input" type="email" required />
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="ui-language">{{ $t("ui-language") }}:</label>
-                    <select id="ui-language" v-model="currentLocale" class="form-select">
-                        <option v-for="locale in sortedLocales" :key="locale" :value="locale">{{ $t("locales." + locale) }} ({{ locale }})</option>
+                    <select id="ui-language" :disabled="isLoading" v-model="currentLocale" class="form-select">
+                        <option v-for="locale in sortedLocales" :key="locale" :value="locale">{{ $t("locales." + locale) }}</option>
                     </select>
                     <p class="form-input-hint">
                         <a href="https://crowdin.com/project/bar-assistant" target="_blank">{{ $t("locales.help") }}</a>
                     </p>
                 </div>
                 <div class="form-group">
-                    <label class="form-label" for="ui-language">{{ $t("ui-theme") }}:</label>
-                    <select id="ui-theme" v-model="currentTheme" class="form-select">
+                    <label class="form-label" for="ui-theme">{{ $t("ui-theme") }}:</label>
+                    <select id="ui-theme" :disabled="isLoading" v-model="currentTheme" class="form-select">
                         <option v-for="theme in themes" :key="theme" :value="theme">{{ $t("theme-" + theme) }}</option>
                     </select>
                 </div>
@@ -40,20 +40,20 @@
                     <template #dialog>
                         <div class="dialog-title">{{ $t("password") }}</div>
                         <div class="form-group">
-                            <label class="form-label" for="new-password">{{ $t("current-password") }}:</label>
-                            <input id="new-password" v-model="currentPassword" class="form-input" type="password" />
+                            <label class="form-label" for="current-password">{{ $t("current-password") }}:</label>
+                            <input id="current-password" autocomplete="current-password" v-model="currentPassword" class="form-input" type="password" />
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="new-password">{{ $t("new-password") }}:</label>
-                            <input id="new-password" v-model="user.password" class="form-input" type="password" />
+                            <input id="new-password" autocomplete="new-password" v-model="user.password" class="form-input" type="password" />
                         </div>
                         <div class="form-group">
                             <label class="form-label" for="repeat-new-password">{{ $t("repeat-password") }}:</label>
-                            <input id="repeat-new-password" v-model="user.repeatPassword" class="form-input" type="password" />
+                            <input id="repeat-new-password" autocomplete="new-password" v-model="user.repeatPassword" class="form-input" type="password" />
                         </div>
                         <div class="dialog-actions">
                             <button class="button button--outline" @click.prevent="showPasswordDialog = false">{{ $t("cancel") }}</button>
-                            <button class="button button--dark" type="button" @click="submitPaswordChange">{{ $t("save") }}</button>
+                            <button class="button button--dark" type="button" @click="submitPasswordChange">{{ $t("save") }}</button>
                         </div>
                     </template>
                 </SaltRimDialog>
@@ -88,7 +88,7 @@
                 <button class="button button--danger" type="button" @click="deleteAccount">{{ $t("delete-my-account") }}</button>
             </div>
             <div class="form-actions">
-                <button class="button button--dark" type="submit">{{ $t("save") }}</button>
+                <button class="button button--dark" type="submit" :disabled="isLoading">{{ $t("save") }}</button>
             </div>
         </form>
     </div>
@@ -97,6 +97,7 @@
 <script setup lang="ts">
 import { ref, computed } from "vue";
 import { useRouter } from "vue-router";
+import { loadLanguage } from "@/locales/content";
 import { useI18n } from "vue-i18n";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
@@ -122,7 +123,7 @@ const confirm = useConfirm();
 
 const isLoading = ref(false);
 const user = ref<EditableProfile>({} as EditableProfile);
-const themes = ["light", "dark"];
+const themes = ["classic", "dark", "light"];
 const showPasswordDialog = ref(false);
 const currentTheme = ref<string | null | undefined>(null);
 const currentPassword = ref<string | null>(null);
@@ -158,7 +159,7 @@ async function refreshProfile() {
         if (resp.data.settings && resp.data.settings.language) {
             currentLocale.value = resp.data.settings.language;
         } else {
-            currentLocale.value = appState.language;
+            currentLocale.value = appState.language ?? locale.value;
         }
     } catch (e: any) {
         toast.error(e.message);
@@ -167,54 +168,50 @@ async function refreshProfile() {
     }
 }
 
-function submit() {
+async function submit() {
     isLoading.value = true;
-
-    const postData: components["schemas"]["ProfileRequest"] = {
+    const postData = {
         email: user.value.email,
         name: user.value.name,
         settings: {
             theme: currentTheme.value ?? null,
-            language: null,
+            language: currentLocale.value ?? null,
         },
     };
 
-    const appState = new AppState();
-
-    if (currentLocale.value) {
-        appState.setLanguage(currentLocale.value);
-        locale.value = currentLocale.value;
-        postData.settings!.language = currentLocale.value;
+    try {
+        await BarAssistantClient.updateProfile(postData);
+        appState.setUser({ ...appState.user, ...postData });
+        if (postData.settings.language) {
+            await loadLanguage(postData.settings.language);
+            appState.setLanguage(postData.settings.language);
+            locale.value = postData.settings.language;
+        }
+        if (postData.settings.theme) {
+            appState.setTheme(postData.settings.theme);
+            useTheme(postData.settings.theme);
+        }
+        toast.default(t("profile-updated"));
+    } catch (error) {
+        toast.error((error as Error).message);
+    } finally {
+        isLoading.value = false;
     }
-
-    BarAssistantClient.updateProfile(postData)
-        .then(() => {
-            if (postData.settings?.theme) {
-                appState.setTheme(postData.settings.theme);
-                useTheme(postData.settings.theme);
-            }
-            toast.default(t("profile-updated"));
-            isLoading.value = false;
-        })
-        .catch((e) => {
-            isLoading.value = false;
-            toast.error(e.message);
-        });
 }
 
-function submitPaswordChange() {
+function submitPasswordChange() {
     if (!currentPassword.value) {
-        toast.error(t("profile.current-password-required"));
+        toast.error(t("ui.currentPasswordRequired"));
         return;
     }
 
     if (!user.value.password) {
-        toast.error(t("profile.new-password-required"));
+        toast.error(t("ui.newPasswordRequired"));
         return;
     }
 
     if (user.value.password !== user.value.repeatPassword) {
-        toast.error(t("profile.passwords-do-not-match"));
+        toast.error(t("passwords-not-match"));
         return;
     }
 

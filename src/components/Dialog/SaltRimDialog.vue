@@ -1,7 +1,7 @@
 <template>
     <span @keyup.esc="handleEsc()">
         <slot name="trigger" :toggle-dialog="toggleDialog">
-            <button type="button" class="button button--outline" @click.prevent="toggleDialog()">Trigger dialog</button>
+            <button type="button" class="button button--outline" @click.prevent="toggleDialog()">{{ $t('ui.openDialog') }}</button>
         </slot>
         <Teleport to="body">
             <Transition name="dialog-animation">

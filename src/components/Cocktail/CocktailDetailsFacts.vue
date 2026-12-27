@@ -46,7 +46,7 @@
                     <RouterLink :to="{ name: 'cocktails', query: { 'filter[origin_bar]': cocktail.origin_bar } }">{{ cocktail.origin_bar }}</RouterLink>
                 </dd>
             </template>
-            <template v-if="cocktail.abv && cocktail.abv > 0">
+            <template v-if="cocktail.abv != null && !cocktail.ingredients?.some(i=>i.ingredient.zh?.strength_unverified)">
                 <dt>{{ t("ABV") }}</dt>
                 <dd>
                     <RouterLink :to="{ name: 'cocktails', query: { 'filter[abv_min]': cocktail.abv } }">{{ cocktail.abv }}%</RouterLink>
@@ -57,7 +57,7 @@
                 <dd>
                     <div>
                         <template v-for="(tag, index) in cocktail.tags" :key="tag.id">
-                            <RouterLink :to="{ name: 'cocktails', query: { 'filter[tag_id]': tag.id } }">{{ tag.name }}</RouterLink>
+                            <RouterLink :to="{ name: 'cocktails', query: { 'filter[tag_id]': tag.id } }">{{ term(tag.name,"tags") }}</RouterLink>
                             <template v-if="index + 1 !== cocktail.tags.length">, </template>
                         </template>
                     </div>
@@ -66,7 +66,7 @@
             <template v-if="cocktail.glass">
                 <dt>{{ t("glass-type.title") }}</dt>
                 <dd>
-                    <RouterLink :to="{ name: 'cocktails', query: { 'filter[glass_id]': cocktail.glass.id } }">{{ cocktail.glass.name }}</RouterLink>
+                    <RouterLink :to="{ name: 'cocktails', query: { 'filter[glass_id]': cocktail.glass.id } }">{{ name(cocktail.glass) }}</RouterLink>
                 </dd>
             </template>
             <template v-if="cocktail.method">
@@ -80,6 +80,8 @@
 </template>
 
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const {name,term}=useBarLanguage();
 import type { components } from "@/api/api";
 import Rating from "@/components/RatingActions.vue";
 import { useI18n } from "vue-i18n";

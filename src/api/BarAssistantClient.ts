@@ -1,6 +1,10 @@
 import createClient, { type Middleware } from "openapi-fetch";
 import type { paths, components, operations } from "@/api/api";
 import AppState from "@/AppState";
+import { activeMessages } from "@/locales/messages";
+
+// The client also serves requests made outside Vue components, including sign-in.
+const transportMessages = () => activeMessages().apiTransport;
 
 let accessToken: string | undefined = undefined;
 
@@ -30,6 +34,7 @@ const authMiddleware: Middleware = {
     async onRequest({ request }) {
         const scopedState = new AppState();
         accessToken = scopedState.token ?? "";
+        request.headers.set("Accept-Language", document.documentElement.lang);
         request.headers.set("Authorization", `Bearer ${accessToken}`);
         return request;
     },
@@ -46,6 +51,9 @@ const barIdMiddleware: Middleware = {
 };
 
 const rejectOnError: Middleware = {
+    onError({ error }) {
+        if (error instanceof TypeError) return new Error(transportMessages().connectionFailed, { cause: error });
+    },
     async onResponse({ response, request }) {
         if (response.status < 400) {
             return undefined;
@@ -56,7 +64,8 @@ const rejectOnError: Middleware = {
             .json()
             .catch(() => undefined);
 
-        const error = new Error(body?.message ?? `Request failed with status ${response.status}`);
+        const message = body?.message ?? body?.data?.message;
+        const error = new Error(message && message !== "Server Error" ? message : `${transportMessages().requestFailed} (HTTP ${response.status})`);
         error.name = "ApiError";
         Object.assign(error, {
             status: response.status,
@@ -71,10 +80,11 @@ const rejectOnError: Middleware = {
 const extractIdFromLocationHeader = (response: Response): string => {
     const location = response.headers.get("location");
     if (!location) {
-        throw new Error("Location header not found in response");
+        throw new Error(transportMessages().locationMissing);
     }
 
-    return location.substring(location.lastIndexOf("/") + 1);
+    // Locations contain escaped path segments. Vue Router and openapi-fetch encode IDs when constructing the next URL.
+    return decodeURIComponent(location.slice(location.lastIndexOf("/") + 1));
 };
 
 const apiBaseUrl = window.srConfig.API_URL + "/api";
@@ -134,6 +144,15 @@ export default class BarAssistantClient {
         return (await client.GET("/ingredients", { params: { query: query } })).data;
     }
 
+    static async getAllIngredients(query = {}) {
+        const items: components["schemas"]["Ingredient"][] = [];
+        for (let page = 1; ; page++) {
+            const response = (await this.getIngredients({ ...query, per_page: 500, page }))!;
+            items.push(...response.data!);
+            if (page === response.meta!.last_page) return items;
+        }
+    }
+
     static async saveIngredient(data: components["schemas"]["IngredientRequest"]) {
         const { response } = await client.POST("/ingredients", { body: data, parseAs: "stream" });
 
@@ -182,6 +201,14 @@ export default class BarAssistantClient {
 
     static async getCocktail(id: string) {
         return (await client.GET("/cocktails/{id}", { params: { path: { id: id } } })).data;
+    }
+
+    static async editCocktailKnowledge(id: number, body: operations["editCocktailKnowledge"]["requestBody"]["content"]["application/json"]) {
+        return (await client.PATCH("/cocktails/{id}/knowledge", { params: { path: { id } }, body })).data!.data;
+    }
+
+    static async editIngredientKnowledge(id: number, body: operations["editIngredientKnowledge"]["requestBody"]["content"]["application/json"]) {
+        return (await client.PATCH("/ingredients/{id}/knowledge", { params: { path: { id } }, body })).data!.data;
     }
 
     static async getSimilarCocktail(id: number) {
@@ -418,7 +445,8 @@ export default class BarAssistantClient {
     }
 
     static async saveUtensil(data: components["schemas"]["UtensilRequest"]) {
-        return (await client.POST("/utensils", { body: data })).data;
+        const { response } = await client.POST("/utensils", { body: data, parseAs: "stream" });
+        return extractIdFromLocationHeader(response);
     }
 
     static async updateUtensil(id: number, data: components["schemas"]["UtensilRequest"]) {
@@ -742,7 +770,7 @@ export default class BarAssistantClient {
         });
         if (error !== undefined) {
             const err = error as { data?: { message?: string }; message?: string };
-            throw new Error(err.data?.message ?? err.message ?? `Shelf photo scan failed (HTTP ${response.status})`);
+            throw new Error(err.data?.message ?? err.message ?? `${transportMessages().shelfPhoto} (HTTP ${response.status})`);
         }
         return data;
     }

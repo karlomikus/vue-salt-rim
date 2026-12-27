@@ -12,23 +12,23 @@
                 <div class="billing">
                     <div v-if="showBuyingOptions" class="billing__card billing--inactive">
                         <h3>{{ t("billing.inactive-title", { name: "Mixologist" }) }}</h3>
-                        <p style="margin-bottom: 1rem">For enthusiasts that want to create a community around their bar</p>
+                        <p style="margin-bottom: 1rem">{{ $t('ui.community') }}</p>
                         <ul>
-                            <li>Create and manage up to 10 bars</li>
-                            <li>Add unlimited cocktail recipes</li>
-                            <li>Invite users to your bar</li>
-                            <li>Share your recipes with bar members</li>
-                            <li>Manage user roles</li>
-                            <li>Enable sharing recipes via public links</li>
-                            <li>Add more images to recipes</li>
-                            <li>Enable image editing</li>
-                            <li>Add unlimited cocktail collections</li>
-                            <li>No rate limits for import actions</li>
-                            <li>Create personal access API tokens</li>
-                            <li>Automatic cocktail price menu suggestions</li>
-                            <li>Bulk ingredient import</li>
-                            <li>Unlimited price categories</li>
-                            <li>Save <span>15%</span> when paying annually</li>
+                            <li>{{ $t('ui.tenBars') }}</li>
+                            <li>{{ $t('ui.unlimitedRecipes') }}</li>
+                            <li>{{ $t('ui.invite') }}</li>
+                            <li>{{ $t('ui.shareBar') }}</li>
+                            <li>{{ $t('ui.roles') }}</li>
+                            <li>{{ $t('ui.publicLinks') }}</li>
+                            <li>{{ $t('ui.morePhotos') }}</li>
+                            <li>{{ $t('ui.editPhotos') }}</li>
+                            <li>{{ $t('ui.unlimitedCollections') }}</li>
+                            <li>{{ $t('ui.unlimitedImports') }}</li>
+                            <li>{{ $t('ui.tokens') }}</li>
+                            <li>{{ $t('ui.priceSuggestions') }}</li>
+                            <li>{{ $t('ui.batchIngredients') }}</li>
+                            <li>{{ $t('ui.priceCategories') }}</li>
+                            <li>{{ $t('ui.saveAnnual') }} <span>15%</span> {{ $t('ui.annual') }}</li>
                         </ul>
                         <div class="form-group">
                             <div class="billing__price-categories">
@@ -43,11 +43,11 @@
                             </div>
                         </div>
                         <div v-if="showBuyingOptions" class="alert alert--info" style="margin-bottom: 1rem">
-                            <p>Please note that you need to use the same email address you use to sign in Bar Assistant when buying a subscription</p>
+                            <p>{{ $t('ui.billingEmail') }}</p>
                         </div>
-                        <button class="button button--dark" :disabled="selectedPriceCategory == null" @click.prevent="upgradePlan">Upgrade now</button>
+                        <button class="button button--dark" :disabled="selectedPriceCategory == null" @click.prevent="upgradePlan">{{ $t('ui.upgrade') }}</button>
                         <p>
-                            <a href="https://barassistant.app/terms.html" target="_blank">Terms of service</a>
+                            <a href="https://barassistant.app/terms.html" target="_blank">{{ $t('ui.legal') }}</a>
                         </p>
                     </div>
                     <div v-else class="billing__card billing--active">

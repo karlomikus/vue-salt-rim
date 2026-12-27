@@ -1,18 +1,18 @@
 <template>
     <div class="resource-search__refinements__refinement">
-        <div
-            class="resource-search__refinements__refinement__title"
-            :class="{ 'resource-search__refinements__refinement__title--collapsable': collapsable }"
-            @click="toggleCollapsed"
-        >
-            <IconCaret
-                v-if="collapsable"
-                class="resource-search__refinements__refinement__title__caret"
-                :class="{ 'resource-search__refinements__refinement__title__caret--collapsed': collapsed }"
-            />
-            <h4>{{ title }}</h4>
+        <div class="resource-search__refinements__refinement__title">
+            <h4>
+                <button v-if="collapsable" class="refinement__toggle" type="button" :aria-expanded="!collapsed" @click="toggleCollapsed">
+                    <IconCaret
+                        class="resource-search__refinements__refinement__title__caret"
+                        :class="{ 'resource-search__refinements__refinement__title__caret--collapsed': collapsed }"
+                    />
+                    {{ title }}
+                </button>
+                <template v-else>{{ title }}</template>
+            </h4>
             <div class="resource-search__refinements__refinement__title__actions">
-                <button v-show="isClearable" type="button" class="button" @click.stop="clear">
+                <button v-show="isClearable" type="button" class="button" :aria-label="$t('catalogBrowse.clear', { item: title })" @click="clear">
                     <span v-if="totalSelected">{{ totalSelected }}</span>
                     <IconClose></IconClose>
                 </button>
@@ -20,7 +20,14 @@
         </div>
         <template v-if="!collapsed">
             <div class="resource-search__refinements">
-                <input v-show="searchable" v-model="searchTerm" class="form-input form-input--small" type="text" :placeholder="$t('placeholder.filter-refinement')" />
+                <input
+                    v-if="searchable"
+                    v-model="searchTerm"
+                    class="form-input form-input--small"
+                    type="search"
+                    :aria-label="title"
+                    :placeholder="$t('placeholder.filter-refinement')"
+                />
                 <slot name="extra"></slot>
                 <div class="resource-search__refinements__refinement__body block-container block-container--inset">
                     <slot>
@@ -47,6 +54,7 @@ export interface RefinementRange {
 export interface Refinement {
     id: number | string;
     name: string;
+    aliases?: string[];
     value: string | number | RefinementRange | null;
 }
 
@@ -76,7 +84,8 @@ const refinementsSearched = computed(() => {
     if (!searchTerm.value || searchTerm.value === "") {
         return refinements;
     }
-    return refinements.filter((r) => r.name.toLowerCase().includes(searchTerm.value.toLowerCase()));
+    const key = searchTerm.value.trim().toLowerCase();
+    return refinements.filter((r) => [r.name, ...(r.aliases ?? [])].some((word) => word.toLowerCase().includes(key)));
 });
 
 const isClearable = computed(() => {
@@ -146,7 +155,21 @@ if (isClearable.value) {
     min-height: 3rem;
 }
 
-.resource-search__refinements__refinement__title--collapsable {
+.resource-search__refinements__refinement__title h4 {
+    flex: 1;
+}
+
+.refinement__toggle {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 3rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-transform: inherit;
     cursor: pointer;
 }
 
@@ -156,7 +179,7 @@ if (isClearable.value) {
     flex-shrink: 0;
     margin-right: 0.25rem;
     fill: currentColor;
-    transition: transform 0.20s ease;
+    transition: transform 0.2s ease;
 }
 
 .resource-search__refinements__refinement__title__caret--collapsed {

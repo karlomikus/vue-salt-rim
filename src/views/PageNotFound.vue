@@ -6,9 +6,9 @@
                 <img src="/404.png" alt="" />
             </div>
             <p>
-                Page not found!
+                {{ $t('ui.missingPage') }}
                 <br />
-                <RouterLink to="/"> Go back home </RouterLink>
+                <RouterLink to="/"> {{ $t('ui.goHome') }} </RouterLink>
             </p>
         </div>
     </main>

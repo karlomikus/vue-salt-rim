@@ -50,14 +50,14 @@
                         <div class="form-group">
                             <select class="form-select" v-model="activeFilters.filter.glass_id">
                                 <option :value="null">{{ $t("public-bar.filters-any-label") }}</option>
-                                <option v-for="glass in meta?.filters?.glasses || []" :key="glass.id" :value="glass.id">{{ glass.name }}</option>
+                                <option v-for="glass in meta?.filters?.glasses || []" :key="glass.id" :value="glass.id">{{ localGearName(glass.name) }}</option>
                             </select>
                         </div>
                         <label class="form-label">{{ $t("method.title") }}:</label>
                         <div class="form-group">
                             <select class="form-select" v-model="activeFilters.filter.cocktail_method_id">
                                 <option :value="null">{{ $t("public-bar.filters-any-label") }}</option>
-                                <option v-for="method in meta?.filters?.methods || []" :key="method.id" :value="method.id">{{ method.name }}</option>
+                                <option v-for="method in meta?.filters?.methods || []" :key="method.id" :value="method.id">{{ localGearName(method.name) }}</option>
                             </select>
                         </div>
                         <label class="form-label" for="filter-total-ingredients">{{ $t("public-bar.filters-ingredients-label") }}:</label>
@@ -69,7 +69,7 @@
                             <label class="form-label" :for="'filter-bar-tags-' + tag.id" v-for="tag in meta?.filters?.tags || []" :key="tag.id">
                                 <input :id="'filter-bar-tags-' + tag.id" type="checkbox" v-model="activeFilters.filter.tag_id" :value="tag.id" />
                                 <div class="form-group-checkbox-content">
-                                    <div class="form-group-checkbox-content__label">{{ tag.name }}</div>
+                                    <div class="form-group-checkbox-content__label">{{localTerm(tag.name,'tags')}}</div>
                                 </div>
                             </label>
                         </div>
@@ -121,6 +121,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {gearName:localGearName,term:localTerm}=useBarLanguage();
 import qs from "qs";
 import { ref, watch, computed } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";

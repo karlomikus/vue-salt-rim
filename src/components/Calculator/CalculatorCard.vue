@@ -8,6 +8,7 @@ type Calculator = components["schemas"]["Calculator"];
 
 defineProps<{
     calculator: Calculator;
+    canManage: boolean;
 }>();
 
 defineEmits<{
@@ -23,11 +24,13 @@ const { t } = useI18n();
         <div class="calculator-card__body">
             <CalculatorRender :calculator="calculator" />
             <div class="calculator-card__actions">
-                <RouterLink :to="{ name: 'calculators.form', query: { id: calculator.id } }">{{ t("edit") }}</RouterLink>
-                &middot;
                 <a href="#" @click.prevent="$emit('share', calculator)">{{ t("share.title") }}</a>
-                &middot;
-                <a href="#" @click.prevent="$emit('remove', calculator)">{{ t("remove") }}</a>
+                <template v-if="canManage">
+                    &middot;
+                    <RouterLink :to="{ name: 'calculators.form', query: { id: calculator.id } }">{{ t("edit") }}</RouterLink>
+                    &middot;
+                    <a href="#" @click.prevent="$emit('remove', calculator)">{{ t("remove") }}</a>
+                </template>
             </div>
         </div>
     </article>

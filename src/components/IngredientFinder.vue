@@ -1,146 +1,131 @@
 <template>
-    <ais-instant-search
-        :search-client="searchClient"
-        :index-name="index"
-        class="ingredient-finder"
-        :initial-ui-state="initialUiState"
-        :future="{ preserveSharedStateOnUnmount: true }"
-    >
-        <ais-configure :hits-per-page="maxHits" />
-        <ais-search-box autofocus>
-            <template #default="{ refine }">
-                <input
-                    v-model="currentQuery"
-                    class="form-input ingredient-finder__search-input"
-                    type="search"
-                    :placeholder="t('placeholder.search-ingredients')"
-                    autocomplete="off"
-                    autocorrect="off"
-                    autocapitalize="off"
-                    spellcheck="false"
-                    maxlength="512"
-                    @input="refine(currentQuery)"
-                />
-            </template>
-        </ais-search-box>
-        <ais-hits class="ingredient-finder__hits">
-            <template #default="{ items }: { items: SearchResult[] }">
-                <div class="ingredient-finder__options block-container block-container--inset">
-                    <OverlayLoader v-if="isLoading"></OverlayLoader>
-                    <a
-                        v-for="item in items"
-                        :key="item.id"
-                        class="block-container block-container--hover"
-                        href="#"
-                        @click.prevent="selectIngredient(item)"
-                        :class="{ 'ingredient-finder__options--disabled': disabledIngredients.includes(item.id) }"
-                    >
-                        <IngredientImage size="small" :image-url="item.image_url"></IngredientImage>
-                        <div class="ingredient-finder__options__content">
-                            <span class="sr-list-item-title">{{ item.name }}</span>
-                            <small>{{ item.category }}</small>
-                        </div>
-                        <svg v-show="isSelected(item)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                            <path
-                                d="M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22ZM11.0026 16L18.0737 8.92893L16.6595 7.51472L11.0026 13.1716L8.17421 10.3431L6.75999 11.7574L11.0026 16Z"
-                                fill="currentColor"
-                            ></path>
-                        </svg>
-                    </a>
-                    <a v-show="currentQuery" href="#" class="ingredient-finder__options__create" @click.prevent="newIngredient">
-                        {{ t("ingredient.dialog.search-not-found") }} {{ t("ingredient.dialog.create-ingredient", { name: currentQuery }) }}
-                    </a>
-                </div>
-            </template>
-        </ais-hits>
-    </ais-instant-search>
+    <div class="ingredient-finder">
+        <input
+            ref="search"
+            v-model="query"
+            class="form-input ingredient-finder__search-input"
+            type="search"
+            :aria-label="t('placeholder.search-ingredients')"
+            :placeholder="t('catalogBrowse.ingredientSearch')"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            maxlength="512"
+            @keydown.enter.prevent
+        />
+        <p v-if="degraded" role="status">{{ t("catalogBrowse.searchFallback") }}</p>
+        <p v-if="loading" role="status">{{ t("learn.loading") }}</p>
+        <div v-else-if="failed" role="alert">
+            {{ t("catalogBrowse.error") }}
+            <button class="button" type="button" @click="retry">{{ t("learn.retry") }}</button>
+        </div>
+        <div v-else class="ingredient-finder__options" :aria-busy="creating">
+            <p v-if="!matches.ingredients.length">{{ t("ingredients-not-found") }}</p>
+            <button
+                v-for="item in matches.ingredients"
+                :key="item.id"
+                type="button"
+                class="ingredient-finder__option"
+                :aria-pressed="selectedIngredients.includes(item.id)"
+                :disabled="creating || disabledIngredients.includes(item.id)"
+                @click="emit('ingredientSelected', item)"
+            >
+                <CatalogSearchHit :item="item" :query="query" />
+                <span v-if="selectedIngredients.includes(item.id)" aria-hidden="true">✓</span>
+            </button>
+            <button v-if="mayCreate" type="button" class="ingredient-finder__options__create" :disabled="creating" @click="newIngredient">
+                {{ creating ? t("learn.loading") : t("ingredient.dialog.create-ingredient", { name: query.trim() }) }}
+            </button>
+        </div>
+    </div>
 </template>
 
 <script setup lang="ts">
-import { ref } from "vue";
-import { instantMeiliSearch } from "@meilisearch/instant-meilisearch";
-import OverlayLoader from "./OverlayLoader.vue";
-import IngredientImage from "./Ingredient/IngredientImage.vue";
+import { computed, onMounted, ref, useTemplateRef } from "vue";
+import CatalogSearchHit from "./Search/CatalogSearchHit.vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import AppState from "@/AppState";
 import type { SearchResults } from "@/api/SearchResults";
+import { useBarLanguage } from "@/composables/useBarLanguage";
+import { ingredientHit, useCatalogSearch } from "@/composables/useCatalogSearch";
 import { useSaltRimToast } from "@/composables/toast";
-import { useI18n } from "vue-i18n";
-
-type SearchResult = SearchResults["ingredient"];
 
 interface Props {
-    searchToken: string;
     selectedIngredients?: number[];
     initialQuery?: string | null;
     maxHits?: number;
     disabledIngredients?: number[];
 }
 
-const { searchToken, selectedIngredients = [], initialQuery = null, maxHits = 15, disabledIngredients = [] } = defineProps<Props>();
-
-const emit = defineEmits<{
-    ingredientSelected: [ing: SearchResult];
-}>();
+const { selectedIngredients = [], initialQuery = null, maxHits = 15, disabledIngredients = [] } = defineProps<Props>();
+const emit = defineEmits<{ ingredientSelected: [ing: SearchResults["ingredient"]] }>();
+const { t, name } = useBarLanguage();
 const toast = useSaltRimToast();
-const { t } = useI18n();
-const isLoading = ref(false);
-const currentQuery = ref(initialQuery);
-const index = "ingredients:name:asc";
-const initialUiState = {
-    "ingredients:name:asc": {
-        query: initialQuery,
-    },
-};
 const appState = new AppState();
-const searchClient = instantMeiliSearch(appState.bar.search_host ?? "", searchToken).searchClient;
+const { query, matches, loading, failed, degraded, retry } = useCatalogSearch("ingredients", maxHits, initialQuery);
+const search = useTemplateRef<HTMLInputElement>("search");
+const creating = ref(false);
+const mayCreate = computed(() => {
+    const key = query.value.trim().toLowerCase();
+    return (
+        key &&
+        (appState.isAdmin() || appState.isGeneral()) &&
+        !matches.value.ingredients.some((item) => [item.name, item.zh?.name, ...(item.zh?.aliases ?? [])].some((value) => value?.toLowerCase() === key))
+    );
+});
 
+onMounted(() => search.value?.focus());
 async function newIngredient() {
-    if (currentQuery.value === null || currentQuery.value === "") {
-        return;
-    }
-
-    const postData = {
-        name: currentQuery.value,
-    };
-
-    isLoading.value = true;
-
+    creating.value = true;
     try {
-        const ingId = await BarAssistantClient.saveIngredient(postData);
-        const ing = (await BarAssistantClient.getIngredient(ingId))?.data ?? null;
-        if (!ing) {
-            isLoading.value = false;
-            return;
-        }
-
-        toast.default(t("ingredient.dialog.new-ingredient-success", { name: ing.name }));
-        selectIngredient({
-            id: ing.id,
-            slug: ing.slug,
-            name: ing.name,
-            image_url: null,
-            description: null,
-            category: null,
-            bar_id: appState.bar.id,
-            units: null,
-        });
-    } catch (error) {
+        const id = await BarAssistantClient.saveIngredient({ name: query.value.trim() });
+        const ingredient = (await BarAssistantClient.getIngredient(id))?.data;
+        if (!ingredient) throw new Error(t("ingredient.dialog.new-ingredient-fail"));
+        toast.default(t("ingredient.dialog.new-ingredient-success", { name: name(ingredient) }));
+        emit("ingredientSelected", ingredientHit(ingredient, appState.bar.id));
+    } catch {
         toast.error(t("ingredient.dialog.new-ingredient-fail"));
     } finally {
-        isLoading.value = false;
+        creating.value = false;
     }
-}
-
-function selectIngredient(ing: SearchResult) {
-    if (ing && disabledIngredients.includes(ing.id)) {
-        return false;
-    }
-
-    emit("ingredientSelected", ing);
-}
-
-function isSelected(ing: SearchResult) {
-    return selectedIngredients.includes(ing.id);
 }
 </script>
+
+<style scoped>
+.ingredient-finder__search-input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+.ingredient-finder__options {
+    max-height: min(42dvh, 320px);
+    overflow-y: auto;
+}
+.ingredient-finder__option,
+.ingredient-finder__options__create {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    font: inherit;
+    color: var(--copper);
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 0.48rem;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+.ingredient-finder__option:is(:hover, :focus-visible, [aria-pressed="true"]) {
+    background: var(--tint);
+}
+.ingredient-finder button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+.ingredient-finder p {
+    margin: 0.5rem 0;
+    font-size: 0.86rem;
+    color: var(--muted);
+}
+</style>

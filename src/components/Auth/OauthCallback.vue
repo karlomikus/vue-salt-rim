@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
-import SiteLogo from "./../Layout/SiteLogo.vue";
+import AuthBrand from "./AuthBrand.vue";
 import { useRoute, useRouter } from "vue-router";
 import { useAuth } from "@/composables/useAuth";
 import { useSaltRimToast } from "@/composables/toast";
@@ -11,7 +11,7 @@ import type { components } from "@/api/api";
 
 type Provider = components["schemas"]["OauthProvider"];
 
-const { t } = useI18n();
+const { t,locale } = useI18n();
 const isLoading = ref(false);
 const toast = useSaltRimToast();
 const route = useRoute();
@@ -33,7 +33,7 @@ async function authViaSSO() {
     const token = (await BarAssistantClient.getSSOCallback(provider as Provider, code.toString()))?.data.token;
 
     if (token) {
-        const redirectUrl = await useAuth(token);
+        const redirectUrl = await useAuth(token,locale);
 
         router.push(redirectUrl);
     }
@@ -44,13 +44,13 @@ authViaSSO();
 
 <template>
     <div class="login-page">
-        <SiteLogo></SiteLogo>
+        <AuthBrand />
         <form style="text-align: center">
             <h2>{{ t("sso.title") }}</h2>
             <div>
                 <SaltRimSpinner :size="64"></SaltRimSpinner>
             </div>
-            Authenticating user...
+            {{ $t('ui.signingIn') }}
         </form>
     </div>
 </template>

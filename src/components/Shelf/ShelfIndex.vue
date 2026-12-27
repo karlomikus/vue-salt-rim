@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const { name: localName, shortNames }=useBarLanguage();
 import { ref } from "vue";
 import type { components } from "@/api/api";
 import { useI18n } from "vue-i18n";
 import OverlayLoader from "@/components/OverlayLoader.vue";
-import PageHeader from "@/components/PageHeader.vue";
+import HomeWelcome from "./HomeWelcome.vue";
 import AppState from "../../AppState";
 import EmptyState from "./../EmptyState.vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
@@ -49,7 +51,6 @@ const maxItems = ref(8);
 const stats = ref<BarTotals | null>(null);
 const ingredientDistribution = ref<BarIngredientDistribution | null>(null);
 const topRated = ref<BarTopStats | null>(null);
-const userBarRole = appState.isAdmin() ? "admin" : appState.isGeneral() ? "general" : "guest";
 
 const loaders = ref({
     cocktailFavorites: false,
@@ -156,66 +157,25 @@ refreshShelf();
 </script>
 
 <template>
-    <PageHeader>
-        {{ $t("welcome-user", { name: appState.user.name }) }} 👋
-        <small>Your member role in this bar is {{ userBarRole }}</small>
-    </PageHeader>
     <StatusCheck></StatusCheck>
     <CatalogUpdateBanner></CatalogUpdateBanner>
+    <HomeWelcome :stats="stats"/>
     <div class="shelf-container">
-        <div class="shelf-grid">
-            <div class="shelf-grid__col">
-                <OverlayLoader v-if="loaders.barStats"></OverlayLoader>
-                <h3 class="page-subtitle">{{ $t("shelf.bar-stats") }}</h3>
-                <div class="stats" v-if="stats">
-                    <div class="block-container stats__stat">
-                        <h3>{{ stats.total_cocktails }}</h3>
-                        <p>
-                            <RouterLink :to="{ name: 'cocktails' }">{{ $t("total.cocktails") }}</RouterLink>
-                        </p>
-                    </div>
-                    <div class="block-container stats__stat">
-                        <h3>{{ stats.total_ingredients }}</h3>
-                        <p>
-                            <RouterLink :to="{ name: 'ingredients' }">{{ $t("total.ingredients") }}</RouterLink>
-                        </p>
-                    </div>
-                    <div class="block-container stats__stat">
-                        <h3>{{ stats.total_bar_shelf_ingredients }}</h3>
-                        <p>
-                            <RouterLink :to="{ name: 'ingredients', query: { 'filter[bar_shelf]': 'true' } }">{{ $t("bar-shelf-ingredients") }}</RouterLink>
-                        </p>
-                    </div>
-                    <div class="block-container stats__stat">
-                        <h3>{{ stats.total_bar_shelf_cocktails }}</h3>
-                        <p>
-                            <RouterLink :to="{ name: 'cocktails', query: { 'filter[bar_shelf]': 'true' } }">{{ $t("bar_shelf.cocktails") }}</RouterLink>
-                        </p>
-                    </div>
-                    <div class="block-container stats__stat">
-                        <h3>{{ stats.total_bar_members }}</h3>
-                        <p>
-                            {{ $t("bars.members") }}
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
         <div class="shelf-grid">
             <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.barStats"></OverlayLoader>
-                <h3 class="page-subtitle">Ingredient statistics</h3>
+                <h3 class="page-subtitle">{{ $t('ui.ingredientStats') }}</h3>
                 <RecommendedIngredients v-if="stats?.total_cocktails" :stats="stats"></RecommendedIngredients>
                 <EmptyState v-else>
                     <template #icon>
                         <IconRecommender></IconRecommender>
                     </template>
-                    <template #default> {{ $t("ingredients-not-found") }}. </template>
+                    <template #default> {{ $t("ingredients-not-found") }} </template>
                 </EmptyState>
                 <MainIngredientDistribution v-if="ingredientDistribution" :stats="ingredientDistribution"></MainIngredientDistribution>
             </div>
             <div class="shelf-grid__col" v-if="tasteProfile">
-                <h3 class="page-subtitle">Your taste profile</h3>
+                <h3 class="page-subtitle">{{ $t('ui.tasteProfile') }}</h3>
                 <UserTasteProfile :profile="tasteProfile"></UserTasteProfile>
             </div>
         </div>
@@ -229,9 +189,9 @@ refreshShelf();
                             <ImageThumb :image="cocktail.image"></ImageThumb>
                         </template>
                         <template #content>
-                            <h5 class="sr-list-item-title">{{ cocktail.name }}</h5>
+                            <h5 class="sr-list-item-title">{{ localName(cocktail) }}</h5>
                             <p v-if="cocktail.short_ingredients">
-                                {{ cocktail.short_ingredients.join(", ") }}
+                                {{ shortNames(cocktail).join(" · ") }}
                             </p>
                         </template>
                     </ListItemContainer>
@@ -272,7 +232,7 @@ refreshShelf();
             </div>
             <div class="shelf-grid__col" style="isolation: isolate;">
                 <OverlayLoader v-if="loaders.topStats"></OverlayLoader>
-                <h3 class="page-subtitle">Preferred ingredients</h3>
+                <h3 class="page-subtitle">{{ $t('ui.preferred') }}</h3>
                 <div class="salt-rim-list" v-if="topRated && topRated.top_member_ingredients.length > 0">
                     <ListItemContainer
                         tag="RouterLink"
@@ -281,8 +241,8 @@ refreshShelf();
                         :to="{ name: 'ingredients.show', params: { id: ingredient.slug } }"
                     >
                         <template #content>
-                            <h5 class="sr-list-item-title">{{ ingredient.name }}</h5>
-                            <p>Present in {{ $t("n-cocktails", ingredient.cocktails_count) }}</p>
+                            <h5 class="sr-list-item-title">{{ localName(ingredient) }}</h5>
+                            <p>{{ $t('ui.usedIn') }} {{ $t("n-cocktails", ingredient.cocktails_count) }}</p>
                         </template>
                     </ListItemContainer>
                 </div>
@@ -290,7 +250,7 @@ refreshShelf();
                     <template #icon>
                         <IconMedal></IconMedal>
                     </template>
-                    <template #default> {{ $t("ingredients-not-found") }}. </template>
+                    <template #default> {{ $t("ingredients-not-found") }} </template>
                 </EmptyState>
             </div>
         </div>
@@ -305,11 +265,11 @@ refreshShelf();
                         </template>
                         <template #content>
                             <h5 class="sr-list-item-title">
-                                {{ cocktail.name }}
+                                {{ localName(cocktail) }}
                                 <MiniRating v-if="cocktail.rating && (cocktail.rating.user ?? 0) > 0" :rating="cocktail.rating.user ?? 0"></MiniRating>
                             </h5>
                             <p v-if="cocktail.ingredients && cocktail.ingredients.length > 0">
-                                {{ cocktail.ingredients.map((i) => i.ingredient.name).join(", ") }}
+                                {{ cocktail.ingredients.map((i) => localName(i.ingredient)).join(" · ") }}
                             </p>
                         </template>
                     </ListItemContainer>
@@ -340,7 +300,7 @@ refreshShelf();
                     <template #icon>
                         <IconJigger></IconJigger>
                     </template>
-                    <template #default> {{ $t("ingredients-not-found") }}. </template>
+                    <template #default> {{ $t("ingredients-not-found") }} </template>
                 </EmptyState>
             </div>
             <div class="shelf-grid__col" style="isolation: isolate;">
@@ -352,8 +312,8 @@ refreshShelf();
                             <ImageThumb :image="cocktail.images[0]"></ImageThumb>
                         </template>
                         <template #content>
-                            <h5 class="sr-list-item-title">{{ cocktail.name }}</h5>
-                            <p v-if="cocktail.ingredients">{{ cocktail.ingredients.map((i) => i.ingredient.name).join(", ") }}</p>
+                            <h5 class="sr-list-item-title">{{ localName(cocktail) }}</h5>
+                            <p v-if="cocktail.ingredients">{{ cocktail.ingredients.map((i) => localName(i.ingredient)).join(" · ") }}</p>
                         </template>
                     </ListItemContainer>
                 </div>
@@ -386,36 +346,6 @@ refreshShelf();
     .shelf-grid {
         grid-template-columns: 100%;
     }
-}
-
-.stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--gap-size-2);
-}
-
-.stats__stat {
-    padding: 1rem 1.5rem;
-    display: flex;
-    flex-direction: column;
-    align-items: baseline;
-}
-
-@media (max-width: 450px) {
-    .stats__stat {
-        padding: 0.75rem 1rem;
-    }
-}
-
-.stats__stat h3 {
-    font-family: var(--font-heading);
-    line-height: 1;
-    font-size: 2.25rem;
-    margin-right: 0.25rem;
-}
-
-.stats__stat p {
-    font-size: 0.85rem;
 }
 
 .list-grid__container {

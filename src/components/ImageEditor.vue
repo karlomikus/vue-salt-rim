@@ -1,6 +1,6 @@
 <template>
     <div>
-        <SubscriptionCheck>Subscribe to "Mixologist" plan to enable image editing!</SubscriptionCheck>
+        <SubscriptionCheck>{{ $t('ui.upgradeImage') }}</SubscriptionCheck>
         <div class="dialog-title">{{ $t("image-editor.title") }}</div>
         <div class="image-editor-container">
             <img ref="image" :src="modelValue.preview" />

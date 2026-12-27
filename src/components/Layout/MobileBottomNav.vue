@@ -54,7 +54,7 @@
 import { computed, ref, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import { useRoute } from "vue-router";
-import AppState from "@/AppState";
+import { useNavigationState } from "@/composables/useAppState";
 import Drawer from "@/components/Drawer.vue";
 import IconCocktail from "@/components/Icons/IconCocktail.vue";
 import IconMore from "@/components/Icons/IconMore.vue";
@@ -64,25 +64,23 @@ import IconIngredients from "../Icons/IconIngredients.vue";
 
 const { t } = useI18n();
 const route = useRoute();
-const appState = new AppState();
+const appState = useNavigationState();
 const showMore = ref(false);
 
 const moreItems = computed(() => {
     const items = [
+        ...(appState.academyEnabled ? [{ route: "academy", label: "learn.academy" }] : []),
         { route: "collections.cocktails", label: "collections.title" },
+        ...(appState.isAdmin()?[{ route: "menu", label: "menu.title" }]:[]),
         { route: "calculators.index", label: "calculators.title" },
         { route: "settings", label: "settings" },
     ];
-
-    if (appState.isAdmin()) {
-        items.splice(1, 0, { route: "menu", label: "menu.title" });
-    }
 
     return items;
 });
 
 const isMoreActive = computed(() => {
-    return ["/collections", "/menu", "/calculators", "/settings"].some((path) => route.path.startsWith(path));
+    return ["/academy", "/collections", "/menu", "/calculators", "/settings"].some((path) => route.path.startsWith(path));
 });
 
 watch(

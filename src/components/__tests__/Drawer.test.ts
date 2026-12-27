@@ -6,7 +6,7 @@ import Drawer from "../Drawer.vue";
 
 vi.mock("vue-i18n", () => ({ useI18n: () => ({ t: (key: string) => key }) }));
 
-let wrapper: VueWrapper;
+let wrapper: VueWrapper<InstanceType<typeof Drawer>>;
 
 beforeEach(() => {
     HTMLDialogElement.prototype.showModal = function () { this.setAttribute("open", ""); };

@@ -13,33 +13,36 @@
 </template>
 
 <script setup lang="ts">
-import { unitHandler } from "@/composables/useUnits";
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const { name: localName, ingredientNote, measured }=useBarLanguage();
 import { computed } from "vue";
 import type { components } from "@/api/api";
 
 type CocktailIngredient = components["schemas"]["CocktailIngredient"];
 
 const {
-    cocktailIngredient,
+    cocktailIngredient,zhNote,
     scaleFactor = 1,
     units = "ml",
 } = defineProps<{
     cocktailIngredient: CocktailIngredient;
+    zhNote?:string;
     scaleFactor: number;
     units: string;
 }>();
 
 const name = computed(() => {
-    let name = cocktailIngredient.ingredient.name;
-    if (cocktailIngredient.note) {
-        name += ` · ${cocktailIngredient.note}`;
+    let name = localName(cocktailIngredient.ingredient);
+    const note = ingredientNote(cocktailIngredient.note, zhNote);
+    if (note) {
+        name += ` · ${note}`;
     }
 
     return name;
 });
 
 const amount = computed(() => {
-    return unitHandler.print(cocktailIngredient, units, scaleFactor);
+    return measured(cocktailIngredient, units, scaleFactor);
 });
 
 const substitutes = computed(() => {
@@ -49,7 +52,7 @@ const substitutes = computed(() => {
 
     return cocktailIngredient.substitutes
         .map((sub) => {
-            return new String(sub.ingredient.name + " " + unitHandler.print(sub, units, scaleFactor)).trim();
+            return (localName(sub.ingredient) + " " + measured(sub, units, scaleFactor)).trim();
         })
         .join(", ");
 });

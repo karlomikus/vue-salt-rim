@@ -1,3 +1,4 @@
+import type { useBarLanguage } from '@/composables/useBarLanguage';
 import type { components } from "@/api/api";
 
 /** Flattened ingredient shape used for print rendering. */
@@ -34,53 +35,25 @@ export interface CocktailPrintModel {
 }
 
 /** Map an authenticated Cocktail API response to the print model. */
-export function mapCocktailToPrintModel(cocktail: components["schemas"]["Cocktail"]): CocktailPrintModel {
+export function mapCocktailToPrintModel(cocktail: components["schemas"]["Cocktail"],{ name, text, ingredientNote }: ReturnType<typeof useBarLanguage>): CocktailPrintModel {
     return {
-        name: cocktail.name,
-        description: cocktail.description ?? null,
-        instructions: cocktail.instructions,
-        garnish: cocktail.garnish ?? null,
+        name: name(cocktail),
+        description: text(cocktail,"description"),
+        instructions: text(cocktail,"instructions"),
+        garnish: text(cocktail,"garnish"),
         images: (cocktail.images ?? []).map((img) => ({
             url: img.url ?? "",
             copyright: img.copyright ?? null,
         })),
         ingredients: (cocktail.ingredients ?? []).map((ing) => ({
-            name: ing.ingredient.name,
+            name: name(ing.ingredient),
             amount: ing.amount,
             amount_max: ing.amount_max ?? null,
             units: ing.units,
             optional: ing.optional ?? false,
-            note: ing.note,
+            note: ingredientNote(ing.note, cocktail.zh?.ingredient_notes?.[ing.ingredient.catalog_id ?? ""]),
             substitutes: (ing.substitutes ?? []).map((sub) => ({
-                name: sub.ingredient.name,
-                amount: sub.amount,
-                amount_max: sub.amount_max ?? null,
-                units: sub.units,
-            })),
-        })),
-    };
-}
-
-/** Map a PublicCocktailResource API response to the print model. */
-export function mapPublicCocktailToPrintModel(cocktail: components["schemas"]["PublicCocktailResource"]): CocktailPrintModel {
-    return {
-        name: cocktail.name,
-        description: cocktail.description ?? null,
-        instructions: cocktail.instructions,
-        garnish: cocktail.garnish ?? null,
-        images: (cocktail.images ?? []).map((img) => ({
-            url: img.url,
-            copyright: img.copyright ?? null,
-        })),
-        ingredients: (cocktail.ingredients ?? []).map((ing) => ({
-            name: ing.name,
-            amount: ing.amount,
-            amount_max: ing.amount_max ?? null,
-            units: ing.units,
-            optional: ing.optional ?? false,
-            note: ing.note ?? null,
-            substitutes: (ing.substitutes ?? []).map((sub) => ({
-                name: sub.name,
+                name: name(sub.ingredient),
                 amount: sub.amount,
                 amount_max: sub.amount_max ?? null,
                 units: sub.units,

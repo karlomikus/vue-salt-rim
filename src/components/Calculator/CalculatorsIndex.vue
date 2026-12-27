@@ -8,6 +8,8 @@ import OverlayLoader from "./../OverlayLoader.vue";
 import { useConfirm } from "@/composables/confirm";
 import { useTitle } from "@/composables/title";
 import { useI18n } from "vue-i18n";
+import AppState from "@/AppState";
+import { useCalculatorLanguage } from "@/composables/useCalculatorLanguage";
 import { RouterLink } from "vue-router";
 import { useSaltRimToast } from "@/composables/toast";
 import EmptyState from "./../EmptyState.vue";
@@ -29,6 +31,8 @@ const { copy, copied, isSupported } = useClipboard();
 
 useTitle(t("calculators.title"));
 
+const canManage = Boolean(new AppState().isAdmin());
+const calculatorText = useCalculatorLanguage();
 const filteredCalculators = computed<Calculator[]>(() => {
     const term = searchTerm.value.trim().toLowerCase();
 
@@ -36,7 +40,9 @@ const filteredCalculators = computed<Calculator[]>(() => {
         return calculators.value;
     }
 
-    return calculators.value.filter((calc) => calc.name.toLowerCase().includes(term) || (calc.description ?? "").toLowerCase().includes(term));
+    return calculators.value.filter((calc) =>
+        [calc.name, calc.description, calculatorText(calc.name), calculatorText(calc.name, calc.description)].some((value) => value?.toLowerCase().includes(term)),
+    );
 });
 
 async function fetchCalculators() {
@@ -51,7 +57,7 @@ async function fetchCalculators() {
 }
 
 async function removeCalculator(calc: Calculator) {
-    confirm.show(t("calculators.delete-confirm", { name: calc.name }), {
+    confirm.show(t("calculators.delete-confirm", { name: calculatorText(calc.name) }), {
         onResolved: (dialog: any) => {
             dialog.close();
             isLoading.value = true;
@@ -92,7 +98,7 @@ fetchCalculators();
 <template>
     <PageHeader>
         {{ t("calculators.title") }}
-        <template #actions>
+        <template v-if="canManage" #actions>
             <SaltRimDialog v-model="showImportDialog">
                 <template #trigger>
                     <button type="button" class="button button--outline" @click.prevent="showImportDialog = !showImportDialog">
@@ -112,7 +118,7 @@ fetchCalculators();
         </div>
         <OverlayLoader v-if="isLoading" />
         <div v-if="filteredCalculators.length > 0" class="calculators">
-            <CalculatorCard v-for="calc in filteredCalculators" :key="calc.id" :calculator="calc" @share="share" @remove="removeCalculator" />
+            <CalculatorCard v-for="calc in filteredCalculators" :key="calc.id" :calculator="calc" :can-manage="canManage" @share="share" @remove="removeCalculator" />
         </div>
         <EmptyState v-else-if="!isLoading && calculators.length == 0">
             <template #icon>

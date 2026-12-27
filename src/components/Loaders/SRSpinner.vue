@@ -1,6 +1,6 @@
 <template>
 <div style="color: var(--clr-gray-700); padding: 20px;">
-  <svg class="cocktail-loader" viewBox="0 0 24 24" aria-label="Loading">
+  <svg class="cocktail-loader" viewBox="0 0 24 24" :aria-label="$t('ui.loading')">
     <g class="cocktail-glass">
       <path class="glass-outline" d="M12 14 L20 5 H4 L12 14 V20 M8 20 H16" />
       <path class="garnish" d="M14 9 L19 3" />

@@ -30,7 +30,7 @@
                         style="fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"
                     />
                 </svg>
-                <p>Here you can manage this cocktail's ingredients and amounts. Start by adding your first ingredient.</p>
+                <p>{{ $t('ui.firstIngredient') }}</p>
             </div>
             <ul v-show="(cocktail.ingredients?.length ?? 0) > 0" class="cocktail-form__ingredients" style="margin-bottom: 20px">
                 <li v-for="(ing, idx) in cocktail.ingredients" :key="ing.ingredient.id" class="block-container" :data-id="ing.ingredient.id">
@@ -41,12 +41,12 @@
                                 >{{ t("ingredient.title") }}<template v-if="ing.sort <= 1"> ({{ t("ingredient.base") }})</template>:</label
                             >
                             <p>
-                                {{ ing.ingredient.name }}
+                                {{ localName(ing.ingredient) }}
                                 <span v-if="ing.note">&middot; {{ ing.note }}</span>
                                 <small v-show="ing.optional">({{ ing.optional ? t("optional") : "" }})</small>
                             </p>
                             <p v-if="ing.substitutes && ing.substitutes.length > 0" class="substitutes">
-                                <template v-for="sub in ing.substitutes"> {{ t("or").toLowerCase() }} {{ sub.ingredient.name }}&nbsp; </template>
+                                <template v-for="sub in ing.substitutes"> {{ t("or").toLowerCase() }} {{ localName(sub.ingredient) }}&nbsp; </template>
                             </p>
                         </div>
                         <div class="form-group">
@@ -89,7 +89,7 @@
             </template>
         </SaltRimDialog>
         <h3 class="form-section-title">{{ t("media") }}</h3>
-        <SubscriptionCheck>Subscribe to "Mixologist" plan to upload more than one cocktail recipe image!</SubscriptionCheck>
+        <SubscriptionCheck>{{ $t('ui.upgradeGallery') }}</SubscriptionCheck>
         <ImageUpload
             v-if="cocktail.images"
             ref="imagesUpload"
@@ -113,14 +113,14 @@
                 <SaltRimDialog v-model="showGlassSelectorDialog">
                     <template #trigger>
                         <button type="button" class="form-input form-input--auto-height form-input--button" @click="showGlassSelectorDialog = !showGlassSelectorDialog">
-                            <template v-if="!cocktail.glass || !cocktail.glass.id"> Select a glass type... </template>
+                            <template v-if="!cocktail.glass || !cocktail.glass.id"> {{ $t('ui.selectGlass') }} </template>
                             <div class="cocktail-selected-glass" v-else>
                                 <div v-if="cocktail.glass.images && cocktail.glass.images.length > 0" class="cocktail-selected-glass__image">
                                     <img :src="cocktail.glass.images[0].url ?? undefined" :alt="cocktail.glass.images[0].copyright ?? undefined" />
                                 </div>
                                 <div>
-                                    <h4>{{ cocktail.glass.name }}</h4>
-                                    <p>{{ cocktail.glass.description }}</p>
+                                    <h4>{{ localName(cocktail.glass) }}</h4>
+                                    <p>{{ localText(cocktail.glass,'description') }}</p>
                                     <p v-if="cocktail.glass.volume">{{ t("volume") }}: {{ cocktail.glass.volume }} {{ cocktail.glass.volume_units }}</p>
                                 </div>
                             </div>
@@ -178,7 +178,7 @@
             <div v-show="utensils.length > 0" class="form-group">
                 <label class="form-label" for="utensil">{{ t("utensils.title") }}:</label>
                 <select id="utensil" v-model="selectedUtensilIds" class="form-select" multiple style="height: 200px">
-                    <option v-for="utensil in utensils" :key="utensil.id" :value="utensil.id">{{ utensil.name }}</option>
+                    <option v-for="utensil in utensils" :key="utensil.id" :value="utensil.id">{{ localName(utensil) }}</option>
                 </select>
             </div>
             <div class="form-group">
@@ -190,14 +190,13 @@
                                 {{ t("cocktail-select-parent") }}
                             </template>
                             <div v-else>
-                                {{ cocktail.parent_cocktail.name }}
+                                {{ localName(cocktail.parent_cocktail) }}
                             </div>
                         </button>
                         <a v-show="cocktail.parent_cocktail !== null" href="#" @click.prevent="cocktail.parent_cocktail = null">{{ t("remove") }}</a>
                     </template>
                     <template #dialog>
-                        <CocktailFinderBasic v-if="shouldUseBasicSearch" @cocktail-selected="selectParentCocktail" @closed="showVarietyDialog = false"></CocktailFinderBasic>
-                        <CocktailFinder v-else @cocktail-selected="selectParentCocktail" @closed="showVarietyDialog = false"></CocktailFinder>
+                        <CocktailFinder @cocktail-selected="selectParentCocktail" @closed="showVarietyDialog = false"></CocktailFinder>
                     </template>
                 </SaltRimDialog>
             </div>
@@ -214,6 +213,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText,measured}=useBarLanguage();
 import { useTitle } from "@/composables/title";
 import { unitHandler, type UnitIngredient } from "@/composables/useUnits";
 import BarAssistantClient from "@/api/BarAssistantClient";
@@ -241,8 +242,6 @@ import { methodName } from "@/composables/cocktail/methodName";
 import { useSaltRimToast } from "@/composables/toast";
 import { useConfirm } from "@/composables/confirm";
 import { useImageUpload } from "@/composables/useImageUpload";
-import CocktailFinderBasic from "../CocktailFinderBasic.vue";
-import { useBasicSearch } from "@/composables/useBasicSearch";
 import type { SearchResults } from "@/api/SearchResults";
 
 type Cocktail = components["schemas"]["Cocktail"];
@@ -256,7 +255,6 @@ type Bar = components["schemas"]["Bar"];
 type Image = components["schemas"]["Image"];
 type SearchResultCocktail = SearchResults["cocktail"];
 
-const shouldUseBasicSearch = useBasicSearch();
 const route = useRoute();
 const router = useRouter();
 const { t } = useI18n();
@@ -317,7 +315,7 @@ const timestamps = computed(() => {
 function printIngredientAmount(ing: UnitIngredient) {
     const defaultUnit = appState.defaultUnit;
 
-    return unitHandler.print(ing, defaultUnit);
+    return measured(ing, defaultUnit);
 }
 
 function isValidIngredient(ingredient: CocktailIngredient): boolean {
@@ -356,7 +354,7 @@ function removeIngredient(ing: CocktailIngredient) {
         return;
     }
 
-    confirm.show(t("cocktail.ingredient-remove", { name: ing.ingredient.name }), {
+    confirm.show(t("cocktail.ingredient-remove", { name: localName(ing.ingredient) }), {
         onResolved: (dialog: any) => {
             if (!cocktail.value.ingredients) {
                 return;

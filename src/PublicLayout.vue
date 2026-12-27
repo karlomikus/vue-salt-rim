@@ -17,7 +17,7 @@ const barId = route.params.barId?.toString();
         </main>
     </div>
     <div class="public-layout-footer">
-        <main>Powered by <a href="https://barassistant.app/">Bar Assistant</a></main>
+        <main>{{ $t('ui.powered') }} <a href="https://barassistant.app/">Bar Assistant</a></main>
     </div>
 </template>
 

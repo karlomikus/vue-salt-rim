@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { ref, watch, computed } from "vue";
 import { useRoute } from "vue-router";
 import { useTitle } from "@/composables/title";
@@ -114,7 +116,7 @@ const ingredientsWithCalculatedAmounts = computed((): IngredientWithCalculatedAm
                 return {
                     id: ingredient.ingredient.id,
                     slug: ingredient.ingredient.slug,
-                    name: ingredient.ingredient.name,
+                    name: localName(ingredient.ingredient),
                     units: units,
                     total_amount: totalAmount,
                     amount: convertedAmount,
@@ -312,8 +314,8 @@ function saveState() {
                     <input v-model="cocktail.count" type="number" class="form-input" />
                 </div>
                 <div class="cocktail-quantity__cocktail">
-                    <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }">{{ cocktail.name }}</RouterLink>
-                    <span>{{ cocktail?.ingredients?.map((i) => i.ingredient.name).join(", ") }}</span>
+                    <RouterLink :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }">{{localName(cocktail)}}</RouterLink>
+                    <span>{{ cocktail?.ingredients?.map((i) => localName(i.ingredient)).join(" · ") }}</span>
                 </div>
             </div>
         </div>

@@ -9,9 +9,9 @@
                 </svg>
             </div>
             <p>
-                Service is currently in maintenance mode. It's unavailable until upgrades are complete. Please try again later.
+                {{ $t('ui.maintenance') }}
                 <br />
-                <a href="https://barassistant.app">Homepage</a> &middot; <a href="/">Try again</a>
+                <a href="https://barassistant.app">{{ $t('ui.home') }}</a> &middot; <a href="/">{{ $t('ui.retry') }}</a>
             </p>
         </div>
     </div>

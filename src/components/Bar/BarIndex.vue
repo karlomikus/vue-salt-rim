@@ -1,7 +1,7 @@
 <template>
-    <PageHeader>
+    <PageHeader class="bars__header">
         {{ $t("bars.title") }}
-        <template #actions>
+        <template #primary-actions>
             <SaltRimDialog v-model="showJoinDialog">
                 <template #trigger>
                     <button type="button" class="button button--outline" @click.prevent="showJoinDialog = !showJoinDialog">{{ $t("bars.join") }}</button>
@@ -15,7 +15,7 @@
     </PageHeader>
     <div class="bars">
         <OverlayLoader v-if="isLoading"></OverlayLoader>
-        <SubscriptionCheck v-if="bars.length >= 1">Subscribe to "Mixologist" plan to create and manage up to 10 bars!</SubscriptionCheck>
+        <SubscriptionCheck v-if="bars.length >= 1">{{ $t('ui.upgradeBars') }}</SubscriptionCheck>
         <div v-if="bars.length > 0" class="bars__groups">
             <template v-for="(barsInGroup, group) in groupedBars" :key="group">
                 <h3 v-if="barsInGroup.length > 0" class="page-subtitle">{{ $t("bars.status." + group) }}</h3>
@@ -23,26 +23,26 @@
                     <div v-for="bar in barsInGroup" :key="bar.id" class="bar block-container block-container--hover" :class="{ 'bar--inactive': bar.status != 'active' }">
                         <span class="bar__role">
                             {{ getRoleName(bar.access.role_id) }}
-                            <template v-if="bar.created_user?.id == appState.user.id">&middot; Owner</template>
+                            <template v-if="bar.created_user?.id == appState.user.id">{{ $t('ui.owner') }}</template>
                         </span>
                         <a href="#" @click.prevent="selectBar(bar)"
                             ><h4 class="bar__title">{{ bar.name }}</h4></a
                         >
                         <p class="bar__owner">
-                            Bar ID: {{ bar.id }} &middot; {{ $t("created-by") }} {{ bar.created_user?.name }} &middot;
+                            {{ $t('ui.barId') }} {{ bar.id }} &middot; {{ $t("created-by") }} {{ bar.created_user?.name }} &middot;
                             <DateFormatter :date="bar.created_at" />
                         </p>
                         <template v-if="bar.invite_code && bar.access.can_edit">
                             <div class="bar__invite_label_container">
                                 <label class="form-label">{{ $t("bars.invite-code") }}:</label>
-                                <a href="#" @click.prevent="copyInviteLinkToClipboard(bar.invite_code)">Copy invite link</a>
+                                <a href="#" @click.prevent="copyInviteLinkToClipboard(bar.invite_code)">{{ $t('ui.copyInvitation') }}</a>
                             </div>
                             <p class="bar__invite_code">
                                 {{ bar.invite_code }}
                             </p>
                         </template>
                         <p v-if="bar.is_public">
-                            <RouterLink :to="{ name: 'public.cocktails.index', params: { barId: bar.slug } }" target="_blank">Public bar link</RouterLink>
+                            <RouterLink :to="{ name: 'public.cocktails.index', params: { barId: bar.slug } }" target="_blank">{{ $t('ui.publicBar') }}</RouterLink>
                         </p>
                         <p class="bar__subtitle">{{ bar.subtitle }}</p>
                         <p class="bar__description">{{ bar.description }}</p>
@@ -193,6 +193,17 @@ function confirmActivateBar(bar: Bar) {
 }
 </script>
 <style scoped>
+@media (max-width: 450px) {
+    .bars__header.site-page-header {
+        flex-direction: column;
+    }
+
+    .bars__header :deep(.site-page-header__primary-actions) {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+}
+
 .bars__grid {
     display: grid;
     grid-template-columns: 1fr 1fr;

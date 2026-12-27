@@ -50,9 +50,12 @@ export function useBars() {
         isLoading.value = true;
         try {
             await BarAssistantClient.joinBar(inviteCode);
-            // toast.default(t("bars.join-success", { name: resp.data.name }));
-        } catch {
-            toast.error(t("bars.join-error"));
+            toast.default(t("bars.join-success"));
+            return true;
+        } catch (error) {
+            const failure = error as Error & { status?: number };
+            toast.error(failure.status === 404 ? t("nativeUi.invalidInvite") : failure.message);
+            return false;
         } finally {
             isLoading.value = false;
         }

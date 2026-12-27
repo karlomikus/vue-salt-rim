@@ -7,11 +7,17 @@
         </template>
     </PageHeader>
     <Drawer v-model="showRefinements" :title="$t('filters')">
-        <div class="resource-search__refinements__body">
+        <div v-if="showRefinements" class="resource-search__refinements__body" :aria-busy="loadingOptions">
+            <div v-if="optionsError && !loadingOptions" role="alert">
+                {{ t("catalogBrowse.error") }}
+                <button type="button" class="button" @click="loadOptions()">{{ t("learn.retry") }}</button>
+            </div>
             <Refinement id="sort" :title="$t('sort')" :collapsable="false">
-                <select v-model="draftSort" class="form-select">
+                <select v-model="draftSort" class="form-select" :aria-label="t('sort')">
                     <option disabled>{{ $t("sort") }}:</option>
                     <option value="name">{{ $t("name") }}</option>
+                    <option v-if="searchQuery" value="relevance">{{ t("catalogBrowse.relevance") }}</option>
+                    <option value="difficulty">{{ t("learn.difficulty") }}</option>
                     <option value="created_at">{{ $t("date-added") }}</option>
                     <option value="favorited_at">{{ $t("date-favorited") }}</option>
                     <option value="missing_ingredients">{{ $t("missing-ingredients") }}</option>
@@ -24,14 +30,25 @@
                     <option value="reviews_count">{{ $t("reviews-count") }}</option>
                     <option value="random">{{ $t("sort-random") }}</option>
                 </select>
-                <select v-model="draftSortDir" class="form-select">
+                <select v-model="draftSortDir" class="form-select" :aria-label="t('sort-direction')">
                     <option disabled>{{ $t("sort-direction") }}:</option>
                     <option value="">{{ $t("sort-asc") }}</option>
                     <option value="-">{{ $t("sort-desc") }}</option>
                 </select>
             </Refinement>
+            <Refinement
+                v-for="facet in facets"
+                :id="facet.id"
+                :key="facet.id"
+                v-model="draftFilters[facet.id]"
+                :title="facet.title"
+                :refinements="facet.items"
+                :searchable="facet.items.length > 10"
+            />
+            <Refinement id="glass" v-model="draftFilters.glass_id" :title="$t('glass-type.title')" :refinements="refineGlasses" searchable />
+            <Refinement id="abv" v-model="draftFilters.abv as any" :title="$t('strength')" :refinements="refineABV" type="radio" />
             <Refinement id="per-page" :title="$t('search.results-per-page')" :collapsable="false">
-                <select v-model="draftPerPage" class="form-select">
+                <select v-model="draftPerPage" class="form-select" :aria-label="t('search.results-per-page')">
                     <option disabled>{{ $t("search.results-per-page") }}:</option>
                     <option value="25">25</option>
                     <option value="50">50</option>
@@ -51,6 +68,11 @@
                 :title="$t('collections.title')"
                 :refinements="refineCollections"
             ></Refinement>
+            <Refinement id="user-shelves" v-model="draftFilters.user_shelves" :title="t('catalogBrowse.userStock')" :refinements="refineUsers">
+                <template #extra
+                    ><p class="cocktail-index__hint">{{ t("catalogBrowse.stockHelp") }}</p></template
+                >
+            </Refinement>
             <Refinement id="users" v-model="draftFilters.created_user_id" :searchable="true" :title="$t('user-recipes')" :refinements="refineUsers"></Refinement>
             <Refinement id="author" v-model="draftFilters.author" :searchable="true" :title="$t('author.title')" :refinements="refineAuthors"></Refinement>
             <Refinement id="origin-bar" v-model="draftFilters.origin_bar" :searchable="true" :title="$t('origin-bar.title')" :refinements="refineOriginBars"></Refinement>
@@ -77,7 +99,6 @@
                 :refinements="refineFilterIngredients"
             ></Refinement>
             <Refinement id="method" v-model="draftFilters.cocktail_method_id" :title="$t('method.title')" :refinements="refineMethods"></Refinement>
-            <Refinement id="abv" v-model="draftFilters.abv as any" :title="$t('strength')" :refinements="refineABV" type="radio"></Refinement>
             <Refinement id="year" :title="$t('year')">
                 <div class="cocktail-index__year-range">
                     <div>
@@ -91,7 +112,6 @@
                 </div>
             </Refinement>
             <Refinement id="tag" v-model="draftFilters.tag_id" :searchable="true" :title="$t('tag.tags')" :refinements="refineTags"></Refinement>
-            <Refinement id="glass" v-model="draftFilters.glass_id" :title="$t('glass-type.title')" :refinements="refineGlasses"></Refinement>
             <Refinement
                 id="total-ingredients"
                 v-model="draftFilters.total_ingredients as any"
@@ -115,6 +135,7 @@
             ></Refinement>
             <Refinement id="user-rating" v-model="draftFilters.user_rating_min as any" :title="$t('your-rating')" :refinements="refineRatings" type="radio"></Refinement>
             <Refinement id="avg-rating" v-model="draftFilters.average_rating_min as any" :title="$t('avg-rating')" :refinements="refineRatings" type="radio"></Refinement>
+            <p v-if="loadingOptions" role="status">{{ t("learn.loading") }}</p>
         </div>
         <template #footer>
             <button type="button" class="button button--dark" @click="applyFilters">{{ $t("apply-filters") }}</button>
@@ -124,7 +145,13 @@
         <div class="resource-search">
             <div class="resource-search__content">
                 <div class="resource-search__content__filter">
-                    <button type="button" class="button button--input" @click.prevent="showRefinements = !showRefinements">
+                    <button
+                        type="button"
+                        class="button button--input"
+                        :aria-label="t('filters')"
+                        :aria-expanded="showRefinements"
+                        @click.prevent="showRefinements = !showRefinements"
+                    >
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                             <path fill="none" d="M0 0h24v24H0z" />
                             <path
@@ -136,10 +163,11 @@
                     <input
                         v-model="searchQuery"
                         class="form-input"
-                        type="text"
-                        :placeholder="$t('placeholder.search-cocktails')"
-                        @input="debounceCocktailNameSearch"
-                        @keyup.enter="updateRouterPath"
+                        type="search"
+                        :aria-label="t('placeholder.search-cocktails')"
+                        :placeholder="t('catalogBrowse.nameSearch')"
+                        @input="debounceSearch"
+                        @keyup.enter="submitSearch"
                     />
                     <button type="button" class="button button--input" :title="$t('cocktail.randomize')" @click.prevent="goToRandomCocktail">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
@@ -166,6 +194,7 @@
                         </template>
                         <template #dialog>
                             <SegmentedControl
+                                v-if="appState.isAdmin()"
                                 v-model="currentCollectionStore"
                                 class="add-to-collection__mode"
                                 :options="collectionStoreOptions"
@@ -195,7 +224,7 @@
                     </button>
                 </div>
                 <div>
-                    <CocktailGridContainer v-if="isLoading" aria-busy="true">
+                    <CocktailGridContainer v-if="isLoading && !cocktails.length" aria-busy="true">
                         <div v-for="n in 24" :key="n" class="cocktail-grid-skeleton" aria-hidden="true">
                             <div class="cocktail-grid-skeleton__graphic">
                                 <SaltRimSkeleton :index="n - 1" :width="'100%'" :height="'100%'" :radius="3" />
@@ -212,9 +241,13 @@
                             </div>
                         </div>
                     </CocktailGridContainer>
-                    <CocktailGridContainer v-else-if="cocktails.length > 0" v-slot="{ observer }">
-                        <CocktailGridItem v-for="cocktail in cocktails" :key="cocktail.id" :cocktail="cocktail" :observer="observer" />
+                    <CocktailGridContainer v-else-if="cocktails.length > 0" :aria-busy="isLoading">
+                        <CocktailGridItem v-for="cocktail in cocktails" :key="cocktail.id" :cocktail="cocktail" />
                     </CocktailGridContainer>
+                    <EmptyState v-else-if="loadFailed" style="margin-top: 1rem">
+                        <p role="alert">{{ t("catalogBrowse.error") }}</p>
+                        <button type="button" class="button" @click="refreshCocktails">{{ t("learn.retry") }}</button>
+                    </EmptyState>
                     <EmptyState v-else style="margin-top: 1rem">
                         <template #icon>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
@@ -223,21 +256,24 @@
                                 ></path>
                             </svg>
                         </template>
-                        <strong>{{ $t("cocktails-not-found") }}</strong><br>
-                        {{ $t("empty-search-hint") }}<br>
+                        <strong>{{ $t("cocktails-not-found") }}</strong
+                        ><br />
+                        {{ $t("empty-search-hint") }}<br />
                         <a href="#" @click.prevent="clearRefinements">{{ $t("clear-filters") }}</a>
                     </EmptyState>
                 </div>
-                <Pagination :meta="meta" @page-changed="handlePageChange"></Pagination>
+                <Pagination v-if="meta.total && !loadFailed" :meta="meta" @page-changed="handlePageChange"></Pagination>
             </div>
         </div>
     </div>
 </template>
 
 <script setup lang="ts">
-import { ref, computed, watch, onMounted } from "vue";
+import { ref, computed, watch, onMounted, onBeforeUnmount } from "vue";
+import { noop, useAsyncState } from "@vueuse/core";
 import { useRoute, useRouter } from "vue-router";
-import { useI18n } from "vue-i18n";
+import { useBarLanguage } from "@/composables/useBarLanguage";
+import { readCatalogFilters, writeCatalogFilters, useCatalogFilters, type CatalogFilters } from "@/composables/cocktail/useCatalogFilters";
 import SaltRimSkeleton from "../SaltRimSkeleton.vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import CocktailGridItem from "./CocktailGridItem.vue";
@@ -254,7 +290,7 @@ import AppState from "../../AppState";
 import EmptyState from "./../EmptyState.vue";
 import { useTitle } from "@/composables/title";
 import type { operations } from "@/api/api";
-import qs from "qs";
+import { catalogQuery, filterEnabled, useCatalogQuery } from "@/composables/useCatalogQuery";
 
 type ServerQueryFilters = NonNullable<operations["listCocktails"]["parameters"]["query"]>;
 
@@ -267,7 +303,7 @@ interface RefinementItem {
     value?: any;
 }
 
-interface ActiveFilters {
+interface ActiveFilters extends CatalogFilters {
     bar_shelf: boolean | null;
     locked_bar_cocktails: boolean | null;
     favorites: boolean | null;
@@ -318,11 +354,15 @@ interface AvailableRefinements {
 
 const route = useRoute();
 const router = useRouter();
-const { t } = useI18n();
+const { t, name, term, locale } = useBarLanguage();
 const appState = new AppState();
+const catalogFilters = useCatalogFilters();
+const facets = computed(() => catalogFilters.value.filter((facet) => appState.academyEnabled || facet.id !== "simulation"));
 
 const showCreateNewCollectionDialog = ref(false);
 const isLoading = ref(false);
+const loadFailed = ref(false);
+let lastRequest = 0;
 const showRefinements = ref(false);
 const cocktails = ref<any[]>([]);
 const searchQuery = ref<string | null>(null);
@@ -335,7 +375,6 @@ const collectionStoreOptions = computed(() => [
 ]);
 const sort_dir = ref("-");
 const meta = ref<any>({});
-const queryTimer = ref<number | null>(null);
 const currentPage = ref(1);
 const per_page = ref(50);
 const draftSort = ref(sort.value);
@@ -361,6 +400,7 @@ const availableRefinements = ref<AvailableRefinements>({
 });
 
 const activeFilters = ref<ActiveFilters>({
+    ...readCatalogFilters(),
     bar_shelf: false,
     locked_bar_cocktails: false,
     favorites: false,
@@ -417,7 +457,7 @@ const refineMethods = computed(() => {
     return availableRefinements.value.methods.map((m: any) => ({
         id: m.id,
         value: m.id,
-        name: m.name,
+        name: name(m),
     }));
 });
 
@@ -425,7 +465,7 @@ const refineGlasses = computed(() => {
     return availableRefinements.value.glasses.map((m: any) => ({
         id: m.id,
         value: m.id,
-        name: m.name,
+        name: name(m),
     }));
 });
 
@@ -433,7 +473,7 @@ const refineTags = computed(() => {
     return availableRefinements.value.tags.map((m: any) => ({
         id: m.id,
         value: m.id,
-        name: m.name,
+        name: term(m.name, "tags"),
     }));
 });
 
@@ -457,7 +497,8 @@ const refineMainIngredients = computed(() => {
     return availableRefinements.value.main_ingredients.map((i: any) => ({
         id: i.id,
         value: i.id,
-        name: i.name,
+        name: name(i),
+        aliases: [i.name, i.zh?.name, ...(i.zh?.aliases ?? [])].filter(Boolean),
     }));
 });
 
@@ -465,7 +506,8 @@ const refineFilterIngredients = computed(() => {
     return availableRefinements.value.ingredients.map((i: any) => ({
         id: i.id,
         value: i.id,
-        name: i.name,
+        name: name(i),
+        aliases: [i.name, i.zh?.name, ...(i.zh?.aliases ?? [])].filter(Boolean),
     }));
 });
 
@@ -564,10 +606,11 @@ function initializeGlobalRefinements() {
     ];
 
     availableRefinements.value.abv = [
-        { name: t("non-alcoholic"), min: null, max: 2, id: "abv_non_alcoholic" },
-        { name: t("weak"), min: 2, max: 18, id: "abv_weak" },
-        { name: t("medium"), min: 18, max: 28, id: "abv_medium" },
-        { name: t("strong"), min: 28, max: null, id: "abv_strong" },
+        { name: "0% " + t("ABV"), min: null, max: 0, id: "abv_zero" },
+        { name: t("catalogBrowse.low"), min: null, max: 2, id: "abv_low" },
+        { name: t("weak") + " (2–18%)", min: 2, max: 18, id: "abv_weak" },
+        { name: t("medium") + " (18–28%)", min: 18, max: 28, id: "abv_medium" },
+        { name: t("strong") + " (≥ 28%)", min: 28, max: null, id: "abv_strong" },
     ];
 
     availableRefinements.value.total_ingredients = [
@@ -589,57 +632,39 @@ function initializeGlobalRefinements() {
     ];
 }
 
-function fetchRefinements() {
-    BarAssistantClient.getTags().then((resp) => {
-        availableRefinements.value.tags = resp?.data ?? [];
-    });
-
-    BarAssistantClient.getGlasses().then((resp) => {
-        availableRefinements.value.glasses = resp?.data ?? [];
-    });
-
-    BarAssistantClient.getCocktailMethods().then((resp) => {
-        availableRefinements.value.methods = resp?.data ?? [];
-    });
-
-    BarAssistantClient.getIngredients({ "filter[main_ingredients]": true, per_page: 100 }).then((resp) => {
-        availableRefinements.value.main_ingredients = resp?.data ?? [];
-    });
-
-    fetchFilterIngredients();
-
-    BarAssistantClient.getCollections({ per_page: 100, include: "cocktails" }).then((resp) => {
-        availableRefinements.value.collections = resp?.data ?? [];
-    });
-
-    BarAssistantClient.getBarMembersMinimal(appState.bar.id).then((resp) => {
-        availableRefinements.value.members = resp?.data ?? [];
-    });
-
-    BarAssistantClient.getSharedCollections(appState.bar.id).then((resp) => {
-        availableRefinements.value.shared_collections = resp?.data ?? [];
-    });
-}
-
-async function fetchFilterIngredients() {
-    const perPage = 500;
-    const ingredients: any[] = [];
-    let currentPage = 1;
-    let lastPage = 1;
-
-    try {
-        do {
-            const resp = await BarAssistantClient.getIngredients({ per_page: perPage, page: currentPage, sort: "name" });
-            ingredients.push(...(resp?.data ?? []));
-            lastPage = resp?.meta?.last_page ?? 1;
-            currentPage++;
-        } while (currentPage <= lastPage);
-    } catch {
-        // Ignore, the filter list is optional
-    }
-
-    availableRefinements.value.ingredients = ingredients;
-}
+// Quick filters use the local vocabulary. Only the drawer needs the bar's option lists.
+const {
+    isLoading: loadingOptions,
+    isReady: optionsLoaded,
+    error: optionsError,
+    executeImmediate: loadOptions,
+} = useAsyncState(
+    async () => {
+        const [tags, glasses, methods, main, ingredients, collections, members, shared] = await Promise.all([
+            BarAssistantClient.getTags(),
+            BarAssistantClient.getGlasses(),
+            BarAssistantClient.getCocktailMethods(),
+            BarAssistantClient.getAllIngredients({ "filter[main_ingredients]": true }),
+            BarAssistantClient.getAllIngredients({ sort: "name" }),
+            BarAssistantClient.getCollections({ per_page: 100, include: "cocktails" }),
+            BarAssistantClient.getBarMembersMinimal(appState.bar.id),
+            BarAssistantClient.getSharedCollections(appState.bar.id),
+        ]);
+        Object.assign(availableRefinements.value, {
+            tags: tags!.data,
+            glasses: glasses!.data,
+            methods: methods!.data,
+            main_ingredients: main,
+            ingredients,
+            collections: collections!.data,
+            members: members!.data,
+            shared_collections: shared!.data,
+        });
+    },
+    undefined,
+    // The drawer displays optionsError with a retry button. Avoid a second global report.
+    { immediate: false, onError: noop },
+);
 
 function updateRouterPath() {
     const query = stateToQuery();
@@ -650,22 +675,27 @@ function updateRouterPath() {
 }
 
 async function refreshCocktails() {
+    const request = ++lastRequest;
+    loadFailed.value = false;
     const query = stateToQuery();
     query.include = "ratings,ingredients.ingredient,tags,images";
 
-    cocktails.value = [];
     isLoading.value = true;
     try {
         const resp = await BarAssistantClient.getCocktails(query);
+        if (request !== lastRequest) return;
         cocktails.value = resp?.data ?? [];
-        meta.value = resp?.meta;
+        meta.value = resp?.meta ?? {};
         availableRefinements.value.authors = resp?.meta?.filters?.authors ?? [];
         availableRefinements.value.origin_bars = resp?.meta?.filters?.origin_bars ?? [];
-    } catch (e) {
-        // @ts-ignore
-        window.$toast?.error(e instanceof Error ? e.message : String(e));
+    } catch {
+        if (request === lastRequest) {
+            cocktails.value = [];
+            loadFailed.value = true;
+            meta.value = {};
+        }
     } finally {
-        isLoading.value = false;
+        if (request === lastRequest) isLoading.value = false;
     }
 }
 
@@ -675,8 +705,11 @@ function handlePageChange(toPage: number) {
 }
 
 function queryToState() {
-    const state = qs.parse(window.location.search.replace(/^\?/, "")) as ServerQueryFilters;
+    cancelSearch();
+    const state = catalogQuery(route.fullPath) as ServerQueryFilters;
 
+    Object.assign(activeFilters.value, readCatalogFilters(state.filter));
+    if (!appState.academyEnabled) activeFilters.value.simulation = [];
     activeFilters.value.tag_id = state.filter && state.filter.tag_id ? String(state.filter.tag_id).split(",") : [];
     activeFilters.value.cocktail_method_id = state.filter && state.filter.cocktail_method_id ? String(state.filter.cocktail_method_id).split(",") : [];
     activeFilters.value.glass_id = state.filter && state.filter.glass_id ? String(state.filter.glass_id).split(",") : [];
@@ -687,10 +720,10 @@ function queryToState() {
     activeFilters.value.author = state.filter && state.filter.author ? String(state.filter.author).split("|") : [];
     activeFilters.value.origin_bar = state.filter && state.filter.origin_bar ? String(state.filter.origin_bar).split("|") : [];
     activeFilters.value.favorited_by_user = state.filter && state.filter.favorited_by_user ? String(state.filter.favorited_by_user).split(",") : [];
-    activeFilters.value.bar_shelf = state.filter && state.filter.bar_shelf ? state.filter.bar_shelf : null;
-    activeFilters.value.locked_bar_cocktails = state.filter && state.filter.locked_bar_cocktails ? state.filter.locked_bar_cocktails : null;
-    activeFilters.value.favorites = state.filter && state.filter.favorites ? state.filter.favorites : null;
-    activeFilters.value.is_public = state.filter && state.filter.is_public ? state.filter.is_public : null;
+    activeFilters.value.bar_shelf = filterEnabled(state.filter?.bar_shelf);
+    activeFilters.value.locked_bar_cocktails = filterEnabled(state.filter?.locked_bar_cocktails);
+    activeFilters.value.favorites = filterEnabled(state.filter?.favorites);
+    activeFilters.value.is_public = filterEnabled(state.filter?.is_public);
     activeFilters.value.total_ingredients = state.filter && state.filter.total_ingredients ? String(state.filter.total_ingredients) : null;
     activeFilters.value.missing_ingredients = state.filter && state.filter.missing_ingredients ? String(state.filter.missing_ingredients) : null;
     activeFilters.value.missing_bar_ingredients = state.filter && state.filter.missing_bar_ingredients ? String(state.filter.missing_bar_ingredients) : null;
@@ -702,23 +735,15 @@ function queryToState() {
     activeFilters.value.user_rating_min = state.filter && state.filter.user_rating_min ? state.filter.user_rating_min : null;
     activeFilters.value.average_rating_min = state.filter && state.filter.average_rating_min ? state.filter.average_rating_min : null;
     searchQuery.value = state.filter && state.filter.name ? state.filter.name : null;
-    if (state.filter && (state.filter.abv_min || state.filter.abv_max)) {
-        activeFilters.value.abv = { min: state.filter.abv_min ? state.filter.abv_min : null, max: state.filter.abv_max ? state.filter.abv_max : null };
-    }
+    const min = state.filter?.abv_min;
+    const max = state.filter?.abv_max;
+    activeFilters.value.abv = min == null && max == null ? null : { min: min == null ? null : Number(min), max: max == null ? null : Number(max) };
     activeFilters.value.year_min = state.filter?.year_min ?? null;
     activeFilters.value.year_max = state.filter?.year_max ?? null;
 
-    if (state.per_page) {
-        per_page.value = Number(state.per_page);
-    }
-
-    if (state.page) {
-        currentPage.value = Number(state.page);
-    }
-
-    if (state.sort) {
-        sortWithDir.value = state.sort as string;
-    }
+    per_page.value = Number(state.per_page ?? 50);
+    currentPage.value = Number(state.page ?? 1);
+    sortWithDir.value = state.sort ?? (searchQuery.value ? "relevance" : "-created_at");
 }
 
 function stateToQuery() {
@@ -729,6 +754,7 @@ function stateToQuery() {
     };
 
     const filters: any = {
+        ...writeCatalogFilters(activeFilters.value),
         name: searchQuery.value != null && searchQuery.value != "" ? searchQuery.value : null,
         bar_shelf: activeFilters.value.bar_shelf,
         locked_bar_cocktails: activeFilters.value.locked_bar_cocktails,
@@ -777,6 +803,7 @@ function applyFilters() {
 
 watch(showRefinements, (isOpen) => {
     if (isOpen) {
+        if (!optionsLoaded.value && !loadingOptions.value) loadOptions();
         draftFilters.value = cloneFilters(activeFilters.value);
         draftSort.value = sort.value;
         draftSortDir.value = sort_dir.value;
@@ -786,28 +813,29 @@ watch(showRefinements, (isOpen) => {
 
 function handleCollectionsDialogClosed() {
     showCreateNewCollectionDialog.value = false;
-    fetchRefinements();
+    optionsLoaded.value = false;
     refreshCocktails();
 }
 
-function debounceCocktailNameSearch() {
-    if (queryTimer.value) {
-        clearTimeout(queryTimer.value);
-    }
+const { debounceSearch, submitSearch, cancelSearch } = useCatalogQuery(() => {
+    searchQuery.value = searchQuery.value?.trim() || null;
+    if (sortWithDir.value === "-created_at" && searchQuery.value) sortWithDir.value = "relevance";
+    if (sort.value === "relevance" && !searchQuery.value) sortWithDir.value = "-created_at";
+    handlePageChange(1);
+});
 
-    queryTimer.value = setTimeout(() => {
-        currentPage.value = 1;
-        updateRouterPath();
-    }, 300) as any;
-}
+onBeforeUnmount(() => {
+    lastRequest++;
+});
 
 function clearRefinements() {
+    cancelSearch();
     searchQuery.value = null;
-    sort.value = "name";
-    sort_dir.value = "";
+    sortWithDir.value = "-created_at";
     currentPage.value = 1;
     per_page.value = 50;
     activeFilters.value = {
+        ...readCatalogFilters(),
         bar_shelf: false,
         locked_bar_cocktails: false,
         favorites: false,
@@ -870,9 +898,9 @@ function goToRandomCocktail() {
 
 onMounted(() => {
     useTitle(t("cocktail.cocktails"));
-    initializeGlobalRefinements();
-    fetchRefinements();
 });
+
+watch(locale, initializeGlobalRefinements, { immediate: true });
 
 watch(
     () => route.query,
@@ -886,6 +914,12 @@ watch(
 );
 </script>
 <style scoped>
+.cocktail-index__hint {
+    margin: 0.7rem 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
 .cocktail-grid-skeleton {
     display: flex;
     flex-direction: column;
@@ -893,7 +927,7 @@ watch(
 }
 
 .cocktail-grid-skeleton__graphic {
-    height: 260px;
+    height: 325px;
 }
 
 .cocktail-grid-skeleton__content {

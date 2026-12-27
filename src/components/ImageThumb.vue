@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import {thumbnail} from "@/composables/thumbnail";
 import type { components } from "@/api/api";
 import { thumbHashToDataURL } from "thumbhash";
 import { computed } from "vue";
@@ -9,13 +10,7 @@ const props = defineProps<{
     image: Image | null;
 }>();
 
-const imageUrl = computed(() => {
-    if (!props.image) {
-        return "/no-cocktail.jpg";
-    }
-
-    return `${window.srConfig.API_URL}${props.image.thumb_url}`;
-});
+const imageUrl = computed(()=>thumbnail(props.image));
 
 const placeholderImage = computed(() => {
     if (props.image?.placeholder_hash) {

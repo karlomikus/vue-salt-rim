@@ -4,28 +4,22 @@
             <div class="site-footer__links">
                 <a target="_blank" href="https://barassistant.app">Bar Assistant</a>
                 <span>&middot;</span>
-                <a target="_blank" href="https://docs.barassistant.app/">Docs</a>
+                <a target="_blank" href="https://docs.barassistant.app/">{{ $t('ui.docs') }}</a>
                 <span>&middot;</span>
                 <a target="_blank" href="https://github.com/karlomikus/bar-assistant">GitHub</a>
                 <template v-if="appState.isBillingEnabled()">
                     <span>&middot;</span>
-                    <a target="_blank" href="https://barassistant.app/terms.html"> Terms </a>
+                    <a target="_blank" href="https://barassistant.app/terms.html"> {{ $t('ui.terms') }} </a>
                     <span>&middot;</span>
-                    <a target="_blank" href="https://barassistant.app/privacy.html"> Privacy policy </a>
+                    <a target="_blank" href="https://barassistant.app/privacy.html"> {{ $t('ui.privacy') }} </a>
                 </template>
             </div>
             <div class="site-footer__notes">
                 <p>
-                    <strong>Please drink responsibly.</strong> This app is intended for adults of legal drinking age. Never drink and drive, and
-                    don't drink if you are pregnant or have a medical condition that makes alcohol unsafe. Alcohol affects everyone
-                    differently, know your limits.
-                    See how some ingredients react in cocktails by visiting <a target="_blank" href="https://www.cocktailsafe.org/">Cocktail safety</a>.
+                    <strong>{{ $t('ui.responsible') }}</strong> {{ $t('ui.health') }} <a target="_blank" href="https://www.cocktailsafe.org/">{{ $t('ui.safety') }}</a>.
                 </p>
                 <p>
-                    Recipes here come from many different sources and may vary in ingredients, measurements, and technique. Where the original
-                    source is known, we credit the author and link back to it. If you believe a recipe is credited incorrectly or used without
-                    permission, please <a target="_blank" href="https://github.com/karlomikus/bar-assistant/issues">let us know</a> so we can fix
-                    it.
+                    {{ $t('ui.credits') }} <a target="_blank" href="https://github.com/karlomikus/bar-assistant/issues">{{ $t('ui.contact') }}</a> {{ $t('ui.corrections') }}
                 </p>
             </div>
         </div>
@@ -40,7 +34,7 @@ const appState = new AppState();
 
 <style scoped>
 .site-footer-wrapper {
-    --clr-footer-link: var(--clr-gray-500);
+    --clr-footer-link: var(--clr-gray-700);
     --clr-footer-link-hover: var(--clr-accent-800);
 }
 
@@ -76,7 +70,7 @@ const appState = new AppState();
     flex-direction: column;
     gap: 0.5rem;
     line-height: 1.5;
-    color: var(--clr-gray-500);
+    color: var(--clr-gray-700);
 }
 
 .dark-theme .site-footer__notes {

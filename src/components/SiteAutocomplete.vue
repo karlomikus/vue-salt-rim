@@ -1,287 +1,138 @@
 <template>
-    <form class="site-autocomplete" novalidate @keyup.esc="close">
-        <div class="dialog-title">{{ $t("search.title") }}</div>
-        <OverlayLoader v-if="isLoading"></OverlayLoader>
-        <ais-instant-search v-if="searchClient" :search-client="searchClient" index-name="cocktails" :future="{ preserveSharedStateOnUnmount: true }">
-            <ais-configure :hits-per-page.camel="10" :restrict-searchable-attributes.camel="['name']" />
-            <ais-search-box autofocus>
-                <template #default="{ currentRefinement, refine }">
-                    {{ doFocus() }}
-                    <input
-                        ref="siteSearchInput"
-                        class="form-input"
-                        type="search"
-                        :placeholder="$t('placeholder.site-search')"
-                        :value="currentRefinement"
-                        autocomplete="off"
-                        autocorrect="off"
-                        autocapitalize="off"
-                        spellcheck="false"
-                        maxlength="512"
-                        @input="refine(($event.currentTarget as HTMLInputElement).value)"
-                    />
+    <form class="site-autocomplete" novalidate @submit.prevent="openList" @keyup.esc="close">
+        <div class="dialog-title">{{ t("search.title") }}</div>
+        <input
+            ref="search"
+            v-model="query"
+            class="form-input"
+            type="search"
+            :placeholder="t('catalogBrowse.searchHint')"
+            :aria-label="t('search.title')"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"
+            maxlength="512"
+            @keydown.down.prevent="focusItem(0)"
+        />
+        <SegmentedControl v-model="active" :options="searchOptions" :aria-label="t('search.title')" />
+        <p v-if="degraded" role="status">{{ t("catalogBrowse.searchFallback") }}</p>
+        <div v-if="failed" role="alert">
+            {{ t("catalogBrowse.error") }} <button class="button" type="button" @click="retry">{{ t("learn.retry") }}</button>
+        </div>
+        <template v-else>
+            <div ref="items" class="site-autocomplete__results" :aria-busy="loading" :aria-label="searchOptions.find((option) => option.value === active)?.label">
+                <p v-if="loading" role="status">{{ t("learn.loading") }}</p>
+                <template v-else-if="matches[active].length">
+                    <RouterLink
+                        v-for="(hit, index) in matches[active]"
+                        :key="active + hit.id"
+                        :to="{ name: active + '.show', params: { id: hit.slug } }"
+                        @click="close"
+                        @keydown.down.prevent="focusItem(index + 1)"
+                        @keydown.up.prevent="focusItem(index - 1)"
+                    >
+                        <CatalogSearchHit :item="hit" :query="query" />
+                    </RouterLink>
                 </template>
-            </ais-search-box>
-            <SegmentedControl
-                v-model="activeTab"
-                class="site-autocomplete__mode"
-                :options="searchOptions"
-                :aria-label="$t('search.title')"
-            />
-            <div
-                id="cocktails-panel"
-                class="site-autocomplete__mode-panel"
-                role="region"
-                :aria-label="$t('cocktail.cocktails')"
-                v-show="activeTab === 'cocktails'"
-            >
-                <ais-index index-name="cocktails">
-                    <ais-hits>
-                        <template #default="{ items }: { items: Hit[] }">
-                            {{ updateHitCount('cocktails', items.length) }}
-                            <ul v-show="items.length > 0" class="site-autocomplete__results block-container block-container--inset">
-                                <li v-for="hit in items" :key="hit.slug">
-                                    <RouterLink class="block-container block-container--hover" :to="{ name: 'cocktails.show', params: { id: hit.slug } }" @click="close">
-                                        <div class="site-autocomplete__results__image" :style="{ 'background-image': 'url(' + getImageUrl(hit, 'cocktail') + ')' }"></div>
-                                        <div class="site-autocomplete__results__content">
-                                            <ais-highlight attribute="name" :hit="hit" />
-                                            <small>{{ hit.short_ingredients?.join(", ") }}</small>
-                                        </div>
-                                    </RouterLink>
-                                </li>
-                            </ul>
-                            <div v-show="items.length <= 0" class="block-container block-container--padded block-container--inset">
-                                {{ $t("cocktails-not-found") }}
-                            </div>
-                        </template>
-                    </ais-hits>
-                </ais-index>
+                <p v-else role="status">{{ t(active === "cocktails" ? "cocktails-not-found" : "ingredients-not-found") }}</p>
             </div>
-            <div
-                id="ingredients-panel"
-                class="site-autocomplete__mode-panel"
-                role="region"
-                :aria-label="$t('ingredient.ingredients')"
-                v-show="activeTab === 'ingredients'"
-            >
-                <ais-index index-name="ingredients">
-                    <ais-hits>
-                        <template #default="{ items }: { items: Hit[] }">
-                            {{ updateIngredientHits(items) }}
-                            <ul v-show="items.length > 0" class="site-autocomplete__results block-container block-container--inset">
-                                <li v-for="hit in items" :key="hit.slug">
-                                    <RouterLink class="block-container block-container--hover" :to="{ name: 'ingredients.show', params: { id: hit.slug } }" @click="close">
-                                        <div class="site-autocomplete__results__image" :style="{ 'background-image': 'url(' + getImageUrl(hit, 'ingredient') + ')' }"></div>
-                                        <div class="site-autocomplete__results__content">
-                                            <ais-highlight attribute="name" :hit="hit" />
-                                            <small>{{ hit.category }}</small>
-                                        </div>
-                                    </RouterLink>
-                                </li>
-                            </ul>
-                            <div v-show="items.length <= 0" class="block-container block-container--padded block-container--inset">
-                                {{ $t("ingredients-not-found") }}
-                            </div>
-                        </template>
-                    </ais-hits>
-                </ais-index>
-            </div>
-        </ais-instant-search>
-        <footer class="site-autocomplete__footer block-container block-container--inset"><span>Esc</span> to close, <span>CTRL+K</span> to toggle</footer>
+            <button class="button button--outline" type="submit">{{ t(active === "cocktails" ? "catalogBrowse.viewCocktails" : "catalogBrowse.viewIngredients") }} →</button>
+        </template>
+        <footer>
+            <span>{{ t(enabled && !degraded ? "catalogBrowse.instant" : "catalogBrowse.basic") }}</span>
+            <span><kbd>Esc</kbd> {{ t("ui.closeKey") }} <kbd>Ctrl+K</kbd> {{ t("ui.toggleKey") }}</span>
+        </footer>
     </form>
 </template>
 
 <script setup lang="ts">
-import { computed, ref, nextTick } from "vue";
-import { useI18n } from "vue-i18n";
-import { instantMeiliSearch } from "@meilisearch/instant-meilisearch";
-import BarAssistantClient from "@/api/BarAssistantClient";
-import OverlayLoader from "@/components/OverlayLoader.vue";
+import { computed, onMounted, ref, useTemplateRef, watch } from "vue";
+import { useRouter } from "vue-router";
 import SegmentedControl from "@/components/SegmentedControl.vue";
-import AppState from "@/AppState";
-import { useSaltRimToast } from "@/composables/toast";
-
-type Hit = {
-    id?: number;
-    slug: string;
-    image_url?: string;
-    short_ingredients?: string[];
-    category?: string;
-    name?: string;
-    in_bar_shelf?: boolean;
-    in_shopping_list?: boolean;
-};
-
-type SearchClient = ReturnType<typeof instantMeiliSearch>["searchClient"];
-
-const { t } = useI18n();
-const toast = useSaltRimToast();
+import CatalogSearchHit from "./Search/CatalogSearchHit.vue";
+import { titleRank, useCatalogSearch } from "@/composables/useCatalogSearch";
+import { useBarLanguage } from "@/composables/useBarLanguage";
 
 const emit = defineEmits<{ closeAutocomplete: [] }>();
-
-const searchClient = ref<SearchClient | null>(null);
-const isLoading = ref(false);
-const siteSearchInput = ref<HTMLInputElement>();
-const activeTab = ref<"cocktails" | "ingredients">("cocktails");
-const cocktailHitsCount = ref(0);
-const ingredientHitsCount = ref(0);
-const shelfStates = ref<Record<string, boolean>>({});
-const shoppingStates = ref<Record<string, boolean>>({});
-
+const { t } = useBarLanguage();
+const { query, matches, loading, failed, degraded, enabled, retry } = useCatalogSearch("all", 10);
+const router = useRouter();
+const search = useTemplateRef<HTMLInputElement>("search");
+const items = useTemplateRef<HTMLElement>("items");
+const active = ref<"cocktails" | "ingredients">("cocktails");
 const searchOptions = computed(() => [
-    { label: `${t("cocktail.cocktails")} (${cocktailHitsCount.value})`, value: "cocktails" as const },
-    { label: `${t("ingredient.ingredients")} (${ingredientHitsCount.value})`, value: "ingredients" as const },
+    { label: t("cocktail.cocktails") + " (" + matches.value.totals.cocktails + ")", value: "cocktails" as const },
+    { label: t("ingredient.ingredients") + " (" + matches.value.totals.ingredients + ")", value: "ingredients" as const },
 ]);
-
-const appState = new AppState();
-
-isLoading.value = true;
-BarAssistantClient.getBar(appState.bar.id)
-    .then((resp) => {
-        if (!resp) {
-            toast.error(t("error.unknown"));
-            return;
-        }
-        isLoading.value = false;
-        searchClient.value = instantMeiliSearch(appState.bar.search_host ?? "", resp.data?.search_token ?? "").searchClient;
-    })
-    .catch((e) => {
-        isLoading.value = false;
-        toast.error(e.message);
-    });
-
-function updateHitCount(tab: "cocktails" | "ingredients", count: number) {
-    if (tab === "cocktails" && cocktailHitsCount.value !== count) {
-        cocktailHitsCount.value = count;
-    }
-
-    if (tab === "ingredients" && ingredientHitsCount.value !== count) {
-        ingredientHitsCount.value = count;
-    }
-}
-
-function updateIngredientHits(items: Hit[]) {
-    updateHitCount("ingredients", items.length);
-
-    items.forEach((hit) => {
-        if (hit.id === undefined) {
-            return;
-        }
-
-        const key = String(hit.id);
-        if (shelfStates.value[key] === undefined && hit.in_bar_shelf !== undefined) {
-            shelfStates.value[key] = hit.in_bar_shelf;
-        }
-        if (shoppingStates.value[key] === undefined && hit.in_shopping_list !== undefined) {
-            shoppingStates.value[key] = hit.in_shopping_list;
-        }
-    });
-}
 
 function close() {
     emit("closeAutocomplete");
 }
 
-function getImageUrl(hit: Hit, type: "cocktail" | "ingredient") {
-    if (!hit.image_url) {
-        if (type == "cocktail") {
-            return "/no-cocktail.jpg";
-        }
-
-        return "/no-ingredient.png";
-    }
-
-    return hit.image_url;
+function openList() {
+    router.push({ name: active.value, query: query.value.trim() ? { "filter[name]": query.value.trim() } : {} });
+    close();
 }
 
-function doFocus() {
-    nextTick(() => {
-        if (siteSearchInput.value) {
-            siteSearchInput.value.focus();
-        }
-    });
+function focusItem(index: number) {
+    if (index < 0) search.value?.focus();
+    else items.value?.querySelectorAll("a")[index]?.focus();
 }
+
+onMounted(() => search.value?.focus());
+watch(matches, (result) => {
+    const needle = query.value.trim().toLowerCase();
+    const cocktail = result.cocktails[0];
+    const ingredient = result.ingredients[0];
+    const recipeRank = cocktail ? titleRank(cocktail, needle) : -1;
+    const ingredientRank = ingredient ? titleRank(ingredient, needle) : -1;
+    if (recipeRank > ingredientRank) active.value = "cocktails";
+    if (ingredientRank > recipeRank) active.value = "ingredients";
+});
 </script>
 
 <style scoped>
+.site-autocomplete {
+    display: grid;
+    gap: 0.7rem;
+    min-width: 0;
+}
 .site-autocomplete .form-input {
     width: 100%;
 }
-
-.site-autocomplete__mode {
-    width: 100%;
-    margin: var(--gap-size-2) 0;
-}
-
-.site-autocomplete__mode-panel {
-    min-width: 0;
-}
-
 .site-autocomplete__results {
-    list-style: none;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--gap-size-1);
-    padding: var(--gap-size-1);
+    min-width: 0;
+    max-height: 47dvh;
+    overflow: auto;
 }
-
-.site-autocomplete__results li a {
+.site-autocomplete__results > a {
     display: flex;
-    width: 100%;
-    padding: 0.5rem;
+    gap: 0.5rem;
+    padding: 0.58rem;
     text-decoration: none;
+    border-bottom: 1px solid var(--line);
 }
 
-.site-autocomplete__results li a .site-autocomplete__results__image {
-    width: 50px;
-    height: 50px;
-    border-radius: var(--radius-2);
-    background-color: var(--clr-gray-100);
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    margin-right: 0.5rem;
-    flex-shrink: 0;
+.site-autocomplete__results > a:is(:focus-visible, :hover) {
+    background: var(--tint);
 }
-
-.site-autocomplete__results__content span {
-    font-weight: var(--fw-bold);
-    font-size: 1.25em;
-    font-family: var(--font-heading);
-    line-height: 1.2;
+.site-autocomplete p {
+    padding: 0.7rem;
+    color: var(--muted);
+    font-size: 0.9rem;
 }
-
-:deep(.site-autocomplete__results__content span mark) {
-    font-weight: var(--fw-bold);
+.site-autocomplete footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    font-size: 0.8rem;
+    color: var(--muted);
 }
-
-.site-autocomplete__results__content small {
-    display: block;
-}
-
-.site-autocomplete__footer {
-    padding: 0.5rem 1rem;
-    border-radius: var(--radius-1);
-    font-size: 0.85rem;
-    margin-top: var(--gap-size-2);
-}
-
-.site-autocomplete__footer span {
-    border-radius: var(--radius-1);
-    font-size: 0.75rem;
-    border: 1px solid var(--clr-gray-400);
-    font-weight: bold;
-    background-color: none;
-    padding: 1px 4px;
-}
-
-.site-autocomplete__index-name {
-    font-size: 0.7rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-weight: var(--fw-bold);
-    color: var(--clr-gray-500);
-    margin: 0.5rem 0;
+.site-autocomplete kbd {
+    border: 1px solid var(--line);
+    padding: 0.1rem 0.25rem;
+    border-radius: 4px;
 }
 </style>

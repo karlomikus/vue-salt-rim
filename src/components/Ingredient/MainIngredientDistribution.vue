@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,t,term}=useBarLanguage();
 import { computed, ref } from "vue";
 import OverlayLoader from "../OverlayLoader.vue";
 import type { components } from "@/api/api";
@@ -51,7 +53,7 @@ const distribution = computed(() => {
         relevantItems.push({
             id: -1,
             slug: "other",
-            name: "Other",
+            name: t("welcome.other"),
             ingredients_count: otherIngredientsCount,
         });
     }
@@ -61,6 +63,7 @@ const distribution = computed(() => {
 
         return {
             ...item,
+            name:term(localName(item),"categories"),
             percent,
             color: getSegmentColor(index),
         };
@@ -81,10 +84,9 @@ function getSegmentColor(index: number) {
     <div class="block-container block-distribution">
         <OverlayLoader v-if="isLoading"></OverlayLoader>
         <p class="distribution-description">
-            These color bars show the distribution of bar shelf ingredients across different main categories. Categories with less than {{ minRelevantPercent }}% contribution are
-            grouped into "Other" for clarity.
+            {{ $t('ui.distribution') }} {{ minRelevantPercent }}{{ $t('ui.groupOther') }}
         </p>
-        <div v-if="distribution.length" class="distribution-bar" role="img" aria-label="Ingredient distribution by category">
+        <div v-if="distribution.length" class="distribution-bar" role="img" :aria-label="$t('ui.ingredientChart')">
             <div
                 v-for="item in distribution"
                 :key="item.id"
@@ -101,7 +103,7 @@ function getSegmentColor(index: number) {
                 <span class="distribution-value">{{ percentFormatter.format(item.percent) }}%</span>
             </li>
         </ul>
-        <small v-else class="distribution-empty">No ingredient category distribution data available yet.</small>
+        <small v-else class="distribution-empty">{{ $t('ui.missingChart') }}</small>
     </div>
 </template>
 

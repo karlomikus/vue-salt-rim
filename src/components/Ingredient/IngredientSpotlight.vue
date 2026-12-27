@@ -2,17 +2,19 @@
     <div class="block-container ingredient-spotlight-wrapper">
         <OverlayLoader v-if="isLoading"></OverlayLoader>
         <div class="ingredient-spotlight__image">
-            <img :src="mainIngredientImageUrl" :alt="ingredient.name" />
+            <img :src="mainIngredientImageUrl" :alt="ingredient.id ? name(ingredient as Ingredient) : ''" />
         </div>
         <div class="ingredient-spotlight__content">
-            <small v-if="ingredient.hierarchy && ingredient.hierarchy.path_to_self">{{ ingredient.hierarchy.path_to_self }}</small>
-            <h4 class="sr-list-item-title">{{ ingredient.name }}</h4>
+            <small v-if="ingredient.hierarchy && ingredient.hierarchy.path_to_self">{{ categoryName(ingredient) }}</small>
+            <h4 class="sr-list-item-title">{{ ingredient.id ? name(ingredient as Ingredient) : "" }}</h4>
             <p>{{ truncatedDescription }}</p>
             <RouterLink :to="{ name: 'ingredients.show', params: { id: ingredient.slug } }">{{ $t("show-more") }}</RouterLink>
         </div>
     </div>
 </template>
 <script setup lang="ts">
+import { useBarLanguage } from "@/composables/useBarLanguage";
+const { name, text, categoryName } = useBarLanguage();
 import { ref, computed, watch } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
@@ -29,11 +31,10 @@ const isLoading = ref(false);
 const ingredient = ref<Partial<Ingredient>>({});
 
 const truncatedDescription = computed(() => {
-    if (!ingredient.value.description) {
-        return ingredient.value.description;
-    }
+    const source = text(ingredient.value, "description");
+    if (!source) return "";
 
-    const doc = new DOMParser().parseFromString(ingredient.value.description, "text/html");
+    const doc = new DOMParser().parseFromString(source, "text/html");
     const description = removeMd(doc.documentElement?.textContent ?? "");
 
     return description.length > 200 ? `${description.substring(0, 200)}...` : description;

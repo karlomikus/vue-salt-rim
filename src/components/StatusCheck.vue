@@ -1,5 +1,5 @@
 <template>
-    <div v-if="!meilisearchRunning" class="status-check">Unable to connect to the Meilisearch server at "{{ appState.bar.search_host }}". Some features will be missing.</div>
+    <div v-if="!meilisearchRunning" class="status-check">{{ $t('ui.searchUnavailable') }}{{ appState.bar.search_host }}{{ $t('ui.searchLimited') }}</div>
 </template>
 
 <script setup lang="ts">

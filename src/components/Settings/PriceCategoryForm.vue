@@ -73,11 +73,11 @@ function submit() {
         <div class="dialog-title">{{ dialogTitle }}</div>
         <div class="form-group">
             <label class="form-label form-label--required" for="name">{{ t("name") }}:</label>
-            <input id="name" v-model="category.name" class="form-input" type="text" placeholder="Online (Amazon), In-Store, Wholesale..." required />
+            <input id="name" v-model="category.name" class="form-input" type="text" :placeholder="$t('ui.priceExamples')" required />
         </div>
         <div class="form-group">
             <label class="form-label form-label--required" for="currency">{{ t("price.currency") }}:</label>
-            <input id="currency" v-model="category.currency" class="form-input" type="text" placeholder="EUR, USD, CAD, JPY..." required />
+            <input id="currency" v-model="category.currency" class="form-input" type="text" :placeholder="$t('ui.currencyExamples')" required />
             <p class="form-input-hint">
                 <a href="https://en.wikipedia.org/wiki/ISO_4217#List_of_ISO_4217_currency_codes" target="_blank">{{ $t("price.currency-format-notice") }}</a>
             </p>

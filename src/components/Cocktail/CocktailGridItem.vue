@@ -1,5 +1,5 @@
 <template>
-    <RouterLink class="cocktail-grid-item" :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }" ref="observeElement">
+    <RouterLink class="cocktail-grid-item" :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }">
         <div class="cocktail-grid-item__graphic">
             <div class="cocktail-grid-item__badges">
                 <div v-if="cocktail.is_favorited" class="cocktail-badge" :title="$t('is_favorited')">
@@ -12,23 +12,30 @@
                     <IconPublicLink></IconPublicLink>
                 </div>
             </div>
+            <div v-if="cocktail.difficulty" class="cocktail-grid-item__difficulty">{{ t("learn.d" + cocktail.difficulty) }}</div>
             <img
                 class="cocktail-grid-item__graphic__image"
-                :data-img-src="mainCocktailImageUrl"
-                :src="placeholderImage"
-                :alt="cocktail.name"
+                :key="mainCocktailImageUrl"
+                :src="mainCocktailImageUrl"
+                :style="{ backgroundImage: placeholderImage }"
+                :alt="name(cocktail)"
+                loading="lazy"
+                decoding="async"
                 @error="onImageError"
             />
         </div>
         <div class="block-container cocktail-grid-item__content">
-            <h2 class="cocktail-grid-item__title sr-grid-title">{{ cocktail.name }}</h2>
+            <h2 class="cocktail-grid-item__title sr-grid-title">{{ name(cocktail) }}</h2>
+            <p v-if="technique || cocktail.abv != null" class="cocktail-grid-item__summary">
+                <span v-if="technique">{{ tech(technique) }}</span>
+                <span v-if="cocktail.abv != null" :title="t('ABV')">{{ cocktail.abv }}%</span>
+            </p>
             <div class="cocktail-grid-item__rating" v-if="cocktail.rating">
                 <CocktailRating :user-rating="cocktail.rating.user" :average-rating="cocktail.rating.average" />
             </div>
-            <p v-if="shortIngredients.length > 0" class="cocktail-grid-item__ingredients">{{ shortIngredients.join(", ") }}</p>
-            <ul class="cocktail-tags" v-if="cocktail.tags && cocktail.tags.length > 0">
-                <li v-for="tag in cocktail.tags.slice(0, maxTags)" :key="tag.id" class="chip">{{ tag.name }}</li>
-                <li v-if="cocktail.tags.length - maxTags > 0" class="chip" style="opacity: 0.6">{{ $t("n-more", { n: cocktail.tags.length - maxTags }) }}</li>
+            <p v-if="shortIngredients.length > 0" class="cocktail-grid-item__ingredients">{{ shortIngredients.join(separator) }}</p>
+            <ul class="cocktail-tags" v-if="tags.length > 0" :title="tags.join(separator)">
+                <li v-for="tag in tags.slice(0, maxTags)" :key="tag" class="chip">{{ tag }}</li>
             </ul>
         </div>
     </RouterLink>
@@ -37,24 +44,31 @@
 <script setup lang="ts">
 import BarAssistantClient from "@/api/BarAssistantClient";
 import { thumbHashToDataURL } from "thumbhash";
-import { useI18n } from "vue-i18n";
+import { useBarLanguage } from "@/composables/useBarLanguage";
 import CocktailRating from "./CocktailRating.vue";
 import IconFavorite from "../Icons/IconFavorite.vue";
 import IconBarShelf from "../Icons/IconBarShelf.vue";
 import IconPublicLink from "../Icons/IconPublicLink.vue";
 import type { components } from "@/api/api";
-import { computed, onMounted, useTemplateRef, type ComponentPublicInstance } from "vue";
+import { computed } from "vue";
 
 type Cocktail = components["schemas"]["Cocktail"];
 
 const props = defineProps<{
     cocktail: Cocktail;
-    observer: IntersectionObserver;
 }>();
 const maxTags = 3;
 const maxIngredients = 3;
-const el = useTemplateRef<ComponentPublicInstance>("observeElement");
-const { t } = useI18n();
+const { t, name, term, flavor, tech, separator } = useBarLanguage();
+const technique = computed(() => {
+    const skills = props.cocktail.techniques;
+    return ["reverseDryShake", "dryShake", "blend", "layer", "muddle", "shake", "build", "stir"].find((id) => skills.includes(id)) ?? skills[0];
+});
+const tags = computed(() => {
+    const flavors = props.cocktail.flavors.map(flavor);
+    const original = props.cocktail.tags?.map((tag) => term(tag.name, "tags")) ?? [];
+    return [...new Set([...flavors.slice(0, 2), ...original, ...flavors.slice(2)])];
+});
 
 const mainImage = computed(() => {
     const images = props.cocktail.images ?? [];
@@ -66,15 +80,13 @@ const mainImage = computed(() => {
 const placeholderImage = computed(() => {
     if (mainImage.value && mainImage.value.placeholder_hash) {
         try {
-            return thumbHashToDataURL(Uint8Array.from(atob(mainImage.value.placeholder_hash), (c) => c.charCodeAt(0)));
+            return "url(" + thumbHashToDataURL(Uint8Array.from(atob(mainImage.value.placeholder_hash), (c) => c.charCodeAt(0))) + ")";
         } catch {
             // Corrupt hash from an import must not crash the grid render
         }
     }
 
-    // Never bind an empty src: it resolves to the current page URL and fires
-    // a bogus request per card. The real swap happens via data-img-src.
-    return "/no-cocktail.jpg";
+    return undefined;
 });
 
 function onImageError(e: Event) {
@@ -99,7 +111,7 @@ const mainCocktailImageUrl = computed(() => {
 const shortIngredients = computed(() => {
     // Guard against a missing ingredient relation (e.g. deleted ingredient):
     // an unguarded i.ingredient.name crashes the whole grid render.
-    const ingredients = (props.cocktail.ingredients?.map((i) => i.ingredient?.name).filter((name): name is string => Boolean(name)) ?? []);
+    const ingredients = props.cocktail.ingredients?.flatMap((line) => (line.ingredient ? [name(line.ingredient)] : [])) ?? [];
 
     if (ingredients.length <= maxIngredients) {
         return ingredients;
@@ -107,23 +119,24 @@ const shortIngredients = computed(() => {
 
     return [...ingredients.slice(0, maxIngredients), t("n-more", { n: ingredients.length - maxIngredients })];
 });
-
-onMounted(() => {
-    if (el.value) {
-        props.observer.observe(el.value.$el);
-    }
-});
 </script>
 <style scoped>
 .cocktail-grid-item {
     --_image-size: 325px;
-    --_clr-content: var(--clr-gray-600);
+    --_clr-content: var(--clr-gray-700);
+    min-width: 0;
+    overflow-wrap: anywhere;
     text-align: center;
     border-width: 3px;
     cursor: pointer;
     text-decoration: none;
     display: flex;
     flex-direction: column;
+}
+
+.cocktail-grid-item:focus-visible {
+    outline: 2px solid var(--clr-accent-500);
+    outline-offset: 3px;
 }
 
 .cocktail-grid-item:hover .block-container {
@@ -152,12 +165,23 @@ onMounted(() => {
     color: var(--clr-link-color-hover);
 }
 
+.cocktail-grid-item__summary {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: var(--gap-size-2);
+    color: var(--_clr-content);
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
 .cocktail-grid-item__ingredients {
     color: var(--_clr-content);
     font-size: 0.85rem;
 }
 
 .cocktail-grid-item__graphic {
+    position: relative;
     isolation: isolate;
 }
 
@@ -167,6 +191,7 @@ onMounted(() => {
     border-top-left-radius: var(--radius-3);
     border-top-right-radius: var(--radius-3);
     object-fit: cover;
+    background-size: cover;
 }
 
 .cocktail-tags {
@@ -176,6 +201,18 @@ onMounted(() => {
     list-style: none;
     padding: 0;
     gap: var(--gap-size-1);
+}
+
+.cocktail-grid-item__difficulty {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--radius-1);
+    color: white;
+    background-color: rgb(0 0 0 / 65%);
+    font-size: 0.75rem;
+    z-index: 1;
 }
 
 .cocktail-grid-item__badges {
@@ -222,6 +259,15 @@ onMounted(() => {
     .cocktail-grid-item__graphic img {
         border-top-left-radius: var(--radius-2);
         border-top-right-radius: var(--radius-2);
+    }
+
+    .cocktail-grid-item__difficulty {
+        top: auto;
+        bottom: 3rem;
+    }
+
+    .cocktail-grid-item__summary {
+        font-size: 0.75rem;
     }
 
     .cocktail-tags .chip {

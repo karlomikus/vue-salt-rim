@@ -3,12 +3,16 @@
         <div class="ingredient-grid-item__header">
             <IngredientImage :image-url="defaultImage" :color="localIngredient.color" size="small"></IngredientImage>
             <RouterLink class="ingredient-grid-item__title sr-grid-title" :to="{ name: 'ingredients.show', params: { id: localIngredient.slug } }">
-                <small v-if="localIngredient.hierarchy.path_to_self">{{ localIngredient.hierarchy.path_to_self }}</small>
-                {{ localIngredient.name }}
+                <small v-if="category">{{ category }}</small>
+                {{ name(localIngredient) }}
             </RouterLink>
+            <span class="ingredient-grid-item__strength" :title="localIngredient.zh?.strength_unverified ? t('learn.unknownStrength') : t('ABV')">
+                {{ localIngredient.zh?.strength_unverified ? t("catalogBrowse.unknownStrength") : localIngredient.strength + "%" }}
+            </span>
         </div>
         <div class="ingredient-grid-item__content">
-            <p v-html="cleanDescription"></p>
+            <p v-if="cleanDescription">{{ cleanDescription }}</p>
+            <p v-if="localIngredient.zh?.flavor?.length" class="ingredient-grid-item__flavors">{{ localIngredient.zh.flavor.slice(0, 3).map(flavor).join(" · ") }}</p>
             <template v-if="showBarShelf">
                 <ToggleIngredientBarShelf
                     v-if="localIngredient.in_bar_shelf !== undefined"
@@ -32,6 +36,7 @@ import IngredientImage from "./IngredientImage.vue";
 import removeMd from "remove-markdown";
 import ToggleIngredientShoppingCart from "@/components/ToggleIngredientShoppingCart.vue";
 import ToggleIngredientBarShelf from "@/components/ToggleIngredientBarShelf.vue";
+import { useBarLanguage } from "@/composables/useBarLanguage";
 import AppState from "@/AppState";
 import type { components } from "@/api/api";
 
@@ -41,6 +46,7 @@ const props = defineProps<{
     ingredient: Ingredient;
 }>();
 
+const { t, name, flavor, text: localizedText, categoryName } = useBarLanguage();
 const localIngredient = ref<Ingredient>(props.ingredient);
 
 const showBarShelf = computed(() => {
@@ -49,12 +55,14 @@ const showBarShelf = computed(() => {
     return appState.isAdmin();
 });
 
+const category = computed(() => categoryName(localIngredient.value));
 const cleanDescription = computed(() => {
-    if (!localIngredient.value.description) {
+    const description = localizedText(localIngredient.value, "description");
+    if (!description) {
         return "";
     }
 
-    const text = removeMd(localIngredient.value.description);
+    const text = removeMd(description);
 
     return text.length > 100 ? text.substring(0, 100) + "..." : text;
 });
@@ -71,6 +79,8 @@ const defaultImage = computed(() => {
 <style scoped>
 .ingredient-grid-item {
     width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
     display: flex;
     flex-direction: column;
     gap: var(--gap-size-3);
@@ -92,10 +102,21 @@ const defaultImage = computed(() => {
     text-decoration: none;
 }
 
+.ingredient-grid-item__strength {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.ingredient-grid-item__flavors {
+    margin: .45rem 0;
+    font-size: .9rem;
+}
+
 .ingredient-grid-item__title small {
     display: block;
     font-size: 0.7rem;
-    color: var(--clr-gray-600);
+    color: var(--clr-gray-700);
     font-family: var(--font-primary);
 
     .dark-theme & {

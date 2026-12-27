@@ -20,7 +20,7 @@
         </div>
         <div class="settings-page__content">
             <OverlayLoader v-if="isLoading" />
-            <SubscriptionCheck>Subscribe to "Mixologist" plan to unlock unlimited price categories!</SubscriptionCheck>
+            <SubscriptionCheck>{{ $t('ui.upgradePriceGroups') }}</SubscriptionCheck>
             <div v-if="categories.length > 0" class="block-container block-container--padded">
                 <table class="table">
                     <thead>

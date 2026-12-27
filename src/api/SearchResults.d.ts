@@ -1,22 +1,13 @@
+import type { components } from "@/api/api";
+
+type Shared = { image_url: string | null; description: string | null; bar_id: number };
+
 export interface SearchResults {
-    ingredient: {
-        id: number;
-        slug: string;
-        name: string;
-        image_url: string | null;
-        description: string | null;
-        category: string | null;
-        bar_id: number;
-        units?: string | null;
-    };
-    cocktail: {
-        id: number;
-        name: string;
-        slug: string;
-        description: string | null;
-        image_url: string | null;
-        short_ingredients: string[];
-        tags: string[];
-        bar_id: number;
-    };
+    ingredient: components["schemas"]["IngredientBasic"] & Shared & { category: string | null };
+    cocktail: Pick<components["schemas"]["Cocktail"], "id" | "name" | "slug" | "zh" | "catalog_id" | "difficulty" | "techniques" | "flavors" | "abv"> &
+        Shared & {
+            short_ingredients: string[];
+            short_ingredients_zh: string[];
+            tags: string[];
+        };
 }

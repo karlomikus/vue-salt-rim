@@ -17,7 +17,7 @@
     <div>
         <OverlayLoader v-if="isLoading" />
         <div v-if="collections.length > 0">
-            <SubscriptionCheck v-if="collections.length >= 3">Subscribe to "Mixologist" plan to create unlimited collections!</SubscriptionCheck>
+            <SubscriptionCheck v-if="collections.length >= 3">{{ $t('ui.upgradeCollections') }}</SubscriptionCheck>
             <div class="collections">
                 <div v-for="collection in collections" :key="collection.id" class="block-container block-container--padded block-container--hover collections__collection">
                     <RouterLink class="collections__collection__title" :to="{ name: 'cocktails', query: { 'filter[collection_id]': collection.id } }">{{
@@ -30,7 +30,7 @@
                             <template v-if="collection.is_bar_shared"> &middot; {{ $t("collection-shared") }} </template>
                         </small>
                         <br />
-                        {{ $t("description") }}: {{ collection.description ? collection.description : "n/a" }}
+                        {{ $t("description") }}: {{ collection.description || "—" }}
                     </div>
                     <div class="collections__collection__action">
                         <template v-if="collection.cocktails.length > 0">

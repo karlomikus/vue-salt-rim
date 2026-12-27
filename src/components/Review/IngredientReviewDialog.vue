@@ -10,13 +10,13 @@
                 rows="7"
                 class="form-input"
                 ref="contentInput"
-                placeholder="Your personal thoughts about this ingredient..."
+                :placeholder="$t('ui.reviewHint')"
                 required
             ></textarea>
         </div>
         <div class="form-group">
             <label class="form-label">{{ t("review.recommendation-label") }}:</label>
-            <p class="form-input-hint">Would you recommend this ingredient to others?</p>
+            <p class="form-input-hint">{{ $t('ui.recommendQuestion') }}</p>
             <div class="ingredient-review-dialog__recommendations">
                 <SaltRimRadio
                     v-for="option in recommendationOptions"

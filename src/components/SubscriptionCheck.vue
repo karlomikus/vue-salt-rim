@@ -1,5 +1,5 @@
 <template>
-    <div v-if="!appState.isSubscribed()" class="subscription-check">📢 <slot></slot> &middot; <RouterLink :to="{ name: 'settings.billing' }">Find out more!</RouterLink></div>
+    <div v-if="!appState.isSubscribed()" class="subscription-check">📢 <slot></slot> &middot; <RouterLink :to="{ name: 'settings.billing' }">{{ $t('ui.learnMore') }}</RouterLink></div>
 </template>
 
 <script setup lang="ts">

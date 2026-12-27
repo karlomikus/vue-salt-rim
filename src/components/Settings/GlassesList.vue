@@ -40,9 +40,9 @@
                                         :alt="glass.images[0].copyright ?? 'Image of glassware'"
                                     />
                                     <div>
-                                        <a href="#" @click.prevent="openDialog($t('glass-type.edit'), glass)">{{ glass.name }}</a>
+                                        <a href="#" @click.prevent="openDialog($t('glass-type.edit'), glass)">{{ localName(glass) }}</a>
                                         <br />
-                                        <small>{{ glass.description }}</small>
+                                        <small>{{ localText(glass,'description') }}</small>
                                     </div>
                                 </div>
                             </td>
@@ -61,6 +61,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText}=useBarLanguage();
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
 import PageHeader from "@/components/PageHeader.vue";

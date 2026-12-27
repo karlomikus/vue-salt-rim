@@ -1,21 +1,18 @@
+import { onScopeDispose, shallowReactive } from "vue";
+import { barBus } from "@/composables/eventBus";
 import AppState from "@/AppState";
 
-/**
- * Singleton instance of AppState
- * This ensures we only have one instance throughout the application
- */
-let appStateInstance: AppState | null = null;
-
-/**
- * Composable for accessing the global AppState singleton
- * Prevents multiple instances of AppState being created
- *
- * @returns The singleton AppState instance
- */
+// AppState reads the selected user and bar from the current login's storage.
 export function useAppState(): AppState {
-    if (!appStateInstance) {
-        appStateInstance = new AppState();
-    }
+    return new AppState();
+}
 
-    return appStateInstance;
+// Navigation stays mounted while the active bar is being edited.
+export function useNavigationState() {
+    const state = shallowReactive(useAppState());
+    const stop = barBus.on((event, bar) => {
+        if (event === "barUpdated") state.bar = bar as AppState["bar"];
+    });
+    onScopeDispose(stop);
+    return state;
 }

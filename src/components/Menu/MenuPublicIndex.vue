@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText}=useBarLanguage();
 import { ref, onUnmounted } from "vue";
 import { useRoute, useRouter } from "vue-router";
 import BarAssistantClient from "@/api/BarAssistantClient";
@@ -74,9 +76,9 @@ refreshMenu();
                             <img v-else src="/no-cocktail.jpg" alt="" />
                         </div>
                         <div class="public-page-menu__cocktail__info">
-                            <h4>{{ item.name }}</h4>
+                            <h4>{{ localName(item) }}</h4>
                             <p>
-                                {{ item.description }}
+                                {{ localText(item,'description') }}
                             </p>
                             <a v-if="itemUrl(item) != ''" :href="itemUrl(item)">{{ $t("public-bar.view-recipe") }}</a>
                         </div>
@@ -87,7 +89,7 @@ refreshMenu();
                 </div>
             </div>
         </div>
-        <div class="public-footer">Powered by <a href="https://barassistant.app">Bar Assistant</a></div>
+        <div class="public-footer">{{ $t('ui.powered') }} <a href="https://barassistant.app">Bar Assistant</a></div>
     </div>
 </template>
 <style scoped>

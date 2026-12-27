@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { ref, computed } from "vue";
 import OverlayLoader from "../OverlayLoader.vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
@@ -47,16 +49,16 @@ async function fetchRecommendedIngredients() {
         <OverlayLoader v-if="isLoading"></OverlayLoader>
         <div>
             <h2>{{ shelfPercent }}</h2>
-            Bar cocktail availability
+            {{ $t('ui.availability') }}
         </div>
-        <div class="recommended-progress" role="progressbar" aria-label="Bar shelf completeness" :aria-valuenow="shelfProgressValue" aria-valuemin="0" aria-valuemax="100">
+        <div class="recommended-progress" role="progressbar" :aria-label="$t('ui.shelfChart')" :aria-valuenow="shelfProgressValue" aria-valuemin="0" aria-valuemax="100">
             <div class="recommended-progress__value" :style="{ width: `${shelfProgressValue}%` }"></div>
         </div>
         <div>
-            Ingredients with most potential to increase cocktail recipes:
+            {{ $t('ui.recommendedStock') }}
             <br />
             <template v-for="(ing, index) in recommendedIngredients" :key="ing.id">
-                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{ ing.name }}</RouterLink>
+                <RouterLink :to="{ name: 'ingredients.show', params: { id: ing.slug } }">{{localName(ing)}}</RouterLink>
                 <template v-if="index + 1 !== recommendedIngredients.length"> &middot; </template>
             </template>
         </div>

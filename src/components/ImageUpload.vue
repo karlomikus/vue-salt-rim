@@ -270,7 +270,7 @@ async function save() {
         URL.revokeObjectURL(img.preview);
     }
 
-    return (await BarAssistantClient.uploadImages(request))?.data;
+    return request.length ? (await BarAssistantClient.uploadImages(request))?.data : [];
 }
 </script>
 <template>
@@ -290,13 +290,13 @@ async function save() {
                         d="M216,40H72A16,16,0,0,0,56,56V72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V184h16a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40ZM72,56H216v62.75l-10.07-10.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L72,109.37ZM184,200H40V88H56v80a16,16,0,0,0,16,16H184Zm32-32H72V132l36-36,49.66,49.66a8,8,0,0,0,11.31,0L194.63,120,216,141.38V168ZM160,84a12,12,0,1,1,12,12A12,12,0,0,1,160,84Z"
                     ></path>
                 </svg>
-                <p>No images attached. Start by uploading your first image.</p>
+                <p>{{ $t('ui.uploadFirst') }}</p>
             </div>
             <div class="block-container block-container--padded image-upload__images__item" v-for="(img, idx) in localImages" :key="idx" :data-id="img.fileName">
                 <div class="drag-handle"></div>
                 <div class="image-upload__images__item__container">
                     <div class="image-upload__images__item__image">
-                        <img :src="img.preview" alt="Cocktail image" />
+                        <img :src="img.preview" :alt="$t('ui.cocktailPhoto')" />
                     </div>
                     <div class="image-upload__images__item__actions">
                         <label class="form-label" :for="'filename-' + idx">{{ t("filename") }}:</label>
@@ -356,7 +356,7 @@ async function save() {
                 <div>&mdash; {{ t("or") }} &mdash;</div>
                 <div class="image-upload__actions__external">
                     <input v-model="externalImageUrl" class="form-input form-input--small" type="text" :placeholder="t('placeholder.external-image')" />
-                    <button :disabled="hasMaxImages" type="button" @click="addExternalImage()" class="button button--dark">
+                    <button :disabled="hasMaxImages" type="button" :aria-label="t('confirm')" @click="addExternalImage()" class="button button--dark">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path>
                         </svg>

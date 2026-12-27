@@ -1,8 +1,8 @@
 <template>
     <div>
-        <div class="dialog-title">{{ cocktail.name }}</div>
+        <div class="dialog-title">{{ localName(cocktail) }}</div>
         <OverlayLoader v-if="isLoadingPrices"></OverlayLoader>
-        <SubscriptionCheck>Subscribe to "Mixologist" plan to unlock automatic price calculation!</SubscriptionCheck>
+        <SubscriptionCheck>{{ $t('ui.upgradePrices') }}</SubscriptionCheck>
         <div class="cocktail-price-calculator__prices" v-if="nonZeroPrices.length > 0">
             <div v-for="cocktailPrice in nonZeroPrices" :key="cocktailPrice.price_category.id">
                 <CocktailPrice :cocktail-price="cocktailPrice"></CocktailPrice>
@@ -27,6 +27,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName}=useBarLanguage();
 import { ref, computed } from "vue";
 import type { components } from "@/api/api";
 import { unitHandler } from "@/composables/useUnits";

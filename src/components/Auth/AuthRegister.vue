@@ -2,7 +2,7 @@
 import { ref } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "./../OverlayLoader.vue";
-import SiteLogo from "./../Layout/SiteLogo.vue";
+import AuthBrand from "./AuthBrand.vue";
 import type { components } from "@/api/api";
 import { useSaltRimToast } from "@/composables/toast";
 import { useRouter } from "vue-router";
@@ -50,25 +50,25 @@ async function register() {
 
 <template>
     <div class="login-page">
-        <SiteLogo></SiteLogo>
+        <AuthBrand />
         <form @submit.prevent="register">
             <OverlayLoader v-if="isLoading"></OverlayLoader>
-            <h2 style="margin-bottom: 1rem">{{ t("register") }}</h2>
+            <h2 style="margin-bottom: 1rem">{{ t("welcome.create") }}</h2>
             <div class="form-group">
-                <label class="form-label form-label--required" for="email">{{ t("email") }}:</label>
-                <input id="email" v-model="email" class="form-input" type="email" required />
+                <label class="form-label form-label--required" for="email">{{ t("email") }}</label>
+                <input id="email" autocomplete="email" v-model="email" class="form-input" type="email" required />
             </div>
             <div class="form-group">
-                <label class="form-label form-label--required" for="password">{{ t("password") }}:</label>
-                <input id="password" v-model="password" class="form-input" type="password" required />
+                <label class="form-label form-label--required" for="password">{{ t("password") }}</label>
+                <input id="password" v-model="password" class="form-input" type="password" autocomplete="new-password" required />
             </div>
             <div class="form-group">
-                <label class="form-label form-label--required" for="password-repeat">{{ t("repeat-password") }}:</label>
-                <input id="password-repeat" v-model="passwordRepeat" class="form-input" type="password" required />
+                <label class="form-label form-label--required" for="password-repeat">{{ t("repeat-password") }}</label>
+                <input id="password-repeat" v-model="passwordRepeat" class="form-input" type="password" autocomplete="new-password" required />
             </div>
             <div class="form-group">
-                <label class="form-label form-label--required" for="name">{{ t("users.display-name") }}:</label>
-                <input id="name" v-model="name" class="form-input" type="text" required />
+                <label class="form-label form-label--required" for="name">{{ t("users.display-name") }}</label>
+                <input id="name" autocomplete="nickname" v-model="name" class="form-input" type="text" required />
             </div>
             <div style="text-align: right; margin-top: 20px">
                 <RouterLink class="button button--outline" :to="{ name: 'login' }">{{ t("cancel") }}</RouterLink>

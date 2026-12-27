@@ -2,7 +2,7 @@
 import { ref } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "./../OverlayLoader.vue";
-import SiteLogo from "./../Layout/SiteLogo.vue";
+import AuthBrand from "./AuthBrand.vue";
 import { useSaltRimToast } from "@/composables/toast";
 import { useRouter } from "vue-router";
 import { useI18n } from "vue-i18n";
@@ -28,13 +28,13 @@ async function requestPasswordReset() {
 
 <template>
     <div class="login-page">
-        <SiteLogo></SiteLogo>
+        <AuthBrand />
         <form @submit.prevent="requestPasswordReset">
             <OverlayLoader v-if="isLoading"></OverlayLoader>
             <h2>{{ t("auth.password-forgot") }}</h2>
             <p style="margin-bottom: 1rem; font-size: 0.85rem; line-height: 1.4">{{ t("auth.password-forgot-help-text") }}</p>
             <div class="form-group">
-                <label class="form-label" for="email">{{ t("email") }}:</label>
+                <label class="form-label" for="email">{{ t("email") }}</label>
                 <input id="email" v-model="email" class="form-input" type="email" required />
             </div>
             <div style="text-align: right; margin-top: 20px">

@@ -85,8 +85,8 @@ test("renders primary actions independently from FAB actions", () => {
         global: { mocks: { $t: (key: string) => key } },
     });
 
-    expect(wrapper.get(".site-page-header__primary-actions .favorite").exists()).toBe(true);
-    expect(wrapper.get(".site-page-header__actions .more").exists()).toBe(true);
+    expect(wrapper.find(".site-page-header__primary-actions .favorite").exists()).toBe(true);
+    expect(wrapper.find(".site-page-header__actions .more").exists()).toBe(true);
     expect(wrapper.get(".site-page-header").classes()).toContain("site-page-header--has-primary-actions");
 });
 

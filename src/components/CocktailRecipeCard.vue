@@ -6,6 +6,7 @@ const props = withDefaults(
         name: string;
         imageUrl: string;
         ingredients?: string[];
+        difficulty?: number;
     }>(),
     {
         ingredients: () => [],
@@ -14,19 +15,20 @@ const props = withDefaults(
 
 const ingredientsText = computed(() => {
     if (props.ingredients.length <= 8) {
-        return props.ingredients.join(", ");
+        return props.ingredients.join(" · ");
     }
 
-    return `${props.ingredients.slice(0, 8).join(", ")}...`;
+    return `${props.ingredients.slice(0, 8).join(" · ")}...`;
 });
 </script>
 
 <template>
     <article class="cocktail-recipe-card">
-        <img class="cocktail-recipe-card__image" :src="imageUrl" :alt="`${props.name} cocktail`" loading="lazy" />
+        <img class="cocktail-recipe-card__image" :src="imageUrl" :alt="props.name" loading="lazy" />
         <div class="cocktail-recipe-card__gradient" aria-hidden="true"></div>
 
         <div class="cocktail-recipe-card__content">
+            <span v-if="difficulty" class="level">{{ $t("learn.d"+difficulty) }}</span>
             <h3 class="cocktail-recipe-card__title">{{ name }}</h3>
             <p v-if="ingredientsText" class="cocktail-recipe-card__ingredients">{{ ingredientsText }}</p>
         </div>
@@ -35,8 +37,9 @@ const ingredientsText = computed(() => {
 
 <style scoped>
 .cocktail-recipe-card {
-    /*aspect-ratio: 4 / 5;*/
-    min-height: 14rem;
+    aspect-ratio: 1.12;
+    transition:transform .2s;
+    min-height: 11rem;
     border-radius: var(--radius-2);
     overflow: hidden;
     display: flex;
@@ -64,7 +67,7 @@ const ingredientsText = computed(() => {
 }
 
 .cocktail-recipe-card__gradient {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.88) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, 0.88) 100%);
 }
 
 .cocktail-recipe-card__content {
@@ -75,7 +78,12 @@ const ingredientsText = computed(() => {
     flex-direction: column;
     gap: var(--gap-size-1);
     color: #fff;
+    align-items:flex-start;
 }
+.cocktail-recipe-card__content .cocktail-recipe-card__title{color:white}
+.cocktail-recipe-card__content .level{background:#16100caf;color:#ffe0ac}
+.cocktail-recipe-card__content .cocktail-recipe-card__ingredients{font-size:.83rem;line-height:1.45}
+.cocktail-recipe-card:hover{transform:translateY(-2px)}
 
 .cocktail-recipe-card__title {
     font-family: var(--font-heading);

@@ -4,31 +4,34 @@
             <div>
                 <h2 class="block-container__title">{{ t("ingredient.cocktails-with", { name: ingredientName }) }}</h2>
                 <p>
-                    <i18n-t keypath="ingredient.used-in">
+                    <i18n-t scope="global" keypath="ingredient.used-in">
                         <template #count
                             ><strong>{{ cocktailsCount }}</strong></template
                         >
                         <template v-if="cocktailsAsSubstituteCount > 0" #substituteCount>
-                            <strong>({{ t("ingredient.used-in-substitutes", { total: cocktailsAsSubstituteCount }) }})</strong>
+                            <strong>{{ t("ingredient.used-in-substitutes", { total: cocktailsAsSubstituteCount }) }}</strong>
                         </template>
-                    </i18n-t>. {{ t("ingredient.you-can-make", { count: makeableTotal }) }}.
+                    </i18n-t>
+                    {{ t("ingredient.you-can-make", { count: makeableTotal }) }}
                 </p>
             </div>
         </div>
+        <div v-if="pairs.length && !isLoading" class="expand stack-sm" style="margin-bottom: 1rem">
+            <div class="row">
+                <strong>{{ t("learn.pairings") }}</strong>
+                <RouterLink v-for="m in pairs" :key="m.id" :to="{ name: 'ingredients.show', params: { id: m.id } }" class="tag">{{ m.label }} · {{ m.count }}</RouterLink>
+            </div>
+            <small>{{ t("learn.pairingInfo") }}</small>
+        </div>
         <OverlayLoader v-if="isLoading" />
         <div v-else-if="cocktails.length > 0" class="ingredient-cocktails__grid">
-            <RouterLink
-                v-for="cocktail in cocktails"
-                :key="cocktail.id"
-                class="ingredient-cocktails__cocktail"
-                :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }"
-            >
+            <RouterLink v-for="cocktail in cocktails" :key="cocktail.id" class="ingredient-cocktails__cocktail" :to="{ name: 'cocktails.show', params: { id: cocktail.slug } }">
                 <div class="ingredient-cocktails__cocktail__image">
-                    <img :src="cocktailImage(cocktail)" :alt="cocktail.name" />
+                    <img :src="cocktailImage(cocktail)" :alt="name(cocktail)" />
                 </div>
-                <h3>{{ cocktail.name }}</h3>
+                <h3>{{ name(cocktail) }}</h3>
                 <p v-if="cocktailIngredients(cocktail).length">
-                    {{ cocktailIngredients(cocktail).join(", ") }}
+                    {{ cocktailIngredients(cocktail).join(zh ? "、" : ", ") }}
                 </p>
             </RouterLink>
         </div>
@@ -51,8 +54,8 @@
 </template>
 
 <script setup lang="ts">
-import { watch, withDefaults } from "vue";
-import { useI18n } from "vue-i18n";
+import { useBarLanguage } from "@/composables/useBarLanguage";
+import { computed, watch, withDefaults } from "vue";
 import BarAssistantClient from "@/api/BarAssistantClient";
 import OverlayLoader from "@/components/OverlayLoader.vue";
 import { useIngredientCocktails } from "@/composables/ingredient/useIngredientCocktails";
@@ -74,8 +77,23 @@ const props = withDefaults(
     },
 );
 
-const { t } = useI18n();
+const { name, zh, t } = useBarLanguage();
 const { cocktails, cocktailsTotal, makeableTotal, isLoading, refresh } = useIngredientCocktails();
+
+const pairs = computed(() => {
+    const counts = new Map<number, { id: number; label: string; count: number }>();
+    for (const c of cocktails.value) {
+        const seen = new Set<number>();
+        for (const row of c.ingredients ?? []) {
+            const ing = row.ingredient;
+            if (ing.id === props.ingredientId || seen.has(ing.id)) continue;
+            seen.add(ing.id);
+            const prior = counts.get(ing.id);
+            counts.set(ing.id, { id: ing.id, label: name(ing), count: (prior?.count ?? 0) + 1 });
+        }
+    }
+    return [...counts.values()].sort((a, b) => b.count - a.count).slice(0, 6);
+});
 
 function cocktailImage(cocktail: {
     images?: readonly {
@@ -108,7 +126,7 @@ function cocktailIngredients(cocktail: {
         };
     }[];
 }) {
-    return (cocktail.ingredients ?? []).slice(0, 3).map((item) => item.ingredient.name);
+    return (cocktail.ingredients ?? []).slice(0, 3).map((item) => name(item.ingredient));
 }
 
 watch(

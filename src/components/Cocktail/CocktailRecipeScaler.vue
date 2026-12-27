@@ -17,8 +17,8 @@
                 {{ $t("scale.to-volume", { unit: currentUnit }) }}
             </label>
             <div class="scaler-inline-group">
-                <input type="text" class="form-input form-input--small" v-model="targetVolumeToScaleTo" placeholder="Target volume" />
-                <input type="text" class="form-input form-input--small" style="width: 120px" v-model="targetVolumeDilution" placeholder="Optional dilution (%)" />
+                <input type="text" class="form-input form-input--small" v-model="targetVolumeToScaleTo" :placeholder="$t('ui.targetVolume')" />
+                <input type="text" class="form-input form-input--small" style="width: 120px" v-model="targetVolumeDilution" :placeholder="$t('ui.dilution')" />
             </div>
             <div class="volume-scaling__water" v-if="waterDilution && targetVolumeDilution > 0">
                 {{ $t("target-volume-dilution-help", { total: unitHandler.toFixedWithTruncate(parseFloat(waterDilution), 2) + " " + currentUnit }) }}

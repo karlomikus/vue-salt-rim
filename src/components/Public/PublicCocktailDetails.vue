@@ -9,11 +9,11 @@
                 </div>
             </div>
             <div class="bar-cocktail-recipe__info">
-                <h2 itemprop="name">{{ cocktail.name }}</h2>
+                <h2 itemprop="name">{{ localName(cocktail) }}</h2>
                 <ul class="bar-cocktail-recipe__tags">
                     <li v-for="t in cocktailTags" :key="t.value" class="bar-cocktail-recipe__tag" :class="t.class">{{ t.value }}</li>
                 </ul>
-                <div class="has-markdown" v-show="cocktail.description" itemprop="description" v-html="parsedDescription"></div>
+                <div class="has-markdown" v-show="localText(cocktail,'description')" itemprop="description" v-html="parsedDescription"></div>
                 <div class="bar-cocktail-recipe__info__source">
                     <button class="button button--public" @click="showPrintDialog">{{ $t("print-recipe") }}</button>
                     <a v-if="cocktail.source && isValidURL" :href="cocktail.source" target="_blank" rel="noopener noreferrer"
@@ -34,7 +34,7 @@
                 <h3>{{ $t("ingredient.ingredients") }}</h3>
                 <div class="bar-cocktail-recipe__ingredient-actions">
                     <div>
-                        <button type="button" class="button button--public" @click="showScaler = !showScaler">Scale recipe</button>
+                        <button type="button" class="button button--public" @click="showScaler = !showScaler">{{ $t('ui.resize') }}</button>
                     </div>
                     <div>
                         <button type="button" class="button button--public" :class="{ 'button--active': currentUnit == 'ml' }" @click="currentUnit = 'ml'">ml</button>
@@ -60,7 +60,7 @@
                 <h3>{{ $t("instructions") }}</h3>
                 <div itemprop="recipeInstructions" class="public-cocktail-recipe__content has-markdown" v-html="parsedInstructions"></div>
             </div>
-            <div v-show="cocktail.garnish" class="bar-cocktail-recipe__section">
+            <div v-show="localText(cocktail,'garnish')" class="bar-cocktail-recipe__section">
                 <h3>{{ $t("garnish") }}</h3>
                 <div class="public-cocktail-recipe__content has-markdown" v-html="parsedGarnish"></div>
             </div>
@@ -69,6 +69,8 @@
 </template>
 
 <script setup lang="ts">
+import {useBarLanguage} from "@/composables/useBarLanguage";
+const {name:localName,text:localText,gearName:localGearName,term:localTerm}=useBarLanguage();
 import { computed, ref, watch } from "vue";
 import type { components } from "@/api/api";
 import { micromark } from "micromark";
@@ -94,15 +96,15 @@ const props = defineProps<{
 }>();
 
 const parsedDescription = computed(() => {
-    return props.cocktail.description ? micromark(props.cocktail.description) : "";
+    return micromark(localText(props.cocktail,"description"));
 });
 
 const parsedInstructions = computed(() => {
-    return props.cocktail.instructions ? micromark(props.cocktail.instructions) : "";
+    return micromark(localText(props.cocktail,"instructions"));
 });
 
 const parsedGarnish = computed(() => {
-    return props.cocktail.garnish ? micromark(props.cocktail.garnish) : "";
+    return micromark(localText(props.cocktail,"garnish"));
 });
 
 const mainImage = computed(() => {
@@ -119,21 +121,21 @@ const mainImage = computed(() => {
 const cocktailTags = computed(() => {
     const result: CocktailTag[] = [];
 
-    result.push(...(props.cocktail.tags.map((tag) => ({ value: tag, type: "tag", class: "bar-cocktail-recipe__tag--tag" })) || []));
+    result.push(...(props.cocktail.tags.map((tag) => ({ value: localTerm(tag,"tags"), type: "tag", class: "bar-cocktail-recipe__tag--tag" })) || []));
 
     if (props.cocktail.glass) {
-        result.push({ value: props.cocktail.glass, type: "glass", class: "bar-cocktail-recipe__tag--glass" });
+        result.push({ value: localGearName(props.cocktail.glass), type: "glass", class: "bar-cocktail-recipe__tag--glass" });
     }
 
     if (props.cocktail.method) {
-        result.push({ value: props.cocktail.method, type: "method", class: "bar-cocktail-recipe__tag--method" });
+        result.push({ value: localGearName(props.cocktail.method), type: "method", class: "bar-cocktail-recipe__tag--method" });
     }
 
     if (props.cocktail.abv) {
         result.push({ value: props.cocktail.abv.toString() + "% ABV", type: "abv", class: "bar-cocktail-recipe__tag--abv" });
     }
 
-    result.push(...(props.cocktail.utensils.map((utensil) => ({ value: utensil, type: "utensil", class: "bar-cocktail-recipe__tag--utensil" })) || []));
+    result.push(...(props.cocktail.utensils.map((utensil) => ({ value: localGearName(utensil), type: "utensil", class: "bar-cocktail-recipe__tag--utensil" })) || []));
 
     return result;
 });
