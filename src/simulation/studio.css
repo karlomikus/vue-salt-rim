@@ -1,0 +1,487 @@
+.studio-page {
+    padding-top: 0.35rem;
+}
+.studio-layout {
+    display: grid;
+    grid-template-columns: clamp(215px, 17vw, 300px) minmax(0, 1fr) clamp(260px, 21vw, 350px);
+    gap: 14px;
+    --workspace-height: max(552px, calc(100dvh - 204px));
+}
+.studio-layout .sheet {
+    padding: 0.92rem;
+}
+@media (min-width: 991px) {
+    .studio-page:not(.expanded) .studio-layout {
+        min-height: var(--workspace-height);
+    }
+    .studio-page:not(.expanded) .studio-layout .sheet {
+        max-height: var(--workspace-height);
+    }
+}
+.studio-layout .stock {
+    overflow: hidden;
+    padding: 0.8rem;
+}
+.stock .segment {
+    flex: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+}
+.stock .segment button {
+    padding: 0.38rem 0.25rem;
+    white-space: normal;
+}
+.gear-list button {
+    background: none;
+    color: var(--ink);
+    border: none;
+    text-align: left;
+    display: block;
+    width: 100%;
+    line-height: 1.5;
+    font-size: 0.92rem;
+    border-bottom: 1px solid var(--line);
+    padding: 0.6rem;
+}
+.gear-list button[aria-pressed="true"],
+.gear-list button:enabled:hover {
+    background: var(--tint);
+    color: var(--copper);
+}
+.gear-list small {
+    display: block;
+}
+.tray-info {
+    margin-top: auto;
+    line-height: 1.6;
+    padding: 0.48rem 0.25rem 0;
+    border-top: 1px solid var(--line);
+    font-size: 0.92rem;
+}
+.tray-info small {
+    display: block;
+}
+.counter {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    overflow: hidden;
+    background: var(--paper);
+}
+.scene-shell {
+    flex: 1;
+    min-height: 300px;
+    isolation: isolate;
+    background: #221912;
+}
+.scene-shell :deep(.bar-scene) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+.view-tools,
+.sound-tools {
+    position: absolute;
+    top: 0.65rem;
+    background: #140e099e;
+    color: #fff8ee;
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    gap: 2px;
+    border-radius: 7px;
+    box-shadow: 0 0 0 1px #ffffff16;
+    backdrop-filter: blur(6px);
+}
+.view-tools {
+    left: 0.7rem;
+}
+.sound-tools {
+    right: 0.7rem;
+}
+.scene-shell .view-tools button,
+.scene-shell .sound-tools button,
+.scene-shell .sound-tools select {
+    background: none;
+    color: inherit;
+    border: none;
+    min-height: 29px;
+    font-size: 0.8rem;
+    padding: 0.15rem 0.58rem;
+    line-height: 1.3;
+    border-radius: 4px;
+}
+.sound-level {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+#audio-dock:empty {
+    display: none;
+}
+#audio-dock .sound-level input {
+    flex: 1;
+    min-height: 30px;
+    accent-color: var(--copper);
+}
+.sound-tools input {
+    width: 57px;
+    margin: 0 0.35rem;
+    accent-color: #dfa761;
+}
+.sound-tools select option {
+    background: #30271f;
+    color: white;
+}
+.view-tools button[aria-pressed="true"],
+.view-tools button:hover,
+.sound-tools button:hover {
+    background: #f9e3c32b;
+}
+.counter-panel {
+    padding: 0.7rem 1rem;
+}
+.cup-strip {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.45rem;
+    gap: 3px;
+}
+.cup-strip button {
+    border: 0;
+    border-radius: 5px;
+    padding: 0.42rem 0.15rem;
+    line-height: 1.4;
+    background: none;
+    font-size: 0.88rem;
+}
+.counter .cup-strip button:disabled {
+    opacity: 1;
+    cursor: default;
+}
+.cup-strip .ice-mark {
+    vertical-align: -1px;
+}
+@media (max-width: 470px) {
+    .cup-strip button {
+        position: relative;
+    }
+    .cup-strip .ice-mark {
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        right: 0;
+        top: 0;
+    }
+}
+.cup-strip button span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-variant-numeric: tabular-nums;
+}
+.cup-strip button[aria-pressed="true"],
+.cup-strip button:enabled:hover {
+    background: var(--tint);
+    color: var(--copper);
+}
+.feedback {
+    gap: 0.25rem;
+    border-top: 1px solid var(--line);
+    padding-top: 0.28rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+.feedback > span {
+    flex: 1;
+    min-width: min(100%, 160px);
+}
+.feedback button {
+    font-size: 0.82rem;
+}
+.target-link {
+    text-decoration: none;
+    max-width: 26ch;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+.current-step {
+    padding: 0.85rem 0.95rem;
+    background: var(--tint);
+    border-radius: 7px;
+}
+.current-step p {
+    font-weight: 600;
+    font-size: 1.03rem;
+}
+.current-step strong {
+    font-size: 0.88rem;
+    color: var(--copper);
+}
+.current-step progress {
+    height: 5px;
+    width: 100%;
+    border: 0;
+    accent-color: var(--copper);
+    border-radius: 3px;
+    overflow: hidden;
+}
+.current-step progress::-webkit-progress-bar {
+    background: var(--line);
+}
+.current-step progress::-webkit-progress-value {
+    background: var(--copper);
+}
+.current-step progress::-moz-progress-bar {
+    background: var(--copper);
+}
+.stock :deep(.material-list) {
+    flex: 1;
+}
+.stock :deep(.material-list select),
+.stock :deep(.material-list input) {
+    flex-shrink: 0;
+}
+.tray-info {
+    flex: none;
+}
+.current-step button {
+    align-self: start;
+    font-size: 0.84rem;
+}
+#guide-dock:empty {
+    display: none;
+}
+#guide-dock .current-step {
+    border-radius: 0;
+    padding: 0.5rem 0.8rem;
+    gap: 0.25rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+#guide-dock .current-step :is(.spread, p, small, progress) {
+    grid-column: 1/-1;
+}
+#guide-dock .current-step p {
+    font-size: 0.95rem;
+}
+#guide-dock .current-step button {
+    grid-row: 1;
+    grid-column: 2;
+    padding: 0;
+}
+#guide-dock .current-step .spread {
+    grid-column: 1;
+}
+.inspector,
+.review {
+    min-height: 0;
+    overflow-wrap: anywhere;
+}
+.inspector details {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+.review .label {
+    text-transform: none;
+}
+.review .compare-row {
+    display: grid;
+    gap: 0.13rem;
+}
+.review .compare-row strong {
+    text-align: left;
+    max-width: none;
+}
+.review .log {
+    font-size: 0.89rem;
+}
+.review .log li {
+    padding: 0.46rem 0.18rem;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.55;
+}
+.review .log li::marker {
+    color: var(--copper);
+    font-variant-numeric: tabular-nums;
+}
+.log ol {
+    padding-left: 1.1rem;
+}
+.inspector .log li {
+    margin-top: 0.5rem;
+}
+.inspector h2 {
+    font-size: 1.42rem;
+}
+.recipe-info {
+    font-size: 0.89rem;
+}
+.inspector .caveat {
+    color: var(--copper);
+}
+.compare-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem;
+    font-size: 0.91rem;
+    padding: 0.42rem 0;
+    border-bottom: 1px solid var(--line);
+}
+.compare-row strong {
+    font-size: 0.85rem;
+    text-align: right;
+    flex: none;
+    max-width: 62%;
+    font-variant-numeric: tabular-nums;
+}
+.compare-row .match {
+    color: var(--sage);
+}
+.expanded .studio-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+}
+.expanded .stock {
+    display: none;
+}
+.expanded .scene-shell {
+    height: max(320px, calc(100dvh - 19rem));
+    flex: none;
+}
+.expanded .counter {
+    max-width: 1540px;
+    width: 100%;
+    margin: auto;
+}
+.expanded .counter-panel {
+    width: min(100%, 940px);
+    margin: auto;
+}
+@media (max-width: 1199px) {
+    .studio-layout {
+        grid-template-columns: minmax(194px, 18vw) minmax(0, 1fr) minmax(222px, 22vw);
+        gap: 9px;
+        --workspace-height: max(560px, calc(100dvh - 204px));
+    }
+    .studio-layout .sheet,
+    .studio-layout .stock,
+    .counter-panel {
+        padding: 0.65rem;
+    }
+    .studio-layout .sound-tools input {
+        width: 38px;
+    }
+    .counter .cup-strip button {
+        font-size: 0.82rem;
+    }
+    .scene-shell .view-tools button,
+    .scene-shell .sound-tools button,
+    .scene-shell .sound-tools select {
+        padding: 0.12rem 0.36rem;
+    }
+}
+@media (max-width: 990px) {
+    .studio-layout {
+        grid-template-columns: 215px minmax(0, 1fr);
+        height: auto;
+    }
+    .stock,
+    .review {
+        grid-area: 1 / 1;
+        max-height: 760px;
+    }
+    .counter {
+        grid-area: 1 / 2;
+        min-height: 670px;
+    }
+    .inspector {
+        grid-area: 2 / 1 / 3 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-content: start;
+    }
+    .expanded .counter {
+        grid-area: auto;
+    }
+}
+@media (max-width: 760px) {
+    .studio-layout {
+        display: flex;
+        flex-direction: column;
+    }
+    .studio-page .bar-title > .row {
+        width: 100%;
+    }
+    .studio-page .recipe-select {
+        flex: 1;
+        min-width: 11rem;
+    }
+    .counter {
+        order: 1;
+        min-height: auto;
+    }
+    .stock {
+        max-height: 355px;
+        order: 2;
+    }
+    .inspector {
+        display: flex;
+        order: 3;
+    }
+    .review {
+        order: 4;
+        max-height: none;
+    }
+    .scene-shell {
+        min-height: min(69vw, 420px);
+        flex: none;
+    }
+    .view-tools,
+    .sound-tools {
+        top: 0.35rem;
+    }
+    .view-tools {
+        left: 0.35rem;
+    }
+    .sound-tools {
+        right: 0.35rem;
+    }
+    .scene-shell .view-tools button,
+    .scene-shell .sound-tools button,
+    .scene-shell .sound-tools select {
+        padding: 0.08rem 0.28rem;
+        font-size: 0.75rem;
+    }
+    .cup-strip:lang(en) {
+        overflow: auto;
+        grid-template-columns: repeat(5, minmax(60px, 1fr));
+    }
+    .cup-strip:lang(zh) button {
+        padding-inline: 0;
+        overflow-wrap: anywhere;
+    }
+    .cup-strip:lang(zh) button span {
+        font-size: clamp(0.72rem, 3.4vw, 0.78rem);
+    }
+    .counter-panel {
+        padding: 0.55rem;
+    }
+    .feedback {
+        font-size: 0.76rem;
+    }
+    .current-step {
+        padding: 0.7rem 0.8rem;
+    }
+}
